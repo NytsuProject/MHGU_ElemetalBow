@@ -123,6 +123,13 @@ Prioridades de cobertura detectadas en el baseline:
 
 No se forzará que todas las armas tengan cuatro cargas distintas ni que todos los arcos ofrezcan el mismo patrón. Queremos variedad funcional, no uniformidad.
 
+
+### Huecos prioritarios de cobertura detectados
+
+El inventario del cuarto disparo de cada rama no registra ninguna combinación Spread/Fuego ni Heavy/Trueno. Agua/Heavy aparece una vez y Dragón/Pierce una vez. La primera selección de armas para modificar debe priorizar estas brechas antes de aumentar estadísticas a familias que ya tienen varias opciones.
+
+Como precedente de implementación, el mod comunitario [MHGU-Rebalanced-Mod](https://github.com/Potobc/MHGU-Rebalanced-Mod) también subió la capacidad de Element Coating de 20 a 50 y redistribuyó accesos a recubrimientos en arcos elementales. La propuesta de este repositorio toma ese cambio como referencia técnica, pero conserva sus propias reglas de especialización raw/elemento y su objetivo de evitar una ventaja global del arco.
+
 ## 7. Hitzones de monstruos
 
 **No se modifican en la primera versión.**
