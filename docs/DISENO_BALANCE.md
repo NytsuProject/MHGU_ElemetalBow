@@ -113,11 +113,11 @@ El inventario actual señala 20 arcos elementales sin Element Lv. 2 y 15 arcos r
 
 La cobertura deseada a largo plazo es una matriz de **5 elementos × 4 tipos de flecha**, además de opciones raw para los cuatro tipos. No significa que cada combinación deba ser la mejor en cualquier enfrentamiento.
 
-Prioridades de cobertura detectadas en el baseline:
+Prioridades de cobertura detectadas en el baseline verificado:
 
 - Dar más opciones de agua y trueno para Spread/Heavy.
-- Dar más opciones de dragón para Pierce.
-- Mantener opciones de fuego para Heavy y Pierce sin que todo el valor recaiga en Rapid.
+- Dar más opciones de **hielo para Pierce** (el cuarto disparo solo registra una opción, *Amber Arc Valanga* con Pierce 3; tras corregir la inversión Hielo/Dragón del CSV inicial, Dragón dispone en realidad de dos arcos Pierce).
+- Mantener opciones de fuego para Heavy y Pierce sin que todo el valor recaiga en Rapid, y cubrir **Spread/Fuego** (cero en cuarto disparo).
 - No concentrar los arcos raw buenos únicamente en Rapid/Pierce.
 - Considerar las cargas 3 y 4, Load Up, afinidad, slots y recubrimientos antes de elegir el representante de cada combinación.
 
@@ -126,7 +126,7 @@ No se forzará que todas las armas tengan cuatro cargas distintas ni que todos l
 
 ### Huecos prioritarios de cobertura detectados
 
-El inventario del cuarto disparo de cada rama no registra ninguna combinación Spread/Fuego ni Heavy/Trueno. Agua/Heavy aparece una vez y Dragón/Pierce una vez. La primera selección de armas para modificar debe priorizar estas brechas antes de aumentar estadísticas a familias que ya tienen varias opciones.
+El inventario verificado del cuarto disparo de cada rama no registra ninguna combinación **Spread/Fuego** ni **Heavy/Trueno**. **Agua/Heavy** aparece una vez y **Hielo/Pierce** una vez (*Amber Arc Valanga*). La primera selección de armas para modificar debe priorizar estas brechas antes de aumentar estadísticas a familias que ya tienen varias opciones.
 
 Como precedente de implementación, el mod comunitario [MHGU-Rebalanced-Mod](https://github.com/Potobc/MHGU-Rebalanced-Mod) también subió la capacidad de Element Coating de 20 a 50 y redistribuyó accesos a recubrimientos en arcos elementales. La propuesta de este repositorio toma ese cambio como referencia técnica, pero conserva sus propias reglas de especialización raw/elemento y su objetivo de evitar una ventaja global del arco.
 
@@ -134,7 +134,7 @@ Como precedente de implementación, el mod comunitario [MHGU-Rebalanced-Mod](htt
 
 **No se modifican en la primera versión.**
 
-La extracción cubre 137 monstruos, pero aún no resuelve los nombres anatómicos de las partes y no verifica la semántica de las tablas secundarias. Además, tocar hitzones puede mejorar el daño elemental de todas las armas, no solo del arco.
+Aunque la base de datos verificada en [`data/`](../data/) ya resuelve los nombres anatómicos, las condiciones de los estados `A`/`B`/`C` y la elegibilidad de *Weakness Exploit* (`Disparo >= 45`) para los 94 monstruos grandes, tocar hitzones requiere verificar además el mapeo binario en `dttune`/`resident.arc` y puede mejorar el daño elemental de todas las armas, no solo del arco.
 
 Una futura fase podrá considerar pequeños aumentos selectivos de hitzones elementales solo cuando:
 1. las partes estén identificadas de forma fiable;

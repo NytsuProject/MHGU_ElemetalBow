@@ -1,0 +1,108 @@
+id_arma,kiranico_slug,mhgu_db_family,nombre_base_es,nombre_base_kiranico_es,nombre_base_en,nombre_base_ja,id_arma_padre,nivel_ramificacion_padre,niveles_totales,nombre_final_es,nombre_final_kiranico_es,nombre_final_en,rareza_final,categoria_arma,elemento_final,raw_final,elemento_valor_final,slots_final
+1,4ae0e,2817,Arco petrificado,Arco petrificado,Petrified Bow,ベルダーボウ,,,11,Arco docto,Arco Sophos,Sophos Bow,1,Sin elemento,Ninguno,320,0,3
+2,49d65,2818,Arco de obsidiana,Arco de obsidiana,Obsidian Bow,オブシドボウ,1,5,7,Ediacca etéreo,Ediacca éter,Ethereal Ediacca,3,Sin elemento,Ninguno,320,0,2
+3,49d86,2819,Retumbar usurpador,Retumbar usurpador,Usurper's Rumble,王弓エンライ,1,5,7,Respuesta de opresor,Prontirrayo déspota X,Oppressor's Answer,3,Elemental,Trueno,300,24,1
+4,46533,2820,Arko Nulo amarillo,Arko Nulo amarillo,Arko Nulo (Y),アルクセロジョーヌ,1,2,8,Arko Du amarillo,Arko Du amarillo,Arko Du (Y),1,Elemental,Trueno,260,34,3
+5,4e8bd,2821,Arko Nulo blanco,Arko Nulo blanco,Arko Nulo (W),アルクセロブラン,4,1,8,Arko Du blanco,Arko Du blanco,Arko Du (W),1,Elemental,Hielo,240,33,3
+6,436d9,2822,Arco sónico,Arco sónico,Sonic Bow,ソニックボウ,1,2,8,Supersónico,Resonador sónico X,Ultrasonic,2,Elemental,Trueno,270,33,2
+7,453a7,2823,Calima,Calima,Heat Haze,翅弓カゲロウ,6,3,5,Neblina,Bruma X,Caraphaze,4,Sin elemento,Ninguno,340,0,0
+8,40db9,2824,Calígine,Calígine,Feminine Haze,鞘翅弓フェミニン,7,1,7,Anomalía absoluta,Niebla increíble X,Absolute Deviance,5,Elemental,Agua,330,18,1
+9,48896,2825,Arco pluma,Arco pluma,Plume Bow,プルームボウ,1,2,9,Arco pluma noble,Gran arco pluma X,Archfeather Bow,1,Sin elemento,Ninguno,320,0,3
+10,4d0a8,2826,Arco oculto,Arco oculto,Hidden Bow,ヒドゥンボウ,9,2,7,Arco de Avidya,Vuelo nocturno X,Avidya Bow,2,Sin elemento,Ninguno,310,0,2
+11,4707b,2827,Arco de Daimyo,Arco de Daimyo,Daimyo's Warbow,オオバサミ,9,1,8,Arco guerra pinzador,Arco de Chelae X,Kingpincer Warbow,2,Elemental,Agua,260,26,1
+12,4b3d3,2828,Arco de hoja de oso,Arco de hoja de oso,Bear Blade Bow,ブルーブレイドボウ,11,3,6,Ursa Major,Modelo de exposición X,Ursa Major,4,Sin elemento,Ninguno,340,0,1
+13,4aeb5,2829,Arco recio de cazador,Arco recio de cazador,Hunter's Stoutbow,パワーハンターボウ,,,11,Arco astucia cazador,Arco orgullo cazador X,Hunter's Bravebow,1,Sin elemento,Ninguno,340,0,2
+14,49d76,2830,Arco de Yekla,Arco de Yekla,Yekla Arc,エクラアルク,13,5,6,Arco del presagio,Arco del heraldo X,Harbinger's Battlebow,3,Sin elemento,Ninguno,350,0,0
+15,46583,2831,Arco casco demoníaco,Arco casco demoníaco,Demon Helm Bow,鬼兜七尺弓,14,1,6,Bramido de Gehenna,Rugido de diablo X,Gehenna's Roar,4,Sin elemento,Ninguno,330,0,1
+16,4e8dd,2832,Arco de prominencia,Arco de prominencia,Prominence Bow,プロミネンスボウ,13,4,7,Llama rubí Saule,Filamento oscuro X,Rubescent Saule,3,Elemental,Fuego,300,22,2
+17,43609,2833,Ira de la reina,Ira de la reina,Queen Blaster,クイーンブラスター,13,3,7,Rapsodia de la reina,Melodía de la reina X,Queen's Rhapsody,2,Elemental,Fuego,290,19,2
+18,45307,2834,Multiarco tipo 64,Multiarco tipo 64,Type 64 Multibow,６４式連装弓,13,2,8,Perforador escorpión,Aguja de Escorpio X,Scorpion Perforator,2,Elemental,Agua,290,24,3
+19,40d69,2835,Arquero Tigrex,Arquero Tigrex,Tigrex Archer,ティガアロー,18,1,6,Vibrissa de Tigrex,Bigote Tigrex X,Tigrex Vibrissa,3,Sin elemento,Ninguno,360,0,1
+20,48876,2836,Arco de Shalya,Arco de Shalya,Shalya Bow,シャルラアルナスル,19,1,6,Arco renegado,Arco insurgente X,Renegade Bow,3,Sin elemento,Ninguno,320,0,2
+21,4d0d8,2837,Flecha insurrecta,Flecha insurrecta,Seditious Arrow,叛逆の穿矢,20,3,6,Perforainsurgentes,Rebelión de Kama X,Sedition Piercer,6,Sin elemento,Ninguno,330,0,1
+22,4708b,2838,Cordel metálico,Cordel metálico,Brazencord,ブラスコルダ,18,1,7,Gigantomaquia,Gigáculos X,Gigantomachy,3,Elemental,Fuego,310,15,3
+23,4b3a3,2839,Volador Brach,Volador Brach,Dios Flier,ディオスアロー,22,1,5,Tsali alzado,Volador Tsali X,Tsali Arisen,3,Explosion,Explosion,300,16,0
+24,4ae85,2840,Arco de demolición,Arco de demolición,Demolition Bow,爆砕の征矢,23,2,6,Aniquilador bengala,Bengala demoledora X,Warflare Annihilator,6,Explosion,Explosion,290,20,0
+25,49d96,2841,Flor cristalina,Flor cristalina,Crystalline Flower,六花晶弓,13,2,8,Aliento celestial,Mirada celestial X,Heaven's Breath,2,Elemental,Hielo,140,60,0
+26,465a3,2842,Llamas azules,Llamas azules,Blue Alighter,ブルーリーライト,25,3,5,Incendio cobalto,Fuego cobalto X,Cobalt Wildfire,4,Elemental,Hielo,300,25,1
+27,4e8ad,2843,Llamas heladas,Llamas heladas,Ice Cold Alighter,コールドアイスライト,26,1,5,Granizo,Llamas congeladas X,Hailstorm,5,Elemental,Hielo,310,18,0
+28,43699,2844,Arco Khezu,Arco Khezu,Khezu Bow,フルフルボウ,25,1,7,Tirador Khezu,Núcleo galvanizado X,Khezu Que C'est,2,Elemental,Trueno,260,26,0
+29,453e7,2845,Arco de cazador,Arco de cazador,Hunter's Bow,ハンターボウ,,,11,Tirador certero,Arco maestro cazador X,Sharpshooter,1,Sin elemento,Ninguno,300,0,3
+30,40d79,2846,Aguijón Kelbi,Aguijón Kelbi,Kelbi Stingshot,鹿角ノ弾弓,29,5,6,Bala de gran Kelbi,Disparo Kelbi X,Great Kelbi Deershot,4,Sin elemento,Ninguno,310,0,2
+31,488d6,2847,Arco Kut-Ku,Arco Kut-Ku,Kut-Ku Stave,鳥幣弓,29,3,8,Gran arco Kut-Ku,Extraño arco Kut-Ku X,Great Kut-Ku Stave,2,Elemental,Fuego,270,25,0
+32,4d068,2848,Arco de cuervo,Arco de cuervo,Crow Bow,ユミ【烏】,31,2,5,Arco del infortunio,Arco de lobo X,Jinx Bow,3,Sin elemento,Ninguno,320,0,1
+33,4705b,2849,Arco vil,Arco vil,Vile Bow,ユミ【兇】,32,2,5,Arco Garuga necrófago,Gran arco Garuga X,Garuga Ghoulbow,6,Sin elemento,Ninguno,310,0,2
+34,4b3e3,2850,Arco de piel de Blango,Arco de piel de Blango,Blango Fur Bow,ニクスファーボウ,29,2,7,Arco de pelaje,Arco de piel X,Fullpelt Bow,1,Elemental,Hielo,260,32,2
+35,4ae65,2851,Arco abominable,Arco abominable,Abominable Bow,グラキファーボウ,34,3,7,Ventisquero,Arco largo de Yeti X,Snowdrift,5,Elemental,Hielo,330,12,3
+36,49d36,2852,Arco esponja,Arco esponja,Spongia Bow,スポンギア,34,1,8,Drothdymion,Arco porífero X,Drothdymion,2,Elemental,Agua,300,24,2
+37,46593,2853,Lanzarrayos,Lanzarrayos,Voltsender,ボルトアロー,36,1,7,Lanzarrayos extremo,Lanzarrayos masivo X,Max Voltsender,3,Elemental,Trueno,290,14,1
+38,4e80d,2854,Arco gastado,Arco gastado,Worn Bow,凄く風化した弓,,,8,Arco vetusto,Arco decrépito X,Aged Bow,4,Sin elemento,Ninguno,380,0,0
+39,43679,2855,Pata de ángel,Pata de ángel,Angelbein,アンギルバイン,38,3,5,Tesón de ángel,Aliento de ángel X,Angelforce,6,Elemental,Dragon,290,16,1
+40,45377,2856,Arco de acero gélido,Arco de acero gélido,Icesteel Bow,鋼氷馬弓,38,2,5,Toxote de Daora,Sagitario Daora X,Daora's Toxotes,7,Elemental,Hielo,270,25,0
+41,40de9,2857,Arca Raptora,Arca Raptora,Arca Raptora,アルカパトラ,,,7,Fluctus,Fluctus,Fluctus,4,Sin elemento,Ninguno,310,0,1
+42,488a6,2858,Arco de relámpago,Arco de relámpago,Lightning Bow,ライトニングボウ,,,7,Perkunas,Relámpago oscuro X,Perkunas,3,Elemental,Trueno,280,28,1
+43,4d0b8,2859,Arco de gigante,Arco de gigante,Giant's Bow,巨獣弓,,,7,Arco de titán,Arco de coloso X,Behemoth's Bow,3,Elemental,Hielo,280,28,1
+44,4706b,2860,Lluvia bendita,Lluvia bendita,Blessed Rain,狐弓ツユノタマノヲ,,,7,Maná elíseo,Maná celestial X,Elysian Manna,3,Elemental,Agua,260,32,1
+45,4b303,2861,Ira de ceniza,Ira de ceniza,Ashen Wrath,灼炎のヴァルスター,,,7,Vanagloria de ceniza,Orgullo de ceniza X,Ashen Vainglory,3,Elemental,Fuego,300,26,1
+46,4ae75,2862,Visión de desaliento,Visión de desaliento,Entbehrung,ビジョンofロスト,,,6,Visión del vacío,Visión de desespero X,Untergang,3,Elemental,Dragon,260,22,0
+47,49da6,2863,Secuestrador,Secuestrador,Le Ravisseur,THEキャプター,46,3,6,Inocencia,Deseo X,L'Innocence,6,Elemental,Dragon,280,15,1
+48,46563,2864,Grimorio del genio,Grimorio del genio,Genie's Grimoire,魔弓グリモワール,,,5,Consejo diabólico,Guía demoníaca X,Devil's Counsel,7,Sin elemento,Ninguno,330,0,3
+49,4e87d,2865,Valor y esperanza,Valor y esperanza,Bow of Hope & Valor,勇気と希望の凄弓,,,6,Sangre y ambición,Luz y coraje X,Bow of Want & Blood,3,Explosion,Explosion,280,30,2
+50,43639,2866,Arco óseo,Arco óseo,Skeletal Bow,白羊といふ名の白骸,,,6,Arco Hamal,Hamal,Hamal Bow,3,Elemental,Dragon,360,30,1
+51,45397,2867,Pájaro estrella polar,Pájaro estrella polar,Polar Avian Bow,極星弓アヴィアン,50,3,5,Polaris Tangaroa,Pájaro de las estrellas X,Polestar Tangaroa,7,Elemental,Dragon,320,18,2
+52,40d99,2868,Arco rayo bestial,Arco rayo bestial,Beast Thunderbow,雷弓【獣王】,,,5,Arco rayo zar bestia,Arco rayo rey bestia X,Beastczar Thunderbow,6,Elemental,Trueno,300,22,0
+53,48836,2869,Rayo archibestial,Rayo archibestial,Archbeast Thunderbow,雷公弓,52,2,5,Avatar archibestial,Modelo archibestial X,Archbeast Avatar,7,Elemental,Trueno,330,20,1
+54,4d078,2870,Hiperión,Hiperión,Hyperion,天開きヒュペリオン,,,5,Eos del firmamento,Heraldo de Urano X,Clearsky Eos,7,Elemental,Fuego,330,18,1
+55,470eb,2871,Selene Lunarrota,Selene Lunarrota,Selene Moonbroken,月穿ちセレーネ,,,5,Hecate Claroluna,Artemis Crealunas X,Hecate Moonsculptor,7,Elemental,Fuego,260,32,3
+56,4b373,2872,Arco Akantor,Arco Akantor,Akantor Bow,覇弓レラカムトルム,,,5,Mutilador Akantor,Arco caos Akantor X,Akantor Mutilator,7,Elemental,Dragon,290,24,1
+57,4aea5,2873,Arco Ukanlos,Arco Ukanlos,Ukanlos Bow,崩弓アイカムルバス,,,5,Destrucción de Ukanlos,Vuelo de Ukanlos X,Ukanlos Worldreaver,7,Elemental,Hielo,340,13,1
+58,49de6,2874,Arco de Alatreon,Arco de Alatreon,Alatreon Bow,煌黒の強弓,,,5,Altheos Incanonis,Mandato de Alatreon X,Altheos Incanonis,7,Elemental,Dragon,280,26,0
+59,46503,2875,Tormenta nocturna,Tormenta nocturna,Tempest Nightbow,凶弓【小夜嵐】,,,5,Alba infinita,Tormenta celestial X,Unlimited Daybreak,7,Elemental,Agua,340,14,1
+60,4e85d,2876,Arco de marfil,Arco de marfil,Ivory Bow,フルールーク,,,7,Solsticio helado,Arco helado X,Frozen Solstice,2,Sin elemento,Ninguno,310,0,2
+61,436a9,2877,Arco de ónice,Arco de ónice,Onyx Bow,ブラックボウ,,,6,Arco Fatalis,Arco nocturno X,Fatalis Bow,3,Elemental,Dragon,310,20,1
+62,45357,2878,Arco Yukumo,Arco Yukumo,Yukumo Bow,ユクモノ弓,,,8,Arco de las termas,Arco largo Yukumo X,Hot Spring Bow,1,Sin elemento,Ninguno,320,0,2
+63,40d09,2879,Pureza Yukumo,Pureza Yukumo,Yukumo Purebow,真ユクモノ弓,62,2,6,Arco aura Yukumo,Espíritu Yukumo X,Yukumo Aurabow,3,Sin elemento,Ninguno,330,0,3
+64,48866,2880,Taketori de bambú,Taketori de bambú,Bamboo Taketori,竹取ノ弓,,,8,Kaguya de bambú,Okina de bambú X,Bamboo Kaguya,2,Sin elemento,Ninguno,370,0,1
+65,4d038,2881,Arpa caballito mar,Arpa caballito mar,Seahorse Harp,龍頭琴,,,5,Arpa acuaballo,Arpa caballo real X,Aquasteed Harp,5,Elemental,Agua,70,60,0
+66,470ab,2882,Arco de exquisitez,Arco de exquisitez,Morsel Bowfish,カジキ弓【粗】,,,8,Arco del festín,Arco copioso X,Viand Bowfish,1,Sin elemento,Ninguno,310,0,1
+67,4b363,2883,Arco del caos,Arco del caos,Chaos Bow,混沌のゴン,,,7,Servidumbre caótica,Extasis caótico X,Chaotic Thrall,2,Sin elemento,Ninguno,320,0,1
+68,4ae95,2884,Arco de Felyne,Arco de Felyne,Felyne Bow,ネコ弐九弓,,,8,Engatusamiento Felyne,Arco compuesto Felyne X,Hoodwynk,2,Sin elemento,Ninguno,310,0,3
+69,49d06,2885,Arco de Arácnido,Arco de Arácnido,Arachnid Bow,スアルクピウス,,,7,Nana de Arácnido,Arco plat. Arácnido X,Arachnid Silksong,2,Sin elemento,Ninguno,300,0,3
+70,465e3,2886,Arco carmesí,Arco carmesí,Crimson Bow,紅熊大弓,,,15,Nirvana carmesí,Gran arco carmesí X,Crimson Nirvana,11,Sin elemento,Ninguno,330,0,0
+71,4e89d,2887,Arco de Herm. Pétreo,Arco de Herm. Pétreo,Stonefist Bow,ウィルガボウ,,,15,Arco gigante de Pétreo,Gran arco de Pétreo X,Stonefist Gigantbow,11,Elemental,Agua,300,17,0
+72,43689,2888,Fulgor real,Fulgor real,Royal Blaster,レギーナブラスター,,,15,Concierto real,Melodía real X,Royal Concerto,11,Elemental,Fuego,300,17,0
+73,45367,2889,Arco demoníaco,Arco demoníaco,Demonic Bow,鬼濤七尺弓,,,15,Maelstrom ctónico,Gran arco ctónico X,Chthonic Maelstrom,11,Sin elemento,Ninguno,340,0,0
+74,40d39,2890,Arco de Argénteo,Arco de Argénteo,Silverwind Bow,ラファガボウ,,,15,Vendaval del albor,Alba sin luna X,Sunlight Gale,11,Sin elemento,Ninguno,320,0,0
+75,48856,2891,Arco de Grobo,Arco de Grobo,Grobo Arc,グロボコルダ,,,15,Arco de diamante,Arco de Grobo dorado X,Diamante Arc,11,Elemental,Fuego,330,18,0
+76,4d088,2892,Arco malvado,Arco malvado,Wicked Bow,ユミ【禍】,,,15,Tragedia de Cíclope,Oyumi de Cíclope X,Deadeye Tragedy,11,Sin elemento,Ninguno,330,0,0
+77,4703b,2893,Arco del terror,Arco del terror,Dread Bow,グロードボウ,,,15,Arco vals ígneo,Vuelo de Nera X,Firewaltz Bow,11,Elemental,Fuego,270,31,0
+78,4b353,2894,Arco retumbante,Arco retumbante,Rumble Bow,金狼弓エンライ,,,15,Rayo retumbante,Trueno retumbante X,Thundercrash,11,Elemental,Trueno,330,19,0
+79,4ae35,2895,Arco de Rudra,Arco de Rudra,Rudra Bow,ルドラアロー,,,15,Rugido de Guadaña,Arco de Guadaña X,Grimclaw Roar,11,Sin elemento,Ninguno,360,0,0
+80,49db6,2896,Ira infernal,Ira infernal,Hellish Wrath,爆焔のヴァルスター,,,15,Virtud infernal,Orgullo infernal X,Hellish Virtue,11,Explosion,Explosion,310,18,0
+81,465b3,2897,Arco del héroe,Arco del héroe,Hero's Bow,勇者の弓,,,5,Arco sagrado G,Arco sagrado G,Sacred Bow G,6,Sin elemento,Ninguno,330,0,3
+82,4e83d,2898,Arco áurico,Arco joyado,Goldbow,宝弓の金属器,,,3,Upuaut,Upuaut,Wepwawet,10,Sin elemento,Ninguno,360,0,3
+83,436b9,2899,Arco ala plata,Gran arco ala de plata,Silverwing Bow,銀翼の大弓,,,6,Dracoestela Wil,Arco estrella dragón X,Magnastar Wil,7,Elemental,Dragon,320,18,2
+84,453b7,2900,Arco Zephra,Arco de Celeste,Zephra Bow,ゼフィロボウ,,,5,Arco Zilvolt,Gran arco de Celeste X,Zilvolt Bow,11,Elemental,Trueno,300,25,0
+85,40da9,2901,Invierno perpetuo,Rouushorai,Perennial Winter,天眼弓・露往霜来,,,5,Firmamento lejano,Akane Teruhaten,Beyond the Firmaments,11,Elemental,Agua,330,40,0
+86,488b6,2902,Arco Glacial,Arco de Nevado,Elderfrost Bow,銀嶺弓,,,5,Arquero Glacial,Gran arco de Nevado X,Elderfrost Marksman,11,Elemental,Hielo,320,20,0
+87,4d0e8,2903,Arco masacre,Arco de Masacre,Massacre Bow,マサクルボウ,,,5,Houyi,Shangi de Masacre,Houyi,11,Sin elemento,Ninguno,410,0,0
+88,470bb,2904,Tirador acerado,Arco de Triturador,Razor Striker,ヨロイザキボウ,,,5,Tirador Férreo,Gran arco de Triturador X,Rustrazor Striker,11,Sin elemento,Ninguno,350,0,0
+89,4b393,2905,Arco dragón de tierra,Arco dragón tierra,Kingdomfall,龍弓【国崩】,,,3,Arco dragón del caos,Arco dragón caos,Heavensfall,10,Elemental,Dragon,250,26,0
+90,4aed5,2906,Choque y desolación,Arco caida y corte,Bow of Toil & Turmoil,撃滅と打壊の剛弓,,,3,Ocaso y decadencia,Arco caida y corte X,Bow of Vice & Violence,10,Elemental,Dragon,300,25,3
+91,49dd6,2907,Ira y debacle,Arco furia y desastre,Bow of Ire & Anguish,憤怒と惨禍の爆弓,,,3,Cólera y maldad,Arco rabia y descomp.,Bow of Fury & Perfidy,10,Explosion,Explosion,300,21,0
+92,46553,2908,Victoria gloriosa,Victoria gloriosa,Glory and Grandeur,勝利と栄光の勇弓,,,3,Victoria laureada,Dominación y laurel. X,Triumph and Testament,10,Elemental,Dragon,300,35,0
+93,4e88d,2909,Arco parterrayos,Arco parteluz,Lightbreak Bow,砕光の閃矢,24,3,3,Dilución parterrayos,Parteluz Shuburak,Lightbreak Scatterburst,10,Explosion,Explosion,270,24,2
+94,43669,2910,Gewinn/Pérdida,Obtenier/Perdu,Gewinn/Perte,ゲインorロスト,,,3,Auftauchen/Extinción,Verzweiflung/Deseo,Auftauchen/Disparition,10,Elemental,Dragon,280,22,2
+95,45337,2911,Diablos enroscacola,Diablos enroscacola,Diablos Coilbender,ブロスホーンボウ,29,6,5,El Terrible,Grozny,The Terrible,6,Sin elemento,Ninguno,390,0,1
+96,40dd9,2912,Arco poder salvaje,Arco poder salvaje,Savage Wildbow,パワーワイルドボウ,100,1,6,Kalifabra bosque salv.,Arco poder selva X,Wildwood Kalifabra,5,Sin elemento,Ninguno,350,0,2
+97,48886,2913,Cresta de hielo,Cresta hielo,Ice Crest,アイスクレスト,9,4,5,Arco Valanga ámbar,Arco colmillo ambar,Amber Arc Valanga,5,Elemental,Hielo,270,20,1
+98,4d008,2914,Puño de Scylla,Puño de Scylla I,Scylla Fist,スキュラフィスト,14,2,6,Nerscopio sombrío,Puño de Scylla X,Shadow Nerscope,4,Sin elemento,Ninguno,310,0,2
+99,4700b,2915,Entrelazado de Scylla,Entrel. de Scylla I,Scylla Weave,スキュラルハガー,98,3,3,Dardo Nerscylla,Triturador Nerscylla,Scylla Webdart,8,Sin elemento,Ninguno,320,0,1
+100,4b333,2916,Arco salvaje,Arco salvaje,Wild Bow,ワイルドボウ,34,3,5,Falderol bosque salvaje,Bonfaldate Bosque,Wildwood Falderol,4,Sin elemento,Ninguno,330,0,3
+101,4aee5,2917,Choque del déspota,Despota Sagittus,Despot's Shock,王牙弓【滾雷】,3,4,3,Orcus Sagittus,Opresor Sagittus X,Orcus Sagittus,9,Elemental,Trueno,320,21,1
+102,49d56,2918,Arco investigación,Arco irresoluto,Research Bow,未解に吹く弓,,,5,Arco doctrina,Arco wyveriano,Authority Anemoi,6,Sin elemento,Ninguno,310,0,3
+103,49d58,2919,Tirachinas Kayancha,Arco Kayamba,Kayamcha Slinger,カヤンチャスリンガ,,,3,Kayachachan Shakalaka,Arco Kayambababam,Maskbow Kayachacham,9,Sin elemento,Ninguno,310,0,3
+104,46578,2920,Ala Victoria,Ala Victoria,Ala Victoria,ビクトリアーラ,,,3,Elizabeth atenta,Cuidadoso Elizabeth,Heedful Elizabeth,9,Elemental,Agua,250,30,2
+105,4e8ea,2921,Arco atávico,Arco mayor,Elder Bow,エルダーボウ,,,3,Arco filosofal,Arco de Philozov,Philosopher Bow,8,Sin elemento,Ninguno,320,0,2
+106,436e7,2922,Arco pirata J,Arco de capitán J,Pirate Bow J,海賊Ｊラダーボウ,,,4,Arco de rey pirata J,Arco de rey pirata J,Pirate King Bow J,6,Sin elemento,Ninguno,300,0,3
+107,45389,2923,Arco ancestral,Armamento Antiguo,Ancient Bow,古代兵装・弓,,,4,Arco ancestral XX,Armamento Antiguo XX,Ancient Bow XX,6,Sin elemento,Ninguno,330,0,3

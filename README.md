@@ -12,10 +12,14 @@ El proyecto conservará cuatro identidades de disparo —Rapid, Pierce, Spread y
 
 **Fase actual: diseño y preparación de datos.** Todavía no se han publicado cambios de balance ni se han modificado archivos del juego.
 
-- Inventario extraído: 107 arcos reales y 735 registros de nivel.
-- Hitzones: 137 entradas (94 monstruos grandes y 43 pequeños).
-- El inventario de la última mejora de cada rama está en [arcos_ultima_mejora.csv](reference/arcos_ultima_mejora.csv).
-- Las cifras y limitaciones de la extracción están documentadas en [Baseline y límites de datos](docs/BASELINE_DATOS.md).
+- Inventario verificado en [`data/`](data/):
+  - Base relacional SQLite: [`data/mhgu_elemental_bow.sqlite`](data/mhgu_elemental_bow.sqlite).
+  - **Arcos:** **107 ramas** y **735 registros de nivel** completos (sin materiales de forja) en [`data/csv/`](data/csv/) y [`data/json/arcos.json`](data/json/arcos.json).
+  - **Monstruos y hitzones:** **130 monstruos** (**94 grandes** = 76 estándar + 18 Desviantes, y **36 pequeños**), con **1.098 filas de hitzones** verificadas por estado (`A`/`B`/`C`), elegibilidad de *Weakness Exploit* (`Disparo >= 45`), **661 partes del cuerpo** y **752 registros de estado anormal** en [`data/csv/`](data/csv/) y [`data/json/hitzonas.json`](data/json/hitzonas.json).
+  - Scripts reproducibles de ETL y validación: [`scripts/build_database.py`](scripts/build_database.py) y [`scripts/validate_database.py`](scripts/validate_database.py).
+- La extracción histórica inicial de la última mejora se conserva en [`reference/arcos_ultima_mejora.csv`](reference/arcos_ultima_mejora.csv); la versión auditada y corregida está en [`data/csv/arcos_ultima_mejora_corregido.csv`](data/csv/arcos_ultima_mejora_corregido.csv).
+- El esquema detallado y las 131 discrepancias resueltas están en [Esquema y auditoría de datos](docs/ESQUEMA_Y_AUDITORIA_DATOS.md).
+- Las cifras base y límites de alcance están documentadas en [Baseline y límites de datos](docs/BASELINE_DATOS.md).
 - La propuesta de balance por fases está en [Diseño de balance](docs/DISENO_BALANCE.md).
 - La secuencia prevista para editar y probar los archivos está en [Plan de implementación](docs/IMPLEMENTACION.md).
 
@@ -37,7 +41,8 @@ La primera versión se centrará en el daño elemental de las flechas normales, 
 
 ## Fuentes y atribución
 
-- Datos de referencia: extracción local declarada como **MHGU 1.4.0 – MHGU Recomp**, aportada para este proyecto.
+- Datos de referencia local: extracción declarada como **MHGU 1.4.0 – MHGU Recomp**.
+- Validación cruzada de armas, monstruos, hitzones y estados: [Kiranico MHXX/MHGU (ES)](https://mhxx.kiranico.com/es) y [`GatheringHallStudios/MHGenDatabase`](https://github.com/GatheringHallStudios/MHGenDatabase) (licencia MIT).
 - Mecánicas generales de arco: [manual oficial de Monster Hunter Generations](https://game.capcom.com/manual/MH_Gen/en/page-123.html).
 - Fórmulas y valores de referencia: [Laxaria — Bow Damage Calculation & Motion Values](https://laxgg.blogspot.com/p/mhgen-damage-calculation-motion-values.html) y [Yet Another Weapon Guide — Bow (MHGU)](https://docs.google.com/document/d/1vuDNCYYhNvSPHMqPwoC2cyjF-qcuXztYsipi9jUZHa0/mobilebasic).
 - Precedente comunitario de cambios de recubrimientos y distribución de arcos: [MHGU-Rebalanced-Mod](https://github.com/Potobc/MHGU-Rebalanced-Mod). Se consulta como referencia, no como base para copiar cambios.

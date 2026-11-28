@@ -1,0 +1,736 @@
+id_nivel,id_arma,nivel,es_mejora_final,mhgu_db_id,nombre_es,nombre_kiranico_es,nombre_en,rareza,raw,elemento,elemento_valor,afinidad,afinidad_frenesi,afinidad_texto,defensa,tiro_arco_es,tiro_arco_en,carga1,carga2,carga3,carga4,carga1_tipo,carga1_nivel,carga2_tipo,carga2_nivel,carga3_tipo,carga3_nivel,carga4_tipo,carga4_nivel,num_cargas_naturales,requiere_load_up,slots,mascara_recubrimientos,power_1,power_2,elemento_1,elemento_2,corto_alcance,veneno,paralisis,sueno,fatiga,explosivo,pintura
+1,1,1,0,721153,Arco petrificado,Arco petrificado,Petrified Bow,1,70,Ninguno,0,0,,0%,0,Foco,Focus,Rapid1,Rapid1,Rapid2,Spread2,Rapid,1,Rapid,1,Rapid,2,Spread,2,3,1,0,1121,1,0,0,0,1,1,0,0,0,0,1
+2,1,2,0,721154,Arco petrificado,Arco petrificado,Petrified Bow,1,80,Ninguno,0,0,,0%,0,Foco,Focus,Rapid1,Rapid1,Rapid2,Spread2,Rapid,1,Rapid,1,Rapid,2,Spread,2,3,1,0,1121,1,0,0,0,1,1,0,0,0,0,1
+3,1,3,0,721155,Arco petrificado,Arco petrificado,Petrified Bow,1,90,Ninguno,0,0,,0%,0,Foco,Focus,Rapid2,Rapid1,Rapid2,Spread2,Rapid,2,Rapid,1,Rapid,2,Spread,2,3,1,0,1121,1,0,0,0,1,1,0,0,0,0,1
+4,1,4,0,721156,Arco petrificado,Arco petrificado,Petrified Bow,1,110,Ninguno,0,0,,0%,0,Foco,Focus,Rapid2,Rapid2,Rapid2,Spread2,Rapid,2,Rapid,2,Rapid,2,Spread,2,3,1,0,1121,1,0,0,0,1,1,0,0,0,0,1
+5,1,5,0,721157,Arco petrificado,Arco petrificado,Petrified Bow,1,120,Ninguno,0,0,,0%,0,Foco,Focus,Rapid2,Rapid2,Rapid2,Spread2,Rapid,2,Rapid,2,Rapid,2,Spread,2,3,1,0,1121,1,0,0,0,1,1,0,0,0,0,1
+6,1,6,0,721158,Arco petrificado,Arco petrificado,Petrified Bow,1,160,Ninguno,0,0,,0%,0,Foco,Focus,Rapid2,Rapid3,Rapid3,Spread3,Rapid,2,Rapid,3,Rapid,3,Spread,3,3,1,0,609,0,1,0,0,1,1,0,0,0,0,1
+7,1,7,0,721159,Arco petrificado,Arco petrificado,Petrified Bow,1,180,Ninguno,0,0,,0%,0,Foco,Focus,Rapid2,Rapid3,Rapid3,Spread3,Rapid,2,Rapid,3,Rapid,3,Spread,3,3,1,0,609,0,1,0,0,1,1,0,0,0,0,1
+8,1,8,0,721160,Arco erudito,Arco erudito,Scholarly Bow,1,200,Ninguno,0,0,,0%,0,Foco,Focus,Rapid2,Rapid3,Rapid3,Spread4,Rapid,2,Rapid,3,Rapid,3,Spread,4,3,1,0,1633,1,1,0,0,1,1,0,0,0,0,1
+9,1,9,0,721161,Arco erudito,Arco erudito,Scholarly Bow,1,230,Ninguno,0,0,,0%,0,Foco,Focus,Rapid2,Rapid3,Rapid4,Spread4,Rapid,2,Rapid,3,Rapid,4,Spread,4,3,1,3,1633,1,1,0,0,1,1,0,0,0,0,1
+10,1,10,0,721162,Arco erudito,Arco erudito,Scholarly Bow,1,290,Ninguno,0,0,,0%,0,Foco,Focus,Rapid2,Rapid3,Rapid4,Spread4,Rapid,2,Rapid,3,Rapid,4,Spread,4,3,1,3,1633,1,1,0,0,1,1,0,0,0,0,1
+11,1,11,1,721163,Arco docto,Arco Sophos,Sophos Bow,1,320,Ninguno,0,0,,0%,0,Foco,Focus,Rapid3,Rapid3,Rapid4,Spread4,Rapid,3,Rapid,3,Rapid,4,Spread,4,3,1,3,1633,1,1,0,0,1,1,0,0,0,0,1
+12,2,1,0,721409,Arco de obsidiana,Arco de obsidiana,Obsidian Bow,3,140,Ninguno,0,0,,0%,0,Foco,Focus,Spread2,Spread3,Spread3,Rapid4,Spread,2,Spread,3,Spread,3,Rapid,4,3,1,0,1129,1,0,0,0,1,1,0,1,0,0,1
+13,2,2,0,721410,Arco de obsidiana,Arco de obsidiana,Obsidian Bow,3,190,Ninguno,0,0,,0%,0,Foco,Focus,Spread2,Spread3,Spread3,Rapid4,Spread,2,Spread,3,Spread,3,Rapid,4,3,1,1,1129,1,0,0,0,1,1,0,1,0,0,1
+14,2,3,0,721411,Arco de obsidiana,Arco de obsidiana,Obsidian Bow,3,200,Ninguno,0,0,,0%,0,Foco,Focus,Spread2,Spread3,Spread3,Rapid4,Spread,2,Spread,3,Spread,3,Rapid,4,3,1,1,617,0,1,0,0,1,1,0,1,0,0,1
+15,2,4,0,721412,Arco de obsidiana,Arco de obsidiana,Obsidian Bow,3,210,Ninguno,0,0,,0%,0,Foco,Focus,Spread2,Spread3,Spread3,Rapid4,Spread,2,Spread,3,Spread,3,Rapid,4,3,1,1,617,0,1,0,0,1,1,0,1,0,0,1
+16,2,5,0,721413,Arco Ediacca,Arco Ediacca,Ediacca Bow,3,220,Ninguno,0,0,,0%,0,Foco,Focus,Spread2,Spread3,Spread3,Rapid4,Spread,2,Spread,3,Spread,3,Rapid,4,3,1,1,1641,1,1,0,0,1,1,0,1,0,0,1
+17,2,6,0,721414,Arco Ediacca,Arco Ediacca,Ediacca Bow,3,260,Ninguno,0,0,,0%,0,Foco,Focus,Spread3,Spread3,Spread4,Rapid4,Spread,3,Spread,3,Spread,4,Rapid,4,3,1,2,1641,1,1,0,0,1,1,0,1,0,0,1
+18,2,7,1,721415,Ediacca etéreo,Ediacca éter,Ethereal Ediacca,3,320,Ninguno,0,0,,0%,0,Foco,Focus,Spread3,Spread3,Spread4,Rapid4,Spread,3,Spread,3,Spread,4,Rapid,4,3,1,2,1641,1,1,0,0,1,1,0,1,0,0,1
+19,3,1,0,721665,Retumbar usurpador,Retumbar usurpador,Usurper's Rumble,3,130,Trueno,14,0,,0%,0,Amplio,Wide,Rapid2,Rapid3,Pierce3,Rapid4,Rapid,2,Rapid,3,Pierce,3,Rapid,4,3,1,0,1397,1,0,1,0,1,1,1,0,1,0,1
+20,3,2,0,721666,Retumbar usurpador,Retumbar usurpador,Usurper's Rumble,3,150,Trueno,16,0,,0%,0,Amplio,Wide,Rapid2,Rapid3,Pierce3,Rapid4,Rapid,2,Rapid,3,Pierce,3,Rapid,4,3,1,0,1269,1,0,0,1,1,1,1,0,1,0,1
+21,3,3,0,721667,Retumbar usurpador,Retumbar usurpador,Usurper's Rumble,3,180,Trueno,18,0,,0%,0,Amplio,Wide,Rapid2,Rapid3,Pierce4,Rapid4,Rapid,2,Rapid,3,Pierce,4,Rapid,4,3,1,0,1269,1,0,0,1,1,1,1,0,1,0,1
+22,3,4,0,721668,Prontirrayo déspota,Prontirrayo déspota,Despot's Earlybolt,3,200,Trueno,20,0,,0%,0,Amplio,Wide,Rapid2,Rapid3,Pierce4,Rapid4,Rapid,2,Rapid,3,Pierce,4,Rapid,4,3,1,0,1269,1,0,0,1,1,1,1,0,1,0,1
+23,3,5,0,721669,Prontirrayo déspota,Prontirrayo déspota,Despot's Earlybolt,3,260,Trueno,22,0,,0%,0,Amplio,Wide,Rapid3,Rapid3,Pierce4,Rapid4,Rapid,3,Rapid,3,Pierce,4,Rapid,4,3,1,1,1269,1,0,0,1,1,1,1,0,1,0,1
+24,3,6,0,721670,Prontirrayo déspota,Prontirrayo déspota,Despot's Earlybolt,3,280,Trueno,23,0,,0%,0,Amplio,Wide,Rapid3,Rapid3,Pierce4,Rapid4,Rapid,3,Rapid,3,Pierce,4,Rapid,4,3,1,1,1269,1,0,0,1,1,1,1,0,1,0,1
+25,3,7,1,721671,Respuesta de opresor,Prontirrayo déspota X,Oppressor's Answer,3,300,Trueno,24,0,,0%,0,Amplio,Wide,Rapid3,Rapid3,Pierce4,Rapid4,Rapid,3,Rapid,3,Pierce,4,Rapid,4,3,1,1,1269,1,0,0,1,1,1,1,0,1,0,1
+26,4,1,0,721921,Arko Nulo amarillo,Arko Nulo amarillo,Arko Nulo (Y),1,90,Trueno,10,5,,5%,0,Foco,Focus,Spread1,Spread2,Pierce2,Pierce3,Spread,1,Spread,2,Pierce,2,Pierce,3,3,1,0,81,0,0,0,0,1,0,1,0,0,0,1
+27,4,2,0,721922,Arko Nulo amarillo,Arko Nulo amarillo,Arko Nulo (Y),1,110,Trueno,12,5,,5%,0,Foco,Focus,Spread2,Spread2,Pierce2,Pierce3,Spread,2,Spread,2,Pierce,2,Pierce,3,3,1,0,81,0,0,0,0,1,0,1,0,0,0,1
+28,4,3,0,721923,Arko Nulo amarillo,Arko Nulo amarillo,Arko Nulo (Y),1,130,Trueno,13,5,,5%,0,Foco,Focus,Spread2,Spread3,Pierce2,Pierce3,Spread,2,Spread,3,Pierce,2,Pierce,3,3,1,0,81,0,0,0,0,1,0,1,0,0,0,1
+29,4,4,0,721924,Arko Nulo amarillo,Arko Nulo amarillo,Arko Nulo (Y),1,150,Trueno,25,10,,10%,0,Foco,Focus,Spread2,Spread3,Pierce3,Pierce4,Spread,2,Spread,3,Pierce,3,Pierce,4,3,1,0,337,0,0,1,0,1,0,1,0,0,0,1
+30,4,5,0,721925,Arko Unu amarillo,Arko Unu amarillo,Arko Unu (Y),1,170,Trueno,28,10,,10%,0,Foco,Focus,Spread2,Spread3,Pierce3,Pierce4,Spread,2,Spread,3,Pierce,3,Pierce,4,3,1,0,337,0,0,1,0,1,0,1,0,0,0,1
+31,4,6,0,721926,Arko Unu amarillo,Arko Unu amarillo,Arko Unu (Y),1,210,Trueno,30,10,,10%,0,Foco,Focus,Spread2,Spread3,Pierce4,Pierce4,Spread,2,Spread,3,Pierce,4,Pierce,4,3,1,2,337,0,0,1,0,1,0,1,0,0,0,1
+32,4,7,0,721927,Arko Unu amarillo,Arko Unu amarillo,Arko Unu (Y),1,240,Trueno,32,10,,10%,0,Foco,Focus,Spread2,Spread3,Pierce4,Pierce4,Spread,2,Spread,3,Pierce,4,Pierce,4,3,1,3,337,0,0,1,0,1,0,1,0,0,0,1
+33,4,8,1,721928,Arko Du amarillo,Arko Du amarillo,Arko Du (Y),1,260,Trueno,34,10,,10%,0,Foco,Focus,Spread2,Spread3,Pierce4,Pierce4,Spread,2,Spread,3,Pierce,4,Pierce,4,3,1,3,337,0,0,1,0,1,0,1,0,0,0,1
+34,5,1,0,722177,Arko Nulo blanco,Arko Nulo blanco,Arko Nulo (W),1,100,Hielo,10,5,,5%,0,Foco,Focus,Spread1,Spread2,Pierce2,Rapid3,Spread,1,Spread,2,Pierce,2,Rapid,3,3,1,0,81,0,0,0,0,1,0,1,0,0,0,1
+35,5,2,0,722178,Arko Nulo blanco,Arko Nulo blanco,Arko Nulo (W),1,120,Hielo,13,5,,5%,0,Foco,Focus,Spread2,Spread2,Pierce2,Rapid3,Spread,2,Spread,2,Pierce,2,Rapid,3,3,1,0,81,0,0,0,0,1,0,1,0,0,0,1
+36,5,3,0,722179,Arko Nulo blanco,Arko Nulo blanco,Arko Nulo (W),1,140,Hielo,15,5,,5%,0,Foco,Focus,Spread2,Spread3,Pierce3,Rapid3,Spread,2,Spread,3,Pierce,3,Rapid,3,3,1,0,337,0,0,1,0,1,0,1,0,0,0,1
+37,5,4,0,722180,Arko Nulo blanco,Arko Nulo blanco,Arko Nulo (W),1,160,Hielo,28,10,,10%,0,Foco,Focus,Spread2,Spread3,Pierce3,Rapid4,Spread,2,Spread,3,Pierce,3,Rapid,4,3,1,0,337,0,0,1,0,1,0,1,0,0,0,1
+38,5,5,0,722181,Arko Unu blanco,Arko Unu blanco,Arko Unu (W),1,170,Hielo,31,10,,10%,0,Foco,Focus,Spread2,Spread3,Pierce3,Rapid4,Spread,2,Spread,3,Pierce,3,Rapid,4,3,1,0,337,0,0,1,0,1,0,1,0,0,0,1
+39,5,6,0,722182,Arko Unu blanco,Arko Unu blanco,Arko Unu (W),1,200,Hielo,32,10,,10%,0,Foco,Focus,Spread2,Spread3,Pierce3,Rapid4,Spread,2,Spread,3,Pierce,3,Rapid,4,3,1,2,849,0,1,1,0,1,0,1,0,0,0,1
+40,5,7,0,722183,Arko Unu blanco,Arko Unu blanco,Arko Unu (W),1,220,Hielo,32,10,,10%,0,Foco,Focus,Spread2,Spread3,Pierce3,Rapid4,Spread,2,Spread,3,Pierce,3,Rapid,4,3,1,3,849,0,1,1,0,1,0,1,0,0,0,1
+41,5,8,1,722184,Arko Du blanco,Arko Du blanco,Arko Du (W),1,240,Hielo,33,10,,10%,0,Foco,Focus,Spread2,Spread3,Pierce3,Rapid4,Spread,2,Spread,3,Pierce,3,Rapid,4,3,1,3,977,0,1,1,1,1,0,1,0,0,0,1
+42,6,1,0,722433,Arco sónico,Arco sónico,Sonic Bow,2,100,Trueno,10,0,,0%,0,Foco,Focus,Rapid1,Pierce2,Rapid3,Spread3,Rapid,1,Pierce,2,Rapid,3,Spread,3,3,1,1,1105,1,0,0,0,1,0,1,0,0,0,1
+43,6,2,0,722434,Arco sónico,Arco sónico,Sonic Bow,2,110,Trueno,17,0,,0%,0,Foco,Focus,Rapid2,Pierce2,Rapid3,Spread3,Rapid,2,Pierce,2,Rapid,3,Spread,3,3,1,1,1105,1,0,0,0,1,0,1,0,0,0,1
+44,6,3,0,722435,Arco sónico,Arco sónico,Sonic Bow,2,130,Trueno,19,0,,0%,0,Foco,Focus,Rapid2,Pierce3,Rapid3,Spread3,Rapid,2,Pierce,3,Rapid,3,Spread,3,3,1,1,1105,1,0,0,0,1,0,1,0,0,0,1
+45,6,4,0,722436,Arco sónico,Arco sónico,Sonic Bow,2,160,Trueno,21,0,,0%,0,Foco,Focus,Rapid2,Pierce3,Rapid4,Spread4,Rapid,2,Pierce,3,Rapid,4,Spread,4,3,1,2,1361,1,0,1,0,1,0,1,0,0,0,1
+46,6,5,0,722437,Resonador sónico,Resonador sónico,Sonic Resonator,2,180,Trueno,23,0,,0%,0,Foco,Focus,Rapid2,Pierce3,Rapid4,Spread4,Rapid,2,Pierce,3,Rapid,4,Spread,4,3,1,2,1361,1,0,1,0,1,0,1,0,0,0,1
+47,6,6,0,722438,Resonador sónico,Resonador sónico,Sonic Resonator,2,210,Trueno,25,0,,0%,0,Foco,Focus,Rapid3,Pierce3,Rapid4,Spread4,Rapid,3,Pierce,3,Rapid,4,Spread,4,3,1,2,1489,1,0,1,1,1,0,1,0,0,0,1
+48,6,7,0,722439,Resonador sónico,Resonador sónico,Sonic Resonator,2,240,Trueno,27,0,,0%,0,Foco,Focus,Rapid3,Pierce3,Rapid4,Spread4,Rapid,3,Pierce,3,Rapid,4,Spread,4,3,1,2,1489,1,0,1,1,1,0,1,0,0,0,1
+49,6,8,1,722440,Supersónico,Resonador sónico X,Ultrasonic,2,270,Trueno,33,0,,0%,0,Foco,Focus,Rapid3,Pierce3,Rapid4,Spread4,Rapid,3,Pierce,3,Rapid,4,Spread,4,3,1,2,1489,1,0,1,1,1,0,1,0,0,0,1
+50,7,1,0,722689,Calima,Calima,Heat Haze,4,170,Ninguno,0,-15,,-15%,5,Explosivo,Blast,Pierce1,Pierce2,Rapid3,Heavy3,Pierce,1,Pierce,2,Rapid,3,Heavy,3,3,1,0,1097,1,0,0,0,1,0,0,1,0,0,1
+51,7,2,0,722690,Calima,Calima,Heat Haze,4,210,Ninguno,0,-15,,-15%,5,Explosivo,Blast,Pierce2,Pierce2,Rapid3,Heavy3,Pierce,2,Pierce,2,Rapid,3,Heavy,3,3,1,0,1097,1,0,0,0,1,0,0,1,0,0,1
+52,7,3,0,722691,Bruma,Bruma,Hulking Haze,4,220,Ninguno,0,-15,,-15%,10,Explosivo,Blast,Pierce2,Pierce2,Rapid3,Heavy4,Pierce,2,Pierce,2,Rapid,3,Heavy,4,3,1,0,1097,1,0,0,0,1,0,0,1,0,0,1
+53,7,4,0,722692,Bruma,Bruma,Hulking Haze,4,250,Ninguno,0,-15,,-15%,15,Explosivo,Blast,Pierce2,Pierce3,Rapid3,Heavy4,Pierce,2,Pierce,3,Rapid,3,Heavy,4,3,1,0,1145,1,0,0,0,1,1,1,1,0,0,1
+54,7,5,1,722693,Neblina,Bruma X,Caraphaze,4,340,Ninguno,0,-15,,-15%,15,Explosivo,Blast,Pierce2,Pierce3,Rapid3,Heavy5,Pierce,2,Pierce,3,Rapid,3,Heavy,5,3,1,0,1145,1,0,0,0,1,1,1,1,0,0,1
+55,8,1,0,722945,Calígine,Calígine,Feminine Haze,5,190,Agua,10,0,,0%,10,Foco,Focus,Heavy2,Heavy2,Rapid3,Spread4,Heavy,2,Heavy,2,Rapid,3,Spread,4,3,1,0,1353,1,0,1,0,1,0,0,1,0,0,1
+56,8,2,0,722946,Calígine,Calígine,Feminine Haze,5,200,Agua,12,0,,0%,10,Foco,Focus,Heavy2,Heavy2,Rapid3,Spread4,Heavy,2,Heavy,2,Rapid,3,Spread,4,3,1,0,1353,1,0,1,0,1,0,0,1,0,0,1
+57,8,3,0,722947,Calígine,Calígine,Feminine Haze,5,210,Agua,14,0,,0%,15,Foco,Focus,Heavy2,Heavy3,Rapid3,Spread4,Heavy,2,Heavy,3,Rapid,3,Spread,4,3,1,0,1225,1,0,0,1,1,0,0,1,0,0,1
+58,8,4,0,722948,Niebla increíble,Niebla increíble,Formidable Haze,5,220,Agua,16,0,,0%,15,Foco,Focus,Heavy2,Heavy3,Rapid3,Spread4,Heavy,2,Heavy,3,Rapid,3,Spread,4,3,1,0,1225,1,0,0,1,1,0,0,1,0,0,1
+59,8,5,0,722949,Niebla increíble,Niebla increíble,Formidable Haze,5,280,Agua,17,0,,0%,15,Foco,Focus,Heavy3,Heavy3,Rapid4,Spread4,Heavy,3,Heavy,3,Rapid,4,Spread,4,3,1,1,1225,1,0,0,1,1,0,0,1,0,0,1
+60,8,6,0,722950,Niebla increíble,Niebla increíble,Formidable Haze,5,310,Agua,18,0,,0%,15,Foco,Focus,Heavy3,Heavy3,Rapid4,Spread4,Heavy,3,Heavy,3,Rapid,4,Spread,4,3,1,1,1225,1,0,0,1,1,0,0,1,0,0,1
+61,8,7,1,722951,Anomalía absoluta,Niebla increíble X,Absolute Deviance,5,330,Agua,18,0,,0%,15,Foco,Focus,Heavy3,Heavy3,Rapid4,Spread4,Heavy,3,Heavy,3,Rapid,4,Spread,4,3,1,1,1225,1,0,0,1,1,0,0,1,0,0,1
+62,9,1,0,723201,Arco pluma,Arco pluma,Plume Bow,1,90,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread1,Rapid2,Pierce3,Pierce3,Spread,1,Rapid,2,Pierce,3,Pierce,3,3,1,0,1093,1,0,0,0,1,0,0,0,1,0,1
+63,9,2,0,723202,Arco pluma,Arco pluma,Plume Bow,1,100,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Rapid2,Pierce3,Pierce3,Spread,2,Rapid,2,Pierce,3,Pierce,3,3,1,0,1093,1,0,0,0,1,0,0,0,1,0,1
+64,9,3,0,723203,Arco pluma,Arco pluma,Plume Bow,1,120,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Rapid3,Pierce3,Pierce3,Spread,2,Rapid,3,Pierce,3,Pierce,3,3,1,0,1093,1,0,0,0,1,0,0,0,1,0,1
+65,9,4,0,723204,Arco pluma,Arco pluma,Plume Bow,1,150,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Rapid3,Pierce4,Pierce3,Spread,2,Rapid,3,Pierce,4,Pierce,3,3,1,1,581,0,1,0,0,1,0,0,0,1,0,1
+66,9,5,0,723205,Arco pluma,Arco pluma,Plume Bow,1,180,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Rapid3,Pierce4,Pierce4,Spread,2,Rapid,3,Pierce,4,Pierce,4,3,1,1,581,0,1,0,0,1,0,0,0,1,0,1
+67,9,6,0,723206,Gran arco pluma,Gran arco pluma,Grand Plume Bow,1,190,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Rapid3,Pierce4,Pierce4,Spread,2,Rapid,3,Pierce,4,Pierce,4,3,1,1,1605,1,1,0,0,1,0,0,0,1,0,1
+68,9,7,0,723207,Gran arco pluma,Gran arco pluma,Grand Plume Bow,1,220,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Rapid3,Pierce4,Pierce5,Spread,2,Rapid,3,Pierce,4,Pierce,5,3,1,2,1605,1,1,0,0,1,0,0,0,1,0,1
+69,9,8,0,723208,Gran arco pluma,Gran arco pluma,Grand Plume Bow,1,270,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Rapid3,Pierce4,Pierce5,Spread,2,Rapid,3,Pierce,4,Pierce,5,3,1,2,1605,1,1,0,0,1,0,0,0,1,0,1
+70,9,9,1,723209,Arco pluma noble,Gran arco pluma X,Archfeather Bow,1,320,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Rapid3,Pierce4,Pierce5,Spread,2,Rapid,3,Pierce,4,Pierce,5,3,1,3,1605,1,1,0,0,1,0,0,0,1,0,1
+71,10,1,0,723457,Arco oculto,Arco oculto,Hidden Bow,2,120,Ninguno,0,25,,25%,0,Amplio,Wide,Rapid2,Pierce1,Pierce2,Pierce3,Rapid,2,Pierce,1,Pierce,2,Pierce,3,3,1,0,1137,1,0,0,0,1,1,1,0,0,0,1
+72,10,2,0,723458,Arco oculto,Arco oculto,Hidden Bow,2,140,Ninguno,0,30,,30%,0,Amplio,Wide,Rapid3,Pierce1,Pierce2,Pierce3,Rapid,3,Pierce,1,Pierce,2,Pierce,3,3,1,0,1137,1,0,0,0,1,1,1,0,0,0,1
+73,10,3,0,723459,Arco oculto,Arco oculto,Hidden Bow,2,160,Ninguno,0,35,,35%,0,Amplio,Wide,Rapid3,Pierce2,Pierce3,Pierce3,Rapid,3,Pierce,2,Pierce,3,Pierce,3,3,1,0,1137,1,0,0,0,1,1,1,0,0,0,1
+74,10,4,0,723460,Vuelo nocturno,Vuelo nocturno,Night Flight,2,190,Ninguno,0,40,,40%,0,Amplio,Wide,Rapid3,Pierce2,Pierce3,Pierce4,Rapid,3,Pierce,2,Pierce,3,Pierce,4,3,1,0,1137,1,0,0,0,1,1,1,0,0,0,1
+75,10,5,0,723461,Vuelo nocturno,Vuelo nocturno,Night Flight,2,250,Ninguno,0,40,,40%,0,Amplio,Wide,Rapid3,Pierce3,Pierce4,Pierce4,Rapid,3,Pierce,3,Pierce,4,Pierce,4,3,1,2,1649,1,1,0,0,1,1,1,0,0,0,1
+76,10,6,0,723462,Vuelo nocturno,Vuelo nocturno,Night Flight,2,280,Ninguno,0,40,,40%,0,Amplio,Wide,Rapid3,Pierce4,Pierce4,Pierce4,Rapid,3,Pierce,4,Pierce,4,Pierce,4,3,1,2,1649,1,1,0,0,1,1,1,0,0,0,1
+77,10,7,1,723463,Arco de Avidya,Vuelo nocturno X,Avidya Bow,2,310,Ninguno,0,40,,40%,0,Amplio,Wide,Rapid3,Pierce4,Pierce5,Pierce4,Rapid,3,Pierce,4,Pierce,5,Pierce,4,3,1,2,1649,1,1,0,0,1,1,1,0,0,0,1
+78,11,1,0,723713,Arco de Daimyo,Arco de Daimyo,Daimyo's Warbow,2,110,Agua,15,0,,0%,10,Amplio,Wide,Pierce1,Pierce2,Spread2,Spread3,Pierce,1,Pierce,2,Spread,2,Spread,3,3,1,0,1337,1,0,1,0,0,1,1,1,0,0,1
+79,11,2,0,723714,Arco de Daimyo,Arco de Daimyo,Daimyo's Warbow,2,130,Agua,17,0,,0%,10,Amplio,Wide,Pierce2,Pierce2,Spread2,Spread3,Pierce,2,Pierce,2,Spread,2,Spread,3,3,1,0,1337,1,0,1,0,0,1,1,1,0,0,1
+80,11,3,0,723715,Arco de Daimyo,Arco de Daimyo,Daimyo's Warbow,2,150,Agua,19,0,,0%,20,Amplio,Wide,Pierce3,Pierce2,Spread2,Spread3,Pierce,3,Pierce,2,Spread,2,Spread,3,3,1,0,1337,1,0,1,0,0,1,1,1,0,0,1
+81,11,4,0,723716,Arco de Daimyo,Arco de Daimyo,Daimyo's Warbow,2,180,Agua,21,0,,0%,20,Amplio,Wide,Pierce3,Pierce3,Spread3,Spread3,Pierce,3,Pierce,3,Spread,3,Spread,3,3,1,0,1337,1,0,1,0,0,1,1,1,0,0,1
+82,11,5,0,723717,Arco de Chelae,Arco de Chelae,Chelae Warbow,2,190,Agua,23,0,,0%,20,Amplio,Wide,Pierce3,Pierce3,Spread3,Spread4,Pierce,3,Pierce,3,Spread,3,Spread,4,3,1,0,1337,1,0,1,0,0,1,1,1,0,0,1
+83,11,6,0,723718,Arco de Chelae,Arco de Chelae,Chelae Warbow,2,210,Agua,24,0,,0%,20,Amplio,Wide,Pierce2,Pierce4,Spread4,Spread4,Pierce,2,Pierce,4,Spread,4,Spread,4,3,1,1,1209,1,0,0,1,0,1,1,1,0,0,1
+84,11,7,0,723719,Arco de Chelae,Arco de Chelae,Chelae Warbow,2,240,Agua,25,0,,0%,20,Amplio,Wide,Pierce2,Pierce4,Spread4,Spread4,Pierce,2,Pierce,4,Spread,4,Spread,4,3,1,1,1209,1,0,0,1,0,1,1,1,0,0,1
+85,11,8,1,723720,Arco guerra pinzador,Arco de Chelae X,Kingpincer Warbow,2,260,Agua,26,0,,0%,20,Amplio,Wide,Pierce2,Pierce4,Spread4,Spread4,Pierce,2,Pierce,4,Spread,4,Spread,4,3,1,1,1209,1,0,0,1,0,1,1,1,0,0,1
+86,12,1,0,723969,Arco de hoja de oso,Arco de hoja de oso,Bear Blade Bow,4,160,Ninguno,0,0,,0%,10,Amplio,Wide,Heavy2,Heavy2,Pierce3,Pierce3,Heavy,2,Heavy,2,Pierce,3,Pierce,3,3,1,0,617,0,1,0,0,1,1,0,1,0,0,1
+87,12,2,0,723970,Arco de hoja de oso,Arco de hoja de oso,Bear Blade Bow,4,170,Ninguno,0,0,,0%,15,Amplio,Wide,Heavy2,Heavy3,Pierce3,Pierce3,Heavy,2,Heavy,3,Pierce,3,Pierce,3,3,1,0,1641,1,1,0,0,1,1,0,1,0,0,1
+88,12,3,0,723971,Arco de hoja de oso,Arco de hoja de oso,Bear Blade Bow,4,180,Ninguno,0,0,,0%,20,Amplio,Wide,Heavy2,Heavy3,Pierce3,Pierce4,Heavy,2,Heavy,3,Pierce,3,Pierce,4,3,1,0,1641,1,1,0,0,1,1,0,1,0,0,1
+89,12,4,0,723972,Modelo de exposición,Modelo de exposición,Showroom Model,4,190,Ninguno,0,0,,0%,25,Amplio,Wide,Heavy2,Heavy3,Pierce3,Pierce4,Heavy,2,Heavy,3,Pierce,3,Pierce,4,3,1,0,1641,1,1,0,0,1,1,0,1,0,0,1
+90,12,5,0,723973,Modelo de exposición,Modelo de exposición,Showroom Model,4,270,Ninguno,0,0,,0%,30,Amplio,Wide,Heavy3,Heavy3,Pierce4,Pierce4,Heavy,3,Heavy,3,Pierce,4,Pierce,4,3,1,1,1641,1,1,0,0,1,1,0,1,0,0,1
+91,12,6,1,723974,Ursa Major,Modelo de exposición X,Ursa Major,4,340,Ninguno,0,0,,0%,35,Amplio,Wide,Heavy3,Heavy4,Pierce5,Pierce4,Heavy,3,Heavy,4,Pierce,5,Pierce,4,3,1,1,1641,1,1,0,0,1,1,0,1,0,0,1
+92,13,1,0,724225,Arco recio de cazador,Arco recio de cazador,Hunter's Stoutbow,1,90,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid1,Pierce1,Heavy2,Spread2,Rapid,1,Pierce,1,Heavy,2,Spread,2,3,1,0,1089,1,0,0,0,1,0,0,0,0,0,1
+93,13,2,0,724226,Arco recio de cazador,Arco recio de cazador,Hunter's Stoutbow,1,100,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid1,Pierce1,Heavy2,Spread2,Rapid,1,Pierce,1,Heavy,2,Spread,2,3,1,0,1089,1,0,0,0,1,0,0,0,0,0,1
+94,13,3,0,724227,Arco recio de cazador,Arco recio de cazador,Hunter's Stoutbow,1,110,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid2,Pierce2,Heavy2,Spread2,Rapid,2,Pierce,2,Heavy,2,Spread,2,3,1,0,1089,1,0,0,0,1,0,0,0,0,0,1
+95,13,4,0,724228,Arco recio de cazador,Arco recio de cazador,Hunter's Stoutbow,1,120,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid2,Pierce2,Heavy2,Spread3,Rapid,2,Pierce,2,Heavy,2,Spread,3,3,1,0,1089,1,0,0,0,1,0,0,0,0,0,1
+96,13,5,0,724229,Arco recio de cazador,Arco recio de cazador,Hunter's Stoutbow,1,140,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid2,Pierce2,Heavy3,Spread3,Rapid,2,Pierce,2,Heavy,3,Spread,3,3,1,0,1089,1,0,0,0,1,0,0,0,0,0,1
+97,13,6,0,724230,Arco recio de cazador,Arco recio de cazador,Hunter's Stoutbow,1,160,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid2,Pierce3,Heavy3,Spread3,Rapid,2,Pierce,3,Heavy,3,Spread,3,3,1,0,577,0,1,0,0,1,0,0,0,0,0,1
+98,13,7,0,724231,Arco recio de cazador,Arco recio de cazador,Hunter's Stoutbow,1,200,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid2,Pierce3,Heavy3,Spread4,Rapid,2,Pierce,3,Heavy,3,Spread,4,3,1,0,577,0,1,0,0,1,0,0,0,0,0,1
+99,13,8,0,724232,Arco orgullo cazador,Arco orgullo cazador,Hunter's Proudbow,1,220,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid2,Pierce3,Heavy3,Spread4,Rapid,2,Pierce,3,Heavy,3,Spread,4,3,1,0,577,0,1,0,0,1,0,0,0,0,0,1
+100,13,9,0,724233,Arco orgullo cazador,Arco orgullo cazador,Hunter's Proudbow,1,250,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid2,Pierce3,Heavy4,Spread4,Rapid,2,Pierce,3,Heavy,4,Spread,4,3,1,2,577,0,1,0,0,1,0,0,0,0,0,1
+101,13,10,0,724234,Arco orgullo cazador,Arco orgullo cazador,Hunter's Proudbow,1,280,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid2,Pierce4,Heavy4,Spread4,Rapid,2,Pierce,4,Heavy,4,Spread,4,3,1,2,577,0,1,0,0,1,0,0,0,0,0,1
+102,13,11,1,724235,Arco astucia cazador,Arco orgullo cazador X,Hunter's Bravebow,1,340,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid3,Pierce4,Heavy4,Spread4,Rapid,3,Pierce,4,Heavy,4,Spread,4,3,1,2,577,0,1,0,0,1,0,0,0,0,0,1
+103,14,1,0,724481,Arco de Yekla,Arco de Yekla,Yekla Arc,3,150,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid2,Heavy2,Heavy3,Pierce4,Rapid,2,Heavy,2,Heavy,3,Pierce,4,3,1,0,1089,1,0,0,0,1,0,0,0,0,0,1
+104,14,2,0,724482,Arco de Yekla,Arco de Yekla,Yekla Arc,3,200,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid2,Heavy3,Heavy3,Pierce4,Rapid,2,Heavy,3,Heavy,3,Pierce,4,3,1,0,577,0,1,0,0,1,0,0,0,0,0,1
+105,14,3,0,724483,Arco del heraldo,Arco del heraldo,Herald's Battlebow,3,220,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid2,Heavy3,Heavy3,Pierce4,Rapid,2,Heavy,3,Heavy,3,Pierce,4,3,1,0,577,0,1,0,0,1,0,0,0,0,0,1
+106,14,4,0,724484,Arco del heraldo,Arco del heraldo,Herald's Battlebow,3,250,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid2,Heavy3,Heavy4,Pierce4,Rapid,2,Heavy,3,Heavy,4,Pierce,4,3,1,0,1601,1,1,0,0,1,0,0,0,0,0,1
+107,14,5,0,724485,Arco del heraldo,Arco del heraldo,Herald's Battlebow,3,320,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid2,Heavy4,Heavy4,Pierce4,Rapid,2,Heavy,4,Heavy,4,Pierce,4,3,1,0,1601,1,1,0,0,1,0,0,0,0,0,1
+108,14,6,1,724486,Arco del presagio,Arco del heraldo X,Harbinger's Battlebow,3,350,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid2,Heavy5,Heavy5,Pierce4,Rapid,2,Heavy,5,Heavy,5,Pierce,4,3,1,0,1601,1,1,0,0,1,0,0,0,0,0,1
+109,15,1,0,724737,Arco casco demoníaco,Arco casco demoníaco,Demon Helm Bow,4,160,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Spread2,Heavy3,Heavy4,Spread,2,Spread,2,Heavy,3,Heavy,4,3,1,0,1125,1,0,0,0,1,1,0,0,1,0,1
+110,15,2,0,724738,Arco casco demoníaco,Arco casco demoníaco,Demon Helm Bow,4,200,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Spread3,Heavy3,Heavy4,Spread,2,Spread,3,Heavy,3,Heavy,4,3,1,0,613,0,1,0,0,1,1,0,0,1,0,1
+111,15,3,0,724739,Rugido de diablo,Rugido de diablo,Archfiend's Roar,4,210,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Spread3,Heavy3,Heavy4,Spread,2,Spread,3,Heavy,3,Heavy,4,3,1,0,613,0,1,0,0,1,1,0,0,1,0,1
+112,15,4,0,724740,Rugido de diablo,Rugido de diablo,Archfiend's Roar,4,240,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread3,Spread3,Heavy4,Heavy4,Spread,3,Spread,3,Heavy,4,Heavy,4,3,1,1,613,0,1,0,0,1,1,0,0,1,0,1
+113,15,5,0,724741,Rugido de diablo,Rugido de diablo,Archfiend's Roar,4,270,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread3,Spread3,Heavy5,Heavy4,Spread,3,Spread,3,Heavy,5,Heavy,4,3,1,1,613,0,1,0,0,1,1,0,0,1,0,1
+114,15,6,1,724742,Bramido de Gehenna,Rugido de diablo X,Gehenna's Roar,4,330,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread3,Spread3,Heavy5,Heavy4,Spread,3,Spread,3,Heavy,5,Heavy,4,3,1,1,613,0,1,0,0,1,1,0,0,1,0,1
+115,16,1,0,724993,Arco de prominencia,Arco de prominencia,Prominence Bow,3,130,Fuego,10,0,,0%,0,Foco,Focus,Rapid2,Spread1,Pierce3,Pierce3,Rapid,2,Spread,1,Pierce,3,Pierce,3,3,1,1,1057,1,0,0,0,0,1,0,0,0,0,1
+116,16,2,0,724994,Arco de prominencia,Arco de prominencia,Prominence Bow,3,150,Fuego,12,0,,0%,0,Foco,Focus,Rapid3,Spread2,Pierce3,Pierce3,Rapid,3,Spread,2,Pierce,3,Pierce,3,3,1,2,801,0,1,1,0,0,1,0,0,0,0,1
+117,16,3,0,724995,Arco de prominencia,Arco de prominencia,Prominence Bow,3,200,Fuego,14,0,,0%,0,Foco,Focus,Rapid3,Spread2,Pierce4,Pierce3,Rapid,3,Spread,2,Pierce,4,Pierce,3,3,1,2,801,0,1,1,0,0,1,0,0,0,0,1
+118,16,4,0,724996,Filamento oscuro,Filamento oscuro,Dark Filament,3,210,Fuego,16,0,,0%,0,Foco,Focus,Rapid3,Spread2,Pierce4,Pierce4,Rapid,3,Spread,2,Pierce,4,Pierce,4,3,1,2,801,0,1,1,0,0,1,0,0,0,0,1
+119,16,5,0,724997,Filamento oscuro,Filamento oscuro,Dark Filament,3,260,Fuego,18,0,,0%,0,Foco,Focus,Rapid3,Spread3,Pierce4,Pierce4,Rapid,3,Spread,3,Pierce,4,Pierce,4,3,1,2,801,0,1,1,0,0,1,0,0,0,0,1
+120,16,6,0,724998,Filamento oscuro,Filamento oscuro,Dark Filament,3,280,Fuego,20,0,,0%,0,Foco,Focus,Rapid3,Spread3,Pierce4,Pierce4,Rapid,3,Spread,3,Pierce,4,Pierce,4,3,1,2,801,0,1,1,0,0,1,0,0,0,0,1
+121,16,7,1,724999,Llama rubí Saule,Filamento oscuro X,Rubescent Saule,3,300,Fuego,22,0,,0%,0,Foco,Focus,Rapid3,Spread3,Pierce4,Pierce4,Rapid,3,Spread,3,Pierce,4,Pierce,4,3,1,2,801,0,1,1,0,0,1,0,0,0,0,1
+122,17,1,0,725249,Ira de la reina,Ira de la reina,Queen Blaster,2,140,Fuego,8,0,,0%,0,Foco,Focus,Pierce2,Pierce2,Spread3,Rapid3,Pierce,2,Pierce,2,Spread,3,Rapid,3,3,1,1,113,0,0,0,0,1,1,1,0,0,0,1
+123,17,2,0,725250,Ira de la reina,Ira de la reina,Queen Blaster,2,150,Fuego,11,0,,0%,0,Foco,Focus,Pierce3,Pierce2,Spread3,Rapid3,Pierce,3,Pierce,2,Spread,3,Rapid,3,3,1,1,113,0,0,0,0,1,1,1,0,0,0,1
+124,17,3,0,725251,Ira de la reina,Ira de la reina,Queen Blaster,2,190,Fuego,13,0,,0%,0,Foco,Focus,Pierce3,Pierce3,Spread4,Rapid3,Pierce,3,Pierce,3,Spread,4,Rapid,3,3,1,2,369,0,0,1,0,1,1,1,0,0,0,1
+125,17,4,0,725252,Melodía de la reina,Melodía de la reina,Queen's Melody,2,210,Fuego,15,0,,0%,0,Foco,Focus,Pierce3,Pierce3,Spread4,Rapid4,Pierce,3,Pierce,3,Spread,4,Rapid,4,3,1,2,369,0,0,1,0,1,1,1,0,0,0,1
+126,17,5,0,725253,Melodía de la reina,Melodía de la reina,Queen's Melody,2,240,Fuego,17,0,,0%,0,Foco,Focus,Pierce3,Pierce4,Spread4,Rapid4,Pierce,3,Pierce,4,Spread,4,Rapid,4,3,1,2,1393,1,0,1,0,1,1,1,0,0,0,1
+127,17,6,0,725254,Melodía de la reina,Melodía de la reina,Queen's Melody,2,260,Fuego,18,0,,0%,0,Foco,Focus,Pierce3,Pierce4,Spread4,Rapid4,Pierce,3,Pierce,4,Spread,4,Rapid,4,3,1,2,1393,1,0,1,0,1,1,1,0,0,0,1
+128,17,7,1,725255,Rapsodia de la reina,Melodía de la reina X,Queen's Rhapsody,2,290,Fuego,19,0,,0%,0,Foco,Focus,Pierce3,Pierce4,Spread4,Rapid4,Pierce,3,Pierce,4,Spread,4,Rapid,4,3,1,2,1393,1,0,1,0,1,1,1,0,0,0,1
+129,18,1,0,725505,Multiarco tipo 64,Multiarco tipo 64,Type 64 Multibow,2,100,Agua,10,0,,0%,0,Foco,Focus,Rapid1,Rapid2,Rapid3,Pierce3,Rapid,1,Rapid,2,Rapid,3,Pierce,3,3,1,0,1101,1,0,0,0,1,0,0,1,1,0,1
+130,18,2,0,725506,Multiarco tipo 64,Multiarco tipo 64,Type 64 Multibow,2,120,Agua,15,0,,0%,0,Foco,Focus,Rapid2,Rapid2,Rapid3,Pierce3,Rapid,2,Rapid,2,Rapid,3,Pierce,3,3,1,0,1101,1,0,0,0,1,0,0,1,1,0,1
+131,18,3,0,725507,Multiarco tipo 64,Multiarco tipo 64,Type 64 Multibow,2,150,Agua,17,0,,0%,0,Foco,Focus,Rapid2,Rapid3,Rapid3,Pierce3,Rapid,2,Rapid,3,Rapid,3,Pierce,3,3,1,0,845,0,1,1,0,1,0,0,1,1,0,1
+132,18,4,0,725508,Multiarco tipo 64,Multiarco tipo 64,Type 64 Multibow,2,170,Agua,19,0,,0%,0,Foco,Focus,Rapid3,Rapid3,Rapid4,Pierce3,Rapid,3,Rapid,3,Rapid,4,Pierce,3,3,1,0,845,0,1,1,0,1,0,0,1,1,0,1
+133,18,5,0,725509,Aguja de Escorpio,Aguja de Escorpio,Scorpion Zinger,2,180,Agua,21,0,,0%,0,Foco,Focus,Rapid3,Rapid3,Rapid4,Pierce4,Rapid,3,Rapid,3,Rapid,4,Pierce,4,3,1,0,717,0,1,0,1,1,0,0,1,1,0,1
+134,18,6,0,725510,Aguja de Escorpio,Aguja de Escorpio,Scorpion Zinger,2,240,Agua,22,0,,0%,0,Foco,Focus,Rapid3,Rapid4,Rapid4,Pierce4,Rapid,3,Rapid,4,Rapid,4,Pierce,4,3,1,2,717,0,1,0,1,1,0,0,1,1,0,1
+135,18,7,0,725511,Aguja de Escorpio,Aguja de Escorpio,Scorpion Zinger,2,270,Agua,23,0,,0%,0,Foco,Focus,Rapid3,Rapid4,Rapid4,Pierce4,Rapid,3,Rapid,4,Rapid,4,Pierce,4,3,1,3,717,0,1,0,1,1,0,0,1,1,0,1
+136,18,8,1,725512,Perforador escorpión,Aguja de Escorpio X,Scorpion Perforator,2,290,Agua,24,0,,0%,0,Foco,Focus,Rapid3,Rapid4,Rapid4,Pierce4,Rapid,3,Rapid,4,Rapid,4,Pierce,4,3,1,3,717,0,1,0,1,1,0,0,1,1,0,1
+137,19,1,0,725761,Arquero Tigrex,Arquero Tigrex,Tigrex Archer,3,160,Ninguno,0,-25,,-25%,0,Explosivo,Blast,Rapid2,Rapid2,Rapid3,Heavy4,Rapid,2,Rapid,2,Rapid,3,Heavy,4,3,1,0,127,0,0,0,0,1,1,1,1,1,1,1
+138,19,2,0,725762,Arquero Tigrex,Arquero Tigrex,Tigrex Archer,3,200,Ninguno,0,-25,,-25%,0,Explosivo,Blast,Rapid3,Rapid2,Rapid3,Heavy4,Rapid,3,Rapid,2,Rapid,3,Heavy,4,3,1,0,127,0,0,0,0,1,1,1,1,1,1,1
+139,19,3,0,725763,Bigote Tigrex,Bigote Tigrex,Tigrex Whisker,3,220,Ninguno,0,-25,,-25%,0,Explosivo,Blast,Rapid3,Rapid3,Rapid4,Heavy4,Rapid,3,Rapid,3,Rapid,4,Heavy,4,3,1,0,127,0,0,0,0,1,1,1,1,1,1,1
+140,19,4,0,725764,Bigote Tigrex,Bigote Tigrex,Tigrex Whisker,3,330,Ninguno,0,-25,,-25%,0,Explosivo,Blast,Rapid3,Rapid3,Rapid4,Heavy4,Rapid,3,Rapid,3,Rapid,4,Heavy,4,3,1,1,1151,1,0,0,0,1,1,1,1,1,1,1
+141,19,5,0,725765,Bigote Tigrex,Bigote Tigrex,Tigrex Whisker,3,340,Ninguno,0,-25,,-25%,0,Explosivo,Blast,Rapid3,Rapid3,Rapid4,Heavy4,Rapid,3,Rapid,3,Rapid,4,Heavy,4,3,1,1,1663,1,1,0,0,1,1,1,1,1,1,1
+142,19,6,1,725766,Vibrissa de Tigrex,Bigote Tigrex X,Tigrex Vibrissa,3,360,Ninguno,0,-25,,-25%,0,Explosivo,Blast,Rapid3,Rapid3,Rapid4,Heavy4,Rapid,3,Rapid,3,Rapid,4,Heavy,4,3,1,1,1663,1,1,0,0,1,1,1,1,1,1,1
+143,20,1,0,726017,Arco de Shalya,Arco de Shalya,Shalya Bow,3,150,Ninguno,0,15,,15%,0,Foco,Focus,Rapid2,Rapid3,Rapid4,,Rapid,2,Rapid,3,Rapid,4,,,2,1,0,1089,1,0,0,0,1,0,0,0,0,0,1
+144,20,2,0,726018,Arco de Shalya,Arco de Shalya,Shalya Bow,3,160,Ninguno,0,15,,15%,0,Foco,Focus,Rapid3,Rapid3,Rapid4,,Rapid,3,Rapid,3,Rapid,4,,,2,1,0,1089,1,0,0,0,1,0,0,0,0,0,1
+145,20,3,0,726019,Arco de Shalya,Arco de Shalya,Shalya Bow,3,190,Ninguno,0,15,,15%,0,Foco,Focus,Rapid3,Rapid4,Rapid4,,Rapid,3,Rapid,4,Rapid,4,,,2,1,0,1089,1,0,0,0,1,0,0,0,0,0,1
+146,20,4,0,726020,Arco insurgente,Arco insurgente,Insurgent Bow,3,200,Ninguno,0,15,,15%,0,Foco,Focus,Rapid3,Rapid4,Rapid4,,Rapid,3,Rapid,4,Rapid,4,,,2,1,0,1089,1,0,0,0,1,0,0,0,0,0,1
+147,20,5,0,726021,Arco insurgente,Arco insurgente,Insurgent Bow,3,290,Ninguno,0,15,,15%,0,Foco,Focus,Rapid3,Rapid4,Rapid5,,Rapid,3,Rapid,4,Rapid,5,,,2,1,2,1089,1,0,0,0,1,0,0,0,0,0,1
+148,20,6,1,726022,Arco renegado,Arco insurgente X,Renegade Bow,3,320,Ninguno,0,15,,15%,0,Foco,Focus,Rapid3,Rapid4,Rapid5,,Rapid,3,Rapid,4,Rapid,5,,,2,1,2,1089,1,0,0,0,1,0,0,0,0,0,1
+149,21,1,0,726273,Flecha insurrecta,Flecha insurrecta,Seditious Arrow,6,210,Ninguno,0,15,,15%,0,Foco,Focus,Rapid3,Rapid5,Rapid4,,Rapid,3,Rapid,5,Rapid,4,,,2,1,0,577,0,1,0,0,1,0,0,0,0,0,1
+150,21,2,0,726274,Flecha insurrecta,Flecha insurrecta,Seditious Arrow,6,220,Ninguno,0,15,,15%,0,Foco,Focus,Rapid3,Rapid5,Rapid4,,Rapid,3,Rapid,5,Rapid,4,,,2,1,0,577,0,1,0,0,1,0,0,0,0,0,1
+151,21,3,0,726275,Rebelión de Kama,Rebelión de Kama,Kama Sedition,6,220,Ninguno,0,20,,20%,0,Foco,Focus,Rapid3,Rapid5,Rapid4,,Rapid,3,Rapid,5,Rapid,4,,,2,1,0,577,0,1,0,0,1,0,0,0,0,0,1
+152,21,4,0,726276,Rebelión de Kama,Rebelión de Kama,Kama Sedition,6,280,Ninguno,0,20,,20%,0,Foco,Focus,Rapid4,Rapid5,Rapid4,,Rapid,4,Rapid,5,Rapid,4,,,2,1,1,577,0,1,0,0,1,0,0,0,0,0,1
+153,21,5,0,726277,Rebelión de Kama,Rebelión de Kama,Kama Sedition,6,310,Ninguno,0,20,,20%,0,Foco,Focus,Rapid4,Rapid5,Rapid4,,Rapid,4,Rapid,5,Rapid,4,,,2,1,1,577,0,1,0,0,1,0,0,0,0,0,1
+154,21,6,1,726278,Perforainsurgentes,Rebelión de Kama X,Sedition Piercer,6,330,Ninguno,0,20,,20%,0,Foco,Focus,Rapid4,Rapid5,Rapid4,,Rapid,4,Rapid,5,Rapid,4,,,2,1,1,577,0,1,0,0,1,0,0,0,0,0,1
+155,22,1,0,726529,Cordel metálico,Cordel metálico,Brazencord,3,140,Fuego,5,0,,0%,0,Amplio,Wide,Heavy2,Pierce2,Heavy3,Pierce4,Heavy,2,Pierce,2,Heavy,3,Pierce,4,3,1,3,1113,1,0,0,0,1,0,1,1,0,0,1
+156,22,2,0,726530,Cordel metálico,Cordel metálico,Brazencord,3,150,Fuego,7,0,,0%,0,Amplio,Wide,Heavy2,Pierce3,Heavy3,Pierce4,Heavy,2,Pierce,3,Heavy,3,Pierce,4,3,1,3,1113,1,0,0,0,1,0,1,1,0,0,1
+157,22,3,0,726531,Cordel metálico,Cordel metálico,Brazencord,3,180,Fuego,9,0,,0%,0,Amplio,Wide,Heavy2,Pierce3,Heavy3,Pierce4,Heavy,2,Pierce,3,Heavy,3,Pierce,4,3,1,3,601,0,1,0,0,1,0,1,1,0,0,1
+158,22,4,0,726532,Gigáculos,Gigáculos,Gigacles,3,190,Fuego,11,0,,0%,0,Amplio,Wide,Heavy2,Pierce3,Heavy3,Pierce4,Heavy,2,Pierce,3,Heavy,3,Pierce,4,3,1,3,1625,1,1,0,0,1,0,1,1,0,0,1
+159,22,5,0,726533,Gigáculos,Gigáculos,Gigacles,3,270,Fuego,13,0,,0%,0,Amplio,Wide,Heavy3,Pierce3,Heavy4,Pierce4,Heavy,3,Pierce,3,Heavy,4,Pierce,4,3,1,3,1625,1,1,0,0,1,0,1,1,0,0,1
+160,22,6,0,726534,Gigáculos,Gigáculos,Gigacles,3,290,Fuego,14,0,,0%,0,Amplio,Wide,Heavy3,Pierce3,Heavy5,Pierce4,Heavy,3,Pierce,3,Heavy,5,Pierce,4,3,1,3,1625,1,1,0,0,1,0,1,1,0,0,1
+161,22,7,1,726535,Gigantomaquia,Gigáculos X,Gigantomachy,3,310,Fuego,15,0,,0%,0,Amplio,Wide,Heavy3,Pierce3,Heavy5,Pierce4,Heavy,3,Pierce,3,Heavy,5,Pierce,4,3,1,3,1625,1,1,0,0,1,0,1,1,0,0,1
+162,23,1,0,726785,Volador Brach,Volador Brach,Dios Flier,3,140,Explosion,10,0,,0%,0,Explosivo,Blast,Heavy2,Rapid3,Spread3,Pierce4,Heavy,2,Rapid,3,Spread,3,Pierce,4,3,1,0,1349,1,0,1,0,1,0,0,0,1,0,1
+163,23,2,0,726786,Volador Brach,Volador Brach,Dios Flier,3,180,Explosion,12,0,,0%,0,Explosivo,Blast,Heavy3,Rapid4,Spread3,Pierce4,Heavy,3,Rapid,4,Spread,3,Pierce,4,3,1,0,837,0,1,1,0,1,0,0,0,1,0,1
+164,23,3,0,726787,Volador Tsali,Volador Tsali,Tsali Flier,3,200,Explosion,14,0,,0%,0,Explosivo,Blast,Heavy3,Rapid4,Spread4,Pierce4,Heavy,3,Rapid,4,Spread,4,Pierce,4,3,1,0,709,0,1,0,1,1,0,0,0,1,0,1
+165,23,4,0,726788,Volador Tsali,Volador Tsali,Tsali Flier,3,280,Explosion,15,0,,0%,0,Explosivo,Blast,Heavy3,Rapid4,Spread4,Pierce4,Heavy,3,Rapid,4,Spread,4,Pierce,4,3,1,0,709,0,1,0,1,1,0,0,0,1,0,1
+166,23,5,1,726789,Tsali alzado,Volador Tsali X,Tsali Arisen,3,300,Explosion,16,0,,0%,0,Explosivo,Blast,Heavy3,Rapid4,Spread4,Pierce4,Heavy,3,Rapid,4,Spread,4,Pierce,4,3,1,0,709,0,1,0,1,1,0,0,0,1,0,1
+167,24,1,0,727041,Arco de demolición,Arco de demolición,Demolition Bow,6,210,Explosion,13,0,,0%,0,Explosivo,Blast,Heavy3,Rapid3,Spread4,Rapid4,Heavy,3,Rapid,3,Spread,4,Rapid,4,3,1,0,1349,1,0,1,0,1,0,0,0,1,0,1
+168,24,2,0,727042,Arco de demolición,Arco de demolición,Demolition Bow,6,220,Explosion,15,0,,0%,0,Explosivo,Blast,Heavy3,Rapid4,Spread4,Rapid4,Heavy,3,Rapid,4,Spread,4,Rapid,4,3,1,0,837,0,1,1,0,1,0,0,0,1,0,1
+169,24,3,0,727043,Bengala demoledora,Bengala demoledora,Warflare Demolisher,6,220,Explosion,17,0,,0%,0,Explosivo,Blast,Heavy3,Rapid4,Spread4,Rapid5,Heavy,3,Rapid,4,Spread,4,Rapid,5,3,1,0,709,0,1,0,1,1,0,0,0,1,0,1
+170,24,4,0,727044,Bengala demoledora,Bengala demoledora,Warflare Demolisher,6,270,Explosion,18,0,,0%,0,Explosivo,Blast,Heavy3,Rapid4,Spread4,Rapid5,Heavy,3,Rapid,4,Spread,4,Rapid,5,3,1,0,709,0,1,0,1,1,0,0,0,1,0,1
+171,24,5,0,727045,Bengala demoledora,Bengala demoledora,Warflare Demolisher,6,280,Explosion,19,0,,0%,0,Explosivo,Blast,Heavy3,Rapid4,Spread4,Rapid5,Heavy,3,Rapid,4,Spread,4,Rapid,5,3,1,0,709,0,1,0,1,1,0,0,0,1,0,1
+172,24,6,1,727046,Aniquilador bengala,Bengala demoledora X,Warflare Annihilator,6,290,Explosion,20,0,,0%,0,Explosivo,Blast,Heavy3,Rapid4,Spread4,Rapid5,Heavy,3,Rapid,4,Spread,4,Rapid,5,3,1,0,709,0,1,0,1,1,0,0,0,1,0,1
+173,25,1,0,727297,Flor cristalina,Flor cristalina,Crystalline Flower,2,50,Hielo,15,0,,0%,0,Amplio,Wide,Rapid1,Rapid1,Rapid1,Rapid2,Rapid,1,Rapid,1,Rapid,1,Rapid,2,3,1,0,1345,1,0,1,0,1,0,0,0,0,0,1
+174,25,2,0,727298,Flor cristalina,Flor cristalina,Crystalline Flower,2,70,Hielo,18,0,,0%,0,Amplio,Wide,Rapid1,Rapid1,Rapid1,Rapid2,Rapid,1,Rapid,1,Rapid,1,Rapid,2,3,1,0,1345,1,0,1,0,1,0,0,0,0,0,1
+175,25,3,0,727299,Flor cristalina,Flor cristalina,Crystalline Flower,2,90,Hielo,20,0,,0%,0,Amplio,Wide,Rapid1,Rapid2,Rapid1,Rapid2,Rapid,1,Rapid,2,Rapid,1,Rapid,2,3,1,0,1345,1,0,1,0,1,0,0,0,0,0,1
+176,25,4,0,727300,Flor cristalina,Flor cristalina,Crystalline Flower,2,120,Hielo,45,0,,0%,0,Amplio,Wide,Rapid2,Rapid2,Rapid2,Rapid2,Rapid,2,Rapid,2,Rapid,2,Rapid,2,3,1,0,1345,1,0,1,0,1,0,0,0,0,0,1
+177,25,5,0,727301,Mirada celestial,Mirada celestial,Heaven's Glaze,2,140,Hielo,50,0,,0%,0,Amplio,Wide,Rapid2,Rapid2,Rapid2,Rapid3,Rapid,2,Rapid,2,Rapid,2,Rapid,3,3,1,0,1345,1,0,1,0,1,0,0,0,0,0,1
+178,25,6,0,727302,Mirada celestial,Mirada celestial,Heaven's Glaze,2,140,Hielo,54,0,,0%,0,Amplio,Wide,Rapid3,Rapid2,Rapid2,Rapid4,Rapid,3,Rapid,2,Rapid,2,Rapid,4,3,1,0,1345,1,0,1,0,1,0,0,0,0,0,1
+179,25,7,0,727303,Mirada celestial,Mirada celestial,Heaven's Glaze,2,140,Hielo,56,0,,0%,0,Amplio,Wide,Rapid3,Rapid2,Rapid2,Rapid4,Rapid,3,Rapid,2,Rapid,2,Rapid,4,3,1,0,1345,1,0,1,0,1,0,0,0,0,0,1
+180,25,8,1,727304,Aliento celestial,Mirada celestial X,Heaven's Breath,2,140,Hielo,60,0,,0%,0,Amplio,Wide,Rapid3,Rapid2,Rapid2,Rapid5,Rapid,3,Rapid,2,Rapid,2,Rapid,5,3,1,0,1345,1,0,1,0,1,0,0,0,0,0,1
+181,26,1,0,727553,Llamas azules,Llamas azules,Blue Alighter,4,180,Hielo,10,0,,0%,0,Explosivo,Blast,Pierce2,Spread3,Rapid3,Spread3,Pierce,2,Spread,3,Rapid,3,Spread,3,3,1,0,1349,1,0,1,0,1,0,0,0,1,0,1
+182,26,2,0,727554,Llamas azules,Llamas azules,Blue Alighter,4,190,Hielo,12,0,,0%,0,Explosivo,Blast,Pierce2,Spread3,Rapid3,Spread3,Pierce,2,Spread,3,Rapid,3,Spread,3,3,1,0,1349,1,0,1,0,1,0,0,0,1,0,1
+183,26,3,0,727555,Fuego cobalto,Fuego cobalto,Cobalt Fire,4,200,Hielo,14,0,,0%,0,Explosivo,Blast,Pierce2,Spread3,Rapid3,Spread4,Pierce,2,Spread,3,Rapid,3,Spread,4,3,1,0,1349,1,0,1,0,1,0,0,0,1,0,1
+184,26,4,0,727556,Fuego cobalto,Fuego cobalto,Cobalt Fire,4,240,Hielo,23,0,,0%,0,Explosivo,Blast,Pierce2,Spread4,Rapid4,Spread4,Pierce,2,Spread,4,Rapid,4,Spread,4,3,1,1,1349,1,0,1,0,1,0,0,0,1,0,1
+185,26,5,1,727557,Incendio cobalto,Fuego cobalto X,Cobalt Wildfire,4,300,Hielo,25,0,,0%,0,Explosivo,Blast,Pierce2,Spread4,Rapid4,Spread4,Pierce,2,Spread,4,Rapid,4,Spread,4,3,1,1,1349,1,0,1,0,1,0,0,0,1,0,1
+186,27,1,0,727809,Llamas heladas,Llamas heladas,Ice Cold Alighter,5,200,Hielo,8,0,,0%,0,Foco,Focus,Pierce2,Pierce3,Rapid3,Rapid4,Pierce,2,Pierce,3,Rapid,3,Rapid,4,3,1,0,837,0,1,1,0,1,0,0,0,1,0,1
+187,27,2,0,727810,Llamas heladas,Llamas heladas,Ice Cold Alighter,5,210,Hielo,9,0,,0%,0,Foco,Focus,Pierce2,Pierce3,Rapid4,Rapid4,Pierce,2,Pierce,3,Rapid,4,Rapid,4,3,1,0,837,0,1,1,0,1,0,0,0,1,0,1
+188,27,3,0,727811,Llamas congeladas,Llamas congeladas,Freezing Alighter,5,220,Hielo,10,0,,0%,0,Foco,Focus,Pierce2,Pierce3,Rapid4,Rapid4,Pierce,2,Pierce,3,Rapid,4,Rapid,4,3,1,0,965,0,1,1,1,1,0,0,0,1,0,1
+189,27,4,0,727812,Llamas congeladas,Llamas congeladas,Freezing Alighter,5,270,Hielo,16,0,,0%,0,Foco,Focus,Pierce2,Pierce4,Rapid4,Rapid5,Pierce,2,Pierce,4,Rapid,4,Rapid,5,3,1,0,965,0,1,1,1,1,0,0,0,1,0,1
+190,27,5,1,727813,Granizo,Llamas congeladas X,Hailstorm,5,310,Hielo,18,0,,0%,0,Foco,Focus,Pierce2,Pierce4,Rapid4,Rapid5,Pierce,2,Pierce,4,Rapid,4,Rapid,5,3,1,0,965,0,1,1,1,1,0,0,0,1,0,1
+191,28,1,0,728065,Arco Khezu,Arco Khezu,Khezu Bow,2,80,Trueno,10,0,,0%,0,Foco,Focus,Spread2,Rapid2,Spread2,Rapid3,Spread,2,Rapid,2,Spread,2,Rapid,3,3,1,0,1369,1,0,1,0,1,0,1,1,0,0,1
+192,28,2,0,728066,Arco Khezu,Arco Khezu,Khezu Bow,2,100,Trueno,13,0,,0%,0,Foco,Focus,Spread2,Rapid2,Spread2,Rapid3,Spread,2,Rapid,2,Spread,2,Rapid,3,3,1,0,1369,1,0,1,0,1,0,1,1,0,0,1
+193,28,3,0,728067,Arco Khezu,Arco Khezu,Khezu Bow,2,120,Trueno,14,0,,0%,0,Foco,Focus,Spread2,Rapid3,Spread2,Rapid4,Spread,2,Rapid,3,Spread,2,Rapid,4,3,1,0,1497,1,0,1,1,1,0,1,1,0,0,1
+194,28,4,0,728068,Arco Khezu,Arco Khezu,Khezu Bow,2,160,Trueno,22,0,,0%,0,Foco,Focus,Spread2,Rapid3,Spread3,Rapid4,Spread,2,Rapid,3,Spread,3,Rapid,4,3,1,0,1497,1,0,1,1,1,0,1,1,0,0,1
+195,28,5,0,728069,Núcleo galvanizado,Núcleo galvanizado,Galvanized Core,2,180,Trueno,24,0,,0%,0,Foco,Focus,Spread2,Rapid3,Spread4,Rapid4,Spread,2,Rapid,3,Spread,4,Rapid,4,3,1,0,985,0,1,1,1,1,0,1,1,0,0,1
+196,28,6,0,728070,Núcleo galvanizado,Núcleo galvanizado,Galvanized Core,2,240,Trueno,25,0,,0%,0,Foco,Focus,Spread2,Rapid4,Spread4,Rapid4,Spread,2,Rapid,4,Spread,4,Rapid,4,3,1,0,985,0,1,1,1,1,0,1,1,0,0,1
+197,28,7,1,728071,Tirador Khezu,Núcleo galvanizado X,Khezu Que C'est,2,260,Trueno,26,0,,0%,0,Foco,Focus,Spread2,Rapid4,Spread4,Rapid4,Spread,2,Rapid,4,Spread,4,Rapid,4,3,1,0,985,0,1,1,1,1,0,1,1,0,0,1
+198,29,1,0,728321,Arco de cazador,Arco de cazador,Hunter's Bow,1,60,Ninguno,0,0,,0%,0,Amplio,Wide,Spread1,Rapid1,Spread2,Spread2,Spread,1,Rapid,1,Spread,2,Spread,2,3,1,2,1149,1,0,0,0,1,1,1,1,1,0,1
+199,29,2,0,728322,Arco de cazador,Arco de cazador,Hunter's Bow,1,70,Ninguno,0,0,,0%,0,Amplio,Wide,Spread2,Rapid1,Spread2,Spread2,Spread,2,Rapid,1,Spread,2,Spread,2,3,1,2,1149,1,0,0,0,1,1,1,1,1,0,1
+200,29,3,0,728323,Arco de cazador,Arco de cazador,Hunter's Bow,1,80,Ninguno,0,0,,0%,0,Amplio,Wide,Spread2,Rapid2,Spread2,Spread2,Spread,2,Rapid,2,Spread,2,Spread,2,3,1,2,1149,1,0,0,0,1,1,1,1,1,0,1
+201,29,4,0,728324,Arco de cazador,Arco de cazador,Hunter's Bow,1,90,Ninguno,0,0,,0%,0,Amplio,Wide,Spread2,Rapid2,Spread3,Spread2,Spread,2,Rapid,2,Spread,3,Spread,2,3,1,2,1149,1,0,0,0,1,1,1,1,1,0,1
+202,29,5,0,728325,Arco de cazador,Arco de cazador,Hunter's Bow,1,110,Ninguno,0,0,,0%,0,Amplio,Wide,Spread2,Rapid2,Spread3,Spread3,Spread,2,Rapid,2,Spread,3,Spread,3,3,1,2,1149,1,0,0,0,1,1,1,1,1,0,1
+203,29,6,0,728326,Arco de cazador,Arco de cazador,Hunter's Bow,1,150,Ninguno,0,0,,0%,0,Amplio,Wide,Spread2,Rapid3,Spread3,Spread4,Spread,2,Rapid,3,Spread,3,Spread,4,3,1,3,637,0,1,0,0,1,1,1,1,1,0,1
+204,29,7,0,728327,Arco de cazador,Arco de cazador,Hunter's Bow,1,170,Ninguno,0,0,,0%,0,Amplio,Wide,Spread2,Rapid3,Spread3,Spread4,Spread,2,Rapid,3,Spread,3,Spread,4,3,1,3,637,0,1,0,0,1,1,1,1,1,0,1
+205,29,8,0,728328,Arco maestro cazador,Arco maestro cazador,Master Hunter's Bow,1,180,Ninguno,0,0,,0%,0,Amplio,Wide,Spread2,Rapid3,Spread4,Spread4,Spread,2,Rapid,3,Spread,4,Spread,4,3,1,3,1661,1,1,0,0,1,1,1,1,1,0,1
+206,29,9,0,728329,Arco maestro cazador,Arco maestro cazador,Master Hunter's Bow,1,210,Ninguno,0,0,,0%,0,Amplio,Wide,Spread2,Rapid4,Spread4,Spread4,Spread,2,Rapid,4,Spread,4,Spread,4,3,1,3,1663,1,1,0,0,1,1,1,1,1,1,1
+207,29,10,0,728330,Arco maestro cazador,Arco maestro cazador,Master Hunter's Bow,1,240,Ninguno,0,0,,0%,0,Amplio,Wide,Spread2,Rapid4,Spread4,Spread4,Spread,2,Rapid,4,Spread,4,Spread,4,3,1,3,1663,1,1,0,0,1,1,1,1,1,1,1
+208,29,11,1,728331,Tirador certero,Arco maestro cazador X,Sharpshooter,1,300,Ninguno,0,0,,0%,0,Amplio,Wide,Spread2,Rapid4,Spread5,Spread4,Spread,2,Rapid,4,Spread,5,Spread,4,3,1,3,1663,1,1,0,0,1,1,1,1,1,1,1
+209,30,1,0,728577,Aguijón Kelbi,Aguijón Kelbi,Kelbi Stingshot,4,150,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Heavy2,Rapid3,Rapid4,Spread,2,Heavy,2,Rapid,3,Rapid,4,3,1,2,1149,1,0,0,0,1,1,1,1,1,0,1
+210,30,2,0,728578,Aguijón Kelbi,Aguijón Kelbi,Kelbi Stingshot,4,180,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Heavy2,Rapid3,Rapid4,Spread,2,Heavy,2,Rapid,3,Rapid,4,3,1,2,637,0,1,0,0,1,1,1,1,1,0,1
+211,30,3,0,728579,Disparo Kelbi,Disparo Kelbi,Kelbi Strongshot,4,190,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Heavy3,Rapid3,Rapid4,Spread,2,Heavy,3,Rapid,3,Rapid,4,3,1,2,637,0,1,0,0,1,1,1,1,1,0,1
+212,30,4,0,728580,Disparo Kelbi,Disparo Kelbi,Kelbi Strongshot,4,220,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Heavy4,Rapid4,Rapid4,Spread,2,Heavy,4,Rapid,4,Rapid,4,3,1,2,637,0,1,0,0,1,1,1,1,1,0,1
+213,30,5,0,728581,Disparo Kelbi,Disparo Kelbi,Kelbi Strongshot,4,250,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Heavy4,Rapid4,Rapid4,Spread,2,Heavy,4,Rapid,4,Rapid,4,3,1,2,637,0,1,0,0,1,1,1,1,1,0,1
+214,30,6,1,728582,Bala de gran Kelbi,Disparo Kelbi X,Great Kelbi Deershot,4,310,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Heavy4,Rapid4,Rapid4,Spread,2,Heavy,4,Rapid,4,Rapid,4,3,1,2,637,0,1,0,0,1,1,1,1,1,0,1
+215,31,1,0,728833,Arco Kut-Ku,Arco Kut-Ku,Kut-Ku Stave,2,90,Fuego,12,0,,0%,0,Amplio,Wide,Spread1,Rapid2,Spread2,Pierce3,Spread,1,Rapid,2,Spread,2,Pierce,3,3,1,0,1401,1,0,1,0,1,1,1,1,0,0,1
+216,31,2,0,728834,Arco Kut-Ku,Arco Kut-Ku,Kut-Ku Stave,2,120,Fuego,14,0,,0%,0,Amplio,Wide,Spread2,Rapid2,Spread2,Pierce3,Spread,2,Rapid,2,Spread,2,Pierce,3,3,1,0,1401,1,0,1,0,1,1,1,1,0,0,1
+217,31,3,0,728835,Arco Kut-Ku,Arco Kut-Ku,Kut-Ku Stave,2,160,Fuego,16,0,,0%,0,Amplio,Wide,Spread2,Rapid3,Spread2,Pierce3,Spread,2,Rapid,3,Spread,2,Pierce,3,3,1,0,889,0,1,1,0,1,1,1,1,0,0,1
+218,31,4,0,728836,Arco Kut-Ku,Arco Kut-Ku,Kut-Ku Stave,2,190,Fuego,18,0,,0%,0,Amplio,Wide,Spread2,Rapid3,Spread3,Pierce3,Spread,2,Rapid,3,Spread,3,Pierce,3,3,1,0,889,0,1,1,0,1,1,1,1,0,0,1
+219,31,5,0,728837,Extraño arco Kut-Ku,Extraño arco Kut-Ku,Strange Kut-Ku Stave,2,200,Fuego,20,0,,0%,0,Amplio,Wide,Spread2,Rapid3,Spread3,Pierce4,Spread,2,Rapid,3,Spread,3,Pierce,4,3,1,0,889,0,1,1,0,1,1,1,1,0,0,1
+220,31,6,0,728838,Extraño arco Kut-Ku,Extraño arco Kut-Ku,Strange Kut-Ku Stave,2,230,Fuego,22,0,,0%,0,Amplio,Wide,Spread2,Rapid3,Spread3,Pierce4,Spread,2,Rapid,3,Spread,3,Pierce,4,3,1,0,1913,1,1,1,0,1,1,1,1,0,0,1
+221,31,7,0,728839,Extraño arco Kut-Ku,Extraño arco Kut-Ku,Strange Kut-Ku Stave,2,250,Fuego,24,0,,0%,0,Amplio,Wide,Spread2,Rapid3,Spread3,Pierce4,Spread,2,Rapid,3,Spread,3,Pierce,4,3,1,0,1913,1,1,1,0,1,1,1,1,0,0,1
+222,31,8,1,728840,Gran arco Kut-Ku,Extraño arco Kut-Ku X,Great Kut-Ku Stave,2,270,Fuego,25,0,,0%,0,Amplio,Wide,Spread2,Rapid3,Spread3,Pierce4,Spread,2,Rapid,3,Spread,3,Pierce,4,3,1,0,1913,1,1,1,0,1,1,1,1,0,0,1
+223,32,1,0,729089,Arco de cuervo,Arco de cuervo,Crow Bow,3,150,Ninguno,0,10,,10%,20,Explosivo,Blast,Rapid2,Rapid2,Rapid3,Heavy4,Rapid,2,Rapid,2,Rapid,3,Heavy,4,3,1,0,1121,1,0,0,0,1,1,0,0,0,0,1
+224,32,2,0,729090,Arco de cuervo,Arco de cuervo,Crow Bow,3,180,Ninguno,0,15,,15%,20,Explosivo,Blast,Rapid3,Rapid3,Rapid3,Heavy4,Rapid,3,Rapid,3,Rapid,3,Heavy,4,3,1,0,1121,1,0,0,0,1,1,0,0,0,0,1
+225,32,3,0,729091,Arco de lobo,Arco de lobo,Wolf Bow,3,200,Ninguno,0,20,,20%,20,Explosivo,Blast,Rapid3,Rapid3,Rapid4,Heavy4,Rapid,3,Rapid,3,Rapid,4,Heavy,4,3,1,0,1121,1,0,0,0,1,1,0,0,0,0,1
+226,32,4,0,729092,Arco de lobo,Arco de lobo,Wolf Bow,3,290,Ninguno,0,20,,20%,20,Explosivo,Blast,Rapid3,Rapid3,Rapid5,Heavy4,Rapid,3,Rapid,3,Rapid,5,Heavy,4,3,1,1,1121,1,0,0,0,1,1,0,0,0,0,1
+227,32,5,1,729093,Arco del infortunio,Arco de lobo X,Jinx Bow,3,320,Ninguno,0,20,,20%,20,Explosivo,Blast,Rapid3,Rapid3,Rapid5,Heavy4,Rapid,3,Rapid,3,Rapid,5,Heavy,4,3,1,1,1121,1,0,0,0,1,1,0,0,0,0,1
+228,33,1,0,729345,Arco vil,Arco vil,Vile Bow,6,180,Ninguno,0,20,,20%,30,Amplio,Wide,Rapid3,Rapid3,Rapid3,Spread4,Rapid,3,Rapid,3,Rapid,3,Spread,4,3,1,1,1121,1,0,0,0,1,1,0,0,0,0,1
+229,33,2,0,729346,Arco vil,Arco vil,Vile Bow,6,190,Ninguno,0,25,,25%,30,Amplio,Wide,Rapid4,Rapid4,Rapid3,Spread4,Rapid,4,Rapid,4,Rapid,3,Spread,4,3,1,1,609,0,1,0,0,1,1,0,0,0,0,1
+230,33,3,0,729347,Gran arco Garuga,Gran arco Garuga,Garuga Greatbow,6,200,Ninguno,0,30,,30%,30,Amplio,Wide,Rapid4,Rapid4,Rapid4,Spread5,Rapid,4,Rapid,4,Rapid,4,Spread,5,3,1,2,609,0,1,0,0,1,1,0,0,0,0,1
+231,33,4,0,729348,Gran arco Garuga,Gran arco Garuga,Garuga Greatbow,6,290,Ninguno,0,30,,30%,30,Amplio,Wide,Rapid4,Rapid4,Rapid4,Spread5,Rapid,4,Rapid,4,Rapid,4,Spread,5,3,1,2,609,0,1,0,0,1,1,0,0,0,0,1
+232,33,5,1,729349,Arco Garuga necrófago,Gran arco Garuga X,Garuga Ghoulbow,6,310,Ninguno,0,30,,30%,30,Amplio,Wide,Rapid4,Rapid4,Rapid4,Spread5,Rapid,4,Rapid,4,Rapid,4,Spread,5,3,1,2,609,0,1,0,0,1,1,0,0,0,0,1
+233,34,1,0,729601,Arco de piel de Blango,Arco de piel de Blango,Blango Fur Bow,1,80,Hielo,15,0,,0%,0,Foco,Focus,Rapid1,Pierce1,Rapid2,Spread2,Rapid,1,Pierce,1,Rapid,2,Spread,2,3,1,1,1337,1,0,1,0,0,1,1,1,0,0,1
+234,34,2,0,729602,Arco de piel de Blango,Arco de piel de Blango,Blango Fur Bow,1,100,Hielo,18,0,,0%,0,Foco,Focus,Rapid2,Pierce1,Rapid2,Spread2,Rapid,2,Pierce,1,Rapid,2,Spread,2,3,1,1,1337,1,0,1,0,0,1,1,1,0,0,1
+235,34,3,0,729603,Arco de piel de Blango,Arco de piel de Blango,Blango Fur Bow,1,130,Hielo,21,0,,0%,0,Foco,Focus,Rapid2,Pierce2,Rapid3,Spread3,Rapid,2,Pierce,2,Rapid,3,Spread,3,3,1,1,825,0,1,1,0,0,1,1,1,0,0,1
+236,34,4,0,729604,Arco de piel de Blango,Arco de piel de Blango,Blango Fur Bow,1,160,Hielo,24,0,,0%,0,Foco,Focus,Rapid2,Pierce3,Rapid3,Spread3,Rapid,2,Pierce,3,Rapid,3,Spread,3,3,1,2,825,0,1,1,0,0,1,1,1,0,0,1
+237,34,5,0,729605,Arco de piel,Arco de piel,Scarfskin Bow,1,180,Hielo,27,0,,0%,0,Foco,Focus,Rapid2,Pierce3,Rapid4,Spread4,Rapid,2,Pierce,3,Rapid,4,Spread,4,3,1,2,1721,1,1,0,1,0,1,1,1,0,0,1
+238,34,6,0,729606,Arco de piel,Arco de piel,Scarfskin Bow,1,210,Hielo,30,0,,0%,0,Foco,Focus,Rapid2,Pierce3,Rapid4,Spread4,Rapid,2,Pierce,3,Rapid,4,Spread,4,3,1,2,1721,1,1,0,1,0,1,1,1,0,0,1
+239,34,7,1,729607,Arco de pelaje,Arco de piel X,Fullpelt Bow,1,260,Hielo,32,0,,0%,0,Foco,Focus,Rapid2,Pierce3,Rapid4,Spread4,Rapid,2,Pierce,3,Rapid,4,Spread,4,3,1,2,1721,1,1,0,1,0,1,1,1,0,0,1
+240,35,1,0,729857,Arco abominable,Arco abominable,Abominable Bow,5,180,Hielo,8,0,,0%,0,Foco,Focus,Rapid2,Pierce2,Heavy3,Spread4,Rapid,2,Pierce,2,Heavy,3,Spread,4,3,1,2,313,0,0,1,0,0,1,1,1,0,0,1
+241,35,2,0,729858,Arco abominable,Arco abominable,Abominable Bow,5,190,Hielo,9,0,,0%,0,Foco,Focus,Rapid2,Pierce2,Heavy3,Spread4,Rapid,2,Pierce,2,Heavy,3,Spread,4,3,1,2,313,0,0,1,0,0,1,1,1,0,0,1
+242,35,3,0,729859,Arco abominable,Arco abominable,Abominable Bow,5,210,Hielo,10,0,,0%,0,Foco,Focus,Rapid2,Pierce3,Heavy3,Spread4,Rapid,2,Pierce,3,Heavy,3,Spread,4,3,1,2,313,0,0,1,0,0,1,1,1,0,0,1
+243,35,4,0,729860,Arco largo de Yeti,Arco largo de Yeti,Yeti Strongbow,5,220,Hielo,11,0,,0%,0,Foco,Focus,Rapid2,Pierce3,Heavy4,Spread4,Rapid,2,Pierce,3,Heavy,4,Spread,4,3,1,2,313,0,0,1,0,0,1,1,1,0,0,1
+244,35,5,0,729861,Arco largo de Yeti,Arco largo de Yeti,Yeti Strongbow,5,260,Hielo,12,0,,0%,0,Foco,Focus,Rapid3,Pierce3,Heavy5,Spread4,Rapid,3,Pierce,3,Heavy,5,Spread,4,3,1,3,825,0,1,1,0,0,1,1,1,0,0,1
+245,35,6,0,729862,Arco largo de Yeti,Arco largo de Yeti,Yeti Strongbow,5,310,Hielo,12,0,,0%,0,Foco,Focus,Rapid3,Pierce3,Heavy5,Spread4,Rapid,3,Pierce,3,Heavy,5,Spread,4,3,1,3,825,0,1,1,0,0,1,1,1,0,0,1
+246,35,7,1,729863,Ventisquero,Arco largo de Yeti X,Snowdrift,5,330,Hielo,12,0,,0%,0,Foco,Focus,Rapid3,Pierce4,Heavy5,Spread4,Rapid,3,Pierce,4,Heavy,5,Spread,4,3,1,3,825,0,1,1,0,0,1,1,1,0,0,1
+247,36,1,0,730113,Arco esponja,Arco esponja,Spongia Bow,2,100,Agua,10,0,,0%,0,Foco,Focus,Spread1,Pierce1,Pierce2,Pierce3,Spread,1,Pierce,1,Pierce,2,Pierce,3,3,1,0,1349,1,0,1,0,1,0,0,0,1,0,1
+248,36,2,0,730114,Arco esponja,Arco esponja,Spongia Bow,2,120,Agua,12,0,,0%,0,Foco,Focus,Spread2,Pierce1,Pierce2,Pierce3,Spread,2,Pierce,1,Pierce,2,Pierce,3,3,1,0,1349,1,0,1,0,1,0,0,0,1,0,1
+249,36,3,0,730115,Arco esponja,Arco esponja,Spongia Bow,2,150,Agua,14,0,,0%,0,Foco,Focus,Spread2,Pierce2,Pierce3,Pierce3,Spread,2,Pierce,2,Pierce,3,Pierce,3,3,1,0,1221,1,0,0,1,1,0,0,0,1,0,1
+250,36,4,0,730116,Arco esponja,Arco esponja,Spongia Bow,2,190,Agua,16,0,,0%,0,Foco,Focus,Spread2,Pierce3,Pierce3,Pierce3,Spread,2,Pierce,3,Pierce,3,Pierce,3,3,1,0,1221,1,0,0,1,1,0,0,0,1,0,1
+251,36,5,0,730117,Arco porífero,Arco porífero,Porifera Bow,2,200,Agua,18,0,,0%,0,Foco,Focus,Spread2,Pierce3,Pierce3,Pierce4,Spread,2,Pierce,3,Pierce,3,Pierce,4,3,1,0,1221,1,0,0,1,1,0,0,0,1,0,1
+252,36,6,0,730118,Arco porífero,Arco porífero,Porifera Bow,2,230,Agua,20,0,,0%,0,Foco,Focus,Spread2,Pierce3,Pierce4,Pierce4,Spread,2,Pierce,3,Pierce,4,Pierce,4,3,1,2,1221,1,0,0,1,1,0,0,0,1,0,1
+253,36,7,0,730119,Arco porífero,Arco porífero,Porifera Bow,2,260,Agua,22,0,,0%,0,Foco,Focus,Spread2,Pierce3,Pierce4,Pierce4,Spread,2,Pierce,3,Pierce,4,Pierce,4,3,1,2,1221,1,0,0,1,1,0,0,0,1,0,1
+254,36,8,1,730120,Drothdymion,Arco porífero X,Drothdymion,2,300,Agua,24,0,,0%,0,Foco,Focus,Spread2,Pierce3,Pierce4,Pierce4,Spread,2,Pierce,3,Pierce,4,Pierce,4,3,1,2,1221,1,0,0,1,1,0,0,0,1,0,1
+255,37,1,0,730369,Lanzarrayos,Lanzarrayos,Voltsender,3,130,Trueno,7,0,,0%,0,Explosivo,Blast,Pierce1,Spread2,Spread2,Spread4,Pierce,1,Spread,2,Spread,2,Spread,4,3,1,1,1345,1,0,1,0,1,0,0,0,0,0,1
+256,37,2,0,730370,Lanzarrayos,Lanzarrayos,Voltsender,3,160,Trueno,9,0,,0%,0,Explosivo,Blast,Pierce1,Spread2,Spread2,Spread4,Pierce,1,Spread,2,Spread,2,Spread,4,3,1,1,1345,1,0,1,0,1,0,0,0,0,0,1
+257,37,3,0,730371,Lanzarrayos,Lanzarrayos,Voltsender,3,190,Trueno,11,0,,0%,0,Explosivo,Blast,Pierce1,Spread3,Spread2,Spread4,Pierce,1,Spread,3,Spread,2,Spread,4,3,1,1,705,0,1,0,1,1,0,0,0,0,0,1
+258,37,4,0,730372,Lanzarrayos masivo,Lanzarrayos masivo,High Voltsender,3,200,Trueno,12,0,,0%,0,Explosivo,Blast,Pierce1,Spread3,Spread3,Spread5,Pierce,1,Spread,3,Spread,3,Spread,5,3,1,1,961,0,1,1,1,1,0,0,0,0,0,1
+259,37,5,0,730373,Lanzarrayos masivo,Lanzarrayos masivo,High Voltsender,3,260,Trueno,12,0,,0%,0,Explosivo,Blast,Pierce2,Spread3,Spread4,Spread5,Pierce,2,Spread,3,Spread,4,Spread,5,3,1,1,961,0,1,1,1,1,0,0,0,0,0,1
+260,37,6,0,730374,Lanzarrayos masivo,Lanzarrayos masivo,High Voltsender,3,270,Trueno,13,0,,0%,0,Explosivo,Blast,Pierce2,Spread3,Spread4,Spread5,Pierce,2,Spread,3,Spread,4,Spread,5,3,1,1,961,0,1,1,1,1,0,0,0,0,0,1
+261,37,7,1,730375,Lanzarrayos extremo,Lanzarrayos masivo X,Max Voltsender,3,290,Trueno,14,0,,0%,0,Explosivo,Blast,Pierce2,Spread3,Spread4,Spread5,Pierce,2,Spread,3,Spread,4,Spread,5,3,1,1,961,0,1,1,1,1,0,0,0,0,0,1
+262,38,1,0,730625,Arco gastado,Arco gastado,Worn Bow,4,110,Ninguno,0,-70,,-70%,0,Explosivo,Blast,Rapid1,Rapid1,Spread1,,Rapid,1,Rapid,1,Spread,1,,,2,1,0,1,0,0,0,0,0,0,0,0,0,0,1
+263,38,2,0,730626,Arco gastado,Arco gastado,Worn Bow,4,110,Ninguno,0,-70,,-70%,0,Explosivo,Blast,Rapid1,Rapid1,Spread1,Rapid1,Rapid,1,Rapid,1,Spread,1,Rapid,1,3,1,0,1,0,0,0,0,0,0,0,0,0,0,1
+264,38,3,0,730627,Arco gastado,Arco gastado,Worn Bow,4,110,Ninguno,0,-70,,-70%,0,Explosivo,Blast,Rapid1,Rapid1,Spread2,Rapid1,Rapid,1,Rapid,1,Spread,2,Rapid,1,3,1,0,1,0,0,0,0,0,0,0,0,0,0,1
+265,38,4,0,730628,Arco gastado,Arco gastado,Worn Bow,4,110,Ninguno,0,-70,,-70%,0,Explosivo,Blast,Rapid1,Rapid1,Spread2,Rapid1,Rapid,1,Rapid,1,Spread,2,Rapid,1,3,1,0,65,0,0,0,0,1,0,0,0,0,0,1
+266,38,5,0,730629,Arco decrépito,Arco decrépito,Weathered Bow,4,300,Ninguno,0,-70,,-70%,0,Explosivo,Blast,Rapid1,Rapid1,Spread5,Rapid1,Rapid,1,Rapid,1,Spread,5,Rapid,1,3,1,0,1089,1,0,0,0,1,0,0,0,0,0,1
+267,38,6,0,730630,Arco decrépito,Arco decrépito,Weathered Bow,4,320,Ninguno,0,-70,,-70%,0,Explosivo,Blast,Rapid1,Rapid1,Spread5,Rapid1,Rapid,1,Rapid,1,Spread,5,Rapid,1,3,1,0,1089,1,0,0,0,1,0,0,0,0,0,1
+268,38,7,0,730631,Arco decrépito,Arco decrépito,Weathered Bow,4,360,Ninguno,0,-70,,-70%,0,Explosivo,Blast,Rapid1,Rapid1,Spread5,Rapid1,Rapid,1,Rapid,1,Spread,5,Rapid,1,3,1,0,1089,1,0,0,0,1,0,0,0,0,0,1
+269,38,8,1,730632,Arco vetusto,Arco decrépito X,Aged Bow,4,380,Ninguno,0,-70,,-70%,0,Explosivo,Blast,Rapid1,Rapid1,Spread5,Rapid1,Rapid,1,Rapid,1,Spread,5,Rapid,1,3,1,0,1089,1,0,0,0,1,0,0,0,0,0,1
+270,39,1,0,730881,Pata de ángel,Pata de ángel,Angelbein,6,200,Dragon,12,0,,0%,0,Foco,Focus,Pierce1,Rapid3,Spread4,Rapid2,Pierce,1,Rapid,3,Spread,4,Rapid,2,4,0,1,633,0,1,0,0,1,1,1,1,0,0,1
+271,39,2,0,730882,Pata de ángel,Pata de ángel,Angelbein,6,210,Dragon,14,0,,0%,0,Foco,Focus,Pierce2,Rapid3,Spread4,Rapid2,Pierce,2,Rapid,3,Spread,4,Rapid,2,4,0,1,633,0,1,0,0,1,1,1,1,0,0,1
+272,39,3,0,730883,Aliento de ángel,Aliento de ángel,Angelbreath,6,220,Dragon,16,0,,0%,0,Foco,Focus,Pierce2,Rapid3,Spread4,Rapid2,Pierce,2,Rapid,3,Spread,4,Rapid,2,4,0,1,1657,1,1,0,0,1,1,1,1,0,0,1
+273,39,4,0,730884,Aliento de ángel,Aliento de ángel,Angelbreath,6,250,Dragon,16,0,,0%,0,Foco,Focus,Pierce2,Rapid3,Spread5,Rapid2,Pierce,2,Rapid,3,Spread,5,Rapid,2,4,0,1,1657,1,1,0,0,1,1,1,1,0,0,1
+274,39,5,1,730885,Tesón de ángel,Aliento de ángel X,Angelforce,6,290,Dragon,16,0,,0%,0,Foco,Focus,Pierce2,Rapid3,Spread5,Rapid2,Pierce,2,Rapid,3,Spread,5,Rapid,2,4,0,1,1657,1,1,0,0,1,1,1,1,0,0,1
+275,40,1,0,731137,Arco de acero gélido,Arco de acero gélido,Icesteel Bow,7,190,Hielo,15,10,,10%,0,Foco,Focus,Rapid2,Spread3,Pierce4,Rapid4,Rapid,2,Spread,3,Pierce,4,Rapid,4,3,1,0,689,0,1,0,1,0,1,1,0,0,0,1
+276,40,2,0,731138,Arco de acero gélido,Arco de acero gélido,Icesteel Bow,7,200,Hielo,17,15,,15%,0,Foco,Focus,Rapid2,Spread3,Pierce4,Rapid4,Rapid,2,Spread,3,Pierce,4,Rapid,4,3,1,0,689,0,1,0,1,0,1,1,0,0,0,1
+277,40,3,0,731139,Sagitario Daora,Sagitario Daora,Daora's Sagittarii,7,210,Hielo,19,20,,20%,0,Foco,Focus,Rapid3,Spread3,Pierce4,Rapid4,Rapid,3,Spread,3,Pierce,4,Rapid,4,3,1,0,689,0,1,0,1,0,1,1,0,0,0,1
+278,40,4,0,731140,Sagitario Daora,Sagitario Daora,Daora's Sagittarii,7,260,Hielo,23,20,,20%,0,Foco,Focus,Rapid3,Spread3,Pierce4,Rapid4,Rapid,3,Spread,3,Pierce,4,Rapid,4,3,1,0,689,0,1,0,1,0,1,1,0,0,0,1
+279,40,5,1,731141,Toxote de Daora,Sagitario Daora X,Daora's Toxotes,7,270,Hielo,25,20,,20%,0,Foco,Focus,Rapid3,Spread3,Pierce5,Rapid4,Rapid,3,Spread,3,Pierce,5,Rapid,4,3,1,0,1713,1,1,0,1,0,1,1,0,0,0,1
+280,41,1,0,731393,Arca Raptora,Arca Raptora,Arca Raptora,4,150,Ninguno,0,10,,10%,0,Explosivo,Blast,Spread2,Pierce2,Rapid2,Pierce4,Spread,2,Pierce,2,Rapid,2,Pierce,4,4,0,1,1069,1,0,0,0,0,1,0,1,1,0,1
+281,41,2,0,731394,Arca Raptora,Arca Raptora,Arca Raptora,4,170,Ninguno,0,15,,15%,0,Explosivo,Blast,Spread2,Pierce3,Rapid2,Pierce4,Spread,2,Pierce,3,Rapid,2,Pierce,4,4,0,1,1069,1,0,0,0,0,1,0,1,1,0,1
+282,41,3,0,731395,Arca Raptora,Arca Raptora,Arca Raptora,4,180,Ninguno,0,15,,15%,0,Explosivo,Blast,Spread2,Pierce3,Rapid3,Pierce4,Spread,2,Pierce,3,Rapid,3,Pierce,4,4,0,1,557,0,1,0,0,0,1,0,1,1,0,1
+283,41,4,0,731396,Amnis,Amnis,Amnis,4,190,Ninguno,0,20,,20%,0,Explosivo,Blast,Spread2,Pierce3,Rapid3,Pierce4,Spread,2,Pierce,3,Rapid,3,Pierce,4,4,0,1,1581,1,1,0,0,0,1,0,1,1,0,1
+284,41,5,0,731397,Amnis,Amnis,Amnis,4,250,Ninguno,0,25,,25%,0,Explosivo,Blast,Spread2,Pierce3,Rapid4,Pierce4,Spread,2,Pierce,3,Rapid,4,Pierce,4,4,0,1,1581,1,1,0,0,0,1,0,1,1,0,1
+285,41,6,0,731398,Amnis,Amnis,Amnis,4,280,Ninguno,0,25,,25%,0,Explosivo,Blast,Spread2,Pierce3,Rapid4,Pierce4,Spread,2,Pierce,3,Rapid,4,Pierce,4,4,0,1,1581,1,1,0,0,0,1,0,1,1,0,1
+286,41,7,1,731399,Fluctus,Fluctus,Fluctus,4,310,Ninguno,0,25,,25%,0,Explosivo,Blast,Spread2,Pierce3,Rapid4,Pierce4,Spread,2,Pierce,3,Rapid,4,Pierce,4,4,0,1,1581,1,1,0,0,0,1,0,1,1,0,1
+287,42,1,0,731649,Arco de relámpago,Arco de relámpago,Lightning Bow,3,140,Trueno,10,0,,0%,0,Foco,Focus,Rapid2,Pierce3,Pierce3,Rapid3,Rapid,2,Pierce,3,Pierce,3,Rapid,3,3,1,1,1201,1,0,0,1,0,1,1,0,0,0,1
+288,42,2,0,731650,Arco de relámpago,Arco de relámpago,Lightning Bow,3,160,Trueno,15,0,,0%,0,Foco,Focus,Rapid2,Pierce3,Pierce3,Rapid3,Rapid,2,Pierce,3,Pierce,3,Rapid,3,3,1,1,1457,1,0,1,1,0,1,1,0,0,0,1
+289,42,3,0,731651,Arco de relámpago,Arco de relámpago,Lightning Bow,3,180,Trueno,20,0,,0%,0,Foco,Focus,Rapid3,Pierce3,Pierce3,Rapid4,Rapid,3,Pierce,3,Pierce,3,Rapid,4,3,1,1,1457,1,0,1,1,0,1,1,0,0,0,1
+290,42,4,0,731652,Relámpago oscuro,Relámpago oscuro,Dark Lightning,3,190,Trueno,25,0,,0%,0,Foco,Focus,Rapid3,Pierce3,Pierce4,Rapid4,Rapid,3,Pierce,3,Pierce,4,Rapid,4,3,1,1,945,0,1,1,1,0,1,1,0,0,0,1
+291,42,5,0,731653,Relámpago oscuro,Relámpago oscuro,Dark Lightning,3,240,Trueno,26,0,,0%,0,Foco,Focus,Rapid3,Pierce4,Pierce4,Rapid4,Rapid,3,Pierce,4,Pierce,4,Rapid,4,3,1,1,945,0,1,1,1,0,1,1,0,0,0,1
+292,42,6,0,731654,Relámpago oscuro,Relámpago oscuro,Dark Lightning,3,260,Trueno,27,0,,0%,0,Foco,Focus,Rapid3,Pierce4,Pierce4,Rapid4,Rapid,3,Pierce,4,Pierce,4,Rapid,4,3,1,1,945,0,1,1,1,0,1,1,0,0,0,1
+293,42,7,1,731655,Perkunas,Relámpago oscuro X,Perkunas,3,280,Trueno,28,0,,0%,0,Foco,Focus,Rapid3,Pierce4,Pierce4,Rapid4,Rapid,3,Pierce,4,Pierce,4,Rapid,4,3,1,1,945,0,1,1,1,0,1,1,0,0,0,1
+294,43,1,0,731905,Arco de gigante,Arco de gigante,Giant's Bow,3,140,Hielo,10,0,,0%,20,Amplio,Wide,Rapid2,Heavy3,Pierce3,Heavy3,Rapid,2,Heavy,3,Pierce,3,Heavy,3,3,1,1,1165,1,0,0,1,0,0,0,1,1,0,1
+295,43,2,0,731906,Arco de gigante,Arco de gigante,Giant's Bow,3,170,Hielo,15,0,,0%,20,Amplio,Wide,Rapid2,Heavy3,Pierce3,Heavy3,Rapid,2,Heavy,3,Pierce,3,Heavy,3,3,1,1,1421,1,0,1,1,0,0,0,1,1,0,1
+296,43,3,0,731907,Arco de gigante,Arco de gigante,Giant's Bow,3,200,Hielo,20,0,,0%,20,Amplio,Wide,Rapid3,Heavy3,Pierce3,Heavy4,Rapid,3,Heavy,3,Pierce,3,Heavy,4,3,1,1,1421,1,0,1,1,0,0,0,1,1,0,1
+297,43,4,0,731908,Arco de coloso,Arco de coloso,Colossus's Bow,3,210,Hielo,25,0,,0%,20,Amplio,Wide,Rapid3,Heavy3,Pierce4,Heavy4,Rapid,3,Heavy,3,Pierce,4,Heavy,4,3,1,1,909,0,1,1,1,0,0,0,1,1,0,1
+298,43,5,0,731909,Arco de coloso,Arco de coloso,Colossus's Bow,3,240,Hielo,26,0,,0%,20,Amplio,Wide,Rapid3,Heavy4,Pierce4,Heavy5,Rapid,3,Heavy,4,Pierce,4,Heavy,5,3,1,1,909,0,1,1,1,0,0,0,1,1,0,1
+299,43,6,0,731910,Arco de coloso,Arco de coloso,Colossus's Bow,3,260,Hielo,27,0,,0%,20,Amplio,Wide,Rapid3,Heavy4,Pierce4,Heavy5,Rapid,3,Heavy,4,Pierce,4,Heavy,5,3,1,1,909,0,1,1,1,0,0,0,1,1,0,1
+300,43,7,1,731911,Arco de titán,Arco de coloso X,Behemoth's Bow,3,280,Hielo,28,0,,0%,20,Amplio,Wide,Rapid3,Heavy4,Pierce4,Heavy5,Rapid,3,Heavy,4,Pierce,4,Heavy,5,3,1,1,909,0,1,1,1,0,0,0,1,1,0,1
+301,44,1,0,732161,Lluvia bendita,Lluvia bendita,Blessed Rain,3,130,Agua,10,0,,0%,0,Amplio,Wide,Rapid2,Spread3,Rapid4,Rapid4,Rapid,2,Spread,3,Rapid,4,Rapid,4,3,1,1,1237,1,0,0,1,1,0,1,0,1,0,1
+302,44,2,0,732162,Lluvia bendita,Lluvia bendita,Blessed Rain,3,140,Agua,15,0,,0%,0,Amplio,Wide,Rapid2,Spread3,Rapid4,Rapid4,Rapid,2,Spread,3,Rapid,4,Rapid,4,3,1,1,1493,1,0,1,1,1,0,1,0,1,0,1
+303,44,3,0,732163,Lluvia bendita,Lluvia bendita,Blessed Rain,3,160,Agua,25,0,,0%,0,Amplio,Wide,Rapid3,Spread3,Rapid4,Rapid4,Rapid,3,Spread,3,Rapid,4,Rapid,4,3,1,1,1493,1,0,1,1,1,0,1,0,1,0,1
+304,44,4,0,732164,Maná celestial,Maná celestial,Heaven's Manna,3,180,Agua,30,0,,0%,0,Amplio,Wide,Rapid3,Spread3,Rapid4,Rapid5,Rapid,3,Spread,3,Rapid,4,Rapid,5,3,1,1,981,0,1,1,1,1,0,1,0,1,0,1
+305,44,5,0,732165,Maná celestial,Maná celestial,Heaven's Manna,3,220,Agua,30,0,,0%,0,Amplio,Wide,Rapid3,Spread2,Rapid5,Rapid5,Rapid,3,Spread,2,Rapid,5,Rapid,5,3,1,1,981,0,1,1,1,1,0,1,0,1,0,1
+306,44,6,0,732166,Maná celestial,Maná celestial,Heaven's Manna,3,240,Agua,31,0,,0%,0,Amplio,Wide,Rapid3,Spread2,Rapid5,Rapid5,Rapid,3,Spread,2,Rapid,5,Rapid,5,3,1,1,981,0,1,1,1,1,0,1,0,1,0,1
+307,44,7,1,732167,Maná elíseo,Maná celestial X,Elysian Manna,3,260,Agua,32,0,,0%,0,Amplio,Wide,Rapid3,Spread2,Rapid5,Rapid5,Rapid,3,Spread,2,Rapid,5,Rapid,5,3,1,1,981,0,1,1,1,1,0,1,0,1,0,1
+308,45,1,0,732417,Ira de ceniza,Ira de ceniza,Ashen Wrath,3,150,Fuego,10,0,,0%,0,Explosivo,Blast,Rapid2,Rapid3,Rapid3,Heavy4,Rapid,2,Rapid,3,Rapid,3,Heavy,4,3,1,1,1219,1,0,0,1,1,0,0,0,0,1,1
+309,45,2,0,732418,Ira de ceniza,Ira de ceniza,Ashen Wrath,3,170,Fuego,15,0,,0%,0,Explosivo,Blast,Rapid2,Rapid3,Rapid3,Heavy4,Rapid,2,Rapid,3,Rapid,3,Heavy,4,3,1,1,1475,1,0,1,1,1,0,0,0,0,1,1
+310,45,3,0,732419,Ira de ceniza,Ira de ceniza,Ashen Wrath,3,200,Fuego,20,0,,0%,0,Explosivo,Blast,Rapid3,Rapid3,Rapid3,Heavy4,Rapid,3,Rapid,3,Rapid,3,Heavy,4,3,1,1,1475,1,0,1,1,1,0,0,0,0,1,1
+311,45,4,0,732420,Orgullo de ceniza,Orgullo de ceniza,Ashen Pride,3,220,Fuego,25,0,,0%,0,Explosivo,Blast,Rapid3,Rapid3,Rapid4,Heavy4,Rapid,3,Rapid,3,Rapid,4,Heavy,4,3,1,1,963,0,1,1,1,1,0,0,0,0,1,1
+312,45,5,0,732421,Orgullo de ceniza,Orgullo de ceniza,Ashen Pride,3,270,Fuego,26,0,,0%,0,Explosivo,Blast,Rapid3,Rapid3,Rapid4,Heavy5,Rapid,3,Rapid,3,Rapid,4,Heavy,5,3,1,1,963,0,1,1,1,1,0,0,0,0,1,1
+313,45,6,0,732422,Orgullo de ceniza,Orgullo de ceniza,Ashen Pride,3,280,Fuego,26,0,,0%,0,Explosivo,Blast,Rapid3,Rapid3,Rapid4,Heavy5,Rapid,3,Rapid,3,Rapid,4,Heavy,5,3,1,1,963,0,1,1,1,1,0,0,0,0,1,1
+314,45,7,1,732423,Vanagloria de ceniza,Orgullo de ceniza X,Ashen Vainglory,3,300,Fuego,26,0,,0%,0,Explosivo,Blast,Rapid3,Rapid3,Rapid4,Heavy5,Rapid,3,Rapid,3,Rapid,4,Heavy,5,3,1,1,963,0,1,1,1,1,0,0,0,0,1,1
+315,46,1,0,732673,Visión de desaliento,Visión de desaliento,Entbehrung,3,140,Dragon,12,10,,10%,0,Amplio,Wide,Spread1,Pierce2,Spread3,Rapid4,Spread,1,Pierce,2,Spread,3,Rapid,4,3,1,0,1329,1,0,1,0,0,1,1,0,0,0,1
+316,46,2,0,732674,Visión de desaliento,Visión de desaliento,Entbehrung,3,190,Dragon,14,15,,15%,0,Amplio,Wide,Spread2,Pierce2,Spread3,Rapid4,Spread,2,Pierce,2,Spread,3,Rapid,4,3,1,0,1329,1,0,1,0,0,1,1,0,0,0,1
+317,46,3,0,732675,Visión de desaliento,Visión de desaliento,Entbehrung,3,200,Dragon,16,20,,20%,0,Amplio,Wide,Spread2,Pierce3,Spread3,Rapid4,Spread,2,Pierce,3,Spread,3,Rapid,4,3,1,0,817,0,1,1,0,0,1,1,0,0,0,1
+318,46,4,0,732676,Visión de desespero,Visión de desespero,Verzweiflung,3,210,Dragon,18,25,,25%,0,Amplio,Wide,Spread2,Pierce3,Spread3,Rapid4,Spread,2,Pierce,3,Spread,3,Rapid,4,3,1,0,689,0,1,0,1,0,1,1,0,0,0,1
+319,46,5,0,732677,Visión de desespero,Visión de desespero,Verzweiflung,3,250,Dragon,20,25,,25%,0,Amplio,Wide,Spread2,Pierce3,Spread3,Rapid4,Spread,2,Pierce,3,Spread,3,Rapid,4,3,1,0,689,0,1,0,1,0,1,1,0,0,0,1
+320,46,6,1,732678,Visión del vacío,Visión de desespero X,Untergang,3,260,Dragon,22,25,,25%,0,Amplio,Wide,Spread2,Pierce3,Spread3,Rapid4,Spread,2,Pierce,3,Spread,3,Rapid,4,3,1,0,689,0,1,0,1,0,1,1,0,0,0,1
+321,47,1,0,732929,Secuestrador,Secuestrador,Le Ravisseur,6,210,Dragon,8,25,,25%,0,Foco,Focus,Spread2,Spread4,Spread4,Rapid4,Spread,2,Spread,4,Spread,4,Rapid,4,3,1,1,689,0,1,0,1,0,1,1,0,0,0,1
+322,47,2,0,732930,Secuestrador,Secuestrador,Le Ravisseur,6,220,Dragon,10,25,,25%,0,Foco,Focus,Spread3,Spread4,Spread4,Rapid4,Spread,3,Spread,4,Spread,4,Rapid,4,3,1,1,689,0,1,0,1,0,1,1,0,0,0,1
+323,47,3,0,732931,Deseo,Deseo,Le Désir,6,230,Dragon,12,25,,25%,0,Foco,Focus,Spread3,Spread4,Spread4,Rapid4,Spread,3,Spread,4,Spread,4,Rapid,4,3,1,1,945,0,1,1,1,0,1,1,0,0,0,1
+324,47,4,0,732932,Deseo,Deseo,Le Désir,6,260,Dragon,13,25,,25%,0,Foco,Focus,Spread3,Spread4,Spread4,Rapid4,Spread,3,Spread,4,Spread,4,Rapid,4,3,1,1,945,0,1,1,1,0,1,1,0,0,0,1
+325,47,5,0,732933,Deseo,Deseo,Le Désir,6,270,Dragon,14,25,,25%,0,Foco,Focus,Spread3,Spread4,Spread4,Rapid4,Spread,3,Spread,4,Spread,4,Rapid,4,3,1,1,945,0,1,1,1,0,1,1,0,0,0,1
+326,47,6,1,732934,Inocencia,Deseo X,L'Innocence,6,280,Dragon,15,25,,25%,0,Foco,Focus,Spread3,Spread4,Spread4,Rapid4,Spread,3,Spread,4,Spread,4,Rapid,4,3,1,1,945,0,1,1,1,0,1,1,0,0,0,1
+327,48,1,0,733185,Grimorio del genio,Grimorio del genio,Genie's Grimoire,7,220,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Rapid2,Spread4,Rapid4,Spread,2,Rapid,2,Spread,4,Rapid,4,3,1,2,561,0,1,0,0,0,1,1,0,0,0,1
+328,48,2,0,733186,Grimorio del genio,Grimorio del genio,Genie's Grimoire,7,230,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Rapid2,Spread4,Rapid4,Spread,2,Rapid,2,Spread,4,Rapid,4,3,1,2,561,0,1,0,0,0,1,1,0,0,0,1
+329,48,3,0,733187,Guía demoníaca,Guía demoníaca,Demon's Guidance,7,240,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Rapid2,Spread4,Rapid5,Spread,2,Rapid,2,Spread,4,Rapid,5,3,1,2,561,0,1,0,0,0,1,1,0,0,0,1
+330,48,4,0,733188,Guía demoníaca,Guía demoníaca,Demon's Guidance,7,310,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Rapid3,Spread4,Rapid5,Spread,2,Rapid,3,Spread,4,Rapid,5,3,1,3,625,0,1,0,0,1,1,1,0,0,0,1
+331,48,5,1,733189,Consejo diabólico,Guía demoníaca X,Devil's Counsel,7,330,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Rapid4,Spread4,Rapid5,Spread,2,Rapid,4,Spread,4,Rapid,5,3,1,3,625,0,1,0,0,1,1,1,0,0,0,1
+332,49,1,0,733441,Valor y esperanza,Valor y esperanza,Bow of Hope & Valor,3,140,Explosion,21,0,,0%,0,Explosivo,Blast,Pierce1,Spread3,Rapid2,Rapid4,Pierce,1,Spread,3,Rapid,2,Rapid,4,3,1,2,1353,1,0,1,0,1,0,0,1,0,0,1
+333,49,2,0,733442,Valor y esperanza,Valor y esperanza,Bow of Hope & Valor,3,190,Explosion,23,0,,0%,0,Explosivo,Blast,Pierce2,Spread3,Rapid2,Rapid4,Pierce,2,Spread,3,Rapid,2,Rapid,4,3,1,2,1353,1,0,1,0,1,0,0,1,0,0,1
+334,49,3,0,733443,Valor y esperanza,Valor y esperanza,Bow of Hope & Valor,3,220,Explosion,25,0,,0%,0,Explosivo,Blast,Pierce2,Spread4,Rapid3,Rapid4,Pierce,2,Spread,4,Rapid,3,Rapid,4,3,1,2,713,0,1,0,1,1,0,0,1,0,0,1
+335,49,4,0,733444,Luz y coraje,Luz y coraje,Bow of Light & Courage,3,230,Explosion,30,0,,0%,0,Explosivo,Blast,Pierce2,Spread4,Rapid4,Rapid5,Pierce,2,Spread,4,Rapid,4,Rapid,5,3,1,2,713,0,1,0,1,1,0,0,1,0,0,1
+336,49,5,0,733445,Luz y coraje,Luz y coraje,Bow of Light & Courage,3,260,Explosion,30,0,,0%,0,Explosivo,Blast,Pierce2,Spread4,Rapid4,Rapid5,Pierce,2,Spread,4,Rapid,4,Rapid,5,3,1,2,713,0,1,0,1,1,0,0,1,0,0,1
+337,49,6,1,733446,Sangre y ambición,Luz y coraje X,Bow of Want & Blood,3,280,Explosion,30,0,,0%,0,Explosivo,Blast,Pierce2,Spread4,Rapid4,Rapid5,Pierce,2,Spread,4,Rapid,4,Rapid,5,3,1,2,713,0,1,0,1,1,0,0,1,0,0,1
+338,50,1,0,733697,Arco óseo,Arco óseo,Skeletal Bow,3,160,Dragon,10,-25,,-25%,0,Amplio,Wide,Spread1,Pierce2,Rapid2,Heavy2,Spread,1,Pierce,2,Rapid,2,Heavy,2,4,0,1,881,0,1,1,0,1,1,1,0,0,0,1
+339,50,2,0,733698,Arco óseo,Arco óseo,Skeletal Bow,3,200,Dragon,12,-25,,-25%,0,Amplio,Wide,Spread2,Pierce2,Rapid2,Heavy2,Spread,2,Pierce,2,Rapid,2,Heavy,2,4,0,1,881,0,1,1,0,1,1,1,0,0,0,1
+340,50,3,0,733699,Arco óseo,Arco óseo,Skeletal Bow,3,210,Dragon,14,-25,,-25%,0,Amplio,Wide,Spread2,Pierce3,Rapid2,Heavy2,Spread,2,Pierce,3,Rapid,2,Heavy,2,4,0,1,881,0,1,1,0,1,1,1,0,0,0,1
+341,50,4,0,733700,Arco infernal,Arco infernal,Infernal Bow,3,250,Dragon,16,-25,,-25%,0,Amplio,Wide,Spread2,Pierce3,Rapid3,Heavy3,Spread,2,Pierce,3,Rapid,3,Heavy,3,4,0,1,753,0,1,0,1,1,1,1,0,0,0,1
+342,50,5,0,733701,Arco infernal,Arco infernal,Infernal Bow,3,340,Dragon,28,-25,,-25%,0,Amplio,Wide,Spread2,Pierce2,Rapid3,Heavy4,Spread,2,Pierce,2,Rapid,3,Heavy,4,4,0,1,753,0,1,0,1,1,1,1,0,0,0,1
+343,50,6,1,733702,Arco Hamal,Hamal,Hamal Bow,3,360,Dragon,30,-25,,-25%,0,Amplio,Wide,Spread2,Pierce2,Rapid3,Heavy4,Spread,2,Pierce,2,Rapid,3,Heavy,4,4,0,1,753,0,1,0,1,1,1,1,0,0,0,1
+344,51,1,0,733953,Pájaro estrella polar,Pájaro estrella polar,Polar Avian Bow,7,170,Dragon,14,0,,0%,0,Amplio,Wide,Spread3,Pierce3,Pierce4,Heavy4,Spread,3,Pierce,3,Pierce,4,Heavy,4,4,0,2,753,0,1,0,1,1,1,1,0,0,0,1
+345,51,2,0,733954,Pájaro estrella polar,Pájaro estrella polar,Polar Avian Bow,7,180,Dragon,16,0,,0%,0,Amplio,Wide,Spread4,Pierce4,Pierce4,Heavy4,Spread,4,Pierce,4,Pierce,4,Heavy,4,4,0,2,753,0,1,0,1,1,1,1,0,0,0,1
+346,51,3,0,733955,Pájaro de las estrellas,Pájaro de las estrellas,Avian Star Bow,7,190,Dragon,18,0,,0%,0,Amplio,Wide,Spread4,Pierce4,Pierce5,Heavy5,Spread,4,Pierce,4,Pierce,5,Heavy,5,4,0,2,753,0,1,0,1,1,1,1,0,0,0,1
+347,51,4,0,733956,Pájaro de las estrellas,Pájaro de las estrellas,Avian Star Bow,7,300,Dragon,18,0,,0%,0,Amplio,Wide,Spread4,Pierce4,Pierce5,Heavy5,Spread,4,Pierce,4,Pierce,5,Heavy,5,4,0,2,753,0,1,0,1,1,1,1,0,0,0,1
+348,51,5,1,733957,Polaris Tangaroa,Pájaro de las estrellas X,Polestar Tangaroa,7,320,Dragon,18,0,,0%,0,Amplio,Wide,Spread4,Pierce4,Pierce5,Heavy5,Spread,4,Pierce,4,Pierce,5,Heavy,5,4,0,2,753,0,1,0,1,1,1,1,0,0,0,1
+349,52,1,0,734209,Arco rayo bestial,Arco rayo bestial,Beast Thunderbow,6,200,Trueno,17,0,,0%,0,Foco,Focus,Pierce1,Rapid3,Pierce4,Pierce4,Pierce,1,Rapid,3,Pierce,4,Pierce,4,3,1,0,833,0,1,1,0,1,0,0,0,0,0,1
+350,52,2,0,734210,Arco rayo bestial,Arco rayo bestial,Beast Thunderbow,6,210,Trueno,19,0,,0%,0,Foco,Focus,Pierce2,Rapid3,Pierce4,Pierce4,Pierce,2,Rapid,3,Pierce,4,Pierce,4,3,1,0,833,0,1,1,0,1,0,0,0,0,0,1
+351,52,3,0,734211,Arco rayo rey bestia,Arco rayo rey bestia,Beastking Thunderbow,6,220,Trueno,21,0,,0%,0,Foco,Focus,Pierce3,Rapid3,Pierce4,Pierce4,Pierce,3,Rapid,3,Pierce,4,Pierce,4,3,1,0,1729,1,1,0,1,1,0,0,0,0,0,1
+352,52,4,0,734212,Arco rayo rey bestia,Arco rayo rey bestia,Beastking Thunderbow,6,280,Trueno,22,0,,0%,0,Foco,Focus,Pierce2,Rapid4,Pierce4,Pierce4,Pierce,2,Rapid,4,Pierce,4,Pierce,4,3,1,0,1729,1,1,0,1,1,0,0,0,0,0,1
+353,52,5,1,734213,Arco rayo zar bestia,Arco rayo rey bestia X,Beastczar Thunderbow,6,300,Trueno,22,0,,0%,0,Foco,Focus,Pierce2,Rapid4,Pierce4,Pierce4,Pierce,2,Rapid,4,Pierce,4,Pierce,4,3,1,0,1729,1,1,0,1,1,0,0,0,0,0,1
+354,53,1,0,734465,Rayo archibestial,Rayo archibestial,Archbeast Thunderbow,7,210,Trueno,5,0,,0%,0,Foco,Focus,Pierce3,Rapid3,Heavy3,Pierce4,Pierce,3,Rapid,3,Heavy,3,Pierce,4,3,1,0,65,0,0,0,0,1,0,0,0,0,0,1
+355,53,2,0,734466,Rayo archibestial,Rayo archibestial,Archbeast Thunderbow,7,220,Trueno,7,0,,0%,0,Foco,Focus,Pierce3,Rapid3,Heavy3,Pierce4,Pierce,3,Rapid,3,Heavy,3,Pierce,4,3,1,0,65,0,0,0,0,1,0,0,0,0,0,1
+356,53,3,0,734467,Modelo archibestial,Modelo archibestial,Archbeast Paragon,7,230,Trueno,9,0,,0%,0,Foco,Focus,Pierce3,Rapid3,Heavy3,Pierce4,Pierce,3,Rapid,3,Heavy,3,Pierce,4,3,1,0,65,0,0,0,0,1,0,0,0,0,0,1
+357,53,4,0,734468,Modelo archibestial,Modelo archibestial,Archbeast Paragon,7,310,Trueno,18,0,,0%,0,Foco,Focus,Pierce2,Rapid3,Heavy4,Pierce4,Pierce,2,Rapid,3,Heavy,4,Pierce,4,3,1,1,577,0,1,0,0,1,0,0,0,0,0,1
+358,53,5,1,734469,Avatar archibestial,Modelo archibestial X,Archbeast Avatar,7,330,Trueno,20,0,,0%,0,Foco,Focus,Pierce2,Rapid3,Heavy5,Pierce4,Pierce,2,Rapid,3,Heavy,5,Pierce,4,3,1,1,577,0,1,0,0,1,0,0,0,0,0,1
+359,54,1,0,734721,Hiperión,Hiperión,Hyperion,7,200,Fuego,10,0,,0%,0,Foco,Focus,Rapid3,Spread3,Pierce4,Heavy4,Rapid,3,Spread,3,Pierce,4,Heavy,4,3,1,0,929,0,1,1,1,0,1,0,0,0,0,1
+360,54,2,0,734722,Hiperión,Hiperión,Hyperion,7,210,Fuego,12,0,,0%,0,Foco,Focus,Rapid3,Spread3,Pierce4,Heavy4,Rapid,3,Spread,3,Pierce,4,Heavy,4,3,1,0,929,0,1,1,1,0,1,0,0,0,0,1
+361,54,3,0,734723,Heraldo de Urano,Heraldo de Urano,Uranus Herald,7,230,Fuego,14,0,,0%,0,Foco,Focus,Rapid3,Spread3,Pierce4,Heavy5,Rapid,3,Spread,3,Pierce,4,Heavy,5,3,1,0,929,0,1,1,1,0,1,0,0,0,0,1
+362,54,4,0,734724,Heraldo de Urano,Heraldo de Urano,Uranus Herald,7,310,Fuego,16,0,,0%,0,Foco,Focus,Rapid3,Spread3,Pierce5,Heavy5,Rapid,3,Spread,3,Pierce,5,Heavy,5,3,1,1,929,0,1,1,1,0,1,0,0,0,0,1
+363,54,5,1,734725,Eos del firmamento,Heraldo de Urano X,Clearsky Eos,7,330,Fuego,18,0,,0%,0,Foco,Focus,Rapid3,Spread3,Pierce5,Heavy5,Rapid,3,Spread,3,Pierce,5,Heavy,5,3,1,1,929,0,1,1,1,0,1,0,0,0,0,1
+364,55,1,0,734977,Selene Lunarrota,Selene Lunarrota,Selene Moonbroken,7,190,Fuego,16,0,,0%,0,Amplio,Wide,Pierce3,Pierce3,Spread4,Heavy4,Pierce,3,Pierce,3,Spread,4,Heavy,4,3,1,0,241,0,0,0,1,1,1,1,0,0,0,1
+365,55,2,0,734978,Selene Lunarrota,Selene Lunarrota,Selene Moonbroken,7,200,Fuego,20,0,,0%,0,Amplio,Wide,Pierce3,Pierce3,Spread4,Heavy4,Pierce,3,Pierce,3,Spread,4,Heavy,4,3,1,0,241,0,0,0,1,1,1,1,0,0,0,1
+366,55,3,0,734979,Artemis Crealunas,Artemis Crealunas,Artemis Moonmaker,7,220,Fuego,24,0,,0%,0,Amplio,Wide,Pierce3,Pierce3,Spread4,Heavy5,Pierce,3,Pierce,3,Spread,4,Heavy,5,3,1,0,241,0,0,0,1,1,1,1,0,0,0,1
+367,55,4,0,734980,Artemis Crealunas,Artemis Crealunas,Artemis Moonmaker,7,240,Fuego,30,0,,0%,0,Amplio,Wide,Pierce3,Pierce3,Spread4,Heavy5,Pierce,3,Pierce,3,Spread,4,Heavy,5,3,1,2,241,0,0,0,1,1,1,1,0,0,0,1
+368,55,5,1,734981,Hecate Claroluna,Artemis Crealunas X,Hecate Moonsculptor,7,260,Fuego,32,0,,0%,0,Amplio,Wide,Pierce3,Pierce3,Spread4,Heavy5,Pierce,3,Pierce,3,Spread,4,Heavy,5,3,1,3,497,0,0,1,1,1,1,1,0,0,0,1
+369,56,1,0,735233,Arco Akantor,Arco Akantor,Akantor Bow,7,210,Dragon,12,20,,20%,0,Foco,Focus,Spread2,Pierce3,Rapid4,,Spread,2,Pierce,3,Rapid,4,,,2,1,1,993,0,1,1,1,1,1,0,0,0,0,1
+370,56,2,0,735234,Arco Akantor,Arco Akantor,Akantor Bow,7,220,Dragon,14,20,,20%,0,Foco,Focus,Spread2,Pierce3,Rapid4,,Spread,2,Pierce,3,Rapid,4,,,2,1,1,993,0,1,1,1,1,1,0,0,0,0,1
+371,56,3,0,735235,Arco caos Akantor,Arco caos Akantor,Akantor Chaos Bow,7,230,Dragon,16,25,,25%,0,Foco,Focus,Spread2,Pierce3,Rapid4,,Spread,2,Pierce,3,Rapid,4,,,2,1,1,993,0,1,1,1,1,1,0,0,0,0,1
+372,56,4,0,735236,Arco caos Akantor,Arco caos Akantor,Akantor Chaos Bow,7,270,Dragon,22,25,,25%,0,Foco,Focus,Spread2,Pierce4,Rapid4,,Spread,2,Pierce,4,Rapid,4,,,2,1,1,993,0,1,1,1,1,1,0,0,0,0,1
+373,56,5,1,735237,Mutilador Akantor,Arco caos Akantor X,Akantor Mutilator,7,290,Dragon,24,25,,25%,0,Foco,Focus,Spread2,Pierce4,Rapid4,,Spread,2,Pierce,4,Rapid,4,,,2,1,1,993,0,1,1,1,1,1,0,0,0,0,1
+374,57,1,0,735489,Arco Ukanlos,Arco Ukanlos,Ukanlos Bow,7,240,Hielo,9,-30,,-30%,0,Amplio,Wide,Spread2,Rapid3,Spread4,Spread4,Spread,2,Rapid,3,Spread,4,Spread,4,3,1,1,1037,1,0,0,0,0,0,0,1,1,0,1
+375,57,2,0,735490,Arco Ukanlos,Arco Ukanlos,Ukanlos Bow,7,250,Hielo,10,-30,,-30%,0,Amplio,Wide,Spread3,Rapid3,Spread4,Spread4,Spread,3,Rapid,3,Spread,4,Spread,4,3,1,1,1037,1,0,0,0,0,0,0,1,1,0,1
+376,57,3,0,735491,Vuelo de Ukanlos,Vuelo de Ukanlos,Ukanlos Skyflier,7,260,Hielo,11,-30,,-30%,0,Amplio,Wide,Spread3,Rapid4,Spread4,Spread5,Spread,3,Rapid,4,Spread,4,Spread,5,3,1,1,1037,1,0,0,0,0,0,0,1,1,0,1
+377,57,4,0,735492,Vuelo de Ukanlos,Vuelo de Ukanlos,Ukanlos Skyflier,7,320,Hielo,12,-30,,-30%,0,Amplio,Wide,Spread3,Rapid4,Spread4,Spread5,Spread,3,Rapid,4,Spread,4,Spread,5,3,1,1,1037,1,0,0,0,0,0,0,1,1,0,1
+378,57,5,1,735493,Destrucción de Ukanlos,Vuelo de Ukanlos X,Ukanlos Worldreaver,7,340,Hielo,13,-30,,-30%,0,Amplio,Wide,Spread3,Rapid4,Spread4,Spread5,Spread,3,Rapid,4,Spread,4,Spread,5,3,1,1,1037,1,0,0,0,0,0,0,1,1,0,1
+379,58,1,0,735745,Arco de Alatreon,Arco de Alatreon,Alatreon Bow,7,200,Dragon,20,0,,0%,0,Explosivo,Blast,Spread2,Pierce3,Pierce4,Rapid3,Spread,2,Pierce,3,Pierce,4,Rapid,3,3,1,0,1667,1,1,0,1,0,0,0,0,0,1,1
+380,58,2,0,735746,Arco de Alatreon,Arco de Alatreon,Alatreon Bow,7,210,Dragon,22,0,,0%,0,Explosivo,Blast,Spread2,Pierce4,Pierce4,Rapid3,Spread,2,Pierce,4,Pierce,4,Rapid,3,3,1,0,1667,1,1,0,1,0,0,0,0,0,1,1
+381,58,3,0,735747,Mandato de Alatreon,Mandato de Alatreon,Alatreon Commandment,7,230,Dragon,24,0,,0%,0,Explosivo,Blast,Spread2,Pierce4,Pierce5,Rapid3,Spread,2,Pierce,4,Pierce,5,Rapid,3,3,1,0,1667,1,1,0,1,0,0,0,0,0,1,1
+382,58,4,0,735748,Mandato de Alatreon,Mandato de Alatreon,Alatreon Commandment,7,260,Dragon,25,0,,0%,0,Explosivo,Blast,Spread2,Pierce4,Pierce5,Rapid3,Spread,2,Pierce,4,Pierce,5,Rapid,3,3,1,0,1667,1,1,0,1,0,0,0,0,0,1,1
+383,58,5,1,735749,Altheos Incanonis,Mandato de Alatreon X,Altheos Incanonis,7,280,Dragon,26,0,,0%,0,Explosivo,Blast,Spread2,Pierce4,Pierce5,Rapid3,Spread,2,Pierce,4,Pierce,5,Rapid,3,3,1,0,1667,1,1,0,1,0,0,0,0,0,1,1
+384,59,1,0,736001,Tormenta nocturna,Tormenta nocturna,Tempest Nightbow,7,230,Agua,11,-10,,-10%,0,Foco,Focus,Rapid2,Rapid3,Spread4,Pierce4,Rapid,2,Rapid,3,Spread,4,Pierce,4,4,0,1,1533,1,0,1,1,1,1,1,1,1,0,1
+385,59,2,0,736002,Tormenta nocturna,Tormenta nocturna,Tempest Nightbow,7,240,Agua,12,-10,,-10%,0,Foco,Focus,Rapid3,Rapid3,Spread4,Pierce4,Rapid,3,Rapid,3,Spread,4,Pierce,4,4,0,1,1533,1,0,1,1,1,1,1,1,1,0,1
+386,59,3,0,736003,Tormenta celestial,Tormenta celestial,Heavenly Storm,7,250,Agua,13,-10,,-10%,0,Foco,Focus,Rapid3,Rapid4,Spread4,Pierce4,Rapid,3,Rapid,4,Spread,4,Pierce,4,4,0,1,1533,1,0,1,1,1,1,1,1,1,0,1
+387,59,4,0,736004,Tormenta celestial,Tormenta celestial,Heavenly Storm,7,320,Agua,14,-10,,-10%,0,Foco,Focus,Rapid3,Rapid4,Spread4,Pierce4,Rapid,3,Rapid,4,Spread,4,Pierce,4,4,0,1,1533,1,0,1,1,1,1,1,1,1,0,1
+388,59,5,1,736005,Alba infinita,Tormenta celestial X,Unlimited Daybreak,7,340,Agua,14,-10,,-10%,0,Foco,Focus,Rapid3,Rapid4,Spread4,Pierce4,Rapid,3,Rapid,4,Spread,4,Pierce,4,4,0,1,1533,1,0,1,1,1,1,1,1,1,0,1
+389,60,1,0,736257,Arco de marfil,Arco de marfil,Ivory Bow,2,130,Ninguno,0,30,,30%,0,Explosivo,Blast,Rapid2,Spread2,Spread3,Heavy3,Rapid,2,Spread,2,Spread,3,Heavy,3,3,1,0,79,0,0,0,0,1,0,0,1,1,1,1
+390,60,2,0,736258,Arco de marfil,Arco de marfil,Ivory Bow,2,150,Ninguno,0,30,,30%,0,Explosivo,Blast,Rapid2,Spread2,Spread3,Heavy3,Rapid,2,Spread,2,Spread,3,Heavy,3,3,1,0,79,0,0,0,0,1,0,0,1,1,1,1
+391,60,3,0,736259,Arco de marfil,Arco de marfil,Ivory Bow,2,170,Ninguno,0,30,,30%,0,Explosivo,Blast,Rapid2,Spread3,Spread3,Heavy3,Rapid,2,Spread,3,Spread,3,Heavy,3,3,1,0,79,0,0,0,0,1,0,0,1,1,1,1
+392,60,4,0,736260,Arco helado,Arco helado,Frozen Bow,2,190,Ninguno,0,30,,30%,0,Explosivo,Blast,Rapid2,Spread3,Spread4,Heavy4,Rapid,2,Spread,3,Spread,4,Heavy,4,3,1,0,79,0,0,0,0,1,0,0,1,1,1,1
+393,60,5,0,736261,Arco helado,Arco helado,Frozen Bow,2,220,Ninguno,0,30,,30%,0,Explosivo,Blast,Rapid3,Spread3,Spread4,Heavy4,Rapid,3,Spread,3,Spread,4,Heavy,4,3,1,2,79,0,0,0,0,1,0,0,1,1,1,1
+394,60,6,0,736262,Arco helado,Arco helado,Frozen Bow,2,250,Ninguno,0,30,,30%,0,Explosivo,Blast,Rapid3,Spread3,Spread4,Heavy4,Rapid,3,Spread,3,Spread,4,Heavy,4,3,1,2,79,0,0,0,0,1,0,0,1,1,1,1
+395,60,7,1,736263,Solsticio helado,Arco helado X,Frozen Solstice,2,310,Ninguno,0,30,,30%,0,Explosivo,Blast,Rapid3,Spread3,Spread4,Heavy5,Rapid,3,Spread,3,Spread,4,Heavy,5,3,1,2,79,0,0,0,0,1,0,0,1,1,1,1
+396,61,1,0,736513,Arco de ónice,Arco de ónice,Onyx Bow,3,140,Dragon,12,0,,0%,0,Explosivo,Blast,Spread2,Pierce2,Pierce3,Spread3,Spread,2,Pierce,2,Pierce,3,Spread,3,3,1,1,1345,1,0,1,0,1,0,0,0,0,0,1
+397,61,2,0,736514,Arco de ónice,Arco de ónice,Onyx Bow,3,150,Dragon,14,0,,0%,0,Explosivo,Blast,Spread3,Pierce2,Pierce3,Spread3,Spread,3,Pierce,2,Pierce,3,Spread,3,3,1,1,833,0,1,1,0,1,0,0,0,0,0,1
+398,61,3,0,736515,Arco de ónice,Arco de ónice,Onyx Bow,3,190,Dragon,16,0,,0%,0,Explosivo,Blast,Spread3,Pierce3,Pierce3,Spread3,Spread,3,Pierce,3,Pierce,3,Spread,3,3,1,1,833,0,1,1,0,1,0,0,0,0,0,1
+399,61,4,0,736516,Arco nocturno,Arco nocturno,Benighted Bow,3,200,Dragon,18,0,,0%,0,Explosivo,Blast,Spread3,Pierce3,Pierce4,Spread4,Spread,3,Pierce,3,Pierce,4,Spread,4,3,1,1,705,0,1,0,1,1,0,0,0,0,0,1
+400,61,5,0,736517,Arco nocturno,Arco nocturno,Benighted Bow,3,290,Dragon,20,0,,0%,0,Explosivo,Blast,Spread3,Pierce3,Pierce4,Spread4,Spread,3,Pierce,3,Pierce,4,Spread,4,3,1,1,705,0,1,0,1,1,0,0,0,0,0,1
+401,61,6,1,736518,Arco Fatalis,Arco nocturno X,Fatalis Bow,3,310,Dragon,20,0,,0%,0,Explosivo,Blast,Spread3,Pierce3,Pierce4,Spread4,Spread,3,Pierce,3,Pierce,4,Spread,4,3,1,1,705,0,1,0,1,1,0,0,0,0,0,1
+402,62,1,0,736769,Arco Yukumo,Arco Yukumo,Yukumo Bow,1,80,Ninguno,0,0,,0%,0,Amplio,Wide,Rapid1,Pierce2,Rapid2,Spread3,Rapid,1,Pierce,2,Rapid,2,Spread,3,3,1,0,1057,1,0,0,0,0,1,0,0,0,0,1
+403,62,2,0,736770,Arco Yukumo,Arco Yukumo,Yukumo Bow,1,110,Ninguno,0,0,,0%,0,Amplio,Wide,Rapid2,Pierce2,Rapid2,Spread3,Rapid,2,Pierce,2,Rapid,2,Spread,3,3,1,0,1057,1,0,0,0,0,1,0,0,0,0,1
+404,62,3,0,736771,Arco Yukumo,Arco Yukumo,Yukumo Bow,1,130,Ninguno,0,0,,0%,0,Amplio,Wide,Rapid2,Pierce2,Rapid2,Spread3,Rapid,2,Pierce,2,Rapid,2,Spread,3,3,1,0,1057,1,0,0,0,0,1,0,0,0,0,1
+405,62,4,0,736772,Arco Yukumo,Arco Yukumo,Yukumo Bow,1,170,Ninguno,0,0,,0%,0,Amplio,Wide,Rapid2,Pierce2,Rapid3,Spread3,Rapid,2,Pierce,2,Rapid,3,Spread,3,3,1,0,545,0,1,0,0,0,1,0,0,0,0,1
+406,62,5,0,736773,Arco largo Yukumo,Arco largo Yukumo,Yukumo Strongbow,1,200,Ninguno,0,0,,0%,0,Amplio,Wide,Rapid2,Pierce2,Rapid3,Spread4,Rapid,2,Pierce,2,Rapid,3,Spread,4,3,1,0,545,0,1,0,0,0,1,0,0,0,0,1
+407,62,6,0,736774,Arco largo Yukumo,Arco largo Yukumo,Yukumo Strongbow,1,230,Ninguno,0,0,,0%,0,Amplio,Wide,Rapid2,Pierce2,Rapid4,Spread4,Rapid,2,Pierce,2,Rapid,4,Spread,4,3,1,2,573,0,1,0,0,0,1,1,1,1,0,1
+408,62,7,0,736775,Arco largo Yukumo,Arco largo Yukumo,Yukumo Strongbow,1,290,Ninguno,0,0,,0%,0,Amplio,Wide,Rapid2,Pierce2,Rapid4,Spread4,Rapid,2,Pierce,2,Rapid,4,Spread,4,3,1,2,573,0,1,0,0,0,1,1,1,1,0,1
+409,62,8,1,736776,Arco de las termas,Arco largo Yukumo X,Hot Spring Bow,1,320,Ninguno,0,0,,0%,0,Amplio,Wide,Rapid2,Pierce2,Rapid4,Spread4,Rapid,2,Pierce,2,Rapid,4,Spread,4,3,1,2,573,0,1,0,0,0,1,1,1,1,0,1
+410,63,1,0,737025,Pureza Yukumo,Pureza Yukumo,Yukumo Purebow,3,150,Ninguno,0,-20,,-20%,0,Explosivo,Blast,Rapid2,Pierce2,Rapid2,Spread4,Rapid,2,Pierce,2,Rapid,2,Spread,4,3,1,2,1057,1,0,0,0,0,1,0,0,0,0,1
+411,63,2,0,737026,Pureza Yukumo,Pureza Yukumo,Yukumo Purebow,3,170,Ninguno,0,-20,,-20%,0,Explosivo,Blast,Rapid2,Pierce2,Rapid2,Spread4,Rapid,2,Pierce,2,Rapid,2,Spread,4,3,1,2,1057,1,0,0,0,0,1,0,0,0,0,1
+412,63,3,0,737027,Pureza Yukumo,Pureza Yukumo,Yukumo Purebow,3,180,Ninguno,0,-20,,-20%,0,Explosivo,Blast,Rapid2,Pierce2,Rapid3,Spread4,Rapid,2,Pierce,2,Rapid,3,Spread,4,3,1,2,545,0,1,0,0,0,1,0,0,0,0,1
+413,63,4,0,737028,Espíritu Yukumo,Espíritu Yukumo,Yukumo Spiritbow,3,190,Ninguno,0,-20,,-20%,0,Explosivo,Blast,Rapid2,Pierce2,Rapid3,Spread4,Rapid,2,Pierce,2,Rapid,3,Spread,4,3,1,2,1569,1,1,0,0,0,1,0,0,0,0,1
+414,63,5,0,737029,Espíritu Yukumo,Espíritu Yukumo,Yukumo Spiritbow,3,270,Ninguno,0,-20,,-20%,0,Explosivo,Blast,Rapid2,Pierce3,Rapid3,Spread4,Rapid,2,Pierce,3,Rapid,3,Spread,4,3,1,3,1635,1,1,0,0,1,1,0,0,0,1,1
+415,63,6,1,737030,Arco aura Yukumo,Espíritu Yukumo X,Yukumo Aurabow,3,330,Ninguno,0,-20,,-20%,0,Explosivo,Blast,Rapid2,Pierce5,Rapid3,Spread5,Rapid,2,Pierce,5,Rapid,3,Spread,5,3,1,3,1635,1,1,0,0,1,1,0,0,0,1,1
+416,64,1,0,737281,Taketori de bambú,Taketori de bambú,Bamboo Taketori,2,120,Ninguno,0,-30,,-30%,0,Amplio,Wide,Pierce1,Pierce1,Pierce2,Pierce3,Pierce,1,Pierce,1,Pierce,2,Pierce,3,4,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+417,64,2,0,737282,Taketori de bambú,Taketori de bambú,Bamboo Taketori,2,150,Ninguno,0,-30,,-30%,0,Amplio,Wide,Pierce1,Pierce1,Pierce2,Pierce3,Pierce,1,Pierce,1,Pierce,2,Pierce,3,4,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+418,64,3,0,737283,Taketori de bambú,Taketori de bambú,Bamboo Taketori,2,180,Ninguno,0,-30,,-30%,0,Amplio,Wide,Pierce1,Pierce1,Pierce2,Pierce4,Pierce,1,Pierce,1,Pierce,2,Pierce,4,4,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+419,64,4,0,737284,Taketori de bambú,Taketori de bambú,Bamboo Taketori,2,220,Ninguno,0,-30,,-30%,0,Amplio,Wide,Pierce1,Pierce1,Pierce2,Pierce4,Pierce,1,Pierce,1,Pierce,2,Pierce,4,4,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+420,64,5,0,737285,Okina de bambú,Okina de bambú,Bamboo Okina,2,250,Ninguno,0,-30,,-30%,0,Amplio,Wide,Pierce1,Pierce1,Pierce2,Pierce5,Pierce,1,Pierce,1,Pierce,2,Pierce,5,4,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+421,64,6,0,737286,Okina de bambú,Okina de bambú,Bamboo Okina,2,310,Ninguno,0,-30,,-30%,0,Amplio,Wide,Pierce1,Pierce1,Pierce2,Pierce5,Pierce,1,Pierce,1,Pierce,2,Pierce,5,4,0,1,1,0,0,0,0,0,0,0,0,0,0,1
+422,64,7,0,737287,Okina de bambú,Okina de bambú,Bamboo Okina,2,350,Ninguno,0,-30,,-30%,0,Amplio,Wide,Pierce1,Pierce1,Pierce2,Pierce5,Pierce,1,Pierce,1,Pierce,2,Pierce,5,4,0,1,1,0,0,0,0,0,0,0,0,0,0,1
+423,64,8,1,737288,Kaguya de bambú,Okina de bambú X,Bamboo Kaguya,2,370,Ninguno,0,-30,,-30%,0,Amplio,Wide,Pierce1,Pierce1,Pierce2,Pierce5,Pierce,1,Pierce,1,Pierce,2,Pierce,5,4,0,1,1,0,0,0,0,0,0,0,0,0,0,1
+424,65,1,0,737537,Arpa caballito mar,Arpa caballito mar,Seahorse Harp,5,70,Agua,40,5,,5%,0,Foco,Focus,Rapid5,Rapid3,Rapid2,Rapid4,Rapid,5,Rapid,3,Rapid,2,Rapid,4,3,1,0,1857,1,1,1,0,1,0,0,0,0,0,1
+425,65,2,0,737538,Arpa caballito mar,Arpa caballito mar,Seahorse Harp,5,70,Agua,45,5,,5%,0,Foco,Focus,Rapid5,Rapid3,Rapid2,Rapid4,Rapid,5,Rapid,3,Rapid,2,Rapid,4,3,1,0,1857,1,1,1,0,1,0,0,0,0,0,1
+426,65,3,0,737539,Arpa caballo real,Arpa caballo real,Reignhorse Harp,5,70,Agua,50,5,,5%,0,Foco,Focus,Rapid5,Rapid3,Rapid2,Rapid4,Rapid,5,Rapid,3,Rapid,2,Rapid,4,3,1,0,1857,1,1,1,0,1,0,0,0,0,0,1
+427,65,4,0,737540,Arpa caballo real,Arpa caballo real,Reignhorse Harp,5,70,Agua,55,5,,5%,0,Foco,Focus,Rapid5,Rapid3,Rapid2,Rapid4,Rapid,5,Rapid,3,Rapid,2,Rapid,4,3,1,0,1857,1,1,1,0,1,0,0,0,0,0,1
+428,65,5,1,737541,Arpa acuaballo,Arpa caballo real X,Aquasteed Harp,5,70,Agua,60,5,,5%,0,Foco,Focus,Rapid5,Rapid3,Rapid2,Rapid4,Rapid,5,Rapid,3,Rapid,2,Rapid,4,3,1,0,1857,1,1,1,0,1,0,0,0,0,0,1
+429,66,1,0,737793,Arco de exquisitez,Arco de exquisitez,Morsel Bowfish,1,90,Ninguno,0,0,,0%,0,Amplio,Wide,Rapid1,Pierce2,Spread2,Rapid3,Rapid,1,Pierce,2,Spread,2,Rapid,3,3,1,0,1113,1,0,0,0,1,0,1,1,0,0,1
+430,66,2,0,737794,Arco de exquisitez,Arco de exquisitez,Morsel Bowfish,1,110,Ninguno,0,0,,0%,0,Amplio,Wide,Rapid2,Pierce2,Spread2,Rapid3,Rapid,2,Pierce,2,Spread,2,Rapid,3,3,1,0,1113,1,0,0,0,1,0,1,1,0,0,1
+431,66,3,0,737795,Arco de exquisitez,Arco de exquisitez,Morsel Bowfish,1,130,Ninguno,0,0,,0%,0,Amplio,Wide,Rapid2,Pierce2,Spread2,Rapid3,Rapid,2,Pierce,2,Spread,2,Rapid,3,3,1,0,601,0,1,0,0,1,0,1,1,0,0,1
+432,66,4,0,737796,Arco de exquisitez,Arco de exquisitez,Morsel Bowfish,1,160,Ninguno,0,0,,0%,0,Amplio,Wide,Rapid2,Pierce2,Spread3,Rapid3,Rapid,2,Pierce,2,Spread,3,Rapid,3,3,1,0,601,0,1,0,0,1,0,1,1,0,0,1
+433,66,5,0,737797,Arco copioso,Arco copioso,Ample Bowfish,1,190,Ninguno,0,0,,0%,0,Amplio,Wide,Rapid2,Pierce2,Spread3,Rapid4,Rapid,2,Pierce,2,Spread,3,Rapid,4,3,1,0,1625,1,1,0,0,1,0,1,1,0,0,1
+434,66,6,0,737798,Arco copioso,Arco copioso,Ample Bowfish,1,220,Ninguno,0,0,,0%,0,Amplio,Wide,Rapid2,Pierce3,Spread3,Rapid4,Rapid,2,Pierce,3,Spread,3,Rapid,4,3,1,1,1625,1,1,0,0,1,0,1,1,0,0,1
+435,66,7,0,737799,Arco copioso,Arco copioso,Ample Bowfish,1,280,Ninguno,0,0,,0%,0,Amplio,Wide,Rapid2,Pierce4,Spread3,Rapid4,Rapid,2,Pierce,4,Spread,3,Rapid,4,3,1,1,1625,1,1,0,0,1,0,1,1,0,0,1
+436,66,8,1,737800,Arco del festín,Arco copioso X,Viand Bowfish,1,310,Ninguno,0,0,,0%,0,Amplio,Wide,Rapid2,Pierce5,Spread3,Rapid4,Rapid,2,Pierce,5,Spread,3,Rapid,4,3,1,1,1625,1,1,0,0,1,0,1,1,0,0,1
+437,67,1,0,738049,Arco del caos,Arco del caos,Chaos Bow,2,120,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid2,Spread2,Spread3,Spread4,Rapid,2,Spread,2,Spread,3,Spread,4,3,1,0,1151,1,0,0,0,1,1,1,1,1,1,1
+438,67,2,0,738050,Arco del caos,Arco del caos,Chaos Bow,2,140,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid2,Spread2,Spread3,Spread4,Rapid,2,Spread,2,Spread,3,Spread,4,3,1,0,1151,1,0,0,0,1,1,1,1,1,1,1
+439,67,3,0,738051,Arco del caos,Arco del caos,Chaos Bow,2,180,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid2,Spread2,Spread3,Spread4,Rapid,2,Spread,2,Spread,3,Spread,4,3,1,0,1151,1,0,0,0,1,1,1,1,1,1,1
+440,67,4,0,738052,Éxtasis caótico,Extasis caótico,Chaotic Rapture,2,200,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid2,Spread2,Spread3,Spread4,Rapid,2,Spread,2,Spread,3,Spread,4,3,1,0,1151,1,0,0,0,1,1,1,1,1,1,1
+441,67,5,0,738053,Éxtasis caótico,Extasis caótico,Chaotic Rapture,2,230,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid2,Spread2,Spread3,Spread4,Rapid,2,Spread,2,Spread,3,Spread,4,3,1,1,1151,1,0,0,0,1,1,1,1,1,1,1
+442,67,6,0,738054,Éxtasis caótico,Extasis caótico,Chaotic Rapture,2,260,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid2,Spread2,Spread3,Spread4,Rapid,2,Spread,2,Spread,3,Spread,4,3,1,1,1151,1,0,0,0,1,1,1,1,1,1,1
+443,67,7,1,738055,Servidumbre caótica,Extasis caótico X,Chaotic Thrall,2,320,Ninguno,0,0,,0%,0,Explosivo,Blast,Rapid2,Spread2,Spread3,Spread4,Rapid,2,Spread,2,Spread,3,Spread,4,3,1,1,1151,1,0,0,0,1,1,1,1,1,1,1
+444,68,1,0,738305,Arco de Felyne,Arco de Felyne,Felyne Bow,2,110,Ninguno,0,-15,,-15%,0,Amplio,Wide,Pierce1,Rapid2,Spread2,Rapid3,Pierce,1,Rapid,2,Spread,2,Rapid,3,4,0,3,1105,1,0,0,0,1,0,1,0,0,0,1
+445,68,2,0,738306,Arco de Felyne,Arco de Felyne,Felyne Bow,2,140,Ninguno,0,-15,,-15%,0,Amplio,Wide,Pierce1,Rapid2,Spread2,Rapid3,Pierce,1,Rapid,2,Spread,2,Rapid,3,4,0,3,1105,1,0,0,0,1,0,1,0,0,0,1
+446,68,3,0,738307,Arco de Felyne,Arco de Felyne,Felyne Bow,2,150,Ninguno,0,-15,,-15%,0,Amplio,Wide,Pierce2,Rapid2,Spread2,Rapid3,Pierce,2,Rapid,2,Spread,2,Rapid,3,4,0,3,593,0,1,0,0,1,0,1,0,0,0,1
+447,68,4,0,738308,Arco de Felyne,Arco de Felyne,Felyne Bow,2,160,Ninguno,0,-15,,-15%,0,Amplio,Wide,Pierce2,Rapid3,Spread2,Rapid3,Pierce,2,Rapid,3,Spread,2,Rapid,3,4,0,3,1617,1,1,0,0,1,0,1,0,0,0,1
+448,68,5,0,738309,Arco compuesto Felyne,Arco compuesto Felyne,Felyne Trickbow,2,190,Ninguno,0,-15,,-15%,0,Amplio,Wide,Pierce2,Rapid3,Spread3,Rapid4,Pierce,2,Rapid,3,Spread,3,Rapid,4,4,0,3,1617,1,1,0,0,1,0,1,0,0,0,1
+449,68,6,0,738310,Arco compuesto Felyne,Arco compuesto Felyne,Felyne Trickbow,2,220,Ninguno,0,-15,,-15%,0,Amplio,Wide,Pierce2,Rapid3,Spread3,Rapid4,Pierce,2,Rapid,3,Spread,3,Rapid,4,4,0,3,1617,1,1,0,0,1,0,1,0,0,0,1
+450,68,7,0,738311,Arco compuesto Felyne,Arco compuesto Felyne,Felyne Trickbow,2,250,Ninguno,0,-15,,-15%,0,Amplio,Wide,Pierce2,Rapid3,Spread3,Rapid4,Pierce,2,Rapid,3,Spread,3,Rapid,4,4,0,3,1617,1,1,0,0,1,0,1,0,0,0,1
+451,68,8,1,738312,Engatusamiento Felyne,Arco compuesto Felyne X,Hoodwynk,2,310,Ninguno,0,-15,,-15%,0,Amplio,Wide,Pierce2,Rapid3,Spread3,Rapid4,Pierce,2,Rapid,3,Spread,3,Rapid,4,4,0,3,1617,1,1,0,0,1,0,1,0,0,0,1
+452,69,1,0,738561,Arco de Arácnido,Arco de Arácnido,Arachnid Bow,2,110,Ninguno,0,20,,20%,10,Amplio,Wide,Pierce2,Heavy2,Pierce4,Spread4,Pierce,2,Heavy,2,Pierce,4,Spread,4,3,1,0,1081,1,0,0,0,0,1,1,1,0,0,1
+453,69,2,0,738562,Arco de Arácnido,Arco de Arácnido,Arachnid Bow,2,130,Ninguno,0,20,,20%,15,Amplio,Wide,Pierce2,Heavy2,Pierce4,Spread4,Pierce,2,Heavy,2,Pierce,4,Spread,4,3,1,0,1081,1,0,0,0,0,1,1,1,0,0,1
+454,69,3,0,738563,Arco de Arácnido,Arco de Arácnido,Arachnid Bow,2,150,Ninguno,0,20,,20%,20,Amplio,Wide,Pierce2,Heavy2,Pierce4,Spread4,Pierce,2,Heavy,2,Pierce,4,Spread,4,3,1,0,569,0,1,0,0,0,1,1,1,0,0,1
+455,69,4,0,738564,Arco plat. Arácnido,Arco plat. Arácnido,Arachnid Silverstring,2,170,Ninguno,0,20,,20%,25,Amplio,Wide,Pierce2,Heavy2,Pierce4,Spread4,Pierce,2,Heavy,2,Pierce,4,Spread,4,3,1,0,569,0,1,0,0,0,1,1,1,0,0,1
+456,69,5,0,738565,Arco plat. Arácnido,Arco plat. Arácnido,Arachnid Silverstring,2,240,Ninguno,0,20,,20%,25,Amplio,Wide,Pierce2,Heavy3,Pierce4,Spread4,Pierce,2,Heavy,3,Pierce,4,Spread,4,3,1,3,639,0,1,0,0,1,1,1,1,1,1,1
+457,69,6,0,738566,Arco plat. Arácnido,Arco plat. Arácnido,Arachnid Silverstring,2,280,Ninguno,0,20,,20%,25,Amplio,Wide,Pierce2,Heavy3,Pierce5,Spread4,Pierce,2,Heavy,3,Pierce,5,Spread,4,3,1,3,639,0,1,0,0,1,1,1,1,1,1,1
+458,69,7,1,738567,Nana de Arácnido,Arco plat. Arácnido X,Arachnid Silksong,2,300,Ninguno,0,20,,20%,25,Amplio,Wide,Pierce2,Heavy3,Pierce5,Spread4,Pierce,2,Heavy,3,Pierce,5,Spread,4,3,1,3,639,0,1,0,0,1,1,1,1,1,1,1
+459,70,1,0,738817,Arco carmesí,Arco carmesí,Crimson Bow,11,90,Ninguno,0,0,,0%,0,Explosivo,Blast,Pierce1,Rapid1,Heavy2,Rapid2,Pierce,1,Rapid,1,Heavy,2,Rapid,2,3,1,0,1133,1,0,0,0,1,1,0,1,1,0,1
+460,70,2,0,738818,Arco carmesí,Arco carmesí,Crimson Bow,11,100,Ninguno,0,0,,0%,0,Explosivo,Blast,Pierce1,Rapid2,Heavy2,Rapid2,Pierce,1,Rapid,2,Heavy,2,Rapid,2,3,1,0,1133,1,0,0,0,1,1,0,1,1,0,1
+461,70,3,0,738819,Arco carmesí,Arco carmesí,Crimson Bow,11,110,Ninguno,0,0,,0%,0,Explosivo,Blast,Pierce2,Rapid2,Heavy2,Rapid3,Pierce,2,Rapid,2,Heavy,2,Rapid,3,3,1,0,1133,1,0,0,0,1,1,0,1,1,0,1
+462,70,4,0,738820,Arco carmesí,Arco carmesí,Crimson Bow,11,140,Ninguno,0,0,,0%,0,Explosivo,Blast,Pierce2,Rapid2,Heavy2,Rapid3,Pierce,2,Rapid,2,Heavy,2,Rapid,3,3,1,0,1133,1,0,0,0,1,1,0,1,1,0,1
+463,70,5,0,738821,Arco carmesí,Arco carmesí,Crimson Bow,11,150,Ninguno,0,0,,0%,0,Explosivo,Blast,Pierce2,Rapid3,Heavy2,Rapid3,Pierce,2,Rapid,3,Heavy,2,Rapid,3,3,1,0,1133,1,0,0,0,1,1,0,1,1,0,1
+464,70,6,0,738822,Arco carmesí,Arco carmesí,Crimson Bow,11,170,Ninguno,0,0,,0%,0,Explosivo,Blast,Pierce2,Rapid3,Heavy2,Rapid3,Pierce,2,Rapid,3,Heavy,2,Rapid,3,3,1,0,1133,1,0,0,0,1,1,0,1,1,0,1
+465,70,7,0,738823,Arco carmesí,Arco carmesí,Crimson Bow,11,180,Ninguno,0,0,,0%,0,Explosivo,Blast,Pierce2,Rapid3,Heavy3,Rapid3,Pierce,2,Rapid,3,Heavy,3,Rapid,3,3,1,0,1133,1,0,0,0,1,1,0,1,1,0,1
+466,70,8,0,738824,Arco carmesí,Arco carmesí,Crimson Bow,11,190,Ninguno,0,0,,0%,0,Explosivo,Blast,Pierce2,Rapid3,Heavy3,Rapid4,Pierce,2,Rapid,3,Heavy,3,Rapid,4,3,1,0,1133,1,0,0,0,1,1,0,1,1,0,1
+467,70,9,0,738825,Arco carmesí,Arco carmesí,Crimson Bow,11,200,Ninguno,0,0,,0%,0,Explosivo,Blast,Pierce2,Rapid3,Heavy3,Rapid4,Pierce,2,Rapid,3,Heavy,3,Rapid,4,3,1,0,1645,1,1,0,0,1,1,0,1,1,0,1
+468,70,10,0,738826,Gran arco carmesí,Gran arco carmesí,Crimson Greatbow,11,210,Ninguno,0,0,,0%,0,Explosivo,Blast,Pierce3,Rapid3,Heavy3,Rapid4,Pierce,3,Rapid,3,Heavy,3,Rapid,4,3,1,0,1645,1,1,0,0,1,1,0,1,1,0,1
+469,70,11,0,738827,Gran arco carmesí,Gran arco carmesí,Crimson Greatbow,11,240,Ninguno,0,0,,0%,0,Explosivo,Blast,Pierce3,Rapid3,Heavy4,Rapid4,Pierce,3,Rapid,3,Heavy,4,Rapid,4,3,1,0,1645,1,1,0,0,1,1,0,1,1,0,1
+470,70,12,0,738828,Gran arco carmesí,Gran arco carmesí,Crimson Greatbow,11,250,Ninguno,0,0,,0%,0,Explosivo,Blast,Pierce3,Rapid3,Heavy4,Rapid4,Pierce,3,Rapid,3,Heavy,4,Rapid,4,3,1,0,1645,1,1,0,0,1,1,0,1,1,0,1
+471,70,13,0,738829,Gran arco carmesí,Gran arco carmesí,Crimson Greatbow,11,300,Ninguno,0,0,,0%,0,Explosivo,Blast,Pierce3,Rapid3,Heavy4,Rapid4,Pierce,3,Rapid,3,Heavy,4,Rapid,4,3,1,0,1645,1,1,0,0,1,1,0,1,1,0,1
+472,70,14,0,738830,Gran arco carmesí,Gran arco carmesí,Crimson Greatbow,11,310,Ninguno,0,0,,0%,0,Explosivo,Blast,Pierce3,Rapid3,Heavy4,Rapid4,Pierce,3,Rapid,3,Heavy,4,Rapid,4,3,1,0,1645,1,1,0,0,1,1,0,1,1,0,1
+473,70,15,1,738831,Nirvana carmesí,Gran arco carmesí X,Crimson Nirvana,11,330,Ninguno,0,0,,0%,0,Explosivo,Blast,Pierce3,Rapid3,Heavy4,Rapid4,Pierce,3,Rapid,3,Heavy,4,Rapid,4,3,1,0,1645,1,1,0,0,1,1,0,1,1,0,1
+474,71,1,0,739073,Arco de Herm. Pétreo,Arco de Herm. Pétreo,Stonefist Bow,11,90,Agua,8,0,,0%,0,Amplio,Wide,Pierce1,Pierce1,Spread2,Spread2,Pierce,1,Pierce,1,Spread,2,Spread,2,3,1,0,1337,1,0,1,0,0,1,1,1,0,0,1
+475,71,2,0,739074,Arco de Herm. Pétreo,Arco de Herm. Pétreo,Stonefist Bow,11,100,Agua,9,0,,0%,0,Amplio,Wide,Pierce1,Pierce2,Spread2,Spread2,Pierce,1,Pierce,2,Spread,2,Spread,2,3,1,0,1337,1,0,1,0,0,1,1,1,0,0,1
+476,71,3,0,739075,Arco de Herm. Pétreo,Arco de Herm. Pétreo,Stonefist Bow,11,110,Agua,10,0,,0%,0,Amplio,Wide,Pierce2,Pierce2,Spread2,Spread3,Pierce,2,Pierce,2,Spread,2,Spread,3,3,1,0,1337,1,0,1,0,0,1,1,1,0,0,1
+477,71,4,0,739076,Arco de Herm. Pétreo,Arco de Herm. Pétreo,Stonefist Bow,11,140,Agua,11,0,,0%,0,Amplio,Wide,Pierce2,Pierce2,Spread2,Spread3,Pierce,2,Pierce,2,Spread,2,Spread,3,3,1,0,1337,1,0,1,0,0,1,1,1,0,0,1
+478,71,5,0,739077,Arco de Herm. Pétreo,Arco de Herm. Pétreo,Stonefist Bow,11,150,Agua,12,0,,0%,0,Amplio,Wide,Pierce2,Pierce2,Spread3,Spread3,Pierce,2,Pierce,2,Spread,3,Spread,3,3,1,0,1337,1,0,1,0,0,1,1,1,0,0,1
+479,71,6,0,739078,Arco de Herm. Pétreo,Arco de Herm. Pétreo,Stonefist Bow,11,170,Agua,13,0,,0%,0,Amplio,Wide,Pierce2,Pierce3,Spread3,Spread3,Pierce,2,Pierce,3,Spread,3,Spread,3,3,1,0,1337,1,0,1,0,0,1,1,1,0,0,1
+480,71,7,0,739079,Arco de Herm. Pétreo,Arco de Herm. Pétreo,Stonefist Bow,11,180,Agua,14,0,,0%,0,Amplio,Wide,Pierce2,Pierce3,Spread3,Spread3,Pierce,2,Pierce,3,Spread,3,Spread,3,3,1,0,1337,1,0,1,0,0,1,1,1,0,0,1
+481,71,8,0,739080,Arco de Herm. Pétreo,Arco de Herm. Pétreo,Stonefist Bow,11,190,Agua,15,0,,0%,0,Amplio,Wide,Pierce2,Pierce3,Spread3,Spread4,Pierce,2,Pierce,3,Spread,3,Spread,4,3,1,0,1337,1,0,1,0,0,1,1,1,0,0,1
+482,71,9,0,739081,Arco de Herm. Pétreo,Arco de Herm. Pétreo,Stonefist Bow,11,200,Agua,16,0,,0%,0,Amplio,Wide,Pierce2,Pierce3,Spread3,Spread4,Pierce,2,Pierce,3,Spread,3,Spread,4,3,1,0,1337,1,0,1,0,0,1,1,1,0,0,1
+483,71,10,0,739082,Gran arco de Pétreo,Gran arco de Pétreo,Stonefist Greatbow,11,210,Agua,17,0,,0%,0,Amplio,Wide,Pierce3,Pierce3,Spread4,Spread4,Pierce,3,Pierce,3,Spread,4,Spread,4,3,1,0,1337,1,0,1,0,0,1,1,1,0,0,1
+484,71,11,0,739083,Gran arco de Pétreo,Gran arco de Pétreo,Stonefist Greatbow,11,240,Agua,17,0,,0%,20,Amplio,Wide,Pierce3,Pierce4,Spread4,Spread4,Pierce,3,Pierce,4,Spread,4,Spread,4,3,1,0,1337,1,0,1,0,0,1,1,1,0,0,1
+485,71,12,0,739084,Gran arco de Pétreo,Gran arco de Pétreo,Stonefist Greatbow,11,250,Agua,17,0,,0%,20,Amplio,Wide,Pierce3,Pierce4,Spread4,Spread4,Pierce,3,Pierce,4,Spread,4,Spread,4,3,1,0,1337,1,0,1,0,0,1,1,1,0,0,1
+486,71,13,0,739085,Gran arco de Pétreo,Gran arco de Pétreo,Stonefist Greatbow,11,260,Agua,17,0,,0%,20,Amplio,Wide,Pierce3,Pierce4,Spread4,Spread4,Pierce,3,Pierce,4,Spread,4,Spread,4,3,1,0,1337,1,0,1,0,0,1,1,1,0,0,1
+487,71,14,0,739086,Gran arco de Pétreo,Gran arco de Pétreo,Stonefist Greatbow,11,280,Agua,17,0,,0%,20,Amplio,Wide,Pierce3,Pierce4,Spread4,Spread4,Pierce,3,Pierce,4,Spread,4,Spread,4,3,1,0,1337,1,0,1,0,0,1,1,1,0,0,1
+488,71,15,1,739087,Arco gigante de Pétreo,Gran arco de Pétreo X,Stonefist Gigantbow,11,300,Agua,17,0,,0%,20,Amplio,Wide,Pierce3,Pierce4,Spread4,Spread4,Pierce,3,Pierce,4,Spread,4,Spread,4,3,1,0,1337,1,0,1,0,0,1,1,1,0,0,1
+489,72,1,0,739329,Fulgor real,Fulgor real,Royal Blaster,11,90,Fuego,6,0,,0%,0,Foco,Focus,Pierce1,Pierce1,Spread2,Rapid2,Pierce,1,Pierce,1,Spread,2,Rapid,2,3,1,0,113,0,0,0,0,1,1,1,0,0,0,1
+490,72,2,0,739330,Fulgor real,Fulgor real,Royal Blaster,11,100,Fuego,7,0,,0%,0,Foco,Focus,Pierce1,Pierce2,Spread2,Rapid2,Pierce,1,Pierce,2,Spread,2,Rapid,2,3,1,0,113,0,0,0,0,1,1,1,0,0,0,1
+491,72,3,0,739331,Fulgor real,Fulgor real,Royal Blaster,11,110,Fuego,8,0,,0%,0,Foco,Focus,Pierce2,Pierce2,Spread2,Rapid3,Pierce,2,Pierce,2,Spread,2,Rapid,3,3,1,0,113,0,0,0,0,1,1,1,0,0,0,1
+492,72,4,0,739332,Fulgor real,Fulgor real,Royal Blaster,11,170,Fuego,9,0,,0%,0,Foco,Focus,Pierce2,Pierce3,Spread3,Rapid3,Pierce,2,Pierce,3,Spread,3,Rapid,3,3,1,0,113,0,0,0,0,1,1,1,0,0,0,1
+493,72,5,0,739333,Fulgor real,Fulgor real,Royal Blaster,11,180,Fuego,10,0,,0%,0,Foco,Focus,Pierce2,Pierce3,Spread3,Rapid3,Pierce,2,Pierce,3,Spread,3,Rapid,3,3,1,0,113,0,0,0,0,1,1,1,0,0,0,1
+494,72,6,0,739334,Fulgor real,Fulgor real,Royal Blaster,11,190,Fuego,11,0,,0%,0,Foco,Focus,Pierce2,Pierce3,Spread3,Rapid4,Pierce,2,Pierce,3,Spread,3,Rapid,4,3,1,0,113,0,0,0,0,1,1,1,0,0,0,1
+495,72,7,0,739335,Fulgor real,Fulgor real,Royal Blaster,11,200,Fuego,12,0,,0%,0,Foco,Focus,Pierce2,Pierce3,Spread3,Rapid4,Pierce,2,Pierce,3,Spread,3,Rapid,4,3,1,0,113,0,0,0,0,1,1,1,0,0,0,1
+496,72,8,0,739336,Fulgor real,Fulgor real,Royal Blaster,11,210,Fuego,13,0,,0%,0,Foco,Focus,Pierce2,Pierce3,Spread4,Rapid4,Pierce,2,Pierce,3,Spread,4,Rapid,4,3,1,0,113,0,0,0,0,1,1,1,0,0,0,1
+497,72,9,0,739337,Fulgor real,Fulgor real,Royal Blaster,11,220,Fuego,14,0,,0%,0,Foco,Focus,Pierce2,Pierce3,Spread4,Rapid4,Pierce,2,Pierce,3,Spread,4,Rapid,4,3,1,0,369,0,0,1,0,1,1,1,0,0,0,1
+498,72,10,0,739338,Melodía real,Melodía real,Royal Melody,11,220,Fuego,15,0,,0%,0,Foco,Focus,Pierce2,Pierce4,Spread4,Rapid4,Pierce,2,Pierce,4,Spread,4,Rapid,4,3,1,0,369,0,0,1,0,1,1,1,0,0,0,1
+499,72,11,0,739339,Melodía real,Melodía real,Royal Melody,11,250,Fuego,16,0,,0%,0,Foco,Focus,Pierce2,Pierce4,Spread4,Rapid4,Pierce,2,Pierce,4,Spread,4,Rapid,4,3,1,0,881,0,1,1,0,1,1,1,0,0,0,1
+500,72,12,0,739340,Melodía real,Melodía real,Royal Melody,11,260,Fuego,16,0,,0%,0,Foco,Focus,Pierce2,Pierce4,Spread4,Rapid4,Pierce,2,Pierce,4,Spread,4,Rapid,4,3,1,0,881,0,1,1,0,1,1,1,0,0,0,1
+501,72,13,0,739341,Melodía real,Melodía real,Royal Melody,11,270,Fuego,17,0,,0%,0,Foco,Focus,Pierce2,Pierce4,Spread4,Rapid4,Pierce,2,Pierce,4,Spread,4,Rapid,4,3,1,0,881,0,1,1,0,1,1,1,0,0,0,1
+502,72,14,0,739342,Melodía real,Melodía real,Royal Melody,11,280,Fuego,17,0,,0%,0,Foco,Focus,Pierce2,Pierce4,Spread4,Rapid4,Pierce,2,Pierce,4,Spread,4,Rapid,4,3,1,0,881,0,1,1,0,1,1,1,0,0,0,1
+503,72,15,1,739343,Concierto real,Melodía real X,Royal Concerto,11,300,Fuego,17,0,,0%,0,Foco,Focus,Pierce2,Pierce4,Spread4,Rapid4,Pierce,2,Pierce,4,Spread,4,Rapid,4,3,1,0,881,0,1,1,0,1,1,1,0,0,0,1
+504,73,1,0,739585,Arco demoníaco,Arco demoníaco,Demonic Bow,11,120,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread1,Spread2,Heavy2,Heavy2,Spread,1,Spread,2,Heavy,2,Heavy,2,3,1,0,1125,1,0,0,0,1,1,0,0,1,0,1
+505,73,2,0,739586,Arco demoníaco,Arco demoníaco,Demonic Bow,11,130,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Spread2,Heavy2,Heavy2,Spread,2,Spread,2,Heavy,2,Heavy,2,3,1,0,1125,1,0,0,0,1,1,0,0,1,0,1
+506,73,3,0,739587,Arco demoníaco,Arco demoníaco,Demonic Bow,11,140,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Spread2,Heavy2,Heavy3,Spread,2,Spread,2,Heavy,2,Heavy,3,3,1,0,1125,1,0,0,0,1,1,0,0,1,0,1
+507,73,4,0,739588,Arco demoníaco,Arco demoníaco,Demonic Bow,11,150,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Spread2,Heavy2,Heavy3,Spread,2,Spread,2,Heavy,2,Heavy,3,3,1,0,1125,1,0,0,0,1,1,0,0,1,0,1
+508,73,5,0,739589,Arco demoníaco,Arco demoníaco,Demonic Bow,11,180,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Spread3,Heavy2,Heavy3,Spread,2,Spread,3,Heavy,2,Heavy,3,3,1,0,1125,1,0,0,0,1,1,0,0,1,0,1
+509,73,6,0,739590,Arco demoníaco,Arco demoníaco,Demonic Bow,11,190,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Spread3,Heavy2,Heavy3,Spread,2,Spread,3,Heavy,2,Heavy,3,3,1,0,1125,1,0,0,0,1,1,0,0,1,0,1
+510,73,7,0,739591,Arco demoníaco,Arco demoníaco,Demonic Bow,11,200,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Spread3,Heavy2,Heavy4,Spread,2,Spread,3,Heavy,2,Heavy,4,3,1,0,1125,1,0,0,0,1,1,0,0,1,0,1
+511,73,8,0,739592,Arco demoníaco,Arco demoníaco,Demonic Bow,11,200,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Spread3,Heavy3,Heavy4,Spread,2,Spread,3,Heavy,3,Heavy,4,3,1,0,1125,1,0,0,0,1,1,0,0,1,0,1
+512,73,9,0,739593,Arco demoníaco,Arco demoníaco,Demonic Bow,11,210,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Spread3,Heavy3,Heavy4,Spread,2,Spread,3,Heavy,3,Heavy,4,3,1,0,1637,1,1,0,0,1,1,0,0,1,0,1
+513,73,10,0,739594,Gran arco ctónico,Gran arco ctónico,Chthonic Greatbow,11,220,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Spread3,Heavy3,Heavy4,Spread,2,Spread,3,Heavy,3,Heavy,4,3,1,0,1637,1,1,0,0,1,1,0,0,1,0,1
+514,73,11,0,739595,Gran arco ctónico,Gran arco ctónico,Chthonic Greatbow,11,250,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Spread3,Heavy4,Heavy4,Spread,2,Spread,3,Heavy,4,Heavy,4,3,1,0,1637,1,1,0,0,1,1,0,0,1,0,1
+515,73,12,0,739596,Gran arco ctónico,Gran arco ctónico,Chthonic Greatbow,11,260,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Spread3,Heavy4,Heavy4,Spread,2,Spread,3,Heavy,4,Heavy,4,3,1,0,1637,1,1,0,0,1,1,0,0,1,0,1
+516,73,13,0,739597,Gran arco ctónico,Gran arco ctónico,Chthonic Greatbow,11,310,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Spread3,Heavy4,Heavy5,Spread,2,Spread,3,Heavy,4,Heavy,5,3,1,0,1637,1,1,0,0,1,1,0,0,1,0,1
+517,73,14,0,739598,Gran arco ctónico,Gran arco ctónico,Chthonic Greatbow,11,320,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Spread3,Heavy4,Heavy5,Spread,2,Spread,3,Heavy,4,Heavy,5,3,1,0,1637,1,1,0,0,1,1,0,0,1,0,1
+518,73,15,1,739599,Maelstrom ctónico,Gran arco ctónico X,Chthonic Maelstrom,11,340,Ninguno,0,0,,0%,0,Explosivo,Blast,Spread2,Spread3,Heavy4,Heavy5,Spread,2,Spread,3,Heavy,4,Heavy,5,3,1,0,1637,1,1,0,0,1,1,0,0,1,0,1
+519,74,1,0,739841,Arco de Argénteo,Arco de Argénteo,Silverwind Bow,11,150,Ninguno,0,20,,20%,0,Amplio,Wide,Rapid1,Pierce2,Pierce2,Pierce2,Rapid,1,Pierce,2,Pierce,2,Pierce,2,3,1,0,1137,1,0,0,0,1,1,1,0,0,0,1
+520,74,2,0,739842,Arco de Argénteo,Arco de Argénteo,Silverwind Bow,11,150,Ninguno,0,35,,35%,0,Amplio,Wide,Rapid1,Pierce2,Pierce2,Pierce3,Rapid,1,Pierce,2,Pierce,2,Pierce,3,3,1,0,1137,1,0,0,0,1,1,1,0,0,0,1
+521,74,3,0,739843,Arco de Argénteo,Arco de Argénteo,Silverwind Bow,11,160,Ninguno,0,20,,20%,0,Amplio,Wide,Rapid1,Pierce2,Pierce2,Pierce3,Rapid,1,Pierce,2,Pierce,2,Pierce,3,3,1,0,1137,1,0,0,0,1,1,1,0,0,0,1
+522,74,4,0,739844,Arco de Argénteo,Arco de Argénteo,Silverwind Bow,11,160,Ninguno,0,35,,35%,0,Amplio,Wide,Rapid1,Pierce2,Pierce3,Pierce3,Rapid,1,Pierce,2,Pierce,3,Pierce,3,3,1,0,1137,1,0,0,0,1,1,1,0,0,0,1
+523,74,5,0,739845,Arco de Argénteo,Arco de Argénteo,Silverwind Bow,11,180,Ninguno,0,20,,20%,0,Amplio,Wide,Rapid1,Pierce2,Pierce3,Pierce3,Rapid,1,Pierce,2,Pierce,3,Pierce,3,3,1,0,1137,1,0,0,0,1,1,1,0,0,0,1
+524,74,6,0,739846,Arco de Argénteo,Arco de Argénteo,Silverwind Bow,11,180,Ninguno,0,35,,35%,0,Amplio,Wide,Rapid2,Pierce2,Pierce3,Pierce3,Rapid,2,Pierce,2,Pierce,3,Pierce,3,3,1,0,1137,1,0,0,0,1,1,1,0,0,0,1
+525,74,7,0,739847,Arco de Argénteo,Arco de Argénteo,Silverwind Bow,11,190,Ninguno,0,20,,20%,0,Amplio,Wide,Rapid2,Pierce2,Pierce3,Pierce3,Rapid,2,Pierce,2,Pierce,3,Pierce,3,3,1,0,1137,1,0,0,0,1,1,1,0,0,0,1
+526,74,8,0,739848,Arco de Argénteo,Arco de Argénteo,Silverwind Bow,11,190,Ninguno,0,35,,35%,0,Amplio,Wide,Rapid2,Pierce2,Pierce3,Pierce4,Rapid,2,Pierce,2,Pierce,3,Pierce,4,3,1,0,1137,1,0,0,0,1,1,1,0,0,0,1
+527,74,9,0,739849,Arco de Argénteo,Arco de Argénteo,Silverwind Bow,11,210,Ninguno,0,20,,20%,0,Amplio,Wide,Rapid2,Pierce3,Pierce3,Pierce4,Rapid,2,Pierce,3,Pierce,3,Pierce,4,3,1,0,1137,1,0,0,0,1,1,1,0,0,0,1
+528,74,10,0,739850,Alba sin luna,Alba sin luna,Moonless Dawn,11,210,Ninguno,0,35,,35%,0,Amplio,Wide,Rapid2,Pierce3,Pierce4,Pierce4,Rapid,2,Pierce,3,Pierce,4,Pierce,4,3,1,0,1649,1,1,0,0,1,1,1,0,0,0,1
+529,74,11,0,739851,Alba sin luna,Alba sin luna,Moonless Dawn,11,240,Ninguno,0,35,,35%,0,Amplio,Wide,Rapid2,Pierce3,Pierce4,Pierce5,Rapid,2,Pierce,3,Pierce,4,Pierce,5,3,1,0,1649,1,1,0,0,1,1,1,0,0,0,1
+530,74,12,0,739852,Alba sin luna,Alba sin luna,Moonless Dawn,11,260,Ninguno,0,35,,35%,0,Amplio,Wide,Rapid2,Pierce3,Pierce4,Pierce5,Rapid,2,Pierce,3,Pierce,4,Pierce,5,3,1,0,1649,1,1,0,0,1,1,1,0,0,0,1
+531,74,13,0,739853,Alba sin luna,Alba sin luna,Moonless Dawn,11,290,Ninguno,0,35,,35%,0,Amplio,Wide,Rapid2,Pierce3,Pierce4,Pierce5,Rapid,2,Pierce,3,Pierce,4,Pierce,5,3,1,0,1649,1,1,0,0,1,1,1,0,0,0,1
+532,74,14,0,739854,Alba sin luna,Alba sin luna,Moonless Dawn,11,300,Ninguno,0,35,,35%,0,Amplio,Wide,Rapid2,Pierce3,Pierce5,Pierce5,Rapid,2,Pierce,3,Pierce,5,Pierce,5,3,1,0,1649,1,1,0,0,1,1,1,0,0,0,1
+533,74,15,1,739855,Vendaval del albor,Alba sin luna X,Sunlight Gale,11,320,Ninguno,0,35,,35%,0,Amplio,Wide,Rapid2,Pierce3,Pierce5,Pierce5,Rapid,2,Pierce,3,Pierce,5,Pierce,5,3,1,0,1649,1,1,0,0,1,1,1,0,0,0,1
+534,75,1,0,740097,Arco de Grobo,Arco de Grobo,Grobo Arc,11,150,Fuego,5,0,,0%,0,Amplio,Wide,Heavy1,Pierce2,Heavy2,Pierce3,Heavy,1,Pierce,2,Heavy,2,Pierce,3,3,1,0,1113,1,0,0,0,1,0,1,1,0,0,1
+535,75,2,0,740098,Arco de Grobo,Arco de Grobo,Grobo Arc,11,160,Fuego,6,0,,0%,0,Amplio,Wide,Heavy1,Pierce2,Heavy2,Pierce3,Heavy,1,Pierce,2,Heavy,2,Pierce,3,3,1,0,1113,1,0,0,0,1,0,1,1,0,0,1
+536,75,3,0,740099,Arco de Grobo,Arco de Grobo,Grobo Arc,11,170,Fuego,7,0,,0%,0,Amplio,Wide,Heavy2,Pierce3,Heavy2,Pierce3,Heavy,2,Pierce,3,Heavy,2,Pierce,3,3,1,0,1113,1,0,0,0,1,0,1,1,0,0,1
+537,75,4,0,740100,Arco de Grobo,Arco de Grobo,Grobo Arc,11,180,Fuego,8,0,,0%,0,Amplio,Wide,Heavy2,Pierce3,Heavy3,Pierce3,Heavy,2,Pierce,3,Heavy,3,Pierce,3,3,1,0,1113,1,0,0,0,1,0,1,1,0,0,1
+538,75,5,0,740101,Arco de Grobo,Arco de Grobo,Grobo Arc,11,190,Fuego,10,0,,0%,0,Amplio,Wide,Heavy2,Pierce3,Heavy3,Pierce3,Heavy,2,Pierce,3,Heavy,3,Pierce,3,3,1,0,1113,1,0,0,0,1,0,1,1,0,0,1
+539,75,6,0,740102,Arco de Grobo,Arco de Grobo,Grobo Arc,11,190,Fuego,12,0,,0%,0,Amplio,Wide,Heavy2,Pierce3,Heavy3,Pierce4,Heavy,2,Pierce,3,Heavy,3,Pierce,4,3,1,0,1113,1,0,0,0,1,0,1,1,0,0,1
+540,75,7,0,740103,Arco de Grobo,Arco de Grobo,Grobo Arc,11,200,Fuego,13,0,,0%,0,Amplio,Wide,Heavy2,Pierce3,Heavy3,Pierce4,Heavy,2,Pierce,3,Heavy,3,Pierce,4,3,1,0,1113,1,0,0,0,1,0,1,1,0,0,1
+541,75,8,0,740104,Arco de Grobo,Arco de Grobo,Grobo Arc,11,200,Fuego,15,0,,0%,0,Amplio,Wide,Heavy3,Pierce3,Heavy3,Pierce4,Heavy,3,Pierce,3,Heavy,3,Pierce,4,3,1,0,1113,1,0,0,0,1,0,1,1,0,0,1
+542,75,9,0,740105,Arco de Grobo,Arco de Grobo,Grobo Arc,11,210,Fuego,15,0,,0%,0,Amplio,Wide,Heavy3,Pierce3,Heavy3,Pierce4,Heavy,3,Pierce,3,Heavy,3,Pierce,4,3,1,0,1625,1,1,0,0,1,0,1,1,0,0,1
+543,75,10,0,740106,Arco de Grobo dorado,Arco de Grobo dorado,Gilded Grobo Arc,11,220,Fuego,18,0,,0%,0,Amplio,Wide,Heavy3,Pierce3,Heavy3,Pierce4,Heavy,3,Pierce,3,Heavy,3,Pierce,4,3,1,0,1625,1,1,0,0,1,0,1,1,0,0,1
+544,75,11,0,740107,Arco de Grobo dorado,Arco de Grobo dorado,Gilded Grobo Arc,11,280,Fuego,18,0,,0%,0,Amplio,Wide,Heavy4,Pierce3,Heavy4,Pierce4,Heavy,4,Pierce,3,Heavy,4,Pierce,4,3,1,0,1625,1,1,0,0,1,0,1,1,0,0,1
+545,75,12,0,740108,Arco de Grobo dorado,Arco de Grobo dorado,Gilded Grobo Arc,11,290,Fuego,18,0,,0%,0,Amplio,Wide,Heavy4,Pierce3,Heavy5,Pierce4,Heavy,4,Pierce,3,Heavy,5,Pierce,4,3,1,0,1625,1,1,0,0,1,0,1,1,0,0,1
+546,75,13,0,740109,Arco de Grobo dorado,Arco de Grobo dorado,Gilded Grobo Arc,11,300,Fuego,18,0,,0%,0,Amplio,Wide,Heavy4,Pierce3,Heavy5,Pierce4,Heavy,4,Pierce,3,Heavy,5,Pierce,4,3,1,0,1625,1,1,0,0,1,0,1,1,0,0,1
+547,75,14,0,740110,Arco de Grobo dorado,Arco de Grobo dorado,Gilded Grobo Arc,11,310,Fuego,18,0,,0%,0,Amplio,Wide,Heavy4,Pierce3,Heavy5,Pierce4,Heavy,4,Pierce,3,Heavy,5,Pierce,4,3,1,0,1625,1,1,0,0,1,0,1,1,0,0,1
+548,75,15,1,740111,Arco de diamante,Arco de Grobo dorado X,Diamante Arc,11,330,Fuego,18,0,,0%,0,Amplio,Wide,Heavy4,Pierce3,Heavy5,Pierce4,Heavy,4,Pierce,3,Heavy,5,Pierce,4,3,1,0,1625,1,1,0,0,1,0,1,1,0,0,1
+549,76,1,0,740353,Arco malvado,Arco malvado,Wicked Bow,11,150,Ninguno,0,10,,10%,0,Explosivo,Blast,Rapid1,Rapid1,Rapid2,Heavy3,Rapid,1,Rapid,1,Rapid,2,Heavy,3,3,1,0,1121,1,0,0,0,1,1,0,0,0,0,1
+550,76,2,0,740354,Arco malvado,Arco malvado,Wicked Bow,11,160,Ninguno,0,10,,10%,0,Explosivo,Blast,Rapid1,Rapid2,Rapid2,Heavy3,Rapid,1,Rapid,2,Rapid,2,Heavy,3,3,1,0,1121,1,0,0,0,1,1,0,0,0,0,1
+551,76,3,0,740355,Arco malvado,Arco malvado,Wicked Bow,11,170,Ninguno,0,10,,10%,0,Explosivo,Blast,Rapid1,Rapid2,Rapid2,Heavy4,Rapid,1,Rapid,2,Rapid,2,Heavy,4,3,1,0,1121,1,0,0,0,1,1,0,0,0,0,1
+552,76,4,0,740356,Arco malvado,Arco malvado,Wicked Bow,11,180,Ninguno,0,10,,10%,0,Explosivo,Blast,Rapid1,Rapid2,Rapid3,Heavy4,Rapid,1,Rapid,2,Rapid,3,Heavy,4,3,1,0,1121,1,0,0,0,1,1,0,0,0,0,1
+553,76,5,0,740357,Arco malvado,Arco malvado,Wicked Bow,11,190,Ninguno,0,10,,10%,0,Explosivo,Blast,Rapid2,Rapid2,Rapid3,Heavy4,Rapid,2,Rapid,2,Rapid,3,Heavy,4,3,1,0,1121,1,0,0,0,1,1,0,0,0,0,1
+554,76,6,0,740358,Arco malvado,Arco malvado,Wicked Bow,11,190,Ninguno,0,15,,15%,0,Explosivo,Blast,Rapid2,Rapid3,Rapid3,Heavy4,Rapid,2,Rapid,3,Rapid,3,Heavy,4,3,1,0,1121,1,0,0,0,1,1,0,0,0,0,1
+555,76,7,0,740359,Arco malvado,Arco malvado,Wicked Bow,11,200,Ninguno,0,10,,10%,0,Explosivo,Blast,Rapid2,Rapid3,Rapid3,Heavy4,Rapid,2,Rapid,3,Rapid,3,Heavy,4,3,1,0,1121,1,0,0,0,1,1,0,0,0,0,1
+556,76,8,0,740360,Arco malvado,Arco malvado,Wicked Bow,11,200,Ninguno,0,15,,15%,0,Explosivo,Blast,Rapid2,Rapid3,Rapid4,Heavy4,Rapid,2,Rapid,3,Rapid,4,Heavy,4,3,1,0,1121,1,0,0,0,1,1,0,0,0,0,1
+557,76,9,0,740361,Arco malvado,Arco malvado,Wicked Bow,11,210,Ninguno,0,10,,10%,0,Explosivo,Blast,Rapid2,Rapid4,Rapid4,Heavy4,Rapid,2,Rapid,4,Rapid,4,Heavy,4,3,1,0,1121,1,0,0,0,1,1,0,0,0,0,1
+558,76,10,0,740362,Oyumi de Cíclope,Oyumi de Cíclope,Deadeye Greatbow,11,210,Ninguno,0,15,,15%,0,Explosivo,Blast,Rapid2,Rapid4,Rapid4,Heavy4,Rapid,2,Rapid,4,Rapid,4,Heavy,4,3,1,0,1633,1,1,0,0,1,1,0,0,0,0,1
+559,76,11,0,740363,Oyumi de Cíclope,Oyumi de Cíclope,Deadeye Greatbow,11,240,Ninguno,0,15,,15%,0,Explosivo,Blast,Rapid2,Rapid4,Rapid4,Heavy5,Rapid,2,Rapid,4,Rapid,4,Heavy,5,3,1,0,1633,1,1,0,0,1,1,0,0,0,0,1
+560,76,12,0,740364,Oyumi de Cíclope,Oyumi de Cíclope,Deadeye Greatbow,11,270,Ninguno,0,15,,15%,0,Explosivo,Blast,Rapid2,Rapid4,Rapid4,Heavy5,Rapid,2,Rapid,4,Rapid,4,Heavy,5,3,1,0,1633,1,1,0,0,1,1,0,0,0,0,1
+561,76,13,0,740365,Oyumi de Cíclope,Oyumi de Cíclope,Deadeye Greatbow,11,300,Ninguno,0,15,,15%,0,Explosivo,Blast,Rapid2,Rapid4,Rapid4,Heavy5,Rapid,2,Rapid,4,Rapid,4,Heavy,5,3,1,0,1633,1,1,0,0,1,1,0,0,0,0,1
+562,76,14,0,740366,Oyumi de Cíclope,Oyumi de Cíclope,Deadeye Greatbow,11,310,Ninguno,0,15,,15%,0,Explosivo,Blast,Rapid2,Rapid4,Rapid4,Heavy5,Rapid,2,Rapid,4,Rapid,4,Heavy,5,3,1,0,1633,1,1,0,0,1,1,0,0,0,0,1
+563,76,15,1,740367,Tragedia de Cíclope,Oyumi de Cíclope X,Deadeye Tragedy,11,330,Ninguno,0,15,,15%,0,Explosivo,Blast,Rapid2,Rapid4,Rapid4,Heavy5,Rapid,2,Rapid,4,Rapid,4,Heavy,5,3,1,0,1633,1,1,0,0,1,1,0,0,0,0,1
+564,77,1,0,740609,Arco del terror,Arco del terror,Dread Bow,11,160,Fuego,7,0,,0%,0,Foco,Focus,Rapid2,Spread2,Pierce3,Pierce3,Rapid,2,Spread,2,Pierce,3,Pierce,3,3,1,0,1313,1,0,1,0,0,1,0,0,0,0,1
+565,77,2,0,740610,Arco del terror,Arco del terror,Dread Bow,11,170,Fuego,8,0,,0%,0,Foco,Focus,Rapid2,Spread2,Pierce3,Pierce3,Rapid,2,Spread,2,Pierce,3,Pierce,3,3,1,0,1313,1,0,1,0,0,1,0,0,0,0,1
+566,77,3,0,740611,Arco del terror,Arco del terror,Dread Bow,11,180,Fuego,9,0,,0%,0,Foco,Focus,Rapid2,Spread3,Pierce3,Pierce3,Rapid,2,Spread,3,Pierce,3,Pierce,3,3,1,0,1313,1,0,1,0,0,1,0,0,0,0,1
+567,77,4,0,740612,Arco del terror,Arco del terror,Dread Bow,11,190,Fuego,10,0,,0%,0,Foco,Focus,Rapid2,Spread3,Pierce3,Pierce3,Rapid,2,Spread,3,Pierce,3,Pierce,3,3,1,0,1313,1,0,1,0,0,1,0,0,0,0,1
+568,77,5,0,740613,Arco del terror,Arco del terror,Dread Bow,11,200,Fuego,11,0,,0%,0,Foco,Focus,Rapid2,Spread3,Pierce4,Pierce3,Rapid,2,Spread,3,Pierce,4,Pierce,3,3,1,0,1313,1,0,1,0,0,1,0,0,0,0,1
+569,77,6,0,740614,Arco del terror,Arco del terror,Dread Bow,11,200,Fuego,14,0,,0%,0,Foco,Focus,Rapid2,Spread3,Pierce4,Pierce4,Rapid,2,Spread,3,Pierce,4,Pierce,4,3,1,0,1313,1,0,1,0,0,1,0,0,0,0,1
+570,77,7,0,740615,Arco del terror,Arco del terror,Dread Bow,11,210,Fuego,15,0,,0%,0,Foco,Focus,Rapid2,Spread3,Pierce4,Pierce4,Rapid,2,Spread,3,Pierce,4,Pierce,4,3,1,0,1313,1,0,1,0,0,1,0,0,0,0,1
+571,77,8,0,740616,Arco del terror,Arco del terror,Dread Bow,11,210,Fuego,18,0,,0%,0,Foco,Focus,Rapid2,Spread3,Pierce4,Pierce4,Rapid,2,Spread,3,Pierce,4,Pierce,4,3,1,0,1313,1,0,1,0,0,1,0,0,0,0,1
+572,77,9,0,740617,Arco del terror,Arco del terror,Dread Bow,11,220,Fuego,19,0,,0%,0,Foco,Focus,Rapid2,Spread3,Pierce4,Pierce4,Rapid,2,Spread,3,Pierce,4,Pierce,4,3,1,0,1313,1,0,1,0,0,1,0,0,0,0,1
+573,77,10,0,740618,Vuelo de Nera,Vuelo de Nera,Nera's Flight,11,220,Fuego,20,0,,0%,0,Foco,Focus,Rapid2,Spread3,Pierce4,Pierce4,Rapid,2,Spread,3,Pierce,4,Pierce,4,3,1,0,1185,1,0,0,1,0,1,0,0,0,0,1
+574,77,11,0,740619,Vuelo de Nera,Vuelo de Nera,Nera's Flight,11,230,Fuego,22,0,,0%,0,Foco,Focus,Rapid2,Spread3,Pierce4,Pierce4,Rapid,2,Spread,3,Pierce,4,Pierce,4,3,1,0,1185,1,0,0,1,0,1,0,0,0,0,1
+575,77,12,0,740620,Vuelo de Nera,Vuelo de Nera,Nera's Flight,11,240,Fuego,24,0,,0%,0,Foco,Focus,Rapid2,Spread3,Pierce4,Pierce5,Rapid,2,Spread,3,Pierce,4,Pierce,5,3,1,0,1185,1,0,0,1,0,1,0,0,0,0,1
+576,77,13,0,740621,Vuelo de Nera,Vuelo de Nera,Nera's Flight,11,250,Fuego,26,0,,0%,0,Foco,Focus,Rapid2,Spread3,Pierce4,Pierce5,Rapid,2,Spread,3,Pierce,4,Pierce,5,3,1,0,1185,1,0,0,1,0,1,0,0,0,0,1
+577,77,14,0,740622,Vuelo de Nera,Vuelo de Nera,Nera's Flight,11,260,Fuego,28,0,,0%,0,Foco,Focus,Rapid2,Spread3,Pierce4,Pierce5,Rapid,2,Spread,3,Pierce,4,Pierce,5,3,1,0,1185,1,0,0,1,0,1,0,0,0,0,1
+578,77,15,1,740623,Arco vals ígneo,Vuelo de Nera X,Firewaltz Bow,11,270,Fuego,31,0,,0%,0,Foco,Focus,Rapid2,Spread3,Pierce4,Pierce5,Rapid,2,Spread,3,Pierce,4,Pierce,5,3,1,0,1185,1,0,0,1,0,1,0,0,0,0,1
+579,78,1,0,740865,Arco retumbante,Arco retumbante,Rumble Bow,11,150,Trueno,7,0,,0%,0,Amplio,Wide,Rapid1,Rapid2,Pierce3,Rapid3,Rapid,1,Rapid,2,Pierce,3,Rapid,3,3,1,0,1397,1,0,1,0,1,1,1,0,1,0,1
+580,78,2,0,740866,Arco retumbante,Arco retumbante,Rumble Bow,11,160,Trueno,8,0,,0%,0,Amplio,Wide,Rapid2,Rapid2,Pierce3,Rapid3,Rapid,2,Rapid,2,Pierce,3,Rapid,3,3,1,0,1397,1,0,1,0,1,1,1,0,1,0,1
+581,78,3,0,740867,Arco retumbante,Arco retumbante,Rumble Bow,11,170,Trueno,9,0,,0%,0,Amplio,Wide,Rapid2,Rapid2,Pierce3,Rapid4,Rapid,2,Rapid,2,Pierce,3,Rapid,4,3,1,0,1397,1,0,1,0,1,1,1,0,1,0,1
+582,78,4,0,740868,Arco retumbante,Arco retumbante,Rumble Bow,11,180,Trueno,10,0,,0%,0,Amplio,Wide,Rapid2,Rapid3,Pierce3,Rapid4,Rapid,2,Rapid,3,Pierce,3,Rapid,4,3,1,0,1397,1,0,1,0,1,1,1,0,1,0,1
+583,78,5,0,740869,Arco retumbante,Arco retumbante,Rumble Bow,11,190,Trueno,11,0,,0%,0,Amplio,Wide,Rapid2,Rapid3,Pierce3,Rapid4,Rapid,2,Rapid,3,Pierce,3,Rapid,4,3,1,0,1397,1,0,1,0,1,1,1,0,1,0,1
+584,78,6,0,740870,Arco retumbante,Arco retumbante,Rumble Bow,11,190,Trueno,12,0,,0%,0,Amplio,Wide,Rapid2,Rapid3,Pierce3,Rapid4,Rapid,2,Rapid,3,Pierce,3,Rapid,4,3,1,0,1397,1,0,1,0,1,1,1,0,1,0,1
+585,78,7,0,740871,Arco retumbante,Arco retumbante,Rumble Bow,11,200,Trueno,13,0,,0%,0,Amplio,Wide,Rapid2,Rapid3,Pierce4,Rapid4,Rapid,2,Rapid,3,Pierce,4,Rapid,4,3,1,0,1397,1,0,1,0,1,1,1,0,1,0,1
+586,78,8,0,740872,Arco retumbante,Arco retumbante,Rumble Bow,11,200,Trueno,14,0,,0%,0,Amplio,Wide,Rapid2,Rapid3,Pierce4,Rapid4,Rapid,2,Rapid,3,Pierce,4,Rapid,4,3,1,0,1397,1,0,1,0,1,1,1,0,1,0,1
+587,78,9,0,740873,Arco retumbante,Arco retumbante,Rumble Bow,11,210,Trueno,15,0,,0%,0,Amplio,Wide,Rapid2,Rapid3,Pierce4,Rapid4,Rapid,2,Rapid,3,Pierce,4,Rapid,4,3,1,0,1397,1,0,1,0,1,1,1,0,1,0,1
+588,78,10,0,740874,Trueno retumbante,Trueno retumbante,Rolling Thunder,11,220,Trueno,16,0,,0%,0,Amplio,Wide,Rapid2,Rapid4,Pierce4,Rapid4,Rapid,2,Rapid,4,Pierce,4,Rapid,4,3,1,0,1269,1,0,0,1,1,1,1,0,1,0,1
+589,78,11,0,740875,Trueno retumbante,Trueno retumbante,Rolling Thunder,11,250,Trueno,17,0,,0%,0,Amplio,Wide,Rapid2,Rapid4,Pierce4,Rapid4,Rapid,2,Rapid,4,Pierce,4,Rapid,4,3,1,0,1269,1,0,0,1,1,1,1,0,1,0,1
+590,78,12,0,740876,Trueno retumbante,Trueno retumbante,Rolling Thunder,11,260,Trueno,17,0,,0%,0,Amplio,Wide,Rapid2,Rapid4,Pierce4,Rapid4,Rapid,2,Rapid,4,Pierce,4,Rapid,4,3,1,0,1269,1,0,0,1,1,1,1,0,1,0,1
+591,78,13,0,740877,Trueno retumbante,Trueno retumbante,Rolling Thunder,11,270,Trueno,17,0,,0%,0,Amplio,Wide,Rapid2,Rapid4,Pierce4,Rapid4,Rapid,2,Rapid,4,Pierce,4,Rapid,4,3,1,0,1269,1,0,0,1,1,1,1,0,1,0,1
+592,78,14,0,740878,Trueno retumbante,Trueno retumbante,Rolling Thunder,11,300,Trueno,18,0,,0%,0,Amplio,Wide,Rapid2,Rapid4,Pierce4,Rapid4,Rapid,2,Rapid,4,Pierce,4,Rapid,4,3,1,0,1269,1,0,0,1,1,1,1,0,1,0,1
+593,78,15,1,740879,Rayo retumbante,Trueno retumbante X,Thundercrash,11,330,Trueno,19,0,,0%,0,Amplio,Wide,Rapid2,Rapid4,Pierce4,Rapid4,Rapid,2,Rapid,4,Pierce,4,Rapid,4,3,1,0,1269,1,0,0,1,1,1,1,0,1,0,1
+594,79,1,0,741121,Arco de Rudra,Arco de Rudra,Rudra Bow,11,190,Ninguno,0,-30,,-30%,0,Explosivo,Blast,Rapid1,Rapid2,Rapid2,Heavy3,Rapid,1,Rapid,2,Rapid,2,Heavy,3,3,1,0,127,0,0,0,0,1,1,1,1,1,1,1
+595,79,2,0,741122,Arco de Rudra,Arco de Rudra,Rudra Bow,11,190,Ninguno,0,-20,,-20%,0,Explosivo,Blast,Rapid2,Rapid2,Rapid2,Heavy3,Rapid,2,Rapid,2,Rapid,2,Heavy,3,3,1,0,127,0,0,0,0,1,1,1,1,1,1,1
+596,79,3,0,741123,Arco de Rudra,Arco de Rudra,Rudra Bow,11,200,Ninguno,0,-30,,-30%,0,Explosivo,Blast,Rapid2,Rapid2,Rapid3,Heavy3,Rapid,2,Rapid,2,Rapid,3,Heavy,3,3,1,0,127,0,0,0,0,1,1,1,1,1,1,1
+597,79,4,0,741124,Arco de Rudra,Arco de Rudra,Rudra Bow,11,200,Ninguno,0,-20,,-20%,0,Explosivo,Blast,Rapid2,Rapid2,Rapid3,Heavy4,Rapid,2,Rapid,2,Rapid,3,Heavy,4,3,1,0,127,0,0,0,0,1,1,1,1,1,1,1
+598,79,5,0,741125,Arco de Rudra,Arco de Rudra,Rudra Bow,11,210,Ninguno,0,-30,,-30%,0,Explosivo,Blast,Rapid2,Rapid2,Rapid3,Heavy4,Rapid,2,Rapid,2,Rapid,3,Heavy,4,3,1,0,127,0,0,0,0,1,1,1,1,1,1,1
+599,79,6,0,741126,Arco de Rudra,Arco de Rudra,Rudra Bow,11,210,Ninguno,0,-20,,-20%,0,Explosivo,Blast,Rapid2,Rapid3,Rapid3,Heavy4,Rapid,2,Rapid,3,Rapid,3,Heavy,4,3,1,0,127,0,0,0,0,1,1,1,1,1,1,1
+600,79,7,0,741127,Arco de Rudra,Arco de Rudra,Rudra Bow,11,220,Ninguno,0,-30,,-30%,0,Explosivo,Blast,Rapid2,Rapid3,Rapid4,Heavy4,Rapid,2,Rapid,3,Rapid,4,Heavy,4,3,1,0,127,0,0,0,0,1,1,1,1,1,1,1
+601,79,8,0,741128,Arco de Rudra,Arco de Rudra,Rudra Bow,11,220,Ninguno,0,-20,,-20%,0,Explosivo,Blast,Rapid2,Rapid3,Rapid4,Heavy4,Rapid,2,Rapid,3,Rapid,4,Heavy,4,3,1,0,127,0,0,0,0,1,1,1,1,1,1,1
+602,79,9,0,741129,Arco de Rudra,Arco de Rudra,Rudra Bow,11,230,Ninguno,0,-30,,-30%,0,Explosivo,Blast,Rapid2,Rapid3,Rapid4,Heavy4,Rapid,2,Rapid,3,Rapid,4,Heavy,4,3,1,0,127,0,0,0,0,1,1,1,1,1,1,1
+603,79,10,0,741130,Arco de Guadaña,Arco de Guadaña,Grimclaw Bow,11,230,Ninguno,0,-20,,-20%,0,Explosivo,Blast,Rapid2,Rapid4,Rapid4,Heavy4,Rapid,2,Rapid,4,Rapid,4,Heavy,4,3,1,0,127,0,0,0,0,1,1,1,1,1,1,1
+604,79,11,0,741131,Arco de Guadaña,Arco de Guadaña,Grimclaw Bow,11,280,Ninguno,0,-20,,-20%,0,Explosivo,Blast,Rapid2,Rapid4,Rapid5,Heavy4,Rapid,2,Rapid,4,Rapid,5,Heavy,4,3,1,0,1151,1,0,0,0,1,1,1,1,1,1,1
+605,79,12,0,741132,Arco de Guadaña,Arco de Guadaña,Grimclaw Bow,11,310,Ninguno,0,-20,,-20%,0,Explosivo,Blast,Rapid2,Rapid4,Rapid5,Heavy4,Rapid,2,Rapid,4,Rapid,5,Heavy,4,3,1,0,639,0,1,0,0,1,1,1,1,1,1,1
+606,79,13,0,741133,Arco de Guadaña,Arco de Guadaña,Grimclaw Bow,11,330,Ninguno,0,-20,,-20%,0,Explosivo,Blast,Rapid2,Rapid4,Rapid5,Heavy4,Rapid,2,Rapid,4,Rapid,5,Heavy,4,3,1,0,639,0,1,0,0,1,1,1,1,1,1,1
+607,79,14,0,741134,Arco de Guadaña,Arco de Guadaña,Grimclaw Bow,11,340,Ninguno,0,-20,,-20%,0,Explosivo,Blast,Rapid2,Rapid4,Rapid5,Heavy4,Rapid,2,Rapid,4,Rapid,5,Heavy,4,3,1,0,639,0,1,0,0,1,1,1,1,1,1,1
+608,79,15,1,741135,Rugido de Guadaña,Arco de Guadaña X,Grimclaw Roar,11,360,Ninguno,0,-20,,-20%,0,Explosivo,Blast,Rapid2,Rapid4,Rapid5,Heavy4,Rapid,2,Rapid,4,Rapid,5,Heavy,4,3,1,0,639,0,1,0,0,1,1,1,1,1,1,1
+609,80,1,0,741377,Ira infernal,Ira infernal,Hellish Wrath,11,170,Explosion,7,5,,5%,0,Explosivo,Blast,Spread1,Rapid2,Rapid2,Heavy3,Spread,1,Rapid,2,Rapid,2,Heavy,3,3,1,0,1347,1,0,1,0,1,0,0,0,0,1,1
+610,80,2,0,741378,Ira infernal,Ira infernal,Hellish Wrath,11,170,Explosion,8,10,,10%,0,Explosivo,Blast,Spread2,Rapid2,Rapid2,Heavy3,Spread,2,Rapid,2,Rapid,2,Heavy,3,3,1,0,1347,1,0,1,0,1,0,0,0,0,1,1
+611,80,3,0,741379,Ira infernal,Ira infernal,Hellish Wrath,11,180,Explosion,9,5,,5%,0,Explosivo,Blast,Spread2,Rapid2,Rapid3,Heavy3,Spread,2,Rapid,2,Rapid,3,Heavy,3,3,1,0,1347,1,0,1,0,1,0,0,0,0,1,1
+612,80,4,0,741380,Ira infernal,Ira infernal,Hellish Wrath,11,180,Explosion,10,10,,10%,0,Explosivo,Blast,Spread2,Rapid2,Rapid3,Heavy4,Spread,2,Rapid,2,Rapid,3,Heavy,4,3,1,0,1347,1,0,1,0,1,0,0,0,0,1,1
+613,80,5,0,741381,Ira infernal,Ira infernal,Hellish Wrath,11,190,Explosion,11,5,,5%,0,Explosivo,Blast,Spread2,Rapid2,Rapid3,Heavy4,Spread,2,Rapid,2,Rapid,3,Heavy,4,3,1,0,1347,1,0,1,0,1,0,0,0,0,1,1
+614,80,6,0,741382,Ira infernal,Ira infernal,Hellish Wrath,11,190,Explosion,12,10,,10%,0,Explosivo,Blast,Spread2,Rapid2,Rapid3,Heavy4,Spread,2,Rapid,2,Rapid,3,Heavy,4,3,1,0,1347,1,0,1,0,1,0,0,0,0,1,1
+615,80,7,0,741383,Ira infernal,Ira infernal,Hellish Wrath,11,200,Explosion,13,5,,5%,0,Explosivo,Blast,Spread2,Rapid3,Rapid3,Heavy4,Spread,2,Rapid,3,Rapid,3,Heavy,4,3,1,0,1347,1,0,1,0,1,0,0,0,0,1,1
+616,80,8,0,741384,Ira infernal,Ira infernal,Hellish Wrath,11,200,Explosion,14,10,,10%,0,Explosivo,Blast,Spread2,Rapid3,Rapid4,Heavy4,Spread,2,Rapid,3,Rapid,4,Heavy,4,3,1,0,1347,1,0,1,0,1,0,0,0,0,1,1
+617,80,9,0,741385,Ira infernal,Ira infernal,Hellish Wrath,11,220,Explosion,15,5,,5%,0,Explosivo,Blast,Spread2,Rapid3,Rapid4,Heavy4,Spread,2,Rapid,3,Rapid,4,Heavy,4,3,1,0,1347,1,0,1,0,1,0,0,0,0,1,1
+618,80,10,0,741386,Orgullo infernal,Orgullo infernal,Hellish Pride,11,220,Explosion,16,10,,10%,0,Explosivo,Blast,Spread2,Rapid4,Rapid4,Heavy4,Spread,2,Rapid,4,Rapid,4,Heavy,4,3,1,0,1219,1,0,0,1,1,0,0,0,0,1,1
+619,80,11,0,741387,Orgullo infernal,Orgullo infernal,Hellish Pride,11,270,Explosion,17,10,,10%,0,Explosivo,Blast,Spread2,Rapid4,Rapid4,Heavy5,Spread,2,Rapid,4,Rapid,4,Heavy,5,3,1,0,1219,1,0,0,1,1,0,0,0,0,1,1
+620,80,12,0,741388,Orgullo infernal,Orgullo infernal,Hellish Pride,11,280,Explosion,17,10,,10%,0,Explosivo,Blast,Spread2,Rapid4,Rapid4,Heavy5,Spread,2,Rapid,4,Rapid,4,Heavy,5,3,1,0,1219,1,0,0,1,1,0,0,0,0,1,1
+621,80,13,0,741389,Orgullo infernal,Orgullo infernal,Hellish Pride,11,290,Explosion,17,10,,10%,0,Explosivo,Blast,Spread2,Rapid4,Rapid4,Heavy5,Spread,2,Rapid,4,Rapid,4,Heavy,5,3,1,0,1219,1,0,0,1,1,0,0,0,0,1,1
+622,80,14,0,741390,Orgullo infernal,Orgullo infernal,Hellish Pride,11,300,Explosion,18,10,,10%,0,Explosivo,Blast,Spread2,Rapid4,Rapid4,Heavy5,Spread,2,Rapid,4,Rapid,4,Heavy,5,3,1,0,1219,1,0,0,1,1,0,0,0,0,1,1
+623,80,15,1,741391,Virtud infernal,Orgullo infernal X,Hellish Virtue,11,310,Explosion,18,10,,10%,0,Explosivo,Blast,Spread2,Rapid4,Rapid4,Heavy5,Spread,2,Rapid,4,Rapid,4,Heavy,5,3,1,0,1219,1,0,0,1,1,0,0,0,0,1,1
+624,81,1,0,741633,Arco del héroe,Arco del héroe,Hero's Bow,6,190,Ninguno,0,0,,0%,0,Foco,Focus,Rapid4,Rapid2,Rapid2,Rapid4,Rapid,4,Rapid,2,Rapid,2,Rapid,4,3,1,3,1151,1,0,0,0,1,1,1,1,1,1,1
+625,81,2,0,741634,Arco del héroe,Arco del héroe,Hero's Bow,6,200,Ninguno,0,0,,0%,0,Foco,Focus,Rapid4,Rapid2,Rapid3,Rapid4,Rapid,4,Rapid,2,Rapid,3,Rapid,4,3,1,3,1151,1,0,0,0,1,1,1,1,1,1,1
+626,81,3,0,741635,Arco sagrado,Arco sagrado,Sacred Bow,6,210,Ninguno,0,0,,0%,0,Foco,Focus,Rapid5,Rapid3,Rapid3,Rapid5,Rapid,5,Rapid,3,Rapid,3,Rapid,5,3,1,3,1663,1,1,0,0,1,1,1,1,1,1,1
+627,81,4,0,741636,Arco sagrado,Arco sagrado,Sacred Bow,6,310,Ninguno,0,0,,0%,0,Foco,Focus,Rapid5,Rapid3,Rapid3,Rapid5,Rapid,5,Rapid,3,Rapid,3,Rapid,5,3,1,3,1663,1,1,0,0,1,1,1,1,1,1,1
+628,81,5,1,741637,Arco sagrado G,Arco sagrado G,Sacred Bow G,6,330,Ninguno,0,0,,0%,0,Foco,Focus,Rapid5,Rapid3,Rapid3,Rapid5,Rapid,5,Rapid,3,Rapid,3,Rapid,5,3,1,3,1663,1,1,0,0,1,1,1,1,1,1,1
+629,82,1,0,741889,Arco áurico,Arco joyado,Goldbow,10,330,Ninguno,0,0,,0%,60,Explosivo,Blast,Heavy1,Heavy1,Rapid2,Rapid5,Heavy,1,Heavy,1,Rapid,2,Rapid,5,3,1,3,513,0,1,0,0,0,0,0,0,0,0,1
+630,82,2,0,741890,Arco grabado Neit,Arco inscrito,Inscribed Neith,10,340,Ninguno,0,0,,0%,60,Explosivo,Blast,Heavy1,Heavy1,Rapid2,Rapid5,Heavy,1,Heavy,1,Rapid,2,Rapid,5,3,1,3,513,0,1,0,0,0,0,0,0,0,0,1
+631,82,3,1,741891,Upuaut,Upuaut,Wepwawet,10,360,Ninguno,0,0,,0%,60,Explosivo,Blast,Heavy1,Heavy1,Rapid2,Rapid5,Heavy,1,Heavy,1,Rapid,2,Rapid,5,3,1,3,513,0,1,0,0,0,0,0,0,0,0,1
+632,83,1,0,742145,Arco ala plata,Gran arco ala de plata,Silverwing Bow,7,210,Dragon,14,0,,0%,0,Foco,Focus,Pierce2,Rapid2,Pierce3,Rapid4,Pierce,2,Rapid,2,Pierce,3,Rapid,4,3,1,1,961,0,1,1,1,1,0,0,0,0,0,1
+633,83,2,0,742146,Dracoestrella Hubar,Arco estrella dragón,Dragonstar Hubar,7,220,Dragon,15,0,,0%,0,Foco,Focus,Pierce2,Rapid2,Pierce4,Rapid4,Pierce,2,Rapid,2,Pierce,4,Rapid,4,3,1,1,961,0,1,1,1,1,0,0,0,0,0,1
+634,83,3,0,742147,Dracoestrella Hubar,Arco estrella dragón,Dragonstar Hubar,7,240,Dragon,15,0,,0%,0,Foco,Focus,Pierce2,Rapid3,Pierce4,Rapid4,Pierce,2,Rapid,3,Pierce,4,Rapid,4,3,1,2,961,0,1,1,1,1,0,0,0,0,0,1
+635,83,4,0,742148,Dracoestrella Hubar,Arco estrella dragón,Dragonstar Hubar,7,270,Dragon,16,0,,0%,0,Foco,Focus,Pierce2,Rapid3,Pierce4,Rapid5,Pierce,2,Rapid,3,Pierce,4,Rapid,5,3,1,2,961,0,1,1,1,1,0,0,0,0,0,1
+636,83,5,0,742149,Dracoestrella Hubar,Arco estrella dragón,Dragonstar Hubar,7,300,Dragon,17,0,,0%,0,Foco,Focus,Pierce2,Rapid3,Pierce4,Rapid5,Pierce,2,Rapid,3,Pierce,4,Rapid,5,3,1,2,961,0,1,1,1,1,0,0,0,0,0,1
+637,83,6,1,742150,Dracoestela Wil,Arco estrella dragón X,Magnastar Wil,7,320,Dragon,18,0,,0%,0,Foco,Focus,Pierce2,Rapid3,Pierce4,Rapid5,Pierce,2,Rapid,3,Pierce,4,Rapid,5,3,1,2,961,0,1,1,1,1,0,0,0,0,0,1
+638,84,1,0,742401,Arco Zephra,Arco de Celeste,Zephra Bow,11,260,Trueno,21,0,,0%,0,Foco,Focus,Rapid2,Spread3,Rapid4,Rapid4,Rapid,2,Spread,3,Rapid,4,Rapid,4,3,1,0,513,0,1,0,0,0,0,0,0,0,0,1
+639,84,2,0,742402,Arco Zephra,Arco de Celeste,Zephra Bow,11,270,Trueno,22,0,,0%,0,Foco,Focus,Rapid3,Spread3,Rapid4,Rapid4,Rapid,3,Spread,3,Rapid,4,Rapid,4,3,1,0,513,0,1,0,0,0,0,0,0,0,0,1
+640,84,3,0,742403,Ráfaga Zephra,Gran arco de Celeste,Zephra Gust,11,280,Trueno,23,0,,0%,0,Foco,Focus,Rapid3,Spread3,Rapid4,Rapid4,Rapid,3,Spread,3,Rapid,4,Rapid,4,3,1,0,513,0,1,0,0,0,0,0,0,0,0,1
+641,84,4,0,742404,Ráfaga Zephra,Gran arco de Celeste,Zephra Gust,11,290,Trueno,24,0,,0%,0,Foco,Focus,Rapid3,Spread3,Rapid4,Rapid4,Rapid,3,Spread,3,Rapid,4,Rapid,4,3,1,0,513,0,1,0,0,0,0,0,0,0,0,1
+642,84,5,1,742405,Arco Zilvolt,Gran arco de Celeste X,Zilvolt Bow,11,300,Trueno,25,0,,0%,0,Foco,Focus,Rapid3,Spread3,Rapid4,Rapid4,Rapid,3,Spread,3,Rapid,4,Rapid,4,3,1,0,513,0,1,0,0,0,0,0,0,0,0,1
+643,85,1,0,742657,Invierno perpetuo,Rouushorai,Perennial Winter,11,270,Agua,32,0,,0%,0,Foco,Focus,Rapid2,Rapid2,Heavy4,Heavy4,Rapid,2,Rapid,2,Heavy,4,Heavy,4,3,1,0,1493,1,0,1,1,1,0,1,0,1,0,1
+644,85,2,0,742658,Invierno perpetuo,Rouushorai,Perennial Winter,11,280,Agua,34,0,,0%,0,Foco,Focus,Rapid2,Rapid2,Heavy5,Heavy4,Rapid,2,Rapid,2,Heavy,5,Heavy,4,3,1,0,1493,1,0,1,1,1,0,1,0,1,0,1
+645,85,3,0,742659,Corona rutilante,Nichirin,Resplendent Corona,11,290,Agua,36,0,,0%,0,Foco,Focus,Rapid2,Rapid2,Heavy5,Heavy4,Rapid,2,Rapid,2,Heavy,5,Heavy,4,3,1,0,1493,1,0,1,1,1,0,1,0,1,0,1
+646,85,4,0,742660,Corona rutilante,Nichirin,Resplendent Corona,11,310,Agua,38,0,,0%,0,Foco,Focus,Rapid2,Rapid2,Heavy5,Heavy5,Rapid,2,Rapid,2,Heavy,5,Heavy,5,3,1,0,981,0,1,1,1,1,0,1,0,1,0,1
+647,85,5,1,742661,Firmamento lejano,Akane Teruhaten,Beyond the Firmaments,11,330,Agua,40,0,,0%,0,Foco,Focus,Rapid2,Rapid2,Heavy5,Heavy5,Rapid,2,Rapid,2,Heavy,5,Heavy,5,3,1,0,981,0,1,1,1,1,0,1,0,1,0,1
+648,86,1,0,742913,Arco Glacial,Arco de Nevado,Elderfrost Bow,11,260,Hielo,18,0,,0%,20,Amplio,Wide,Rapid3,Heavy4,Pierce4,Heavy5,Rapid,3,Heavy,4,Pierce,4,Heavy,5,3,1,0,525,0,1,0,0,0,0,0,1,1,0,1
+649,86,2,0,742914,Arco Glacial,Arco de Nevado,Elderfrost Bow,11,270,Hielo,18,0,,0%,25,Amplio,Wide,Rapid3,Heavy4,Pierce4,Heavy5,Rapid,3,Heavy,4,Pierce,4,Heavy,5,3,1,0,845,0,1,1,0,1,0,0,1,1,0,1
+650,86,3,0,742915,Fricción Glacial,Gran arco de Nevado,Elderfrost Kisser,11,280,Hielo,18,0,,0%,30,Amplio,Wide,Rapid3,Heavy4,Pierce4,Heavy5,Rapid,3,Heavy,4,Pierce,4,Heavy,5,3,1,0,973,0,1,1,1,1,0,0,1,1,0,1
+651,86,4,0,742916,Fricción Glacial,Gran arco de Nevado,Elderfrost Kisser,11,300,Hielo,19,0,,0%,35,Amplio,Wide,Rapid3,Heavy5,Pierce4,Heavy5,Rapid,3,Heavy,5,Pierce,4,Heavy,5,3,1,0,973,0,1,1,1,1,0,0,1,1,0,1
+652,86,5,1,742917,Arquero Glacial,Gran arco de Nevado X,Elderfrost Marksman,11,320,Hielo,20,0,,0%,40,Amplio,Wide,Rapid3,Heavy5,Pierce4,Heavy5,Rapid,3,Heavy,5,Pierce,4,Heavy,5,3,1,0,973,0,1,1,1,1,0,0,1,1,0,1
+653,87,1,0,743169,Arco masacre,Arco de Masacre,Massacre Bow,11,370,Ninguno,0,-25,,-25%,0,Foco,Focus,Pierce1,Heavy2,Pierce5,Pierce4,Pierce,1,Heavy,2,Pierce,5,Pierce,4,4,0,0,5,0,0,0,0,0,0,0,0,1,0,1
+654,87,2,0,743170,Arco masacre,Arco de Masacre,Massacre Bow,11,380,Ninguno,0,-25,,-25%,0,Foco,Focus,Pierce1,Heavy3,Pierce5,Pierce4,Pierce,1,Heavy,3,Pierce,5,Pierce,4,4,0,0,5,0,0,0,0,0,0,0,0,1,0,1
+655,87,3,0,743171,Frenesí masacre,Gran arco de Masacre,Massacre Flurry,11,390,Ninguno,0,-25,,-25%,0,Foco,Focus,Pierce2,Heavy3,Pierce5,Pierce4,Pierce,2,Heavy,3,Pierce,5,Pierce,4,4,0,0,5,0,0,0,0,0,0,0,0,1,0,1
+656,87,4,0,743172,Frenesí masacre,Gran arco de Masacre,Massacre Flurry,11,400,Ninguno,0,-25,,-25%,0,Foco,Focus,Pierce2,Heavy3,Pierce5,Pierce4,Pierce,2,Heavy,3,Pierce,5,Pierce,4,4,0,0,5,0,0,0,0,0,0,0,0,1,0,1
+657,87,5,1,743173,Houyi,Shangi de Masacre,Houyi,11,410,Ninguno,0,-25,,-25%,0,Foco,Focus,Pierce2,Heavy3,Pierce5,Pierce4,Pierce,2,Heavy,3,Pierce,5,Pierce,4,4,0,0,5,0,0,0,0,0,0,0,0,1,0,1
+658,88,1,0,743425,Tirador acerado,Arco de Triturador,Razor Striker,11,260,Ninguno,0,0,,0%,30,Amplio,Wide,Heavy3,Heavy4,Pierce4,Pierce4,Heavy,3,Heavy,4,Pierce,4,Pierce,4,3,1,0,1661,1,1,0,0,1,1,1,1,1,0,1
+659,88,2,0,743426,Tirador acerado,Arco de Triturador,Razor Striker,11,280,Ninguno,0,0,,0%,30,Amplio,Wide,Heavy3,Heavy4,Pierce4,Pierce4,Heavy,3,Heavy,4,Pierce,4,Pierce,4,3,1,0,1661,1,1,0,0,1,1,1,1,1,0,1
+660,88,3,0,743427,Tirador frenético,Gran arco de Triturador,Madcap Striker,11,320,Ninguno,0,0,,0%,30,Amplio,Wide,Heavy3,Heavy4,Pierce5,Pierce4,Heavy,3,Heavy,4,Pierce,5,Pierce,4,3,1,0,1661,1,1,0,0,1,1,1,1,1,0,1
+661,88,4,0,743428,Tirador frenético,Gran arco de Triturador,Madcap Striker,11,330,Ninguno,0,0,,0%,30,Amplio,Wide,Heavy3,Heavy4,Pierce5,Pierce4,Heavy,3,Heavy,4,Pierce,5,Pierce,4,3,1,0,1661,1,1,0,0,1,1,1,1,1,0,1
+662,88,5,1,743429,Tirador Férreo,Gran arco de Triturador X,Rustrazor Striker,11,350,Ninguno,0,0,,0%,30,Amplio,Wide,Heavy3,Heavy4,Pierce5,Pierce4,Heavy,3,Heavy,4,Pierce,5,Pierce,4,3,1,0,1661,1,1,0,0,1,1,1,1,1,0,1
+663,89,1,0,743681,Arco dragón de tierra,Arco dragón tierra,Kingdomfall,10,220,Dragon,24,0,,0%,0,Foco,Focus,Pierce1,Pierce2,Spread4,Pierce3,Pierce,1,Pierce,2,Spread,4,Pierce,3,3,1,0,1533,1,0,1,1,1,1,1,1,1,0,1
+664,89,2,0,743682,Arco dragón montaña,Arco dragón montaña,Mountainfall,10,230,Dragon,25,0,,0%,0,Foco,Focus,Pierce2,Pierce2,Spread4,Pierce3,Pierce,2,Pierce,2,Spread,4,Pierce,3,3,1,0,1533,1,0,1,1,1,1,1,1,1,0,1
+665,89,3,1,743683,Arco dragón del caos,Arco dragón caos,Heavensfall,10,250,Dragon,26,0,,0%,0,Foco,Focus,Pierce2,Pierce3,Spread5,Pierce3,Pierce,2,Pierce,3,Spread,5,Pierce,3,3,1,0,1533,1,0,1,1,1,1,1,1,1,0,1
+666,90,1,0,743937,Choque y desolación,Arco caida y corte,Bow of Toil & Turmoil,10,280,Dragon,19,20,,20%,25,Amplio,Wide,Spread2,Spread4,Rapid3,Pierce5,Spread,2,Spread,4,Rapid,3,Pierce,5,3,1,3,1027,1,0,0,0,0,0,0,0,0,1,1
+667,90,2,0,743938,Dolor y calamidad,Arco caida y corte+,Bow of Rack & Ruin,10,290,Dragon,22,20,,20%,25,Amplio,Wide,Spread2,Spread4,Rapid3,Pierce5,Spread,2,Spread,4,Rapid,3,Pierce,5,3,1,3,1027,1,0,0,0,0,0,0,0,0,1,1
+668,90,3,1,743939,Ocaso y decadencia,Arco caida y corte X,Bow of Vice & Violence,10,300,Dragon,25,20,,20%,25,Amplio,Wide,Spread2,Spread4,Rapid3,Pierce5,Spread,2,Spread,4,Rapid,3,Pierce,5,3,1,3,1027,1,0,0,0,0,0,0,0,0,1,1
+669,91,1,0,744193,Ira y debacle,Arco furia y desastre,Bow of Ire & Anguish,10,270,Explosion,18,30,,30%,0,Explosivo,Blast,Pierce2,Rapid5,Pierce4,Spread5,Pierce,2,Rapid,5,Pierce,4,Spread,5,3,1,0,67,0,0,0,0,1,0,0,0,0,1,1
+670,91,2,0,744194,Furia y catástrofe,Arco ira y calamidad,Bow of Jinx & Jeopardy,10,280,Explosion,20,30,,30%,0,Explosivo,Blast,Pierce2,Rapid5,Pierce4,Spread5,Pierce,2,Rapid,5,Pierce,4,Spread,5,3,1,0,67,0,0,0,0,1,0,0,0,0,1,1
+671,91,3,1,744195,Cólera y maldad,Arco rabia y descomp.,Bow of Fury & Perfidy,10,300,Explosion,21,30,,30%,0,Explosivo,Blast,Pierce2,Rapid5,Pierce4,Spread5,Pierce,2,Rapid,5,Pierce,4,Spread,5,3,1,0,67,0,0,0,0,1,0,0,0,0,1,1
+672,92,1,0,744449,Victoria gloriosa,Victoria gloriosa,Glory and Grandeur,10,270,Dragon,31,0,,0%,0,Foco,Focus,Spread2,Pierce2,Rapid3,Rapid4,Spread,2,Pierce,2,Rapid,3,Rapid,4,3,1,0,1,0,0,0,0,0,0,0,0,0,0,1
+673,92,2,0,744450,Victoria honorable,Dominación y laurel.,Might and Marvel,10,280,Dragon,33,0,,0%,0,Foco,Focus,Spread2,Pierce2,Rapid4,Rapid4,Spread,2,Pierce,2,Rapid,4,Rapid,4,3,1,0,1,0,0,0,0,0,0,0,0,0,0,1
+674,92,3,1,744451,Victoria laureada,Dominación y laurel. X,Triumph and Testament,10,300,Dragon,35,0,,0%,0,Foco,Focus,Spread2,Pierce2,Rapid4,Rapid5,Spread,2,Pierce,2,Rapid,4,Rapid,5,3,1,0,1,0,0,0,0,0,0,0,0,0,0,1
+675,93,1,0,744705,Arco parterrayos,Arco parteluz,Lightbreak Bow,10,220,Explosion,22,0,,0%,0,Explosivo,Blast,Rapid3,Rapid3,Spread5,Pierce5,Rapid,3,Rapid,3,Spread,5,Pierce,5,3,1,2,1349,1,0,1,0,1,0,0,0,1,0,1
+676,93,2,0,744706,Acometida parterrayos,Parteluz Iraptoprod,Lightbreak Burstshot,10,250,Explosion,23,0,,0%,0,Explosivo,Blast,Rapid3,Rapid3,Spread5,Pierce5,Rapid,3,Rapid,3,Spread,5,Pierce,5,3,1,2,1349,1,0,1,0,1,0,0,0,1,0,1
+677,93,3,1,744707,Dilución parterrayos,Parteluz Shuburak,Lightbreak Scatterburst,10,270,Explosion,24,0,,0%,0,Explosivo,Blast,Rapid4,Rapid4,Spread5,Pierce5,Rapid,4,Rapid,4,Spread,5,Pierce,5,3,1,2,1349,1,0,1,0,1,0,0,0,1,0,1
+678,94,1,0,744961,Gewinn/Pérdida,Obtenier/Perdu,Gewinn/Perte,10,250,Dragon,18,-25,15,-25%/+15%,0,Explosivo,Blast,Spread2,Pierce4,Rapid4,Spread4,Spread,2,Pierce,4,Rapid,4,Spread,4,3,1,2,1121,1,0,0,0,1,1,0,0,0,0,1
+679,94,2,0,744962,Verzweiflung/Deseo,Paraitre/Disparaitre,Verzweiflung/Désir,10,260,Dragon,20,-25,15,-25%/+15%,0,Explosivo,Blast,Spread2,Pierce4,Rapid5,Spread4,Spread,2,Pierce,4,Rapid,5,Spread,4,3,1,2,1121,1,0,0,0,1,1,0,0,0,0,1
+680,94,3,1,744963,Auftauchen/Extinción,Verzweiflung/Deseo,Auftauchen/Disparition,10,280,Dragon,22,-25,15,-25%/+15%,0,Explosivo,Blast,Spread2,Pierce4,Rapid5,Spread5,Spread,2,Pierce,4,Rapid,5,Spread,5,3,1,2,1121,1,0,0,0,1,1,0,0,0,0,1
+681,95,1,0,745217,Diablos enroscacola,Diablos enroscacola,Diablos Coilbender,6,250,Ninguno,0,-20,,-20%,0,Foco,Focus,Pierce1,Heavy1,Pierce3,Pierce3,Pierce,1,Heavy,1,Pierce,3,Pierce,3,4,0,1,5,0,0,0,0,0,0,0,0,1,0,1
+682,95,2,0,745218,Arco del tirano,Arco tirano,Tyrant Bow,6,270,Ninguno,0,-20,,-20%,0,Foco,Focus,Pierce1,Heavy2,Pierce3,Pierce3,Pierce,1,Heavy,2,Pierce,3,Pierce,3,4,0,1,5,0,0,0,0,0,0,0,0,1,0,1
+683,95,3,0,745219,Arco del tirano,Arco tirano,Tyrant Bow,6,330,Ninguno,0,-20,,-20%,0,Foco,Focus,Pierce2,Heavy2,Pierce4,Pierce4,Pierce,2,Heavy,2,Pierce,4,Pierce,4,4,0,1,5,0,0,0,0,0,0,0,0,1,0,1
+684,95,4,0,745220,Arco del tirano,Arco tirano,Tyrant Bow,6,360,Ninguno,0,-20,,-20%,0,Foco,Focus,Pierce2,Heavy2,Pierce4,Pierce4,Pierce,2,Heavy,2,Pierce,4,Pierce,4,4,0,1,5,0,0,0,0,0,0,0,0,1,0,1
+685,95,5,1,745221,El Terrible,Grozny,The Terrible,6,390,Ninguno,0,-20,,-20%,0,Foco,Focus,Pierce2,Heavy2,Pierce4,Pierce4,Pierce,2,Heavy,2,Pierce,4,Pierce,4,4,0,1,5,0,0,0,0,0,0,0,0,1,0,1
+686,96,1,0,745473,Arco poder salvaje,Arco poder salvaje,Savage Wildbow,5,170,Ninguno,0,0,,0%,0,Foco,Focus,Rapid1,Rapid2,Spread3,Pierce4,Rapid,1,Rapid,2,Spread,3,Pierce,4,3,1,2,125,0,0,0,0,1,1,1,1,1,0,1
+687,96,2,0,745474,Arco poder salvaje,Arco poder salvaje,Savage Wildbow,5,200,Ninguno,0,0,,0%,0,Foco,Focus,Rapid1,Rapid2,Spread3,Pierce4,Rapid,1,Rapid,2,Spread,3,Pierce,4,3,1,2,125,0,0,0,0,1,1,1,1,1,0,1
+688,96,3,0,745475,Kalifa bosque salvaje,Arco poder selva,Wildwood Kalifa,5,230,Ninguno,0,0,,0%,0,Foco,Focus,Rapid2,Rapid2,Spread3,Pierce4,Rapid,2,Rapid,2,Spread,3,Pierce,4,3,1,2,125,0,0,0,0,1,1,1,1,1,0,1
+689,96,4,0,745476,Kalifa bosque salvaje,Arco poder selva,Wildwood Kalifa,5,260,Ninguno,0,0,,0%,0,Foco,Focus,Rapid2,Rapid2,Spread4,Pierce4,Rapid,2,Rapid,2,Spread,4,Pierce,4,3,1,2,127,0,0,0,0,1,1,1,1,1,1,1
+690,96,5,0,745477,Kalifa bosque salvaje,Arco poder selva,Wildwood Kalifa,5,320,Ninguno,0,0,,0%,0,Foco,Focus,Rapid2,Rapid2,Spread4,Pierce4,Rapid,2,Rapid,2,Spread,4,Pierce,4,3,1,2,127,0,0,0,0,1,1,1,1,1,1,1
+691,96,6,1,745478,Kalifabra bosque salv.,Arco poder selva X,Wildwood Kalifabra,5,350,Ninguno,0,0,,0%,0,Foco,Focus,Rapid3,Rapid3,Spread4,Pierce4,Rapid,3,Rapid,3,Spread,4,Pierce,4,3,1,2,127,0,0,0,0,1,1,1,1,1,1,1
+692,97,1,0,745729,Cresta de hielo,Cresta hielo,Ice Crest,5,170,Hielo,12,20,,20%,0,Amplio,Wide,Rapid2,Pierce2,Spread3,Pierce3,Rapid,2,Pierce,2,Spread,3,Pierce,3,3,1,1,841,0,1,1,0,1,0,0,1,0,0,1
+693,97,2,0,745730,Edelweiss,Vice edel,Edelweiss,5,190,Hielo,14,20,,20%,0,Amplio,Wide,Rapid2,Pierce3,Spread3,Pierce3,Rapid,2,Pierce,3,Spread,3,Pierce,3,3,1,1,841,0,1,1,0,1,0,0,1,0,0,1
+694,97,3,0,745731,Edelweiss,Vice edel,Edelweiss,5,240,Hielo,16,30,,30%,0,Amplio,Wide,Rapid3,Pierce3,Spread3,Pierce3,Rapid,3,Pierce,3,Spread,3,Pierce,3,3,1,1,969,0,1,1,1,1,0,0,1,0,0,1
+695,97,4,0,745732,Edelweiss,Vice edel,Edelweiss,5,260,Hielo,18,30,,30%,0,Amplio,Wide,Rapid3,Pierce3,Spread3,Pierce3,Rapid,3,Pierce,3,Spread,3,Pierce,3,3,1,1,969,0,1,1,1,1,0,0,1,0,0,1
+696,97,5,1,745733,Arco Valanga ámbar,Arco colmillo ambar,Amber Arc Valanga,5,270,Hielo,20,30,,30%,0,Amplio,Wide,Rapid3,Pierce3,Spread3,Pierce3,Rapid,3,Pierce,3,Spread,3,Pierce,3,3,1,1,969,0,1,1,1,1,0,0,1,0,0,1
+697,98,1,0,745985,Puño de Scylla,Puño de Scylla I,Scylla Fist,4,180,Ninguno,0,20,,20%,0,Foco,Focus,Pierce2,Rapid3,Rapid3,Spread4,Pierce,2,Rapid,3,Rapid,3,Spread,4,3,1,2,1065,1,0,0,0,0,1,0,1,0,0,1
+698,98,2,0,745986,Puño de Scylla,Puño de Scylla I,Scylla Fist,4,190,Ninguno,0,20,,20%,0,Foco,Focus,Pierce2,Rapid3,Rapid3,Spread4,Pierce,2,Rapid,3,Rapid,3,Spread,4,3,1,2,1065,1,0,0,0,0,1,0,1,0,0,1
+699,98,3,0,745987,Nershock,Puño de Scylla II,Nershock,4,200,Ninguno,0,30,,30%,0,Foco,Focus,Pierce2,Rapid3,Rapid4,Spread4,Pierce,2,Rapid,3,Rapid,4,Spread,4,3,1,2,1065,1,0,0,0,0,1,0,1,0,0,1
+700,98,4,0,745988,Nershock,Puño de Scylla II,Nershock,4,260,Ninguno,0,40,,40%,0,Foco,Focus,Pierce2,Rapid4,Rapid4,Spread4,Pierce,2,Rapid,4,Rapid,4,Spread,4,3,1,2,1065,1,0,0,0,0,1,0,1,0,0,1
+701,98,5,0,745989,Nershock,Puño de Scylla II,Nershock,4,290,Ninguno,0,40,,40%,0,Foco,Focus,Pierce2,Rapid4,Rapid4,Spread4,Pierce,2,Rapid,4,Rapid,4,Spread,4,3,1,2,1065,1,0,0,0,0,1,0,1,0,0,1
+702,98,6,1,745990,Nerscopio sombrío,Puño de Scylla X,Shadow Nerscope,4,310,Ninguno,0,40,,40%,0,Foco,Focus,Pierce2,Rapid5,Rapid4,Spread4,Pierce,2,Rapid,5,Rapid,4,Spread,4,3,1,2,1065,1,0,0,0,0,1,0,1,0,0,1
+703,99,1,0,746241,Entrelazado de Scylla,Entrel. de Scylla I,Scylla Weave,8,300,Ninguno,0,30,,30%,0,Foco,Focus,Pierce3,Rapid4,Rapid5,Spread3,Pierce,3,Rapid,4,Rapid,5,Spread,3,3,1,1,553,0,1,0,0,0,1,0,1,0,0,1
+704,99,2,0,746242,Triturador Nerscylla,Entrel. de Scylla II,Scylla Shredder,8,310,Ninguno,0,30,,30%,0,Foco,Focus,Pierce3,Rapid4,Rapid5,Spread3,Pierce,3,Rapid,4,Rapid,5,Spread,3,3,1,1,553,0,1,0,0,0,1,0,1,0,0,1
+705,99,3,1,746243,Dardo Nerscylla,Triturador Nerscylla,Scylla Webdart,8,320,Ninguno,0,30,,30%,0,Foco,Focus,Pierce3,Rapid5,Rapid5,Spread3,Pierce,3,Rapid,5,Rapid,5,Spread,3,3,1,1,553,0,1,0,0,0,1,0,1,0,0,1
+706,100,1,0,746497,Arco salvaje,Arco salvaje,Wild Bow,4,150,Ninguno,0,0,,0%,0,Foco,Focus,Rapid1,Rapid1,Spread2,Pierce3,Rapid,1,Rapid,1,Spread,2,Pierce,3,3,1,3,125,0,0,0,0,1,1,1,1,1,0,1
+707,100,2,0,746498,Arco salvaje,Arco salvaje,Wild Bow,4,170,Ninguno,0,0,,0%,0,Foco,Focus,Rapid1,Rapid1,Spread2,Pierce3,Rapid,1,Rapid,1,Spread,2,Pierce,3,3,1,3,125,0,0,0,0,1,1,1,1,1,0,1
+708,100,3,0,746499,Falde bosque salvaje,Faldate Bosque,Wildwood Falde,4,210,Ninguno,0,0,,0%,0,Foco,Focus,Rapid1,Rapid2,Spread3,Pierce3,Rapid,1,Rapid,2,Spread,3,Pierce,3,3,1,3,125,0,0,0,0,1,1,1,1,1,0,1
+709,100,4,0,746500,Falde bosque salvaje,Faldate Bosque,Wildwood Falde,4,240,Ninguno,0,0,,0%,0,Foco,Focus,Rapid2,Rapid3,Spread3,Pierce4,Rapid,2,Rapid,3,Spread,3,Pierce,4,3,1,3,125,0,0,0,0,1,1,1,1,1,0,1
+710,100,5,1,746501,Falderol bosque salvaje,Bonfaldate Bosque,Wildwood Falderol,4,330,Ninguno,0,0,,0%,0,Foco,Focus,Rapid2,Rapid3,Spread3,Pierce4,Rapid,2,Rapid,3,Spread,3,Pierce,4,3,1,3,125,0,0,0,0,1,1,1,1,1,0,1
+711,101,1,0,746753,Choque del déspota,Despota Sagittus,Despot's Shock,9,300,Trueno,19,0,,0%,0,Amplio,Wide,Heavy3,Rapid3,Rapid4,Pierce5,Heavy,3,Rapid,3,Rapid,4,Pierce,5,3,1,1,885,0,1,1,0,1,1,1,0,1,0,1
+712,101,2,0,746754,Providencia del opresor,Opresor Sagittus,Oppressor's Providence,9,310,Trueno,20,0,,0%,0,Amplio,Wide,Heavy4,Rapid4,Rapid4,Pierce5,Heavy,4,Rapid,4,Rapid,4,Pierce,5,3,1,1,885,0,1,1,0,1,1,1,0,1,0,1
+713,101,3,1,746755,Orcus Sagittus,Opresor Sagittus X,Orcus Sagittus,9,320,Trueno,21,0,,0%,0,Amplio,Wide,Heavy4,Rapid4,Rapid4,Pierce5,Heavy,4,Rapid,4,Rapid,4,Pierce,5,3,1,1,885,0,1,1,0,1,1,1,0,1,0,1
+714,102,1,0,747009,Arco investigación,Arco irresoluto,Research Bow,6,180,Ninguno,0,30,,30%,0,Explosivo,Blast,Spread2,Heavy4,Pierce4,Rapid4,Spread,2,Heavy,4,Pierce,4,Rapid,4,3,1,1,1093,1,0,0,0,1,0,0,0,1,0,1
+715,102,2,0,747010,Arco descubrimiento,Arco expedición,Discovery Bow,6,200,Ninguno,0,30,,30%,0,Explosivo,Blast,Spread2,Heavy4,Pierce4,Rapid4,Spread,2,Heavy,4,Pierce,4,Rapid,4,3,1,1,1093,1,0,0,0,1,0,0,0,1,0,1
+716,102,3,0,747011,Arco descubrimiento,Arco expedición,Discovery Bow,6,230,Ninguno,0,30,,30%,0,Explosivo,Blast,Spread2,Heavy5,Pierce5,Rapid5,Spread,2,Heavy,5,Pierce,5,Rapid,5,3,1,2,1093,1,0,0,0,1,0,0,0,1,0,1
+717,102,4,0,747012,Arco descubrimiento,Arco expedición,Discovery Bow,6,290,Ninguno,0,30,,30%,0,Explosivo,Blast,Spread2,Heavy5,Pierce5,Rapid5,Spread,2,Heavy,5,Pierce,5,Rapid,5,3,1,2,1093,1,0,0,0,1,0,0,0,1,0,1
+718,102,5,1,747013,Arco doctrina,Arco wyveriano,Authority Anemoi,6,310,Ninguno,0,30,,30%,0,Explosivo,Blast,Spread2,Heavy5,Pierce5,Rapid5,Spread,2,Heavy,5,Pierce,5,Rapid,5,3,1,3,1093,1,0,0,0,1,0,0,0,1,0,1
+719,103,1,0,747265,Tirachinas Kayancha,Arco Kayamba,Kayamcha Slinger,9,280,Ninguno,0,0,,0%,0,Foco,Focus,Heavy2,Heavy3,Heavy4,Heavy5,Heavy,2,Heavy,3,Heavy,4,Heavy,5,4,0,3,63,0,0,0,0,0,1,1,1,1,1,1
+720,103,2,0,747266,Tirachinas Kayachacha,Gran arco Kayambaba,Kayachacha Slinger,9,290,Ninguno,0,0,,0%,0,Foco,Focus,Heavy2,Heavy3,Heavy4,Heavy5,Heavy,2,Heavy,3,Heavy,4,Heavy,5,4,0,3,63,0,0,0,0,0,1,1,1,1,1,1
+721,103,3,1,747267,Kayachachan Shakalaka,Arco Kayambababam,Maskbow Kayachacham,9,310,Ninguno,0,0,,0%,0,Foco,Focus,Heavy2,Heavy3,Heavy4,Heavy5,Heavy,2,Heavy,3,Heavy,4,Heavy,5,4,0,3,63,0,0,0,0,0,1,1,1,1,1,1
+722,104,1,0,747521,Ala Victoria,Ala Victoria,Ala Victoria,9,220,Agua,26,0,,0%,0,Explosivo,Blast,Pierce1,Spread3,Spread3,Pierce4,Pierce,1,Spread,3,Spread,3,Pierce,4,3,1,2,453,0,0,1,1,1,0,0,0,1,0,1
+723,104,2,0,747522,Victoria reverente,Devoto Victoria,Prayerful Victoria,9,230,Agua,28,0,,0%,0,Explosivo,Blast,Pierce2,Spread3,Spread4,Pierce4,Pierce,2,Spread,3,Spread,4,Pierce,4,3,1,2,453,0,0,1,1,1,0,0,0,1,0,1
+724,104,3,1,747523,Elizabeth atenta,Cuidadoso Elizabeth,Heedful Elizabeth,9,250,Agua,30,0,,0%,0,Explosivo,Blast,Pierce2,Spread3,Spread5,Pierce5,Pierce,2,Spread,3,Spread,5,Pierce,5,3,1,2,453,0,0,1,1,1,0,0,0,1,0,1
+725,105,1,0,747777,Arco atávico,Arco mayor,Elder Bow,8,250,Ninguno,0,0,,0%,0,Amplio,Wide,Spread2,Spread3,Spread3,Pierce3,Spread,2,Spread,3,Spread,3,Pierce,3,3,1,2,597,0,1,0,0,1,0,1,0,1,0,1
+726,105,2,0,747778,Arco de los sabios,Arco Salvia,Sage Bow,8,270,Ninguno,0,0,,0%,0,Amplio,Wide,Spread2,Spread4,Spread3,Pierce3,Spread,2,Spread,4,Spread,3,Pierce,3,3,1,2,597,0,1,0,0,1,0,1,0,1,0,1
+727,105,3,1,747779,Arco filosofal,Arco de Philozov,Philosopher Bow,8,320,Ninguno,0,0,,0%,0,Amplio,Wide,Spread2,Spread4,Spread3,Pierce3,Spread,2,Spread,4,Spread,3,Pierce,3,3,1,2,597,0,1,0,0,1,0,1,0,1,0,1
+728,106,1,0,748033,Arco pirata J,Arco de capitán J,Pirate Bow J,6,170,Ninguno,0,15,,15%,0,Amplio,Wide,Pierce2,Pierce2,Rapid3,Rapid3,Pierce,2,Pierce,2,Rapid,3,Rapid,3,4,0,3,1121,1,0,0,0,1,1,0,0,0,0,1
+729,106,2,0,748034,Arco de bucanero J,Arco de bucanero J,Buccaneer Bow J,6,200,Ninguno,0,20,,20%,0,Amplio,Wide,Pierce2,Pierce2,Rapid4,Rapid3,Pierce,2,Pierce,2,Rapid,4,Rapid,3,4,0,3,1121,1,0,0,0,1,1,0,0,0,0,1
+730,106,3,0,748035,Arco de bucanero J,Arco de bucanero J,Buccaneer Bow J,6,280,Ninguno,0,25,,25%,0,Amplio,Wide,Pierce2,Pierce3,Rapid4,Rapid4,Pierce,2,Pierce,3,Rapid,4,Rapid,4,4,0,3,1121,1,0,0,0,1,1,0,0,0,0,1
+731,106,4,1,748036,Arco de rey pirata J,Arco de rey pirata J,Pirate King Bow J,6,300,Ninguno,0,30,,30%,0,Amplio,Wide,Pierce2,Pierce3,Rapid5,Rapid4,Pierce,2,Pierce,3,Rapid,5,Rapid,4,4,0,3,1121,1,0,0,0,1,1,0,0,0,0,1
+732,107,1,0,748289,Arco ancestral,Armamento Antiguo,Ancient Bow,6,170,Ninguno,0,0,,0%,15,Explosivo,Blast,Pierce4,Pierce2,Pierce2,Pierce4,Pierce,4,Pierce,2,Pierce,2,Pierce,4,3,1,3,1151,1,0,0,0,1,1,1,1,1,1,1
+733,107,2,0,748290,Arco ancestral X,Armamento Antiguo X,Ancient Bow X,6,210,Ninguno,0,0,,0%,20,Explosivo,Blast,Pierce4,Pierce2,Pierce3,Pierce4,Pierce,4,Pierce,2,Pierce,3,Pierce,4,3,1,3,1663,1,1,0,0,1,1,1,1,1,1,1
+734,107,3,0,748291,Arco ancestral X,Armamento Antiguo X,Ancient Bow X,6,310,Ninguno,0,0,,0%,25,Explosivo,Blast,Pierce5,Pierce3,Pierce3,Pierce5,Pierce,5,Pierce,3,Pierce,3,Pierce,5,3,1,3,1663,1,1,0,0,1,1,1,1,1,1,1
+735,107,4,1,748292,Arco ancestral XX,Armamento Antiguo XX,Ancient Bow XX,6,330,Ninguno,0,0,,0%,30,Explosivo,Blast,Pierce5,Pierce3,Pierce3,Pierce5,Pierce,5,Pierce,3,Pierce,3,Pierce,5,3,1,3,1663,1,1,0,0,1,1,1,1,1,1,1
