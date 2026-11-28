@@ -1,0 +1,323 @@
+{
+  "summary": [
+    {
+      "profile": "Rapid/Fuego",
+      "mode": "A",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": -17.51,
+      "scenarioB60Pct": -15.12,
+      "scenarioC60Wins": 0,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -44.76
+    },
+    {
+      "profile": "Rapid/Agua",
+      "mode": "A",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": 23.23,
+      "scenarioB60Pct": 16.38,
+      "scenarioC60Wins": 1,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -33.22
+    },
+    {
+      "profile": "Rapid/Hielo",
+      "mode": "A",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": -22.71,
+      "scenarioB60Pct": -22.71,
+      "scenarioC60Wins": 0,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -48.03
+    },
+    {
+      "profile": "Rapid/Trueno",
+      "mode": "A",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": -1.89,
+      "scenarioB60Pct": -5.3,
+      "scenarioC60Wins": 0,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -36.93
+    },
+    {
+      "profile": "Rapid/Dragon",
+      "mode": "A",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": 8.23,
+      "scenarioB60Pct": -0.26,
+      "scenarioC60Wins": 0,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -37.92
+    },
+    {
+      "profile": "Spread/Fuego",
+      "mode": "A",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": 19.62,
+      "scenarioB60Pct": 26.89,
+      "scenarioC60Wins": 2,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -18.42
+    },
+    {
+      "profile": "Spread/Agua",
+      "mode": "A",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": 85.46,
+      "scenarioB60Pct": 68.28,
+      "scenarioC60Wins": 1,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -6.14
+    },
+    {
+      "profile": "Spread/Hielo",
+      "mode": "A",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": 35.59,
+      "scenarioB60Pct": 35.59,
+      "scenarioC60Wins": 2,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -4.91
+    },
+    {
+      "profile": "Spread/Trueno",
+      "mode": "A",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": 24.82,
+      "scenarioB60Pct": 17.12,
+      "scenarioC60Wins": 2,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -18.72
+    },
+    {
+      "profile": "Spread/Dragon",
+      "mode": "A",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": 32.65,
+      "scenarioB60Pct": 33.17,
+      "scenarioC60Wins": 1,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -22.63
+    },
+    {
+      "profile": "Pierce/Fuego",
+      "mode": "A",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": 14.94,
+      "scenarioB60Pct": 55.37,
+      "scenarioC60Wins": 2,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -16.79
+    },
+    {
+      "profile": "Pierce/Agua",
+      "mode": "A",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": 53.72,
+      "scenarioB60Pct": 74.43,
+      "scenarioC60Wins": 1,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -6.56
+    },
+    {
+      "profile": "Pierce/Hielo",
+      "mode": "A",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": 33.64,
+      "scenarioB60Pct": 33.89,
+      "scenarioC60Wins": 2,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -2.21
+    },
+    {
+      "profile": "Pierce/Trueno",
+      "mode": "A",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": 30.52,
+      "scenarioB60Pct": 27.72,
+      "scenarioC60Wins": 2,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -15.59
+    },
+    {
+      "profile": "Pierce/Dragon",
+      "mode": "A",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": 34.65,
+      "scenarioB60Pct": 42.42,
+      "scenarioC60Wins": 2,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -14.47
+    },
+    {
+      "profile": "Rapid/Fuego",
+      "mode": "B",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": -31.18,
+      "scenarioB60Pct": -29.33,
+      "scenarioC60Wins": 0,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -53.71
+    },
+    {
+      "profile": "Rapid/Agua",
+      "mode": "B",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": -10.56,
+      "scenarioB60Pct": -15.97,
+      "scenarioC60Wins": 0,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -50.77
+    },
+    {
+      "profile": "Rapid/Hielo",
+      "mode": "B",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": -22.71,
+      "scenarioB60Pct": -22.71,
+      "scenarioC60Wins": 0,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -48.03
+    },
+    {
+      "profile": "Rapid/Trueno",
+      "mode": "B",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": -28.65,
+      "scenarioB60Pct": -31.73,
+      "scenarioC60Wins": 0,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -53.47
+    },
+    {
+      "profile": "Rapid/Dragon",
+      "mode": "B",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": -15.99,
+      "scenarioB60Pct": -17.83,
+      "scenarioC60Wins": 0,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -49.89
+    },
+    {
+      "profile": "Spread/Fuego",
+      "mode": "B",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": 11.44,
+      "scenarioB60Pct": 18.79,
+      "scenarioC60Wins": 1,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -26.97
+    },
+    {
+      "profile": "Spread/Agua",
+      "mode": "B",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": 66.23,
+      "scenarioB60Pct": 50.99,
+      "scenarioC60Wins": 1,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -15.44
+    },
+    {
+      "profile": "Spread/Hielo",
+      "mode": "B",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": 23.84,
+      "scenarioB60Pct": 23.84,
+      "scenarioC60Wins": 1,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -17.18
+    },
+    {
+      "profile": "Spread/Trueno",
+      "mode": "B",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": 3.68,
+      "scenarioB60Pct": -2.93,
+      "scenarioC60Wins": 0,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -31.65
+    },
+    {
+      "profile": "Spread/Dragon",
+      "mode": "B",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": 9.98,
+      "scenarioB60Pct": 16.12,
+      "scenarioC60Wins": 1,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -34.62
+    },
+    {
+      "profile": "Pierce/Fuego",
+      "mode": "B",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": 14.94,
+      "scenarioB60Pct": 55.37,
+      "scenarioC60Wins": 2,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -16.79
+    },
+    {
+      "profile": "Pierce/Agua",
+      "mode": "B",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": 53.72,
+      "scenarioB60Pct": 74.43,
+      "scenarioC60Wins": 1,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -6.56
+    },
+    {
+      "profile": "Pierce/Hielo",
+      "mode": "B",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": 39.38,
+      "scenarioB60Pct": 39.66,
+      "scenarioC60Wins": 2,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": 1.12
+    },
+    {
+      "profile": "Pierce/Trueno",
+      "mode": "B",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": 33.45,
+      "scenarioB60Pct": 30.55,
+      "scenarioC60Wins": 2,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -14.25
+    },
+    {
+      "profile": "Pierce/Dragon",
+      "mode": "B",
+      "equivalenceStatus": "not_equivalent",
+      "scenarioA60Pct": 34.65,
+      "scenarioB60Pct": 42.42,
+      "scenarioC60Wins": 2,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -14.47
+    }
+  ],
+  "buildModeCounts": {
+    "A": 15,
+    "B": 15
+  },
+  "rawHeavyScenarios": {
+    "A": 1,
+    "B": 1,
+    "C": 5
+  },
+  "matchupCount": 210,
+  "sourceFile": "sim_results_v2.json.gz",
+  "sourceSha256": "3e167875857992499916fc27fe3876875c60d59ff6751cf6badcd705b0b657e5",
+  "uncompressedSha256": "2c0dfb0b494a8eca59d4ac348966f21b159b82134be36cfbee50da9543a53394",
+  "scenarioDefinitions": {
+    "A": "all impacts assigned to one fixed matchup hitzone; upper-bound exposure",
+    "B": "configurable anatomical route across selected zones on the same monster; not measured trajectory",
+    "C": "five fixed generalist monster/zone matchups using the configurable route; same matchups for both builds"
+  }
+}
+
