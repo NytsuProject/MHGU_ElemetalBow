@@ -254,35 +254,40 @@
       "textSha256": "58f4149c7d09510a61d73d297e93f9b93c9b9e412346ede0a98c416038a1f4cc",
       "decodedGzipSha256": "b41621abfcf38990342ef7750fd155c7f09f2b26156ae4053dee1805ac2da4da",
       "decompressedContentSha256": "96172769a2efa53676cd5132b1dccb7026185f6394fc1eea5f5a80c35ec6a018",
-      "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/real_builds_v2.json.gz"
+      "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/real_builds_v2.json.gz",
+      "repositoryGitBlobSha1": "444632cab6f467fd3a5c058919650cc48efd5980"
     },
     "analysis/v03-audit/iteration-02/audit_v03_v2/equal_slot_builds_v2.json.gz.b64": {
       "encoding": "base64(gzip(bytes))",
       "textSha256": "fb477c835fb3eab37f3131586ee9d53edde9f9f8717faced4211671baa628772",
       "decodedGzipSha256": "6403a0a041c9fe7c3869fa5ad59e3f12f945d226af6d6be1bd7f9d1b0cb729be",
       "decompressedContentSha256": "acb7b15b4ada578d1f8b630954d08145e89b352cd7f0a17b0a4935d34e53a127",
-      "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/equal_slot_builds_v2.json"
+      "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/equal_slot_builds_v2.json",
+      "repositoryGitBlobSha1": "6e527b870c29bbc8c5a5b46f92986171354a20e6"
     },
     "analysis/v03-audit/iteration-02/audit_v03_v2/sim_results_v2.json.gz.b64": {
       "encoding": "base64(gzip(bytes))",
       "textSha256": "10a0fc6dd3107c0cfb79262295db495dcc4c1ae3d29cbaa68c19b0b56cb13ada",
       "decodedGzipSha256": "3e167875857992499916fc27fe3876875c60d59ff6751cf6badcd705b0b657e5",
       "decompressedContentSha256": "2c0dfb0b494a8eca59d4ac348966f21b159b82134be36cfbee50da9543a53394",
-      "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/sim_results_v2.json.gz"
+      "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/sim_results_v2.json.gz",
+      "repositoryGitBlobSha1": "be4e3a5416868a20b6309d98589ee29d92361ea0"
     },
     "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2.json.gz.b64": {
       "encoding": "base64(gzip(bytes))",
       "textSha256": "892353540eaaa3704dc23a46971bf3b2f2ffc776ae0adbea2f4aec3332b71b6c",
       "decodedGzipSha256": "077b5997b51ec3249bea362e41a2290aefdc0c3fde8e10ca643473e90340c497",
       "decompressedContentSha256": "5bce20cffb50d1a2f2958600ec8bd42843af1c75d9351f0cf0764871b93cc6f5",
-      "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2.json"
+      "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2.json",
+      "repositoryGitBlobSha1": "235f3648a450d031096153843bacc940b7c46c80"
     },
     "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2_preview_initial.json.gz.b64": {
       "encoding": "base64(gzip(bytes))",
       "textSha256": "fd8f21eaab41e6923e16de8d2f9b93e6dbe6e530396613b06d835b1266b68325",
       "decodedGzipSha256": "bd54a0a61b2c52af859f6043c8f3c4746b55373c1b5f48f7308993b32c7ee7c8",
       "decompressedContentSha256": "a83c8b07f5dce92c0666eafc5e0f26f36ee6dd1ec7fa1915fd0b7e26c3503a1a",
-      "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2_preview_initial.json"
+      "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2_preview_initial.json",
+      "repositoryGitBlobSha1": "bdc4d7dc44fa1a496e6e73aac9b40538c1905e81"
     }
   },
   "search": {
@@ -408,6 +413,7 @@
     "totalTests": 29,
     "allPassed": true,
     "fullLog": "analysis/v03-audit/iteration-02/audit_v03_v2/test_results_v2.txt"
-  }
+  },
+  "repositoryTextEncodingNote": "SHA-256 entries identify local generated files. UTF-8 text files may have platform line-ending normalization in the repository; the five Base64(gzip) result payloads were read back and their Git blob SHA-1 values match exactly."
 }
 
