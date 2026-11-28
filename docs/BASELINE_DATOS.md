@@ -7,6 +7,8 @@
 
 El archivo `arcos/arcos.json` declara esquema 1 y contiene 108 registros base. El ID 0 es un registro vacío; quedan **107 arcos**. En total hay **735 registros de nivel** distribuidos entre las ramas.
 
+El inventario tabular por arco está publicado en [`reference/arcos_ultima_mejora.csv`](../reference/arcos_ultima_mejora.csv). Incluye el último nivel registrado de las 107 ramas, sus cuatro cargas, raw, afinidad, elemento, slots y disponibilidad de recubrimientos. No contiene las 735 filas completas de progresión.
+
 ### Distribución del último registro de cada rama
 
 | Categoría registrada | Cantidad |
