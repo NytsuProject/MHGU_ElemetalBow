@@ -18,6 +18,10 @@ El proyecto conservará cuatro identidades de disparo —Rapid, Pierce, Spread y
 - La propuesta de balance por fases está en [Diseño de balance](docs/DISENO_BALANCE.md).
 - La secuencia prevista para editar y probar los archivos está en [Plan de implementación](docs/IMPLEMENTACION.md).
 
+## Seguimiento
+
+La primera tarea de implementación está en [Issue #1 — v0.1](https://github.com/NytsuProject/MHGU_ElemetalBow/issues/1). El proyecto está todavía en fase documental: no hay parche instalado ni recursos del juego modificados.
+
 ## Principios
 
 1. **Especialización:** raw alto sin elemento frente a elemento alto con raw reducido.
