@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "runUtc": "2026-11-28T16:54:49.129349+00:00",
+  "runUtc": "2026-11-28T17:03:08.637185+00:00",
   "python": "3.13.17",
   "platform": "Windows-10-10.0.19044-SP0",
   "reference": {
@@ -206,16 +206,16 @@
   "resultSha256": {
     "analysis/v03-audit/iteration-02/audit_v03_v2/baseline_comparison_v2.json": "4809208064c61e6d1f035bd38c511f98990d192a5bea63ac86fe7fc62411f820",
     "analysis/v03-audit/iteration-02/audit_v03_v2/equal_slot_builds_v2.json": "acb7b15b4ada578d1f8b630954d08145e89b352cd7f0a17b0a4935d34e53a127",
-    "analysis/v03-audit/iteration-02/audit_v03_v2/equal_slot_builds_v2.json.gz.b64": "0cb960137e9cb801586fb9df86c3fb4fb5d793b4ec242939b74f4a16ccd97dff",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/equal_slot_builds_v2.json.gz.b64": "fb477c835fb3eab37f3131586ee9d53edde9f9f8717faced4211671baa628772",
     "analysis/v03-audit/iteration-02/audit_v03_v2/real_builds_v2.json": "96172769a2efa53676cd5132b1dccb7026185f6394fc1eea5f5a80c35ec6a018",
     "analysis/v03-audit/iteration-02/audit_v03_v2/real_builds_v2.json.gz": "b41621abfcf38990342ef7750fd155c7f09f2b26156ae4053dee1805ac2da4da",
-    "analysis/v03-audit/iteration-02/audit_v03_v2/real_builds_v2.json.gz.b64": "9d7d263a1d80450697269478bd7423e5bbd75cfc90a89588191792a26414f013",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/real_builds_v2.json.gz.b64": "58f4149c7d09510a61d73d297e93f9b93c9b9e412346ede0a98c416038a1f4cc",
     "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2.json": "5bce20cffb50d1a2f2958600ec8bd42843af1c75d9351f0cf0764871b93cc6f5",
-    "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2.json.gz.b64": "c4320bcc1539bc433cd21e679ad3711ecc9c3fae5298a3cd5f791e51203d168e",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2.json.gz.b64": "892353540eaaa3704dc23a46971bf3b2f2ffc776ae0adbea2f4aec3332b71b6c",
     "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2_preview_initial.json": "a83c8b07f5dce92c0666eafc5e0f26f36ee6dd1ec7fa1915fd0b7e26c3503a1a",
-    "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2_preview_initial.json.gz.b64": "1260832d6d85760041e0489f2271d8be5f3dafd2d6602e9808fabdca5948c77d",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2_preview_initial.json.gz.b64": "fd8f21eaab41e6923e16de8d2f9b93e6dbe6e530396613b06d835b1266b68325",
     "analysis/v03-audit/iteration-02/audit_v03_v2/sim_results_v2.json.gz": "3e167875857992499916fc27fe3876875c60d59ff6751cf6badcd705b0b657e5",
-    "analysis/v03-audit/iteration-02/audit_v03_v2/sim_results_v2.json.gz.b64": "a76d754ec1b321b6fffc4ab28af042a28742cc4c6cb94abb3a208bf15bc642ef",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sim_results_v2.json.gz.b64": "10a0fc6dd3107c0cfb79262295db495dcc4c1ae3d29cbaa68c19b0b56cb13ada",
     "analysis/v03-audit/iteration-02/audit_v03_v2/sim_results_v2_index.json": "ba4b58453026db5c6df453c260da195506a901c4d9089a075308c637464bb585",
     "analysis/v03-audit/iteration-02/audit_v03_v2/test_results_v2.txt": "a6c553888ae4d61a6009fa6264eef923390923a92453e48771e6ae883cf6ec35"
   },
@@ -225,16 +225,16 @@
     "analysis/v03-audit/iteration-02/README.md": "9c0cac1086d85bc626bc57efd2d33ced18e258e59ab4248c21be89633f9215e8",
     "analysis/v03-audit/iteration-02/audit_v03_v2/baseline_comparison_v2.json": "4809208064c61e6d1f035bd38c511f98990d192a5bea63ac86fe7fc62411f820",
     "analysis/v03-audit/iteration-02/audit_v03_v2/equal_slot_builds_v2.json": "acb7b15b4ada578d1f8b630954d08145e89b352cd7f0a17b0a4935d34e53a127",
-    "analysis/v03-audit/iteration-02/audit_v03_v2/equal_slot_builds_v2.json.gz.b64": "0cb960137e9cb801586fb9df86c3fb4fb5d793b4ec242939b74f4a16ccd97dff",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/equal_slot_builds_v2.json.gz.b64": "fb477c835fb3eab37f3131586ee9d53edde9f9f8717faced4211671baa628772",
     "analysis/v03-audit/iteration-02/audit_v03_v2/real_builds_v2.json": "96172769a2efa53676cd5132b1dccb7026185f6394fc1eea5f5a80c35ec6a018",
     "analysis/v03-audit/iteration-02/audit_v03_v2/real_builds_v2.json.gz": "b41621abfcf38990342ef7750fd155c7f09f2b26156ae4053dee1805ac2da4da",
-    "analysis/v03-audit/iteration-02/audit_v03_v2/real_builds_v2.json.gz.b64": "9d7d263a1d80450697269478bd7423e5bbd75cfc90a89588191792a26414f013",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/real_builds_v2.json.gz.b64": "58f4149c7d09510a61d73d297e93f9b93c9b9e412346ede0a98c416038a1f4cc",
     "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2.json": "5bce20cffb50d1a2f2958600ec8bd42843af1c75d9351f0cf0764871b93cc6f5",
-    "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2.json.gz.b64": "c4320bcc1539bc433cd21e679ad3711ecc9c3fae5298a3cd5f791e51203d168e",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2.json.gz.b64": "892353540eaaa3704dc23a46971bf3b2f2ffc776ae0adbea2f4aec3332b71b6c",
     "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2_preview_initial.json": "a83c8b07f5dce92c0666eafc5e0f26f36ee6dd1ec7fa1915fd0b7e26c3503a1a",
-    "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2_preview_initial.json.gz.b64": "1260832d6d85760041e0489f2271d8be5f3dafd2d6602e9808fabdca5948c77d",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2_preview_initial.json.gz.b64": "fd8f21eaab41e6923e16de8d2f9b93e6dbe6e530396613b06d835b1266b68325",
     "analysis/v03-audit/iteration-02/audit_v03_v2/sim_results_v2.json.gz": "3e167875857992499916fc27fe3876875c60d59ff6751cf6badcd705b0b657e5",
-    "analysis/v03-audit/iteration-02/audit_v03_v2/sim_results_v2.json.gz.b64": "a76d754ec1b321b6fffc4ab28af042a28742cc4c6cb94abb3a208bf15bc642ef",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sim_results_v2.json.gz.b64": "10a0fc6dd3107c0cfb79262295db495dcc4c1ae3d29cbaa68c19b0b56cb13ada",
     "analysis/v03-audit/iteration-02/audit_v03_v2/sim_results_v2_index.json": "ba4b58453026db5c6df453c260da195506a901c4d9089a075308c637464bb585",
     "analysis/v03-audit/iteration-02/audit_v03_v2/test_results_v2.txt": "a6c553888ae4d61a6009fa6264eef923390923a92453e48771e6ae883cf6ec35",
     "analysis/v03-audit/iteration-02/docs/AUDITORIA_FINAL_V03.md": "8114f3edcf2d6628e5a25bab797453d9584ce4f49d1f96198b5271f84cfa1112",
@@ -251,33 +251,38 @@
   "repositoryTransportPayloads": {
     "analysis/v03-audit/iteration-02/audit_v03_v2/real_builds_v2.json.gz.b64": {
       "encoding": "base64(gzip(bytes))",
+      "textSha256": "58f4149c7d09510a61d73d297e93f9b93c9b9e412346ede0a98c416038a1f4cc",
       "decodedGzipSha256": "b41621abfcf38990342ef7750fd155c7f09f2b26156ae4053dee1805ac2da4da",
       "decompressedContentSha256": "96172769a2efa53676cd5132b1dccb7026185f6394fc1eea5f5a80c35ec6a018",
       "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/real_builds_v2.json.gz"
     },
     "analysis/v03-audit/iteration-02/audit_v03_v2/equal_slot_builds_v2.json.gz.b64": {
       "encoding": "base64(gzip(bytes))",
+      "textSha256": "fb477c835fb3eab37f3131586ee9d53edde9f9f8717faced4211671baa628772",
       "decodedGzipSha256": "6403a0a041c9fe7c3869fa5ad59e3f12f945d226af6d6be1bd7f9d1b0cb729be",
       "decompressedContentSha256": "acb7b15b4ada578d1f8b630954d08145e89b352cd7f0a17b0a4935d34e53a127",
-      "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/equal_slot_builds_v2.json.gz"
+      "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/equal_slot_builds_v2.json"
     },
     "analysis/v03-audit/iteration-02/audit_v03_v2/sim_results_v2.json.gz.b64": {
       "encoding": "base64(gzip(bytes))",
+      "textSha256": "10a0fc6dd3107c0cfb79262295db495dcc4c1ae3d29cbaa68c19b0b56cb13ada",
       "decodedGzipSha256": "3e167875857992499916fc27fe3876875c60d59ff6751cf6badcd705b0b657e5",
       "decompressedContentSha256": "2c0dfb0b494a8eca59d4ac348966f21b159b82134be36cfbee50da9543a53394",
       "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/sim_results_v2.json.gz"
     },
     "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2.json.gz.b64": {
       "encoding": "base64(gzip(bytes))",
+      "textSha256": "892353540eaaa3704dc23a46971bf3b2f2ffc776ae0adbea2f4aec3332b71b6c",
       "decodedGzipSha256": "077b5997b51ec3249bea362e41a2290aefdc0c3fde8e10ca643473e90340c497",
       "decompressedContentSha256": "5bce20cffb50d1a2f2958600ec8bd42843af1c75d9351f0cf0764871b93cc6f5",
-      "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2.json.gz"
+      "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2.json"
     },
     "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2_preview_initial.json.gz.b64": {
       "encoding": "base64(gzip(bytes))",
+      "textSha256": "fd8f21eaab41e6923e16de8d2f9b93e6dbe6e530396613b06d835b1266b68325",
       "decodedGzipSha256": "bd54a0a61b2c52af859f6043c8f3c4746b55373c1b5f48f7308993b32c7ee7c8",
       "decompressedContentSha256": "a83c8b07f5dce92c0666eafc5e0f26f36ee6dd1ec7fa1915fd0b7e26c3503a1a",
-      "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2_preview_initial.json.gz"
+      "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2_preview_initial.json"
     }
   },
   "search": {
