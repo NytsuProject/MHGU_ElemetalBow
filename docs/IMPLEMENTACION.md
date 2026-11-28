@@ -25,7 +25,7 @@ Para cada rama elemental, leer el elemento de su mejora final y elegir el factor
 - 31–40: ×1.50
 - >40: ×1.30
 
-Aplicar raw ×0.70 y el mismo factor elemental en cada nivel. Redondear al entero más cercano y mantener los demás campos intactos.
+Aplicar raw ×0.70 y el mismo factor elemental en cada nivel. Redondear al entero más cercano (mitades hacia arriba) y mantener los demás campos intactos.
 
 Para Heavy con elemento, fijar el valor testimonial en 3 en cada nivel donde el elemento exista; conservar tipo y raw. No modificar raw puro ni Blast en esta pasada.
 
