@@ -90,9 +90,29 @@ La regla busca tres cosas: reducir la ventaja raw de un arco elemental en una bu
 
 Las seis armas clasificadas como Explosión quedan fuera de las reglas de Fuego/Agua/Hielo/Trueno/Dragón. Explosión es un estado/efecto distinto y se revisará por separado para no tratar su valor como elemento normal.
 
-### 4.4 No cambiar cargas por cambiar
+### 4.4 Identidad de disparo fija: cuarta carga igual a tercera
 
-En la primera pasada se conservan los patrones de carga existentes. Solo se tocarán si, al ordenar las opciones, un tipo de flecha o una combinación elemental sigue sin una alternativa razonable. Así reducimos el número de variables por versión.
+La identidad de cada arco la define el tipo de la **tercera carga**. La cuarta carga no debe cambiar de familia de flecha al activar Load Up.
+
+Regla obligatoria para todos los niveles de todas las ramas:
+
+- Si existe `carga4_tipo`, establecer `carga4_tipo = carga3_tipo`.
+- Conservar `carga4_nivel`: la cuarta carga puede seguir siendo una carga más potente, pero debe conservar el mismo tipo de flecha que la tercera.
+- Sincronizar el campo codificado `carga4_raw` con el nuevo tipo y el nivel conservado, una vez confirmado el encoder binario. No se debe cambiar solo el campo descriptivo y dejar un valor binario antiguo.
+- Si `carga4_tipo` no existe en el registro original, dejar la cuarta carga ausente. No inventar una cuarta carga donde el juego no la define.
+- Aplicar esta regla desde el primer nivel de la rama, no solo en su mejora final.
+
+Así, un arco Rapid sigue siendo Rapid con y sin Load Up; la habilidad mejora el acceso a una cuarta carga, no cambia la especialidad del arma.
+
+### 4.5 Rebalanceo de toda la progresión
+
+Los ajustes de raw, elemento, recubrimientos y patrón de cargas se aplican a **cada registro de nivel** de cada rama.
+
+La clasificación raw/elemental de una rama se define por su mejora final, pero la modificación se propaga a todos sus niveles. Se conserva cualquier valor cero: una mejora temprana sin elemento no recibe elemento inventado. Cuando el elemento ya existe, se aplica el ajuste elemental definido para esa rama.
+
+La primera pasada no se limitará a comparar las armas finales. También revisará las opciones tempranas e intermedias para que haya alternativas raw y elementales utilizables durante la progresión. La calidad de una rama no se decidirá únicamente por su valor final: se debe evitar que sus mejoras intermedias queden obsoletas frente a una rama disponible mucho antes.
+
+La tabla completa de niveles es la fuente de trabajo; `reference/arcos_ultima_mejora.csv` es solo un resumen de las mejoras finales y no sirve como único archivo de edición.
 
 ## 5. Recubrimientos
 
@@ -158,7 +178,7 @@ Para evitar que el arco quede por encima del resto de armas:
 
 No se hará una batería de simulaciones ni una optimización exhaustiva. Se trabajará con versiones pequeñas:
 
-1. **v0.1 — base jugable:** disponibilidad/capacidad de recubrimientos y estadísticas raw/elemento por rama.
+1. **v0.1 — base jugable:** aplicar raw/elemento y recubrimientos a todos los niveles de las 107 ramas; fijar el tipo de la cuarta carga al de la tercera en cada registro que ya tenga cuarta carga.
 2. **v0.2 — habilidad de tipo de flecha:** aplicar el ×1.10 elemental cuando esté activa la habilidad correspondiente, si la ruta técnica de Recomp permite modificar esa parte de la fórmula de forma aislada.
 3. **v0.3 — cobertura:** corregir las combinaciones de elemento/tipo de flecha que sigan sin opción.
 4. **v0.4 — armaduras:** revisar puntos de habilidad de piezas artillero cuando se disponga de sus tablas.
