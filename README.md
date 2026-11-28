@@ -31,7 +31,7 @@ La primera tarea de implementación está en [Issue #1 — v0.1](https://github.
 3. **Progresión completa:** se editarán todos los niveles de las 107 ramas, desde la primera mejora hasta el máximo.
 4. **Identidad estable:** la cuarta carga conservará el tipo de la tercera, con o sin Load Up.
 5. **Balance global:** no se aumentarán indiscriminadamente los hitzones ni se aplicarán multiplicadores de raw a todo el daño elemental.
-5. **Iteración rápida:** cambios pequeños, identificables y fáciles de revertir.
+6. **Iteración rápida:** cambios pequeños, identificables y fáciles de revertir.
 
 ## Alcance de la primera versión
 
