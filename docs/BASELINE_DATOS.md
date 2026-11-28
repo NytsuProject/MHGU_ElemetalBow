@@ -24,17 +24,29 @@ El inventario tabular por arco está publicado en [`reference/arcos_ultima_mejor
 
 Explosión se conserva como una categoría separada: no se suma a Fuego/Agua/Hielo/Trueno/Dragón para definir arcos elementales.
 
-### Tipo del cuarto disparo registrado
+### Tipo de disparo que define la identidad: tercera carga
 
-| Tipo | Arcos |
+La tercera carga será la referencia para clasificar el arco, porque su tipo permanece constante en toda la rama. En la última mejora de cada una de las 107 ramas:
+
+| Tipo de identidad | Arcos |
+|---|---:|
+| Rapid | 37 |
+| Spread | 30 |
+| Pierce | 29 |
+| Heavy | 11 |
+| **Total** | **107** |
+
+### Cuarta carga original (antes del rebalanceo)
+
+| Tipo de cuarta carga original | Arcos |
 |---|---:|
 | Rapid | 32 |
 | Pierce | 32 |
 | Spread | 22 |
 | Heavy | 18 |
-| Sin tipo en el cuarto registro | 3 |
+| Sin cuarta carga definida en la última mejora | 3 |
 
-Esto describe únicamente el cuarto registro de carga del último nivel extraído, no la disponibilidad real de cada arco sin considerar Load Up ni estilos.
+Esta distribución es solo la fotografía del archivo original antes del cambio. No se usará para definir la identidad: la cuarta carga se hará coincidir con la tercera en todos los registros que ya tengan cuarto disparo.
 
 ### Recubrimientos disponibles en el último nivel
 
@@ -72,18 +84,20 @@ No son nerfs ni buffs ya aprobados:
 La utilidad real de cada candidato depende también de sus cuatro cargas, afinidad, recubrimientos, slots, requisitos de Load Up y estilo de juego.
 
 
-### Cobertura elemento × tipo del cuarto disparo
+### Cobertura elemento × identidad de arco (tercera carga)
 
-Conteo de arcos por tipo del cuarto registro. Explosión se deja separada y las tres ramas sin tipo en el cuarto registro no se incluyen aquí.
+Conteo de las últimas mejoras por tipo de la tercera carga. Esta será la matriz que define la identidad de cada arco después de alinear cuarta con tercera. Explosión se mantiene separada de los cinco elementos normales.
 
 | Tipo | Raw (sin elemento) | Fuego | Agua | Hielo | Trueno | Dragón | Explosión | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Rapid | 11 | 2 | 2 | 6 | 5 | 4 | 2 | 32 |
-| Spread | 10 | 0 | 3 | 2 | 2 | 4 | 1 | 22 |
-| Pierce | 14 | 5 | 4 | 2 | 4 | 1 | 2 | 32 |
-| Heavy | 9 | 3 | 1 | 2 | 0 | 2 | 1 | 18 |
+| Rapid | 18 | 1 | 4 | 3 | 5 | 4 | 2 | 37 |
+| Spread | 11 | 4 | 4 | 2 | 4 | 2 | 3 | 30 |
+| Pierce | 11 | 3 | 1 | 5 | 4 | 4 | 1 | 29 |
+| Heavy | 6 | 2 | 1 | 1 | 0 | 1 | 0 | 11 |
 
-Los huecos más evidentes en el cuarto registro son **Spread/Fuego** y **Heavy/Trueno** (cero arcos en ambos casos). Agua también tiene poca cobertura Heavy (un arco), y Dragón tiene poca cobertura Pierce (un arco). Son prioridades para revisar ramas y asignaciones; no implica que las otras cargas de esas armas tampoco tengan esas familias.
+Los principales huecos de especialización por tipo son **Heavy/Trueno** (ninguna rama), **Pierce/Agua** (una), y las combinaciones Heavy/Agua, Heavy/Hielo y Heavy/Dragón (una cada una). Heavy también tiene menos ramas totales que los otros tipos, así que será prioridad ampliar sus opciones sin subir su potencia de forma indiscriminada.
+
+La matriz no exige que cada tipo tenga igual cantidad de armas: sirve para localizar dónde falta variedad, no para forzar una distribución idéntica.
 
 ## 2. Hitzones
 
