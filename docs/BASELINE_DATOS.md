@@ -122,3 +122,49 @@ Hash SHA-256 del archivo recibido `datos_juego.rar`:
 ```
 
 No se publican aquí los binarios originales del juego. Este documento conserva las cifras agregadas necesarias para orientar el diseño y deja explícitas las incertidumbres.
+
+
+## 5. Progresión completa y coherencia de cargas
+
+La lectura directa de `arcos/arcos_niveles.csv` del archivo aportado confirma **736 filas contando el registro vacío ID 0**, es decir, **735 registros reales** para **107 ramas**. Cada rama tiene entre 3 y 15 niveles; por tanto, el balance debe editar todas las filas reales y no únicamente las 107 mejoras finales.
+
+### Consistencia de especialidad
+
+En el dataset, el tipo de la tercera carga no cambia dentro de ninguna de las 107 ramas. El tipo de elemento tampoco cambia dentro de una rama. Esto permite conservar una identidad estable por arco durante toda su progresión.
+
+La cuarta carga es distinta en muchos registros:
+
+- 717 registros reales tienen definidos los tipos de carga 3 y 4.
+- En **471 de esos 717 registros**, la cuarta carga cambia el tipo de disparo respecto a la tercera.
+- Esos cambios afectan a **69 de las 107 ramas**.
+- Los otros 246 registros ya coinciden.
+- Hay 18 registros sin tipo de cuarta carga, distribuidos en cuatro ramas; se conservan como ausentes y no se les inventa una cuarta carga.
+
+### Regla que se aplicará
+
+Para cada fila de progresión que tenga cuarta carga:
+
+`carga4_tipo_nuevo = carga3_tipo`
+
+Se conserva el nivel de la cuarta carga. Si la tercera es Rapid 4 y la cuarta era Spread 4, la cuarta pasará a Rapid 4; si la cuarta era Spread 5, pasará a Rapid 5. El objetivo es mantener el valor/carga desbloqueado sin cambiar la familia de flecha.
+
+El campo `carga4_raw` también debe actualizarse mediante el encoder correcto. No basta con cambiar el nombre del tipo en el CSV si el dato binario continúa codificando el disparo anterior.
+
+### Datos que justifican el alcance
+
+| Raridad registrada | Registros de nivel | Ramas |
+|---:|---:|---:|
+| 1 | 81 | 9 |
+| 2 | 106 | 14 |
+| 3 | 121 | 19 |
+| 4 | 54 | 9 |
+| 5 | 35 | 6 |
+| 6 | 56 | 11 |
+| 7 | 56 | 11 |
+| 8 | 6 | 2 |
+| 9 | 9 | 3 |
+| 10 | 21 | 7 |
+| 11 | 190 | 16 |
+| **Total** | **735** | **107** |
+
+La raridad se conserva como dato de organización. La comprobación de progreso debe cubrir las opciones iniciales, intermedias y finales de cada rama; no se asumirá que retocar la mejora final automáticamente hace viable toda la ruta.
