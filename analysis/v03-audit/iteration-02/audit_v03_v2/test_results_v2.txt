@@ -1,0 +1,45 @@
+### Bateria anterior: test_damage_model_audit.py
+test_c4_changes_type_only_and_preserves_its_level (test_damage_model_audit.DamageFormulaFixtures.test_c4_changes_type_only_and_preserves_its_level) ... ok
+test_charge_physical_and_elemental_coefficients (test_damage_model_audit.DamageFormulaFixtures.test_charge_physical_and_elemental_coefficients) ... ok
+test_coatings_are_applied_to_only_their_component (test_damage_model_audit.DamageFormulaFixtures.test_coatings_are_applied_to_only_their_component) ... ok
+test_critical_boost_and_critical_element_are_separate (test_damage_model_audit.DamageFormulaFixtures.test_critical_boost_and_critical_element_are_separate) ... ok
+test_critical_element_and_hit_zone_order_fixture (test_damage_model_audit.DamageFormulaFixtures.test_critical_element_and_hit_zone_order_fixture) ... ok
+test_distributed_hitzones_are_taken_per_impact (test_damage_model_audit.DamageFormulaFixtures.test_distributed_hitzones_are_taken_per_impact) ... ok
+test_element_skill_plus_global_cap (test_damage_model_audit.DamageFormulaFixtures.test_element_skill_plus_global_cap) ... ok
+test_elemental_coating_depletes_after_twenty_releases (test_damage_model_audit.DamageFormulaFixtures.test_elemental_coating_depletes_after_twenty_releases) ... ok
+test_motion_values_for_all_shot_patterns (test_damage_model_audit.DamageFormulaFixtures.test_motion_values_for_all_shot_patterns) ... ok
+test_power_shot_is_followup_using_next_charge_not_the_c4_record_itself (test_damage_model_audit.DamageFormulaFixtures.test_power_shot_is_followup_using_next_charge_not_the_c4_record_itself) ... ok
+test_raw_element_rounding_fixture_and_separate_hitzones (test_damage_model_audit.DamageFormulaFixtures.test_raw_element_rounding_fixture_and_separate_hitzones) ... ok
+test_true_shot_up_and_valor_extra_are_raw_only (test_damage_model_audit.DamageFormulaFixtures.test_true_shot_up_and_valor_extra_are_raw_only) ... ok
+test_zero_element_raw_heavy_and_negative_affinity (test_damage_model_audit.DamageFormulaFixtures.test_zero_element_raw_heavy_and_negative_affinity) ... ok
+test_paired_builds_are_legal_and_use_equal_jewel_slots (test_damage_model_audit.RealBuildFixtures.test_paired_builds_are_legal_and_use_equal_jewel_slots) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.265s
+
+OK
+EXIT_CODE=0
+
+### Iteracion 02: test_audit_iteration_02.py
+test_actual_element_skill_tier_changes_element_damage (test_audit_iteration_02.DamageAndSensitivityTests.test_actual_element_skill_tier_changes_element_damage) ... ok
+test_c4_retype_applies_to_raw_and_elemental_without_changing_level (test_audit_iteration_02.DamageAndSensitivityTests.test_c4_retype_applies_to_raw_and_elemental_without_changing_level) ... ok
+test_generated_builds_have_five_craftable_pieces_and_legal_jewel_placements (test_audit_iteration_02.DamageAndSensitivityTests.test_generated_builds_have_five_craftable_pieces_and_legal_jewel_placements) ... ok
+test_pair_artifact_has_both_modalities_and_equal_spend (test_audit_iteration_02.DamageAndSensitivityTests.test_pair_artifact_has_both_modalities_and_equal_spend) ... ok
+test_power_shot_uses_next_charge_and_explicit_config_has_no_state_leak (test_audit_iteration_02.DamageAndSensitivityTests.test_power_shot_uses_next_charge_and_explicit_config_has_no_state_leak) ... ok
+test_sensitivity_artifacts_recalculate_75_matchups_per_mode_and_config (test_audit_iteration_02.DamageAndSensitivityTests.test_sensitivity_artifacts_recalculate_75_matchups_per_mode_and_config) ... ok
+test_v03_defaults_match_original_model_for_all_nineteen_profiles (test_audit_iteration_02.DamageAndSensitivityTests.test_v03_defaults_match_original_model_for_all_nineteen_profiles) ... ok
+test_attack_plus_one_does_not_meet_attack_plus_two (test_audit_iteration_02.ObjectiveTierTests.test_attack_plus_one_does_not_meet_attack_plus_two) ... ok
+test_attack_plus_two_meets_target_and_reports_its_effect (test_audit_iteration_02.ObjectiveTierTests.test_attack_plus_two_meets_target_and_reports_its_effect) ... ok
+test_inactive_skill_gets_no_fulfillment_or_coverage (test_audit_iteration_02.ObjectiveTierTests.test_inactive_skill_gets_no_fulfillment_or_coverage) ... ok
+test_optimizer_ranks_target_tier_above_lower_tier (test_audit_iteration_02.ObjectiveTierTests.test_optimizer_ranks_target_tier_above_lower_tier) ... ok
+test_tree_with_multiple_thresholds_selects_actual_tier (test_audit_iteration_02.ObjectiveTierTests.test_tree_with_multiple_thresholds_selects_actual_tier) ... ok
+test_jewel_sizes_must_fit_the_equipment_slot_capacity (test_audit_iteration_02.PairAndSlotTests.test_jewel_sizes_must_fit_the_equipment_slot_capacity) ... ok
+test_pair_match_does_not_call_lower_tier_equivalent (test_audit_iteration_02.PairAndSlotTests.test_pair_match_does_not_call_lower_tier_equivalent) ... ok
+test_pair_selector_prefers_exact_tiers_and_equal_slot_spend (test_audit_iteration_02.PairAndSlotTests.test_pair_selector_prefers_exact_tiers_and_equal_slot_spend) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.055s
+
+OK
+EXIT_CODE=0
+
