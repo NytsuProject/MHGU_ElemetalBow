@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 Servidor web ligero de descargas y consulta rápida para la base de datos de Armaduras y Joyas de MHGU.
-Escucha en 0.0.0.0:8000 (compatible con vista previa en navegador) y ofrece botones de descarga
-directa con Content-Disposition: attachment para SQLite, paquete ZIP completo, CSV y JSON.
+Escucha en 0.0.0.0:8000 y utiliza enlaces con target="_blank" + respaldo directo a GitHub (main)
+para evitar el bloqueo de descargas dentro de iframes con sandbox (sin allow-downloads).
 """
 
 from __future__ import annotations
@@ -20,38 +20,78 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 DOCS_DIR = ROOT / "docs"
 DB_PATH = DATA_DIR / "mhgu_armaduras_joyas.sqlite"
+GH_RAW_BASE = "https://github.com/NytsuProject/MHGU_ElemetalBow/raw/main/data"
 
-DOWNLOAD_FILES: dict[str, tuple[Path, str]] = {
+DOWNLOAD_FILES: dict[str, tuple[Path, str, str]] = {
     "mhgu_armaduras_joyas.sqlite": (
         DATA_DIR / "mhgu_armaduras_joyas.sqlite",
-        "application/vnd.sqlite3",
+        "application/octet-stream",
+        f"{GH_RAW_BASE}/mhgu_armaduras_joyas.sqlite",
+    ),
+    "mhgu_armaduras_joyas_pack.zip": (
+        DATA_DIR / "mhgu_armaduras_joyas_pack.zip",
+        "application/zip",
+        f"{GH_RAW_BASE}/mhgu_armaduras_joyas_pack.zip",
     ),
     "mhgu_elemental_bow.sqlite": (
         DATA_DIR / "mhgu_elemental_bow.sqlite",
-        "application/vnd.sqlite3",
+        "application/octet-stream",
+        f"{GH_RAW_BASE}/mhgu_elemental_bow.sqlite",
     ),
-    "armaduras_artillero.csv": (DATA_DIR / "csv" / "armaduras_artillero.csv", "text/csv; charset=utf-8"),
-    "armaduras_familias.csv": (DATA_DIR / "csv" / "armaduras_familias.csv", "text/csv; charset=utf-8"),
+    "armaduras_artillero.csv": (
+        DATA_DIR / "csv" / "armaduras_artillero.csv",
+        "text/csv; charset=utf-8",
+        f"{GH_RAW_BASE}/csv/armaduras_artillero.csv",
+    ),
+    "armaduras_familias.csv": (
+        DATA_DIR / "csv" / "armaduras_familias.csv",
+        "text/csv; charset=utf-8",
+        f"{GH_RAW_BASE}/csv/armaduras_familias.csv",
+    ),
     "armadura_puntos_habilidad.csv": (
         DATA_DIR / "csv" / "armadura_puntos_habilidad.csv",
         "text/csv; charset=utf-8",
+        f"{GH_RAW_BASE}/csv/armadura_puntos_habilidad.csv",
     ),
-    "armadura_materiales.csv": (DATA_DIR / "csv" / "armadura_materiales.csv", "text/csv; charset=utf-8"),
-    "joyas.csv": (DATA_DIR / "csv" / "joyas.csv", "text/csv; charset=utf-8"),
-    "joya_recetas.csv": (DATA_DIR / "csv" / "joya_recetas.csv", "text/csv; charset=utf-8"),
-    "arboles_habilidad.csv": (DATA_DIR / "csv" / "arboles_habilidad.csv", "text/csv; charset=utf-8"),
-    "habilidades_activadas.csv": (DATA_DIR / "csv" / "habilidades_activadas.csv", "text/csv; charset=utf-8"),
+    "armadura_materiales.csv": (
+        DATA_DIR / "csv" / "armadura_materiales.csv",
+        "text/csv; charset=utf-8",
+        f"{GH_RAW_BASE}/csv/armadura_materiales.csv",
+    ),
+    "joyas.csv": (
+        DATA_DIR / "csv" / "joyas.csv",
+        "text/csv; charset=utf-8",
+        f"{GH_RAW_BASE}/csv/joyas.csv",
+    ),
+    "joya_recetas.csv": (
+        DATA_DIR / "csv" / "joya_recetas.csv",
+        "text/csv; charset=utf-8",
+        f"{GH_RAW_BASE}/csv/joya_recetas.csv",
+    ),
+    "arboles_habilidad.csv": (
+        DATA_DIR / "csv" / "arboles_habilidad.csv",
+        "text/csv; charset=utf-8",
+        f"{GH_RAW_BASE}/csv/arboles_habilidad.csv",
+    ),
+    "habilidades_activadas.csv": (
+        DATA_DIR / "csv" / "habilidades_activadas.csv",
+        "text/csv; charset=utf-8",
+        f"{GH_RAW_BASE}/csv/habilidades_activadas.csv",
+    ),
     "auditoria_armaduras_joyas.csv": (
         DATA_DIR / "csv" / "auditoria_armaduras_joyas.csv",
         "text/csv; charset=utf-8",
+        f"{GH_RAW_BASE}/csv/auditoria_armaduras_joyas.csv",
     ),
     "armaduras_artillero.json": (
         DATA_DIR / "json" / "armaduras_artillero.json",
         "application/json; charset=utf-8",
+        f"{GH_RAW_BASE}/json/armaduras_artillero.json",
     ),
     "joyas_y_habilidades.json": (
         DATA_DIR / "json" / "joyas_y_habilidades.json",
         "application/json; charset=utf-8",
+        f"{GH_RAW_BASE}/json/joyas_y_habilidades.json",
     ),
 }
 
@@ -64,27 +104,21 @@ def human_size(num_bytes: int) -> str:
     return f"{num_bytes / (1024 * 1024):.2f} MB"
 
 
-def build_zip_bytes() -> bytes:
+def ensure_zip_exists() -> Path:
+    zp = DATA_DIR / "mhgu_armaduras_joyas_pack.zip"
+    if zp.exists():
+        return zp
     buf = io.BytesIO()
     with zipfile.ZipFile(buf, "w", compression=zipfile.ZIP_DEFLATED) as zf:
         zf.write(DATA_DIR / "mhgu_armaduras_joyas.sqlite", "mhgu_armaduras_joyas.sqlite")
         zf.write(DOCS_DIR / "ARMADURAS_Y_JOYAS_ESQUEMA.md", "ARMADURAS_Y_JOYAS_ESQUEMA.md")
-        for key, (fpath, _) in DOWNLOAD_FILES.items():
+        for key, (fpath, _, _) in DOWNLOAD_FILES.items():
             if key.endswith(".csv"):
                 zf.write(fpath, f"csv/{key}")
             elif key.endswith(".json"):
                 zf.write(fpath, f"json/{key}")
-    return buf.getvalue()
-
-
-ZIP_CACHE: bytes | None = None
-
-
-def get_zip_bytes() -> bytes:
-    global ZIP_CACHE
-    if ZIP_CACHE is None:
-        ZIP_CACHE = build_zip_bytes()
-    return ZIP_CACHE
+    zp.write_bytes(buf.getvalue())
+    return zp
 
 
 HTML_TEMPLATE = """<!DOCTYPE html>
@@ -118,13 +152,35 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     .wrap {
       max-width: 1080px;
       margin: 0 auto;
-      padding: 32px 20px 64px;
+      padding: 28px 20px 64px;
+    }
+    .notice {
+      background: rgba(88, 166, 255, 0.12);
+      border: 1px solid rgba(88, 166, 255, 0.4);
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      font-size: 13.5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .notice a {
+      color: #ffffff;
+      background: #1f6feb;
+      padding: 7px 14px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      white-space: nowrap;
     }
     .hero {
       background: linear-gradient(135deg, rgba(240,180,41,0.12), rgba(88,166,255,0.08));
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 28px;
+      padding: 26px;
       margin-bottom: 24px;
     }
     .badge {
@@ -140,11 +196,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     }
     h1 {
       margin: 0 0 8px;
-      font-size: 28px;
+      font-size: 26px;
       letter-spacing: -0.02em;
     }
     .sub {
-      margin: 0 0 22px;
+      margin: 0 0 20px;
       color: var(--muted);
       font-size: 15px;
     }
@@ -210,7 +266,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
       gap: 12px;
     }
     .file-card {
@@ -221,7 +277,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
     }
     .file-name {
       font-weight: 600;
@@ -232,13 +288,18 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       font-size: 12px;
       color: var(--muted);
     }
+    .btn-group {
+      display: flex;
+      gap: 6px;
+      flex-shrink: 0;
+    }
     .dl-small {
-      padding: 7px 12px;
+      padding: 7px 11px;
       border-radius: 8px;
       background: var(--panel-2);
       color: var(--blue);
       text-decoration: none;
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 600;
       border: 1px solid var(--border);
       white-space: nowrap;
@@ -281,6 +342,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 </head>
 <body>
   <div class="wrap">
+    <div class="notice">
+      <span>💡 <strong>Nota:</strong> El visor integrado usa un iframe protegido; todos los botones abren la descarga en una pestaña externa para que tu navegador guarde el archivo sin bloqueo.</span>
+      <a href="./" target="_blank" rel="noopener noreferrer">↗ Abrir portal en pestaña completa</a>
+    </div>
+
     <div class="hero">
       <div class="badge">✓ Triple Validación 100 % (mhgu.db + Kiranico ES + Athena ASS)</div>
       <h1>Base de Datos de Armaduras y Joyas — MHGU Elemental Bow</h1>
@@ -289,14 +355,14 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         (Rango Bajo, Alto, G y Desviantes), las 242 joyas fabricables y los 205 árboles de habilidad.
       </p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="download/mhgu_armaduras_joyas.sqlite" download>
+        <a class="btn btn-primary" href="__GH_SQLITE_URL__" target="_blank" rel="noopener noreferrer">
           ⬇ Descargar Armaduras y Joyas (.sqlite · __STANDALONE_SIZE__)
         </a>
-        <a class="btn btn-zip" href="download/mhgu_armaduras_joyas_pack.zip" download>
+        <a class="btn btn-zip" href="__GH_ZIP_URL__" target="_blank" rel="noopener noreferrer">
           ⬇ Descargar Paquete Completo (.zip · SQLite + CSV + JSON · __ZIP_SIZE__)
         </a>
-        <a class="btn btn-secondary" href="download/mhgu_elemental_bow.sqlite" download>
-          ⬇ Base Unificada Arcos + Monstruos + Armaduras (.sqlite · __UNIFIED_SIZE__)
+        <a class="btn btn-secondary" href="__GH_UNIFIED_URL__" target="_blank" rel="noopener noreferrer">
+          ⬇ Base Unificada Completa (.sqlite · __UNIFIED_SIZE__)
         </a>
       </div>
     </div>
@@ -398,28 +464,34 @@ class DownloadHandler(BaseHTTPRequestHandler):
         route = parsed.path.lstrip("/")
 
         if route == "" or route == "index.html":
+            zp = ensure_zip_exists()
             cards_html = []
-            for fname, (fpath, _) in DOWNLOAD_FILES.items():
-                if fname.endswith(".sqlite"):
+            for fname, (fpath, _, gh_url) in DOWNLOAD_FILES.items():
+                if fname.endswith(".sqlite") or fname.endswith(".zip"):
                     continue
                 sz = human_size(fpath.stat().st_size)
                 fmt_label = "CSV" if fname.endswith(".csv") else "JSON"
                 cards_html.append(
                     f'<div class="file-card">'
                     f'<div><div class="file-name">{fname}</div><div class="file-meta">{fmt_label} · {sz}</div></div>'
-                    f'<a class="dl-small" href="download/{fname}" download>⬇ Descargar</a>'
-                    f"</div>"
+                    f'<div class="btn-group">'
+                    f'<a class="dl-small" href="download/{fname}" target="_blank" rel="noopener noreferrer">⬇ Descargar</a>'
+                    f'<a class="dl-small" href="{gh_url}" target="_blank" rel="noopener noreferrer">GitHub</a>'
+                    f"</div></div>"
                 )
             page = (
                 HTML_TEMPLATE.replace(
                     "__STANDALONE_SIZE__",
                     human_size((DATA_DIR / "mhgu_armaduras_joyas.sqlite").stat().st_size),
                 )
-                .replace("__ZIP_SIZE__", human_size(len(get_zip_bytes())))
+                .replace("__ZIP_SIZE__", human_size(zp.stat().st_size))
                 .replace(
                     "__UNIFIED_SIZE__",
                     human_size((DATA_DIR / "mhgu_elemental_bow.sqlite").stat().st_size),
                 )
+                .replace("__GH_SQLITE_URL__", DOWNLOAD_FILES["mhgu_armaduras_joyas.sqlite"][2])
+                .replace("__GH_ZIP_URL__", DOWNLOAD_FILES["mhgu_armaduras_joyas_pack.zip"][2])
+                .replace("__GH_UNIFIED_URL__", DOWNLOAD_FILES["mhgu_elemental_bow.sqlite"][2])
                 .replace("__FILE_CARDS__", "\n".join(cards_html))
             )
             body = page.encode("utf-8")
@@ -430,25 +502,15 @@ class DownloadHandler(BaseHTTPRequestHandler):
             self.wfile.write(body)
             return
 
-        if route == "download/mhgu_armaduras_joyas_pack.zip":
-            zbytes = get_zip_bytes()
-            self.send_response(200)
-            self.send_header("Content-Type", "application/zip")
-            self.send_header(
-                "Content-Disposition", 'attachment; filename="mhgu_armaduras_joyas_pack.zip"'
-            )
-            self.send_header("Content-Length", str(len(zbytes)))
-            self.end_headers()
-            self.wfile.write(zbytes)
-            return
-
         if route.startswith("download/"):
             fname = route.split("/", 1)[1]
+            ensure_zip_exists()
             if fname in DOWNLOAD_FILES:
-                fpath, ctype = DOWNLOAD_FILES[fname]
+                fpath, ctype, _ = DOWNLOAD_FILES[fname]
                 raw = fpath.read_bytes()
                 self.send_response(200)
                 self.send_header("Content-Type", ctype)
+                self.send_header("Access-Control-Allow-Origin", "*")
                 self.send_header("Content-Disposition", f'attachment; filename="{fname}"')
                 self.send_header("Content-Length", str(len(raw)))
                 self.end_headers()
@@ -485,7 +547,7 @@ class DownloadHandler(BaseHTTPRequestHandler):
                         WHERE es_clave_arco = 1
                         ORDER BY habilidad_positiva_es ASC, ranuras_requeridas DESC
                         LIMIT 40
-                        """
+                        """,
                     )
             else:
                 if q:
@@ -512,7 +574,7 @@ class DownloadHandler(BaseHTTPRequestHandler):
                         WHERE exclusivo_mhxx_jp = 0 AND rareza IN (9, 10, 11)
                         ORDER BY defensa_max DESC, ranuras DESC
                         LIMIT 30
-                        """
+                        """,
                     )
             rows = [dict(r) for r in cur.fetchall()]
             conn.close()
@@ -529,7 +591,7 @@ class DownloadHandler(BaseHTTPRequestHandler):
 
 def main() -> None:
     port = int(os.environ.get("PORT", "8000"))
-    get_zip_bytes()
+    ensure_zip_exists()
     server = ThreadingHTTPServer(("0.0.0.0", port), DownloadHandler)
     print(f"Servidor de descargas activo en http://0.0.0.0:{port}", flush=True)
     server.serve_forever()
