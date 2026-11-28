@@ -1,0 +1,131 @@
+id_monstruo,kiranico_slug,mhgu_db_id,clase,es_monstruo_grande,nombre_es,nombre_kiranico_es,nombre_en,nombre_ja,hp_base,estados_hitzone,tiene_datos_combate
+1,68446,4097,Pequeno,0,Aptonoth,Aptonoth,Aptonoth,アプトノス,0,0,0
+2,6d986,4098,Pequeno,0,Apceros,Apceros,Apceros,アプケロス,0,0,0
+3,67ab6,4099,Pequeno,0,Kelbi,Kelbi,Kelbi,ケルビ,0,0,0
+4,6b496,4100,Pequeno,0,Mosswine,Mosswine,Mosswine,モス,0,0,0
+5,6a356,4101,Pequeno,0,Hornetaur,Hornetaur,Hornetaur,カンタロス,0,0,0
+6,63806,4102,Pequeno,0,Vespoid,Vespoid,Vespoid,ランゴスタ,0,0,0
+7,643d6,4103,Pequeno,0,Felyne,Felyne,Felyne,アイルー,0,0,0
+8,6e3b6,4104,Pequeno,0,Melynx,Melynx,Melynx,メラルー,0,0,0
+9,69046,4105,Pequeno,0,Velociprey,Velociprey,Velociprey,ランポス,0,0,0
+10,65476,4106,Pequeno,0,Genprey,Genprey,Genprey,ゲネポス,0,0,0
+11,60936,4107,Pequeno,0,Ioprey,Ioprey,Ioprey,イーオス,0,0,0
+12,68546,4108,Pequeno,0,Cephalos,Cephalos,Cephalos,ガレオス,0,0,0
+13,6d886,4109,Pequeno,0,Bullfango,Bullfango,Bullfango,ブルファンゴ,0,0,0
+14,679b6,4110,Pequeno,0,Popo,Popo,Popo,ポポ,0,0,0
+15,6b596,4111,Pequeno,0,Giaprey,Giaprey,Giaprey,ギアノス,0,0,0
+16,6a956,4112,Pequeno,0,Anteka,Anteka,Anteka,ガウシカ,0,0,0
+17,63b06,4115,Pequeno,0,Remobra,Remobra,Remobra,ガブラス,0,0,0
+18,64bd6,4116,Pequeno,0,Hermitaur,Hermitaur,Hermitaur,ヤオザミ,0,0,0
+19,6e9b6,4117,Pequeno,0,Ceanataur,Ceanataur,Ceanataur,ガミザミ,0,0,0
+20,69b46,4119,Pequeno,0,Blango,Blango,Blango,ブランゴ,0,0,0
+21,65b76,4121,Pequeno,0,Rhenoplos,Rhenoplos,Rhenoplos,リノプロス,0,0,0
+22,60a36,4122,Pequeno,0,Bnahabra,Bnahabra,Bnahabra,ブナハブラ,0,0,0
+23,68b46,4123,Pequeno,0,Altaroth,Altaroth,Altaroth,オルタロス,0,0,0
+24,6de86,4130,Pequeno,0,Jaggi,Jaggi,Jaggi,ジャギィ,0,0,0
+25,67bb6,4131,Pequeno,0,Jaggia,Jaggia,Jaggia,ジャギィノス,0,0,0
+26,6b396,4135,Pequeno,0,Ludroth,Ludroth,Ludroth,ルドロス,0,0,0
+27,6ad56,4136,Pequeno,0,Uroktor,Uroktor,Uroktor,ウロコトル,0,0,0
+28,63406,4137,Pequeno,0,Slagtoth,Slagtoth,Slagtoth,ズワロポス,0,0,0
+29,634d6,4138,Pequeno,0,Gargwa,Gargwa,Gargwa,ガーグァ,0,0,0
+30,64e46,4140,Pequeno,0,Zamite,Zamite,Zamite,スクアギル,0,0,0
+31,6e8d6,4141,Pequeno,0,Konchu,Konchu,Konchu,クンチュウ,0,0,0
+32,69d96,4142,Pequeno,0,Maccao,Maccao,Maccao,マッカォ,0,0,0
+33,65936,4143,Pequeno,0,Larinoth,Larinoth,Larinoth,リモセトス,0,0,0
+34,60d06,4144,Pequeno,0,Moofah,Moofah,Moofah,ムーファ,0,0,0
+35,69889,4113,Pequeno,0,Gran Insectrueno,G. Bicho Eléctrico,Great Thunderbug,大雷光虫,0,0,0
+36,65ee3,4118,Pequeno,0,Conga,Conga,Conga,コンガ,0,0,0
+37,60036,85,Grande,1,Gran Maccao,Gran Maccao,Great Maccao,ドスマッカォ,2000,1,1
+38,64dd6,14,Grande,1,Velocidrome,Velocidrome,Velocidrome,ドスランポス,2000,1,1
+39,60b36,30,Grande,1,Bulldrome,Bulldrome,Bulldrome,ドスファンゴ,1800,1,1
+40,6d786,76,Grande,1,Seltas,Seltas,Seltas,アルセルタス,2000,1,1
+41,65376,69,Grande,1,Seltas Reina,Seltas Reina,Seltas Queen,ゲネル・セルタス,5200,2,1
+42,65776,60,Grande,1,Arzuros,Arzuros,Arzuros,アオアシラ,2400,2,1
+43,60e36,1084,Desviante,1,Arzuros Ámbar,Arzuros Ambar,Redhelm Arzuros,紅兜アオアシラ,4500,2,1
+44,64d84,34,Grande,1,Giadrome,Giadrome,Giadrome,ドスギアノス,2400,1,1
+45,6eab6,15,Grande,1,Gendrome,Gendrome,Gendrome,ドスゲネポス,2500,1,1
+46,65e76,17,Grande,1,Cephadrome,Cephadrome,Cephadrome,ドスガレオス,3000,1,1
+47,a67b6,8,Grande,1,Yian Kut-Ku,Yian Kut-Ku,Yian Kut-Ku,イャンクック,3800,1,1
+48,69846,16,Grande,1,Iodrome,Iodrome,Iodrome,ドスイーオス,3500,1,1
+49,6a756,65,Grande,1,Kecha Wacha,Kecha Wacha,Kecha Wacha,ケチャワチャ,3800,2,1
+50,68a46,61,Grande,1,Lagombi,Lagombi,Lagombi,ウルクスス,3600,1,1
+51,6db86,1085,Desviante,1,Lagombi Alud,Lagombi Alud,Snowbaron Lagombi,大雪主ウルクスス,4500,1,1
+52,a6b96,9,Grande,1,Gypceros,Gypceros,Gypceros,ゲリョス,3900,2,1
+53,63906,66,Grande,1,Tetsucabra,Tetsucabra,Tetsucabra,テツカブラ,4000,2,1
+54,64ad6,1090,Desviante,1,Tetsucabra Toro,Tetsucabra Toro,Drilltusk Tetsucabra,岩穿テツカブラ,4700,2,1
+55,6da86,19,Grande,1,Daimyo Hermitaur,Daimyo Hermitaur,Daimyo Hermitaur,ダイミョウザザミ,3300,2,1
+56,67db6,1043,Desviante,1,Hermitaur Pétreo,Hermitaur Pétreo,Stonefist Hermitaur,矛砕ダイミョウザザミ,5500,2,1
+57,674b6,62,Grande,1,Volvidon,Volvidon,Volvidon,ラングロトラ,3800,1,1
+58,63d0d,21,Grande,1,Congalala,Congalala,Congalala,ババコンガ,4600,2,1
+59,6d586,47,Grande,1,Ludroth Real,Ludroth Real,Royal Ludroth,ロアルドロス,4100,1,1
+60,69879,44,Grande,1,Barroth,Barroth,Barroth,ボルボロス,3800,2,1
+61,6eed6,4,Grande,1,Basarios,Basarios,Basarios,バサルモス,3400,2,1
+62,6b796,79,Grande,1,Malfestio,Malfestio,Malfestio,ホロロホルル,4000,1,1
+63,6dade,1103,Desviante,1,Malfestio Nébula,Malfestio Bruma,Nightcloak Malfestio,朧隠ホロロホルル,4800,1,1
+64,6e7b6,67,Grande,1,Zamtrios,Zamtrios,Zamtrios,ザボアザギル,5200,2,1
+65,d6d86,3,Grande,1,Khezu,Khezu,Khezu,フルフル,4500,2,1
+66,60750,70,Grande,1,Nerscylla,Nerscylla,Nerscylla,ネルスキュラ,3900,2,1
+67,464d6,1,Grande,1,Rathian,Rathian,Rathian,リオレイア,4500,1,1
+68,06eb6,513,Grande,1,Rathian Dorada,Rathian Dorada,Gold Rathian,リオレイア希少種,4700,2,1
+69,76946,1025,Desviante,1,Rathian Maldita,Rathian Maldita,Dreadqueen Rathian,紫毒姫リオレイア,4900,2,1
+70,d6576,2,Grande,1,Rathalos,Rathalos,Rathalos,リオレウス,4200,1,1
+71,06036,514,Grande,1,Rathalos Plateado,Rathalos Plateado,Silver Rathalos,リオレウス希少種,4900,2,1
+72,d6846,1026,Desviante,1,Rathalos Maldito,Rathalos Maldito,Dreadking Rathalos,黒炎王リオレウス,5300,2,1
+73,63706,56,Grande,1,Nibelsnarf,Nibelsnarf,Nibelsnarf,ハプルボッカ,4000,2,1
+74,76a56,10,Grande,1,Plesioth,Plesioth,Plesioth,ガノトトス,4000,1,1
+75,6a056,22,Grande,1,Blangonga,Blangonga,Blangonga,ドドブランゴ,4200,1,1
+76,6ba96,36,Grande,1,Lavasioth,Lavasioth,Lavasioth,ヴォルガノス,4500,1,1
+77,6bb96,20,Grande,1,Shogun Ceanataur,Shogun Ceanataur,Shogun Ceanataur,ショウグンギザミ,4000,2,1
+78,6a044,1044,Desviante,1,Ceanataur Férreo,Ceanataur Triturador,Rustrazor Ceanataur,鎧裂ショウグンギザミ,4500,2,1
+79,69a46,68,Grande,1,Najarala,Najarala,Najarala,ガララアジャラ,4350,2,1
+80,6a856,37,Grande,1,Nargacuga,Nargacuga,Nargacuga,ナルガクルガ,4200,2,1
+81,63506,1061,Desviante,1,Nargacuga Argénteo,Nargacuga Argénteo,Silverwind Nargacuga,白疾風ナルガクルガ,5000,2,1
+82,60736,18,Grande,1,Yian Garuga,Yian Garuga,Yian Garuga,イャンガルルガ,4200,1,1
+83,68046,1042,Desviante,1,Yian Garuga Cíclope,Yian Garuga Cíclope,Deadeye Yian Garuga,隻眼イャンガルルガ,5000,2,1
+84,65076,45,Grande,1,Uragaan,Uragaan,Uragaan,ウラガンキン,4300,2,1
+85,60436,1069,Desviante,1,Uragaan Vítreo,Uragaan Vítreo,Crystalbeard Uragaan,宝纏ウラガンキン,5500,2,1
+86,68346,46,Grande,1,Lagiacrus,Lagiacrus,Lagiacrus,ラギアクルス,5000,1,1
+87,647d6,57,Grande,1,Zinogre,Zinogre,Zinogre,ジンオウガ,5300,2,1
+88,6e0b6,1081,Desviante,1,Zinogre Tormenta,Zinogre Tormenta,Thunderlord Zinogre,金雷公ジンオウガ,5800,2,1
+89,6ea4d,42,Grande,1,Barioth,Barioth,Barioth,ベリオロス,4400,1,1
+90,6e5b6,82,Grande,1,Mizutsune,Mizutsune,Mizutsune,タマミツネ,4600,2,1
+91,6bbe8,1106,Desviante,1,Tengen Mizutsune,Mizutsune Vidente,Soulseer Mizutsune,天眼タマミツネ,5200,3,1
+92,649d6,81,Grande,1,Astalos,Astalos,Astalos,ライゼクス,4500,3,1
+93,67d50,1105,Desviante,1,Fulmen Astalos,Astalos Celeste,Boltreaver Astalos,青電主ライゼクス,5800,3,1
+94,69e46,83,Grande,1,Gammoth,Gammoth,Gammoth,ガムート,5400,2,1
+95,6a004,1107,Desviante,1,Gammoth Glacial,Gammoth Nevado,Elderfrost Gammoth,銀嶺ガムート,6800,2,1
+96,6aa56,80,Grande,1,Glavenus,Glavenus,Glavenus,ディノバルド,4400,2,1
+97,63a06,1104,Desviante,1,Glavenus Inferno,Glavenus Inferno,Hellblade Glavenus,燼滅刃ディノバルド,5100,2,1
+98,677b6,49,Grande,1,Agnaktor,Agnaktor,Agnaktor,アグナコトル,4600,2,1
+99,60336,71,Grande,1,Gore Magala,Gore Magala,Gore Magala,ゴア・マガラ,4800,2,1
+100,680d5,1351,Grande,1,Gore Magala Caótico,Gore Magala Caótico,Chaotic Gore Magala,渾沌に呻くゴア・マガラ,5800,2,1
+101,67eb6,77,Grande,1,Seregios,Seregios,Seregios,セルレギオス,4200,2,1
+102,6ab56,55,Grande,1,Duramboros,Duramboros,Duramboros,ドボルベルク,6600,2,1
+103,68746,32,Grande,1,Tigrex,Tigrex,Tigrex,ティガレックス,5000,2,1
+104,6d486,1056,Desviante,1,Tigrex Guadaña,Tigrex Guadaña,Grimclaw Tigrex,荒鉤爪ティガレックス,6000,2,1
+105,69596,5,Grande,1,Gravios,Gravios,Gravios,グラビモス,4400,2,1
+106,65836,7,Grande,1,Diablos,Diablos,Diablos,ディアブロス,4500,1,1
+107,60806,1031,Desviante,1,Diablos Sanguinario,Diablos Masacre,Bloodbath Diablos,鏖魔ディアブロス,5800,2,1
+108,63d06,11,Grande,1,Kirin,Kirin,Kirin,キリン,3200,2,1
+109,6b096,63,Grande,1,Brachydios,Brachydios,Brachydios,ブラキディオス,4600,1,1
+110,65ed3,1343,Grande,1,Brachydios Colérico,Brachydios Nuclear,Raging Brachydios,猛り爆ぜるブラキディオス,5500,2,1
+111,68946,72,Grande,1,Shagaru Magala,Shagaru Magala,Shagaru Magala,シャガルマガラ,5500,2,1
+112,63ddd,86,Grande,1,Valstrax,Valfalk,Valstrax,バルファルク,4800,2,1
+113,63306,23,Grande,1,Rajang,Rajang,Rajang,ラージャン,4500,2,1
+114,644d6,1303,Grande,1,Rajang Furioso,Rajang Furioso,Furious Rajang,激昂したラージャン,4800,2,1
+115,6edb6,43,Grande,1,Deviljho,Deviljho,Deviljho,イビルジョー,6600,2,1
+116,69446,1323,Grande,1,Deviljho,Deviljho Despiadado,Savage Deviljho,怒り喰らうイビルジョー,6000,2,1
+117,6ebb6,24,Grande,1,Kushala Daora,Kushala Daora,Kushala Daora,クシャルダオラ,4200,2,1
+118,69346,25,Grande,1,Chameleos,Chameleos,Chameleos,オオナズチ,6400,2,1
+119,65a76,27,Grande,1,Teostra,Teostra,Teostra,テオ・テスカトル,5300,2,1
+120,68e56,12,Grande,1,Lao-Shan Lung,Lao-Shan Lung,Lao-Shan Lung,ラオシャンロン,25000,2,1
+121,678b6,33,Grande,1,Akantor,Akantor,Akantor,アカムトルム,7100,2,1
+122,640d6,38,Grande,1,Ukanlos,Ukanlos,Ukanlos,ウカムルバス,7000,2,1
+123,69946,58,Grande,1,Amatsu,Amatsu,Amatsu,アマツマガツチ,8700,2,1
+124,65576,84,Grande,1,Nakarkos,Nakarkos,Nakarkos,オストガロア,14000,2,1
+125,64dd4,,Grande,1,Ahtal-Neset,Ahtal-Neset,Ahtal-Neset,アトラル・ネセト,23000,2,1
+126,6eaad,88,Grande,1,Ahtal-Ka,Atoraru Ka,Ahtal-Ka,アトラル・カ,4900,1,1
+127,6bd96,50,Grande,1,Alatreon,Alatreon,Alatreon,アルバトリオン,6000,2,1
+128,6d3e6,13,Grande,1,Fatalis,Fatalis,Fatalis,ミラボレアス,9000,1,1
+129,67306,269,Grande,1,Fatalis Carmesí,Fatalis Carmesí,Crimson Fatalis,ミラボレアス【紅龍】,8000,2,1
+130,6b886,525,Grande,1,Fatalis Ancestral,Fatalis Blanco,Old Fatalis,ミラボレアス【祖龍】,9000,2,1

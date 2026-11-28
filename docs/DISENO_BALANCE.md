@@ -18,7 +18,7 @@ La tercera carga define la identidad y la cuarta carga debe coincidir con ella c
 
 La tercera carga define las cuatro familias: 37 Rapid, 30 Spread, 29 Pierce y 11 Heavy. Entre las 107 ramas, hay 50 ramas elementales Rapid/Spread/Pierce, cinco Heavy con elemento, 46 raw puros y seis Blast.
 
-No vamos a inventar Heavy/Hielo porque Heavy no será un tipo elemental. Para variedad elemental, las prioridades son Pierce/Agua (una sola rama) y combinaciones poco pobladas de Rapid/Spread.
+No vamos a inventar Heavy/Dragón porque Heavy no será un tipo elemental. Para variedad elemental, las prioridades son Pierce/Agua (una sola rama) y combinaciones poco pobladas de Rapid/Spread (como Rapid/Fuego o Spread/Hielo).
 
 ## 3. Estadísticas de armas
 

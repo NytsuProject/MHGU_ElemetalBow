@@ -25,14 +25,20 @@ Crear especialistas elementales Rapid, Spread y Pierce que destaquen por element
 - 46 ramas raw puras.
 - 6 ramas Blast.
 
-## Documentos
+## Documentos y datos verificados
 
+- **Base de datos canónica (`data/`):**
+  - SQLite relacional: [`data/mhgu_elemental_bow.sqlite`](data/mhgu_elemental_bow.sqlite)
+  - CSVs normalizados (`107` ramas, `735` niveles sin materiales de forja, `130` monstruos = `94` grandes + `36` pequeños, `1.098` hitzones, `661` partes y `752` estados): [`data/csv/`](data/csv/)
+  - JSONs jerárquicos: [`data/json/arcos.json`](data/json/arcos.json) y [`data/json/hitzonas.json`](data/json/hitzonas.json)
+  - Scripts reproducibles: [`scripts/build_database.py`](scripts/build_database.py) y [`scripts/validate_database.py`](scripts/validate_database.py)
+- [Esquema y auditoría de fuentes (131 discrepancias resueltas)](docs/ESQUEMA_Y_AUDITORIA_DATOS.md)
 - [Baseline de datos](docs/BASELINE_DATOS.md)
 - [Diseño de balance v0.3](docs/DISENO_BALANCE.md)
 - [Progresión y cargas](docs/PROGRESION_Y_CARGAS.md)
 - [Informe de ejemplos antes/después v0.3](docs/INFORME_EJEMPLO_ANTES_DESPUES.md)
 - [Plan de implementación](docs/IMPLEMENTACION.md)
-- [Inventario de mejoras finales](reference/arcos_ultima_mejora.csv)
+- [Inventario histórico de mejoras finales](reference/arcos_ultima_mejora.csv) · [Versión corregida](data/csv/arcos_ultima_mejora_corregido.csv)
 
 ## Estado
 

@@ -1,0 +1,132 @@
+id_auditoria,dominio,entidad_id,nombre_entidad,fuente_afectada,campo,valor_erroneo,valor_verificado,resolucion
+1,arcos,id_arma=1,Sophos Bow,reference/arcos_ultima_mejora.csv,slots,2,3,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+2,arcos,id_arma=2,Ethereal Ediacca,reference/arcos_ultima_mejora.csv,slots,1,2,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+3,arcos,id_arma=4,Arko Du (Y),reference/arcos_ultima_mejora.csv,slots,2,3,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+4,arcos,id_arma=5,Arko Du (W),reference/arcos_ultima_mejora.csv,elemento,Dragon,Hielo,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+5,arcos,id_arma=5,Arko Du (W),reference/arcos_ultima_mejora.csv,slots,2,3,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+6,arcos,id_arma=6,Ultrasonic,reference/arcos_ultima_mejora.csv,slots,1,2,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+7,arcos,id_arma=9,Archfeather Bow,reference/arcos_ultima_mejora.csv,slots,2,3,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+8,arcos,id_arma=10,Avidya Bow,reference/arcos_ultima_mejora.csv,slots,1,2,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+9,arcos,id_arma=13,Hunter's Bravebow,reference/arcos_ultima_mejora.csv,slots,1,2,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+10,arcos,id_arma=16,Rubescent Saule,reference/arcos_ultima_mejora.csv,slots,1,2,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+11,arcos,id_arma=17,Queen's Rhapsody,reference/arcos_ultima_mejora.csv,slots,1,2,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+12,arcos,id_arma=18,Scorpion Perforator,reference/arcos_ultima_mejora.csv,slots,2,3,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+13,arcos,id_arma=20,Renegade Bow,reference/arcos_ultima_mejora.csv,slots,1,2,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+14,arcos,id_arma=22,Gigantomachy,reference/arcos_ultima_mejora.csv,slots,2,3,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+15,arcos,id_arma=25,Heaven's Breath,reference/arcos_ultima_mejora.csv,elemento,Dragon,Hielo,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+16,arcos,id_arma=26,Cobalt Wildfire,reference/arcos_ultima_mejora.csv,elemento,Dragon,Hielo,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+17,arcos,id_arma=27,Hailstorm,reference/arcos_ultima_mejora.csv,elemento,Dragon,Hielo,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+18,arcos,id_arma=29,Sharpshooter,reference/arcos_ultima_mejora.csv,slots,2,3,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+19,arcos,id_arma=30,Great Kelbi Deershot,reference/arcos_ultima_mejora.csv,slots,1,2,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+20,arcos,id_arma=33,Garuga Ghoulbow,reference/arcos_ultima_mejora.csv,slots,1,2,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+21,arcos,id_arma=34,Fullpelt Bow,reference/arcos_ultima_mejora.csv,elemento,Dragon,Hielo,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+22,arcos,id_arma=34,Fullpelt Bow,reference/arcos_ultima_mejora.csv,slots,1,2,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+23,arcos,id_arma=35,Snowdrift,reference/arcos_ultima_mejora.csv,elemento,Dragon,Hielo,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+24,arcos,id_arma=35,Snowdrift,reference/arcos_ultima_mejora.csv,slots,2,3,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+25,arcos,id_arma=36,Drothdymion,reference/arcos_ultima_mejora.csv,slots,1,2,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+26,arcos,id_arma=39,Angelforce,reference/arcos_ultima_mejora.csv,elemento,Hielo,Dragon,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+27,arcos,id_arma=40,Daora's Toxotes,reference/arcos_ultima_mejora.csv,elemento,Dragon,Hielo,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+28,arcos,id_arma=43,Behemoth's Bow,reference/arcos_ultima_mejora.csv,elemento,Dragon,Hielo,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+29,arcos,id_arma=46,Untergang,reference/arcos_ultima_mejora.csv,elemento,Hielo,Dragon,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+30,arcos,id_arma=47,L'Innocence,reference/arcos_ultima_mejora.csv,elemento,Hielo,Dragon,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+31,arcos,id_arma=48,Devil's Counsel,reference/arcos_ultima_mejora.csv,slots,2,3,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+32,arcos,id_arma=49,Bow of Want & Blood,reference/arcos_ultima_mejora.csv,slots,1,2,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+33,arcos,id_arma=50,Hamal Bow,reference/arcos_ultima_mejora.csv,elemento,Hielo,Dragon,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+34,arcos,id_arma=51,Polestar Tangaroa,reference/arcos_ultima_mejora.csv,elemento,Hielo,Dragon,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+35,arcos,id_arma=51,Polestar Tangaroa,reference/arcos_ultima_mejora.csv,slots,1,2,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+36,arcos,id_arma=55,Hecate Moonsculptor,reference/arcos_ultima_mejora.csv,slots,2,3,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+37,arcos,id_arma=56,Akantor Mutilator,reference/arcos_ultima_mejora.csv,elemento,Hielo,Dragon,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+38,arcos,id_arma=57,Ukanlos Worldreaver,reference/arcos_ultima_mejora.csv,elemento,Dragon,Hielo,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+39,arcos,id_arma=58,Altheos Incanonis,reference/arcos_ultima_mejora.csv,elemento,Hielo,Dragon,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+40,arcos,id_arma=60,Frozen Solstice,reference/arcos_ultima_mejora.csv,slots,1,2,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+41,arcos,id_arma=61,Fatalis Bow,reference/arcos_ultima_mejora.csv,elemento,Hielo,Dragon,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+42,arcos,id_arma=62,Hot Spring Bow,reference/arcos_ultima_mejora.csv,slots,1,2,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+43,arcos,id_arma=63,Yukumo Aurabow,reference/arcos_ultima_mejora.csv,slots,2,3,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+44,arcos,id_arma=68,Hoodwynk,reference/arcos_ultima_mejora.csv,slots,2,3,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+45,arcos,id_arma=69,Arachnid Silksong,reference/arcos_ultima_mejora.csv,slots,2,3,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+46,arcos,id_arma=81,Sacred Bow G,reference/arcos_ultima_mejora.csv,slots,2,3,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+47,arcos,id_arma=82,Wepwawet,reference/arcos_ultima_mejora.csv,slots,2,3,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+48,arcos,id_arma=83,Magnastar Wil,reference/arcos_ultima_mejora.csv,elemento,Hielo,Dragon,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+49,arcos,id_arma=83,Magnastar Wil,reference/arcos_ultima_mejora.csv,slots,1,2,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+50,arcos,id_arma=86,Elderfrost Marksman,reference/arcos_ultima_mejora.csv,elemento,Dragon,Hielo,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+51,arcos,id_arma=89,Heavensfall,reference/arcos_ultima_mejora.csv,elemento,Hielo,Dragon,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+52,arcos,id_arma=90,Bow of Vice & Violence,reference/arcos_ultima_mejora.csv,elemento,Hielo,Dragon,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+53,arcos,id_arma=90,Bow of Vice & Violence,reference/arcos_ultima_mejora.csv,slots,2,3,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+54,arcos,id_arma=92,Triumph and Testament,reference/arcos_ultima_mejora.csv,elemento,Hielo,Dragon,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+55,arcos,id_arma=93,Lightbreak Scatterburst,reference/arcos_ultima_mejora.csv,slots,1,2,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+56,arcos,id_arma=94,Auftauchen/Disparition,reference/arcos_ultima_mejora.csv,elemento,Hielo,Dragon,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+57,arcos,id_arma=94,Auftauchen/Disparition,reference/arcos_ultima_mejora.csv,slots,1,2,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+58,arcos,id_arma=94:LV1,Gewinn/Perte,mhgu.db (weapons.affinity),afinidad_frenesi,15,-25%/+15%,Afinidad dual de Frenesí (-25%/+15%) preservada desde Kiranico ES
+59,arcos,id_arma=94:LV2,Verzweiflung/Désir,mhgu.db (weapons.affinity),afinidad_frenesi,15,-25%/+15%,Afinidad dual de Frenesí (-25%/+15%) preservada desde Kiranico ES
+60,arcos,id_arma=94:LV3,Auftauchen/Disparition,mhgu.db (weapons.affinity),afinidad_frenesi,15,-25%/+15%,Afinidad dual de Frenesí (-25%/+15%) preservada desde Kiranico ES
+61,arcos,id_arma=96,Wildwood Kalifabra,reference/arcos_ultima_mejora.csv,slots,1,2,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+62,arcos,id_arma=97,Amber Arc Valanga,reference/arcos_ultima_mejora.csv,elemento,Dragon,Hielo,Inversión de códigos enum Hielo/Dragón corregida mediante Kiranico ES + mhgu.db
+63,arcos,id_arma=98,Shadow Nerscope,reference/arcos_ultima_mejora.csv,slots,1,2,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+64,arcos,id_arma=100,Wildwood Falderol,reference/arcos_ultima_mejora.csv,slots,2,3,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+65,arcos,id_arma=102,Authority Anemoi,reference/arcos_ultima_mejora.csv,slots,2,3,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+66,arcos,id_arma=103,Maskbow Kayachacham,reference/arcos_ultima_mejora.csv,slots,2,3,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+67,arcos,id_arma=104,Heedful Elizabeth,reference/arcos_ultima_mejora.csv,slots,1,2,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+68,arcos,id_arma=105,Philosopher Bow,reference/arcos_ultima_mejora.csv,slots,1,2,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+69,arcos,id_arma=106,Pirate King Bow J,reference/arcos_ultima_mejora.csv,slots,2,3,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+70,arcos,id_arma=107,Ancient Bow XX,reference/arcos_ultima_mejora.csv,slots,2,3,Ranuras del nivel final G-Rank verificadas en Kiranico ES (◯) y mhgu.db
+71,hitzonas,60750:A[1],Nerscylla,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Aguijón / Púas venenosas,Resuelto desde '(Sin datos)' mediante mhgu.db
+72,hitzonas,60750:A[5],Nerscylla,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Muslo,Resuelto desde '(Sin datos)' mediante mhgu.db
+73,hitzonas,60750:A[6],Nerscylla,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Patas,Resuelto desde '(Sin datos)' mediante mhgu.db
+74,hitzonas,60750:B[1],Nerscylla,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Aguijón / Púas venenosas,Resuelto desde '(Sin datos)' mediante mhgu.db
+75,hitzonas,60750:B[5],Nerscylla,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Muslo,Resuelto desde '(Sin datos)' mediante mhgu.db
+76,hitzonas,60750:B[6],Nerscylla,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Patas,Resuelto desde '(Sin datos)' mediante mhgu.db
+77,partes_cuerpo,6a856:parte[6],Nargacuga,Kiranico ES (Partes del cuerpo),nombre_parte_es,Hoja de ala (Izquierda),Hoja de ala (Derecha),Segunda hoja alar simétrica corregida a Derecha
+78,partes_cuerpo,63506:parte[6],Nargacuga Argénteo,Kiranico ES (Partes del cuerpo),nombre_parte_es,Hoja de ala (Izquierda),Hoja de ala (Derecha),Segunda hoja alar simétrica corregida a Derecha
+79,hitzonas,649d6:B[3],Astalos,Kiranico ES (Datos de daño),nombre_parte_es,Espalda,Patas (Cargadas),Corregido desde 'Espalda' mediante mhgu.db
+80,hitzonas,60806:B[1],Diablos Sanguinario,Kiranico ES (Datos de daño),nombre_parte_es,Cuerno,Cabeza (Masacre / Vapor Hirviente — Fase 2),Corregido desde 'Cuerno' comparando con Cabeza (45/15/30) y mhgu.db
+81,hitzonas,60806:B[2],Diablos Sanguinario,Kiranico ES (Datos de daño),nombre_parte_es,Cuerno,Cabeza (Enfurecido — Fase 1),Corregido desde 'Cuerno' comparando con Cabeza (45/15/30) y mhgu.db
+82,hitzonas,65ed3:A[2],Brachydios Colérico,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Torso,Resuelto por alineación binaria con Brachydios y mhgu.db
+83,hitzonas,65ed3:A[3],Brachydios Colérico,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Pata delantera (Izquierda),Resuelto por alineación binaria con Brachydios y mhgu.db
+84,hitzonas,65ed3:A[4],Brachydios Colérico,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Patas traseras,Resuelto por alineación binaria con Brachydios y mhgu.db
+85,hitzonas,65ed3:A[5],Brachydios Colérico,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Cola,Resuelto por alineación binaria con Brachydios y mhgu.db
+86,hitzonas,65ed3:A[6],Brachydios Colérico,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Punta de la cola,Resuelto por alineación binaria con Brachydios y mhgu.db
+87,hitzonas,65ed3:A[7],Brachydios Colérico,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Pata delantera (Derecha),Resuelto por alineación binaria con Brachydios y mhgu.db
+88,hitzonas,65ed3:B[0],Brachydios Colérico,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Cuerno,Resuelto por alineación binaria con Brachydios y mhgu.db
+89,hitzonas,65ed3:B[1],Brachydios Colérico,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Cabeza,Resuelto por alineación binaria con Brachydios y mhgu.db
+90,hitzonas,65ed3:B[2],Brachydios Colérico,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Torso,Resuelto por alineación binaria con Brachydios y mhgu.db
+91,hitzonas,65ed3:B[3],Brachydios Colérico,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Pata delantera (Izquierda),Resuelto por alineación binaria con Brachydios y mhgu.db
+92,hitzonas,65ed3:B[4],Brachydios Colérico,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Patas traseras,Resuelto por alineación binaria con Brachydios y mhgu.db
+93,hitzonas,65ed3:B[5],Brachydios Colérico,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Cola,Resuelto por alineación binaria con Brachydios y mhgu.db
+94,hitzonas,65ed3:B[6],Brachydios Colérico,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Punta de la cola,Resuelto por alineación binaria con Brachydios y mhgu.db
+95,hitzonas,65ed3:B[7],Brachydios Colérico,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Pata delantera (Derecha),Resuelto por alineación binaria con Brachydios y mhgu.db
+96,monstruos,mhgu_db_id=1303,Furious Rajang,mhgu.db (monsters.name_es),nombre_es,Rajang,Rajang Furioso,Corregido con nombre español verificado en Kiranico ES
+97,hitzonas,68e56:A[2],Lao-Shan Lung,Kiranico ES (Datos de daño),nombre_parte_es,Agalla,Boca (Interior),Kiranico ES tradujo '口内' como 'Agalla'
+98,hitzonas,68e56:A[4],Lao-Shan Lung,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Patas,Resuelto desde '(Sin datos)' mediante mhgu.db
+99,hitzonas,68e56:A[6],Lao-Shan Lung,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Pecho / Vientre superior,Resuelto desde '(Sin datos)'
+100,hitzonas,68e56:A[7],Lao-Shan Lung,Kiranico ES (Datos de daño),nombre_parte_es,Pie,Cola,Kiranico ES tradujo '尻尾' como 'Pie'; verificado en mhgu.db (10/20/20)
+101,monstruos,slug=64dd4,Ahtal-Neset,mhgu.db (monsters),registro_monstruo,Ausente (solo incluye Ahtal-Ka _id=88),Incluido como monstruo grande #94 (2 tablas de hitzone: 8 + 2 filas),Incorporado desde Kiranico ES/JP para completar los 94 monstruos grandes
+102,hitzonas,6d3e6:A[1],Fatalis,Kiranico ES (Datos de daño),nombre_parte_es,Cabeza,Cuello,Corregido desde Kiranico ES ('Cabeza') mediante mhgu.db
+103,hitzonas,6d3e6:A[2],Fatalis,Kiranico ES (Datos de daño),nombre_parte_es,Cuello,Pecho,Corregido desde Kiranico ES ('Cuello') mediante mhgu.db
+104,hitzonas,6d3e6:A[3],Fatalis,Kiranico ES (Datos de daño),nombre_parte_es,Pecho,Espalda / Caparazón,Corregido desde Kiranico ES ('Pecho') mediante mhgu.db
+105,hitzonas,6d3e6:A[5],Fatalis,Kiranico ES (Datos de daño),nombre_parte_es,Espalda,Patas delanteras,Corregido desde Kiranico ES ('Espalda') mediante mhgu.db
+106,hitzonas,6d3e6:A[6],Fatalis,Kiranico ES (Datos de daño),nombre_parte_es,Estómago / patas traseras,Patas traseras,Corregido desde Kiranico ES ('Estómago / patas traseras') mediante mhgu.db
+107,hitzonas,6d3e6:A[7],Fatalis,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Alas,Corregido desde Kiranico ES ('(Sin datos)') mediante mhgu.db
+108,hitzonas,67306:A[1],Fatalis Carmesí,Kiranico ES (Datos de daño),nombre_parte_es,Cabeza,Cuello,Corregido desde Kiranico ES ('Cabeza') mediante mhgu.db
+109,hitzonas,67306:A[2],Fatalis Carmesí,Kiranico ES (Datos de daño),nombre_parte_es,Cuello,Pecho,Corregido desde Kiranico ES ('Cuello') mediante mhgu.db
+110,hitzonas,67306:A[3],Fatalis Carmesí,Kiranico ES (Datos de daño),nombre_parte_es,Pecho,Espalda / Caparazón,Corregido desde Kiranico ES ('Pecho') mediante mhgu.db
+111,hitzonas,67306:A[5],Fatalis Carmesí,Kiranico ES (Datos de daño),nombre_parte_es,Espalda,Patas delanteras,Corregido desde Kiranico ES ('Espalda') mediante mhgu.db
+112,hitzonas,67306:A[6],Fatalis Carmesí,Kiranico ES (Datos de daño),nombre_parte_es,Estómago / patas traseras,Patas traseras,Corregido desde Kiranico ES ('Estómago / patas traseras') mediante mhgu.db
+113,hitzonas,67306:A[7],Fatalis Carmesí,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Alas,Corregido desde Kiranico ES ('(Sin datos)') mediante mhgu.db
+114,hitzonas,67306:B[1],Fatalis Carmesí,Kiranico ES (Datos de daño),nombre_parte_es,Cabeza,Cuello,Corregido desde Kiranico ES ('Cabeza') mediante mhgu.db
+115,hitzonas,67306:B[2],Fatalis Carmesí,Kiranico ES (Datos de daño),nombre_parte_es,Cuello,Pecho,Corregido desde Kiranico ES ('Cuello') mediante mhgu.db
+116,hitzonas,67306:B[3],Fatalis Carmesí,Kiranico ES (Datos de daño),nombre_parte_es,Pecho,Espalda / Caparazón,Corregido desde Kiranico ES ('Pecho') mediante mhgu.db
+117,hitzonas,67306:B[5],Fatalis Carmesí,Kiranico ES (Datos de daño),nombre_parte_es,Espalda,Patas delanteras,Corregido desde Kiranico ES ('Espalda') mediante mhgu.db
+118,hitzonas,67306:B[6],Fatalis Carmesí,Kiranico ES (Datos de daño),nombre_parte_es,Estómago / patas traseras,Patas traseras,Corregido desde Kiranico ES ('Estómago / patas traseras') mediante mhgu.db
+119,hitzonas,67306:B[7],Fatalis Carmesí,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Alas,Corregido desde Kiranico ES ('(Sin datos)') mediante mhgu.db
+120,hitzonas,6b886:A[1],Fatalis Ancestral,Kiranico ES (Datos de daño),nombre_parte_es,Cabeza,Cuello,Corregido desde Kiranico ES ('Cabeza') mediante mhgu.db
+121,hitzonas,6b886:A[2],Fatalis Ancestral,Kiranico ES (Datos de daño),nombre_parte_es,Cuello,Pecho,Corregido desde Kiranico ES ('Cuello') mediante mhgu.db
+122,hitzonas,6b886:A[3],Fatalis Ancestral,Kiranico ES (Datos de daño),nombre_parte_es,Pecho,Espalda / Caparazón,Corregido desde Kiranico ES ('Pecho') mediante mhgu.db
+123,hitzonas,6b886:A[5],Fatalis Ancestral,Kiranico ES (Datos de daño),nombre_parte_es,Espalda,Patas delanteras,Corregido desde Kiranico ES ('Espalda') mediante mhgu.db
+124,hitzonas,6b886:A[6],Fatalis Ancestral,Kiranico ES (Datos de daño),nombre_parte_es,Estómago / patas traseras,Patas traseras,Corregido desde Kiranico ES ('Estómago / patas traseras') mediante mhgu.db
+125,hitzonas,6b886:A[7],Fatalis Ancestral,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Alas,Corregido desde Kiranico ES ('(Sin datos)') mediante mhgu.db
+126,hitzonas,6b886:B[1],Fatalis Ancestral,Kiranico ES (Datos de daño),nombre_parte_es,Cabeza,Cuello,Corregido desde Kiranico ES ('Cabeza') mediante mhgu.db
+127,hitzonas,6b886:B[2],Fatalis Ancestral,Kiranico ES (Datos de daño),nombre_parte_es,Cuello,Pecho,Corregido desde Kiranico ES ('Cuello') mediante mhgu.db
+128,hitzonas,6b886:B[3],Fatalis Ancestral,Kiranico ES (Datos de daño),nombre_parte_es,Pecho,Espalda / Caparazón,Corregido desde Kiranico ES ('Pecho') mediante mhgu.db
+129,hitzonas,6b886:B[5],Fatalis Ancestral,Kiranico ES (Datos de daño),nombre_parte_es,Espalda,Patas delanteras,Corregido desde Kiranico ES ('Espalda') mediante mhgu.db
+130,hitzonas,6b886:B[6],Fatalis Ancestral,Kiranico ES (Datos de daño),nombre_parte_es,Estómago / patas traseras,Patas traseras,Corregido desde Kiranico ES ('Estómago / patas traseras') mediante mhgu.db
+131,hitzonas,6b886:B[7],Fatalis Ancestral,Kiranico ES (Datos de daño),nombre_parte_es,(Sin datos),Alas,Corregido desde Kiranico ES ('(Sin datos)') mediante mhgu.db

@@ -9,47 +9,47 @@ El archivo aportado `datos_juego.rar` contiene:
 - **735 registros reales de nivel** en `arcos/arcos_niveles.csv`, excluyendo el registro vacío ID 0.
 - Cada rama tiene entre 3 y 15 niveles.
 
-### Distribución por tipo de la tercera carga en las mejoras finales
+### Distribución verificada por tipo de la tercera carga en las mejoras finales
 
-La tercera carga es estable a lo largo de cada rama y define la especialidad del arco.
+La tercera carga es estable a lo largo de cada rama y define la especialidad del arco. Tras la auditoría cruzada con Kiranico ES y `mhgu.db` ([`docs/ESQUEMA_Y_AUDITORIA_DATOS.md`](ESQUEMA_Y_AUDITORIA_DATOS.md), corrigiendo los 24 códigos Hielo ↔ Dragón invertidos en la extracción inicial):
 
 | Tipo de arco | Raw puro | Fuego | Agua | Hielo | Trueno | Dragón | Blast | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Rapid | 18 | 1 | 4 | 5 | 3 | 4 | 2 | 37 |
-| Spread | 11 | 4 | 4 | 4 | 2 | 2 | 3 | 30 |
+| Rapid | 18 | 1 | 4 | 4 | 3 | 5 | 2 | 37 |
+| Spread | 11 | 4 | 4 | 2 | 2 | 4 | 3 | 30 |
 | Pierce | 11 | 3 | 1 | 4 | 5 | 4 | 1 | 29 |
-| Heavy | 6 | 2 | 1 | 0 | 1 | 1 | 0 | 11 |
-| **Total** | **46** | **10** | **10** | **13** | **11** | **11** | **6** | **107** |
+| Heavy | 6 | 2 | 1 | 1 | 1 | 0 | 0 | 11 |
+| **Total** | **46** | **10** | **10** | **11** | **11** | **13** | **6** | **107** |
 
 Los cinco elementos normales suman 55 ramas: 50 son Rapid/Spread/Pierce y cinco son Heavy. Hay seis ramas Blast, que se mantienen separadas.
 
-### Raw y elemento de las mejoras finales
+### Raw y elemento verificados de las mejoras finales
 
-Los valores siguientes son los campos exportados; no se han normalizado:
+Los valores siguientes corresponden a las 107 mejoras finales verificadas en [`data/mhgu_elemental_bow.sqlite`](../data/mhgu_elemental_bow.sqlite) y [`data/csv/arcos_ultima_mejora_corregido.csv`](../data/csv/arcos_ultima_mejora_corregido.csv):
 
-| Elemento registrado | Cantidad | Raw mínimo–máximo | Raw mediano | Elemento mínimo–máximo | Elemento mediano |
+| Elemento verificado | Cantidad | Raw mínimo–máximo | Raw mediano | Elemento mínimo–máximo | Elemento mediano |
 |---|---:|---:|---:|---:|---:|
 | Ninguno | 46 | 300–410 | 325 | 0 | 0 |
 | Fuego | 10 | 260–330 | 300 | 15–32 | 20.5 |
 | Agua | 10 | 70–340 | 295 | 14–60 | 25 |
-| Hielo | 13 | 250–360 | 290 | 15–35 | 22 |
+| Hielo | 11 | 140–340 | 280 | 12–60 | 25 |
 | Trueno | 11 | 260–330 | 300 | 14–34 | 24 |
-| Dragón | 11 | 140–340 | 280 | 12–60 | 25 |
+| Dragón | 13 | 250–360 | 290 | 15–35 | 22 |
 | Blast | 6 | 270–310 | 295 | 16–30 | 20.5 |
 
 ### Especiales Heavy que hoy tienen elemento
 
 La tercera carga de estos arcos es Heavy. Para el diseño nuevo se tratarán como físicos, con el raw intacto y elemento testimonial:
 
-| Arco | Raw original | Elemento original |
+| Arco | Raw original | Elemento original verificado |
 |---|---:|---:|
 | Gigantomachy | 310 | Fuego 15 |
 | Diamante Arc | 330 | Fuego 18 |
 | Beyond the Firmaments | 330 | Agua 40 |
 | Archbeast Avatar | 330 | Trueno 20 |
-| Snowdrift | 330 | Dragón 12 |
+| Snowdrift | 330 | Hielo 12 |
 
-No existe una rama Heavy/Hielo en las mejoras finales, pero no se intentará cubrir esa combinación: Heavy será una familia raw.
+No existe una rama Heavy/Dragón en las mejoras finales (*Snowdrift* pertenece a Barioth y es Hielo 12), pero no se intentará cubrir esa combinación: Heavy será una familia raw.
 
 ### Cuarta carga y tercera carga
 
@@ -69,6 +69,15 @@ La referencia técnica usada para Element Coating indica capacidad original de 2
 
 ## 3. Hitzones
 
+### 3.1 Base verificada en el repositorio (`data/`)
+
+La validación cruzada entre Kiranico ES y `mhgu.db` está publicada en [`data/mhgu_elemental_bow.sqlite`](../data/mhgu_elemental_bow.sqlite), [`data/csv/monstruo_hitzonas.csv`](../data/csv/monstruo_hitzonas.csv) y [`data/json/hitzonas.json`](../data/json/hitzonas.json):
+- **130 monstruos canónicos:** **94 monstruos grandes** (76 estándar incluyendo `Ahtal-Ka` y `Ahtal-Neset` + 18 Desviantes) y **36 monstruos pequeños**.
+- **1.098 filas de hitzones** verificadas por estado (`A`, `B`, `C`), con nombres anatómicos resueltos en los 93 monstruos biológicos grandes (`1.087 / 1.098` filas), columna `Fat` (fatiga) y elegibilidad de *Weakness Exploit* (`Disparo >= 45`).
+- **661 filas** de partes del cuerpo (tambaleo, rotura/corte y extracto de kinsecto) y **752 filas** (`94 × 8`) de estados anormales.
+
+### 3.2 Extracción binaria (`datos_juego.rar`)
+
 El manifiesto de extracción declara:
 - **137 monstruos:** 94 grandes y 43 pequeños.
 - **1,096 filas** de tabla primaria y **568 filas** de tabla secundaria.
@@ -77,7 +86,7 @@ El manifiesto de extracción declara:
 
 El esquema exportado identifica columnas `Slash`, `Impact`, `Shot`, `Fire`, `Water`, `Ice`, `Thunder`, `Dragon`, `Dizzy` y `Exhaust`.
 
-No se cambiarán hitzones en la primera versión: los nombres anatómicos de las partes no están resueltos y la semántica de la tabla secundaria no está verificada.
+No se cambiarán hitzones en la primera versión: antes de tocar binarios habría que confirmar el mapeo exacto en `dttune`/`resident.arc` y evitar beneficiar indiscriminadamente a todas las armas elementales.
 
 ## 4. Datos incluidos y ausentes
 

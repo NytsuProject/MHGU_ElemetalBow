@@ -23,14 +23,14 @@ La selección se basa en la tercera carga del último nivel de cada rama, no en 
 
 | Tipo de arco | Raw puro | Fuego | Agua | Hielo | Trueno | Dragón | Blast | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Rapid | 18 | 1 | 4 | 5 | 3 | 4 | 2 | 37 |
-| Spread | 11 | 4 | 4 | 4 | 2 | 2 | 3 | 30 |
+| Rapid | 18 | 1 | 4 | 4 | 3 | 5 | 2 | 37 |
+| Spread | 11 | 4 | 4 | 2 | 2 | 4 | 3 | 30 |
 | Pierce | 11 | 3 | 1 | 4 | 5 | 4 | 1 | 29 |
-| Heavy | 6 | 2 | 1 | 0 | 1 | 1 | 0 | 11 |
+| Heavy | 6 | 2 | 1 | 1 | 1 | 0 | 0 | 11 |
 
 Los cinco elementos normales suman **50 ramas elementales Rapid/Spread/Pierce** y **5 ramas Heavy con elemento**, que pasarán a ser físicas con elemento residual. Hay 46 ramas raw sin elemento y 6 ramas Blast, que se mantienen separadas.
 
-La combinación Heavy/Hielo no existe hoy, pero no la vamos a crear: Heavy será una familia física. Para mejorar variedad elemental, la prioridad será ampliar combinaciones dentro de Rapid, Spread y Pierce, sobre todo Pierce/Agua, que solo tiene una rama.
+La combinación Heavy/Dragón no existe hoy, pero no la vamos a crear: Heavy será una familia física. Para mejorar variedad elemental, la prioridad será ampliar combinaciones dentro de Rapid, Spread y Pierce, sobre todo Pierce/Agua, que solo tiene una rama.
 
 ## 3. Nueva regla de estadísticas
 
@@ -72,7 +72,7 @@ Ejemplos de Heavy:
 | Diamante Arc (Fuego) | 330 / 18 | **330 / 3** |
 | Beyond the Firmaments (Agua) | 330 / 40 | **330 / 3** |
 | Archbeast Avatar (Trueno) | 330 / 20 | **330 / 3** |
-| Snowdrift (Dragón) | 330 / 12 | **330 / 3** |
+| Snowdrift (Hielo) | 330 / 12 | **330 / 3** |
 
 Esto resuelve el caso de Beyond the Firmaments: ya no tendrá 330 raw y 40 de elemento. Será un Heavy físico de 330 raw, con elemento residual y Power Coatings.
 
@@ -103,9 +103,9 @@ La cuarta carga cambia de tipo para coincidir con la tercera; su nivel se conser
 |---|---|---:|---:|---|
 | Fuego | Ashen Vainglory | 300 / 26 | **210 / 46** | Heavy 5 → Rapid 5 |
 | Agua | Elysian Manna | 260 / 32 | **182 / 48** | Rapid 5 → Rapid 5 |
-| Hielo | Hamal Bow | 360 / 30 | **252 / 53** | Heavy 4 → Rapid 4 |
+| Hielo | Fullpelt Bow | 260 / 32 | **182 / 48** | Spread 4 → Rapid 4 |
 | Trueno | Ultrasonic | 270 / 33 | **189 / 50** | Spread 4 → Rapid 4 |
-| Dragón | Fullpelt Bow | 260 / 32 | **182 / 48** | Spread 4 → Rapid 4 |
+| Dragón | Hamal Bow | 360 / 30 | **252 / 53** | Heavy 4 → Rapid 4 |
 
 ### Spread
 
@@ -113,9 +113,9 @@ La cuarta carga cambia de tipo para coincidir con la tercera; su nivel se conser
 |---|---|---:|---:|---|
 | Fuego | Great Kut-Ku Stave | 270 / 25 | **189 / 44** | Pierce 4 → Spread 4 |
 | Agua | Kingpincer Warbow | 260 / 26 | **182 / 46** | Spread 4 → Spread 4 |
-| Hielo | Heavensfall | 250 / 26 | **175 / 46** | Pierce 3 → Spread 3 |
+| Hielo | Amber Arc Valanga | 270 / 20 | **189 / 40** | Pierce 3 → Spread 3 |
 | Trueno | Khezu Que C'est | 260 / 26 | **182 / 46** | Rapid 4 → Spread 4 |
-| Dragón | Amber Arc Valanga | 270 / 20 | **189 / 40** | Pierce 3 → Spread 3 |
+| Dragón | Heavensfall | 250 / 26 | **175 / 46** | Pierce 3 → Spread 3 |
 
 ### Pierce
 
@@ -123,9 +123,9 @@ La cuarta carga cambia de tipo para coincidir con la tercera; su nivel se conser
 |---|---|---:|---:|---|
 | Fuego | Rubescent Saule | 300 / 22 | **210 / 39** | Pierce 4 → Pierce 4 |
 | Agua | Drothdymion | 300 / 24 | **210 / 42** | Pierce 4 → Pierce 4 |
-| Hielo | Altheos Incanonis | 280 / 26 | **196 / 46** | Rapid 3 → Pierce 3 |
+| Hielo | Daora's Toxotes | 270 / 25 | **189 / 44** | Rapid 4 → Pierce 4 |
 | Trueno | Arko Du (Y) | 260 / 34 | **182 / 51** | Pierce 4 → Pierce 4 |
-| Dragón | Daora's Toxotes | 270 / 25 | **189 / 44** | Rapid 4 → Pierce 4 |
+| Dragón | Altheos Incanonis | 280 / 26 | **196 / 46** | Rapid 3 → Pierce 3 |
 
 Con esto hay un perfil elemental de cada elemento para Rapid, Spread y Pierce. No se fuerza una identidad elemental Heavy.
 

@@ -1,0 +1,662 @@
+id_parte_cuerpo,id_monstruo,indice_parte,nombre_parte_es,tambaleo,umbral_rotura_corte,extracto_kinsecto
+1,37,0,Cabeza,120,,Rojo
+2,37,1,Torso,180,,Naranja
+3,37,2,Cola,130,,Blanco
+4,38,0,Cabeza,90,,Rojo
+5,38,1,Torso,120,,Blanco
+6,39,0,Torso,300,,Rojo
+7,40,0,Cabeza,180,1,Rojo
+8,40,1,Pie,60,1,Blanco
+9,40,2,Estomago,100,1,Naranja
+10,41,0,Torso,500,,Naranja
+11,41,1,Garras,100,,Naranja
+12,41,2,Parte delantera (Izquierda),250,,Blanco
+13,41,3,Parte delantera (Derecha),250,,Blanco
+14,41,4,Parte trasera (Izquierda),250,,Blanco
+15,41,5,Parte trasera (Derecha),250,,Blanco
+16,41,6,Cabeza,180,,Rojo
+17,41,7,Cola,160,,Verde
+18,42,0,Cabeza,130,,Rojo
+19,42,1,Torso,180,,Verde
+20,42,2,Parte delantera,80,,Rojo
+21,42,3,Torso (abajo),150,,Naranja
+22,42,4,Parte trasera,220,,Blanco
+23,43,0,Cabeza,300,,Rojo
+24,43,1,Torso,420,,Naranja
+25,43,2,Parte delantera,250,,Rojo
+26,43,3,Torso (abajo),350,,Naranja
+27,43,4,Parte trasera,500,,Blanco
+28,44,0,Cabeza,120,,Rojo
+29,44,1,Torso,160,,Blanco
+30,45,0,Cabeza,150,,Rojo
+31,45,1,Torso,200,,Blanco
+32,46,0,Cabeza,200,,Naranja
+33,46,1,Cuello,110,,Verde
+34,46,2,Torso,110,,Verde
+35,46,3,Ala (Izquierda),170,,Blanco
+36,46,4,Ala (Derecha),170,,Blanco
+37,46,5,Pata (Izquierda),100,,Rojo
+38,46,6,Pata (Derecha),130,,Rojo
+39,46,7,Cola,100,,Rojo
+40,47,0,Cabeza,130,,Naranja
+41,47,1,Cuello,110,,Blanco
+42,47,2,Torso,110,,Blanco
+43,47,3,Ala (Izquierda),130,,Naranja
+44,47,4,Ala (Derecha),130,,Naranja
+45,47,5,Pata (Izquierda),100,,Rojo
+46,47,6,Pata (Derecha),160,,Rojo
+47,47,7,Cola,100,,Verde
+48,48,0,Cabeza,120,,Rojo
+49,48,1,Torso,150,,Blanco
+50,49,0,Cabeza,160,,Rojo
+51,49,1,Torso,140,,Naranja
+52,49,2,Parte delantera,120,,Naranja
+53,49,3,Parte trasera,110,,Blanco
+54,49,4,Cola,100,,Blanco
+55,50,0,Cabeza,170,,Rojo
+56,50,1,Torso,150,,Rojo
+57,50,2,Parte delantera,120,,Rojo
+58,50,3,Torso (Espalda),200,,Naranja
+59,50,4,Parte trasera,150,,Blanco
+60,51,0,Cabeza,300,,Rojo
+61,51,1,Torso,400,,Rojo
+62,51,2,Parte delantera,200,,Rojo
+63,51,3,Torso (Espalda),450,,Naranja
+64,51,4,Parte trasera,320,,Blanco
+65,52,0,Cabeza,170,,Naranja
+66,52,1,Cuello,120,,Blanco
+67,52,2,Torso,120,,Blanco
+68,52,3,Ala (Izquierda),130,,Blanco
+69,52,4,Ala (Derecha),130,,Blanco
+70,52,5,Pata (Izquierda),100,,Verde
+71,52,6,Pata (Derecha),220,,Rojo
+72,52,7,Cola,130,,Verde
+73,53,0,Cabeza,220,,Rojo
+74,53,1,Torso,250,,Naranja
+75,53,2,Parte delantera (Izquierda),150,,Blanco
+76,53,3,Parte delantera (Derecha),150,,Blanco
+77,53,4,Parte trasera (Izquierda),180,,Blanco
+78,53,5,Parte trasera (Derecha),180,,Blanco
+79,53,6,Cola,120,,Naranja
+80,53,7,Cola,15,,Rojo
+81,54,0,Cabeza,300,,Rojo
+82,54,1,Torso,270,,Naranja
+83,54,2,Parte delantera (Izquierda),220,,Blanco
+84,54,3,Parte delantera (Derecha),220,,Blanco
+85,54,4,Parte trasera (Izquierda),250,,Blanco
+86,54,5,Parte trasera (Derecha),250,,Blanco
+87,54,6,Cola,200,,Naranja
+88,54,7,Cola,100,,Rojo
+89,55,0,Cabeza,170,,Verde
+90,55,1,Torso,170,,Verde
+91,55,2,Caparazón,320,,Naranja
+92,55,3,Pata (Izquierda),180,,Blanco
+93,55,4,Pata (Derecha),180,,Blanco
+94,55,5,Tijera (Izquierda),120,,Rojo
+95,55,6,Tijera (Derecha),120,,Rojo
+96,55,7,Brazos,100,,Rojo
+97,56,0,Cabeza,170,,Verde
+98,56,1,Torso,170,,Verde
+99,56,2,Caparazón,320,,Naranja
+100,56,3,Pata (Izquierda),250,,Blanco
+101,56,4,Pata (Derecha),250,,Blanco
+102,56,5,Tijera (Izquierda),320,,Rojo
+103,56,6,Tijera (Derecha),180,,Rojo
+104,56,7,Brazos,150,,Rojo
+105,57,0,Torso,300,,Rojo
+106,57,1,Torso (Espalda),180,,Naranja
+107,57,2,Parte delantera,130,,Blanco
+108,57,3,Oreja,110,,Naranja
+109,57,4,Parte trasera,130,,Blanco
+110,57,5,Rotador,10,,Rojo
+111,58,0,Cabeza,200,,Rojo
+112,58,1,Torso,200,,Naranja
+113,58,2,Parte delantera (Izquierda),150,,Blanco
+114,58,3,Parte delantera (Derecha),150,,Blanco
+115,58,4,Cola,140,,Verde
+116,58,5,Parte trasera (Izquierda),130,,Blanco
+117,58,6,Parte trasera (Derecha),130,,Blanco
+118,59,0,Cabeza,130,,Blanco
+119,59,1,Esponja,200,,Naranja
+120,59,2,Estomago,150,,Naranja
+121,59,3,Piernas (Izquierda),140,,Rojo
+122,59,4,Piernas (Derecha),140,,Rojo
+123,59,5,Cola,150,300,Blanco
+124,60,0,Cabeza,150,200,Rojo
+125,60,1,Torso,200,,Naranja
+126,60,2,Brazos,100,,Verde
+127,60,3,Pata (Izquierda),100,,Blanco
+128,60,4,Pata (Derecha),100,,Blanco
+129,60,5,Cola,150,300,Naranja
+130,61,0,Torso,200,,Naranja
+131,61,1,Ala (Izquierda),130,,Blanco
+132,61,2,Ala (Derecha),130,,Blanco
+133,61,3,Pata (Izquierda),100,,Blanco
+134,61,4,Pata (Derecha),100,,Blanco
+135,61,5,Cabeza,100,,Rojo
+136,61,6,Estomago,350,,Naranja
+137,61,7,Cola,140,140,Verde
+138,62,0,Cabeza,180,,Rojo
+139,62,1,Torso,200,,Naranja
+140,62,2,Ala (Izquierda),150,,Blanco
+141,62,3,Ala (Derecha),150,,Blanco
+142,62,4,Pie,140,,Blanco
+143,62,5,Cola,120,,Verde
+144,63,0,Cabeza,350,,Rojo
+145,63,1,Torso,280,,Naranja
+146,63,2,Ala (Izquierda),200,,Blanco
+147,63,3,Ala (Derecha),200,,Blanco
+148,63,4,Pie,250,,Blanco
+149,63,5,Cola,220,,Verde
+150,64,0,Cabeza,240,,Rojo
+151,64,1,Aleta dorsal,60,,Naranja
+152,64,2,Parte delantera (Izquierda),180,,Blanco
+153,64,3,Parte delantera (Derecha),180,,Blanco
+154,64,4,Parte trasera (Izquierda),140,,Blanco
+155,64,5,Parte trasera (Derecha),140,,Blanco
+156,64,6,Cola,200,,Naranja
+157,64,7,Torso,500,,Rojo
+158,65,0,Torso,240,,Naranja
+159,65,1,Ala (Izquierda),120,,Blanco
+160,65,2,Ala (Derecha),120,,Blanco
+161,65,3,Pata (Izquierda),130,,Blanco
+162,65,4,Pata (Derecha),130,,Blanco
+163,65,5,Cuello,90,,Rojo
+164,65,6,Cabeza,200,,Rojo
+165,65,7,Cola,90,,Verde
+166,66,0,Cabeza,100,,Rojo
+167,66,1,(Sin datos),100,,Verde
+168,66,2,Torso,100,,Naranja
+169,66,3,Torso (Espalda),200,,Naranja
+170,66,4,Garras,100,,Rojo
+171,66,5,Piernas (Izquierda),120,,Blanco
+172,66,6,Piernas (Derecha),120,,Blanco
+173,67,0,Torso,140,,Naranja
+174,67,1,Ala (Izquierda),100,,Verde
+175,67,2,Ala (Derecha),100,,Verde
+176,67,3,Pata (Izquierda),180,,Blanco
+177,67,4,Pata (Derecha),180,,Blanco
+178,67,5,Cuello,90,,Rojo
+179,67,6,Cabeza,190,,Rojo
+180,67,7,Cola,150,230,Rojo
+181,68,0,Torso,250,,Naranja
+182,68,1,Ala (Izquierda),230,,Blanco
+183,68,2,Ala (Derecha),230,,Blanco
+184,68,3,Pata (Izquierda),240,,Blanco
+185,68,4,Pata (Derecha),240,,Blanco
+186,68,5,Cuello,120,,Naranja
+187,68,6,Cabeza,220,,Rojo
+188,68,7,Cola,180,400,Rojo
+189,69,0,Torso,180,,Naranja
+190,69,1,Ala (Izquierda),200,,Blanco
+191,69,2,Ala (Derecha),200,,Blanco
+192,69,3,Pata (Izquierda),250,,Blanco
+193,69,4,Pata (Derecha),250,,Blanco
+194,69,5,Cuello,150,,Naranja
+195,69,6,Cabeza,200,,Rojo
+196,69,7,Cola,150,400,Rojo
+197,70,0,Torso,150,,Naranja
+198,70,1,Ala (Izquierda),100,,Blanco
+199,70,2,Ala (Derecha),100,,Blanco
+200,70,3,Pata (Izquierda),190,,Rojo
+201,70,4,Pata (Derecha),190,,Rojo
+202,70,5,Cuello,90,,Rojo
+203,70,6,Cabeza,230,,Rojo
+204,70,7,Cola,120,320,Naranja
+205,71,0,Torso,250,,Naranja
+206,71,1,Ala (Izquierda),220,,Blanco
+207,71,2,Ala (Derecha),220,,Blanco
+208,71,3,Pata (Izquierda),260,,Rojo
+209,71,4,Pata (Derecha),260,,Rojo
+210,71,5,Cuello,180,,Naranja
+211,71,6,Cabeza,200,,Rojo
+212,71,7,Cola,160,280,Verde
+213,72,0,Torso,220,,Naranja
+214,72,1,Ala (Izquierda),200,,Blanco
+215,72,2,Ala (Derecha),200,,Blanco
+216,72,3,Pata (Izquierda),250,,Rojo
+217,72,4,Pata (Derecha),250,,Rojo
+218,72,5,Cuello,180,,Rojo
+219,72,6,Cabeza,230,,Rojo
+220,72,7,Cola,180,420,Naranja
+221,73,0,Cabeza,200,400,Rojo
+222,73,1,Torso / Cola,240,,Naranja
+223,73,2,Parte delantera (Izquierda),160,,Blanco
+224,73,3,Parte delantera (Derecha),160,,Blanco
+225,73,4,Parte trasera (Izquierda),140,,Blanco
+226,73,5,Parte trasera (Derecha),140,,Blanco
+227,73,6,Branquia,120,,Verde
+228,73,7,Agalla,150,150,Verde
+229,74,0,Cabeza,200,,Rojo
+230,74,1,Cuello,180,,Rojo
+231,74,2,Torso,250,,Verde
+232,74,3,Ala (Izquierda),180,,Naranja
+233,74,4,Ala (Derecha),180,,Naranja
+234,74,5,Pata (Izquierda),300,,Blanco
+235,74,6,Pata (Derecha),300,,Blanco
+236,74,7,Cola,200,,Rojo
+237,75,0,Cabeza,300,,Rojo
+238,75,1,Parte delantera (Izquierda),160,,Blanco
+239,75,2,Parte delantera (Derecha),160,,Blanco
+240,75,3,Torso,200,,Naranja
+241,75,4,Cola,300,,Verde
+242,75,5,Parte trasera (Izquierda),130,,Blanco
+243,75,6,Parte trasera (Derecha),130,,Blanco
+244,76,0,Cabeza,200,,Naranja
+245,76,1,Cuello,240,,Blanco
+246,76,2,Torso,240,,Blanco
+247,76,3,Ala (Izquierda),200,,Naranja
+248,76,4,Ala (Derecha),200,,Naranja
+249,76,5,Pata (Izquierda),350,,Rojo
+250,76,6,Pata (Derecha),350,,Rojo
+251,76,7,Cola,300,320,Naranja
+252,77,0,Cabeza,170,,Verde
+253,77,1,Torso,170,,Verde
+254,77,2,Caparazón,260,,Naranja
+255,77,3,Pata (Izquierda),180,,Blanco
+256,77,4,Pata (Derecha),180,,Blanco
+257,77,5,Garra (Izquierda),200,,Rojo
+258,77,6,Garra (Derecha),200,,Rojo
+259,77,7,Brazos,100,,Rojo
+260,78,0,Cabeza,200,,Verde
+261,78,1,Torso,200,,Verde
+262,78,2,Caparazón,300,,Naranja
+263,78,3,Pata (Izquierda),220,,Blanco
+264,78,4,Pata (Derecha),220,,Blanco
+265,78,5,Garra (Izquierda),240,480,Rojo
+266,78,6,Garra (Derecha),240,480,Rojo
+267,78,7,Brazos,150,,Rojo
+268,79,0,Cabeza,120,,Rojo
+269,79,1,Torso,170,,Naranja
+270,79,2,Órgano resonante (Lomo),140,,Rojo
+271,79,3,Órgano resonante (Cola),150,380,Rojo
+272,79,4,Parte delantera (Izquierda),180,,Blanco
+273,79,5,Parte delantera (Derecha),180,,Blanco
+274,79,6,Parte trasera (Izquierda),100,,Blanco
+275,79,7,Parte trasera (Derecha),100,,Blanco
+276,80,0,Cabeza,200,,Naranja
+277,80,1,Torso,240,,Naranja
+278,80,2,Hoja de ala (Izquierda),80,,Rojo
+279,80,3,Cola,150,300,Rojo
+280,80,4,Parte delantera,200,,Blanco
+281,80,5,Parte trasera (Izquierda),180,,Verde
+282,80,6,Hoja de ala (Derecha),80,,Rojo
+283,80,7,Parte trasera (Derecha),180,,Verde
+284,81,0,Cabeza,200,,Naranja
+285,81,1,Torso,240,,Naranja
+286,81,2,Hoja de ala (Izquierda),110,,Rojo
+287,81,3,Cola,150,300,Rojo
+288,81,4,Parte delantera,180,,Blanco
+289,81,5,Parte trasera (Izquierda),150,,Verde
+290,81,6,Hoja de ala (Derecha),110,,Rojo
+291,81,7,Parte trasera (Derecha),150,,Verde
+292,82,0,Cabeza,130,,Naranja
+293,82,1,Cuello,150,,Blanco
+294,82,2,Torso,150,,Blanco
+295,82,3,Ala (Izquierda),200,,Naranja
+296,82,4,Ala (Derecha),200,,Naranja
+297,82,5,Pata (Izquierda),150,,Rojo
+298,82,6,Pata (Derecha),160,,Rojo
+299,82,7,Cola,100,250,Rojo
+300,83,0,Cabeza,130,,Naranja
+301,83,1,Cuello,150,,Blanco
+302,83,2,Torso,150,,Blanco
+303,83,3,Ala (Izquierda),200,,Naranja
+304,83,4,Ala (Derecha),200,,Naranja
+305,83,5,Pata (Izquierda),150,,Rojo
+306,83,6,Pata (Derecha),160,,Rojo
+307,83,7,Cola,100,250,Rojo
+308,84,0,Cabeza,250,,Rojo
+309,84,1,Cuello,200,,Verde
+310,84,2,Torso,500,,Blanco
+311,84,3,Parte delantera,200,,Verde
+312,84,4,Parte trasera (Izquierda),260,,Blanco
+313,84,5,Parte trasera (Derecha),260,,Blanco
+314,84,6,Cola,300,600,Naranja
+315,85,0,Cabeza,400,400,Rojo
+316,85,1,Cuello,300,,Verde
+317,85,2,Torso,300,,Naranja
+318,85,3,Parte delantera,500,,Blanco
+319,85,4,Parte trasera (Izquierda),250,,Naranja
+320,85,5,Parte trasera (Derecha),250,,Naranja
+321,85,6,Cola,350,350,Rojo
+322,86,0,Cabeza,250,,Rojo
+323,86,1,Cuello,200,,Verde
+324,86,2,Torso (Espalda),150,,Naranja
+325,86,3,Cuello / Torso,100,,Rojo
+326,86,4,Parte delantera,260,,Blanco
+327,86,5,Parte trasera,300,,Blanco
+328,86,6,Cola,250,350,Naranja
+329,87,0,Cabeza,280,,Rojo
+330,87,1,Torso,300,,Naranja
+331,87,2,Torso (Espalda),120,,Rojo
+332,87,3,Parte delantera (Izquierda),180,,Rojo
+333,87,4,Parte delantera (Derecha),180,,Rojo
+334,87,5,Parte trasera (Izquierda),250,,Blanco
+335,87,6,Parte trasera (Derecha),250,,Blanco
+336,87,7,Cola,130,280,Naranja
+337,88,0,Cabeza,380,,Rojo
+338,88,1,Torso,300,,Naranja
+339,88,2,Torso (Espalda),160,,Rojo
+340,88,3,Parte delantera (Izquierda),180,,Rojo
+341,88,4,Parte delantera (Derecha),180,,Rojo
+342,88,5,Parte trasera (Izquierda),250,,Blanco
+343,88,6,Parte trasera (Derecha),250,,Blanco
+344,88,7,Cola,130,280,Naranja
+345,89,0,Cabeza,180,,Rojo
+346,89,1,Cuello / Torso,200,,Verde
+347,89,2,Ala (Izquierda),200,,Naranja
+348,89,3,Ala (Derecha),200,,Naranja
+349,89,4,Parte delantera,210,,Naranja
+350,89,5,Parte trasera (Izquierda),180,,Blanco
+351,89,6,Parte trasera (Derecha),180,,Blanco
+352,89,7,Cola,200,380,Blanco
+353,90,0,Cabeza,270,,Rojo
+354,90,1,Parte delantera (Izquierda),160,,Naranja
+355,90,2,Parte delantera (Derecha),160,,Naranja
+356,90,3,Parte trasera (Izquierda),250,,Verde
+357,90,4,Cuello / Torso,280,,Naranja
+358,90,5,Cola,400,550,Blanco
+359,90,6,Aleta dorsal,250,,Rojo
+360,90,7,Parte trasera (Derecha),250,,Verde
+361,91,0,Cabeza,300,,Rojo
+362,91,1,Parte delantera (Izquierda),350,,Naranja
+363,91,2,Parte delantera (Derecha),350,,Naranja
+364,91,3,Parte trasera (Izquierda),350,,Verde
+365,91,4,Cuello / Torso,450,,Naranja
+366,91,5,Cola,450,550,Blanco
+367,91,6,Aleta dorsal,300,,Rojo
+368,91,7,Parte trasera (Derecha),350,,Verde
+369,92,0,Cabeza,200,,Rojo
+370,92,1,Ala (Izquierda),180,,Blanco
+371,92,2,Ala (Derecha),360,,Blanco
+372,92,3,Torso,360,,Blanco
+373,92,4,Pata (Izquierda),210,,Naranja
+374,92,5,Pata (Derecha),210,,Naranja
+375,92,6,Cola (base),150,,Naranja
+376,92,7,Cola,200,450,Rojo
+377,93,0,Cabeza,320,,Rojo
+378,93,1,Ala (Izquierda),200,,Blanco
+379,93,2,Ala (Derecha),420,,Blanco
+380,93,3,Torso,420,,Blanco
+381,93,4,Pata (Izquierda),270,,Naranja
+382,93,5,Pata (Derecha),270,,Naranja
+383,93,6,Cola (base),180,,Naranja
+384,93,7,Cola,230,450,Rojo
+385,94,0,Cabeza,240,,Rojo
+386,94,1,Trompa,270,,Rojo
+387,94,2,Parte delantera (Izquierda),300,120,Blanco
+388,94,3,Parte delantera (Derecha),300,120,Blanco
+389,94,4,Parte trasera (Izquierda),300,120,Naranja
+390,94,5,Parte trasera (Derecha),300,120,Naranja
+391,94,6,Cola,200,90,Blanco
+392,94,7,Torso,450,,Verde
+393,95,0,Cabeza,320,100,Rojo
+394,95,1,Trompa,340,180,Rojo
+395,95,2,Parte delantera (Izquierda),350,180,Blanco
+396,95,3,Parte delantera (Derecha),350,180,Blanco
+397,95,4,Parte trasera (Izquierda),500,,Naranja
+398,95,5,Parte trasera (Derecha),500,,Naranja
+399,95,6,Cola,250,,Blanco
+400,95,7,Torso,450,,Verde
+401,96,0,Cabeza,350,180,Rojo
+402,96,1,Torso (Espalda),300,,Naranja
+403,96,2,Torso,200,,Naranja
+404,96,3,Parte delantera,200,,Verde
+405,96,4,Parte trasera (Izquierda),180,,Blanco
+406,96,5,Parte trasera (Derecha),180,,Blanco
+407,96,6,Cola,250,450,Rojo
+408,97,0,Cabeza,350,220,Rojo
+409,97,1,Torso (Espalda),300,,Naranja
+410,97,2,Torso,200,,Naranja
+411,97,3,Parte delantera,200,,Verde
+412,97,4,Parte trasera (Izquierda),180,,Blanco
+413,97,5,Parte trasera (Derecha),180,,Blanco
+414,97,6,Cola,300,1200,Rojo
+415,98,0,Cabeza,200,,Rojo
+416,98,1,Estomago,250,,Naranja
+417,98,2,Parte delantera (Izquierda),200,,Blanco
+418,98,3,Parte delantera (Derecha),200,,Blanco
+419,98,4,Parte trasera (Izquierda),200,,Blanco
+420,98,5,Parte trasera (Derecha),200,,Blanco
+421,98,6,Torso,300,,Rojo
+422,98,7,Cola,160,350,Naranja
+423,99,0,Cabeza,240,,Rojo
+424,99,1,Torso,400,,Naranja
+425,99,2,Alas,100,,Naranja
+426,99,3,Ala pie,100,,Blanco
+427,99,4,Parte delantera,200,,Blanco
+428,99,5,Parte trasera,160,,Blanco
+429,99,6,Cola,150,300,Verde
+430,99,7,Sensor,160,1,Rojo
+431,100,0,Cabeza,300,1,Rojo
+432,100,1,Torso,500,,Naranja
+433,100,2,Alas,140,,Naranja
+434,100,3,Ala pie,120,,Blanco
+435,100,4,Parte delantera,200,,Blanco
+436,100,5,Parte trasera,160,,Blanco
+437,100,6,Cola,150,300,Verde
+438,100,7,Sensor,200,,Blanco
+439,101,0,Torso,190,,Naranja
+440,101,1,Cuello,200,,Blanco
+441,101,2,Ala (Izquierda),200,,Blanco
+442,101,3,Ala (Derecha),250,,Rojo
+443,101,4,Pata (Izquierda),250,,Rojo
+444,101,5,Pata (Derecha),150,,Verde
+445,101,6,Cabeza,200,,Rojo
+446,101,7,Cola,150,300,Blanco
+447,102,0,Cabeza,280,,Naranja
+448,102,1,Torso,400,,Blanco
+449,102,2,Gibia,380,,Blanco
+450,102,3,Parte delantera,250,,Naranja
+451,102,4,Parte trasera (Izquierda),200,,Naranja
+452,102,5,Parte trasera (Derecha),200,,Naranja
+453,102,6,Cola,250,,Naranja
+454,102,7,Cola (punta),170,170,Rojo
+455,103,0,Cabeza,220,,Rojo
+456,103,1,Estomago,180,,Rojo
+457,103,2,Torso (Espalda),180,,Rojo
+458,103,3,Cola,240,240,Naranja
+459,103,4,Parte delantera (Izquierda),200,,Blanco
+460,103,5,Parte delantera (Derecha),220,,Blanco
+461,103,6,Parte trasera (Izquierda),200,,Blanco
+462,103,7,Parte trasera (Derecha),220,,Blanco
+463,104,0,Cabeza,220,,Rojo
+464,104,1,Estomago,180,,Rojo
+465,104,2,Torso (Espalda),180,,Rojo
+466,104,3,Cola,240,240,Naranja
+467,104,4,Parte delantera (Izquierda),200,,Blanco
+468,104,5,Parte delantera (Derecha),220,,Blanco
+469,104,6,Parte trasera (Izquierda),200,,Blanco
+470,104,7,Parte trasera (Derecha),220,,Blanco
+471,105,0,Torso (Espalda),200,,Naranja
+472,105,1,Ala (Izquierda),140,,Blanco
+473,105,2,Ala (Derecha),140,,Blanco
+474,105,3,Pata (Izquierda),150,,Blanco
+475,105,4,Pata (Derecha),150,,Blanco
+476,105,5,Cabeza,150,,Rojo
+477,105,6,Torso,600,,Naranja
+478,105,7,Cola,240,240,Verde
+479,106,0,Torso,350,,Naranja
+480,106,1,Ala (Izquierda),150,,Blanco
+481,106,2,Ala (Derecha),150,,Blanco
+482,106,3,Pata (Izquierda),250,,Blanco
+483,106,4,Pata (Derecha),250,,Blanco
+484,106,5,Cabeza,150,,Rojo
+485,106,6,(Sin datos),250,,Rojo
+486,106,7,Cola,250,500,Verde
+487,107,0,Torso,380,,Naranja
+488,107,1,Ala (Izquierda),180,,Blanco
+489,107,2,Ala (Derecha),180,,Blanco
+490,107,3,Pata (Izquierda),250,,Blanco
+491,107,4,Pata (Derecha),250,,Blanco
+492,107,5,Cabeza,230,,Rojo
+493,107,6,(Sin datos),150,300,Rojo
+494,107,7,Cola,250,800,Verde
+495,108,0,Cabeza,250,,Rojo
+496,108,1,Torso,220,,Naranja
+497,108,2,Torso (abajo),240,,Blanco
+498,109,0,Cabeza,230,,Rojo
+499,109,1,Torso,190,,Naranja
+500,109,2,Parte delantera (Izquierda),200,,Rojo
+501,109,3,Parte delantera (Derecha),200,,Rojo
+502,109,4,Parte trasera (Izquierda),130,,Blanco
+503,109,5,Parte trasera (Derecha),130,,Blanco
+504,109,6,Cola,140,280,Naranja
+505,110,0,Cabeza,260,,Rojo
+506,110,1,Torso,220,,Naranja
+507,110,2,Parte delantera (Izquierda),250,,Rojo
+508,110,3,Parte delantera (Derecha),250,,Rojo
+509,110,4,Parte trasera (Izquierda),160,,Blanco
+510,110,5,Parte trasera (Derecha),160,,Blanco
+511,110,6,Cola,170,280,Naranja
+512,111,0,Cabeza,300,,Rojo
+513,111,1,Torso,600,,Naranja
+514,111,2,Alas,180,,Naranja
+515,111,3,Ala pie,140,,Blanco
+516,111,4,Parte delantera,200,,Blanco
+517,111,5,Parte trasera,160,,Blanco
+518,111,6,Cola,240,300,Verde
+519,112,0,Cabeza,250,,Rojo
+520,112,1,Torso,200,60,Naranja
+521,112,2,Ala (Izquierda),100,,Rojo
+522,112,3,Ala (Derecha),100,,Rojo
+523,112,4,Parte delantera (Izquierda),150,,Blanco
+524,112,5,Parte delantera (Derecha),150,,Blanco
+525,112,6,Cola,150,300,Verde
+526,112,7,Parte trasera,150,,Blanco
+527,113,0,Cabeza,500,,Rojo
+528,113,1,Parte delantera (Izquierda),300,,Rojo
+529,113,2,Parte delantera (Derecha),300,,Rojo
+530,113,3,Torso,300,,Naranja
+531,113,4,Cola,900,1000,Verde
+532,113,5,Parte trasera (Izquierda),300,,Blanco
+533,113,6,Parte trasera (Derecha),300,,Blanco
+534,114,0,Cabeza,500,,Rojo
+535,114,1,Parte delantera (Izquierda),300,,Rojo
+536,114,2,Parte delantera (Derecha),300,,Rojo
+537,114,3,Torso,300,,Naranja
+538,114,4,Cola,900,1000,Verde
+539,114,5,Parte trasera (Izquierda),300,,Blanco
+540,114,6,Parte trasera (Derecha),300,,Blanco
+541,115,0,Cabeza,350,,Rojo
+542,115,1,Estomago,300,,Rojo
+543,115,2,Torso,200,,Naranja
+544,115,3,Parte delantera,150,,Verde
+545,115,4,Parte trasera (Izquierda),220,,Blanco
+546,115,5,Parte trasera (Derecha),220,,Blanco
+547,115,6,Cola,180,360,Verde
+548,116,0,Cabeza,450,,Rojo
+549,116,1,Estomago,360,,Rojo
+550,116,2,Torso,200,,Naranja
+551,116,3,Parte delantera,150,,Verde
+552,116,4,Parte trasera (Izquierda),300,,Blanco
+553,116,5,Parte trasera (Derecha),300,,Blanco
+554,116,6,Cola,180,360,Verde
+555,117,0,Cabeza,260,440,Rojo
+556,117,1,Torso,100,,Naranja
+557,117,2,Cola,180,550,Verde
+558,117,3,Piernas (Izquierda),150,,Blanco
+559,117,4,Piernas (Derecha),150,,Blanco
+560,117,5,Alas,90,,Blanco
+561,118,0,Cabeza,360,360,Rojo
+562,118,1,Estomago,210,,Naranja
+563,118,2,Parte delantera (Izquierda),300,,Blanco
+564,118,3,Parte delantera (Derecha),300,,Blanco
+565,118,4,Parte trasera (Izquierda),380,,Blanco
+566,118,5,Parte trasera (Derecha),380,,Blanco
+567,118,6,Cola,500,1500,Rojo
+568,118,7,Espalda / Alas,380,,Naranja
+569,119,0,Cabeza,320,880,Rojo
+570,119,1,Torso,150,,Naranja
+571,119,2,Cola,160,550,Rojo
+572,119,3,Pata (Izquierda),260,,Blanco
+573,119,4,Pata (Derecha),260,,Blanco
+574,119,5,Alas,100,,Naranja
+575,120,0,Cabeza,800,,Rojo
+576,120,1,Torso (Espalda),1400,,Verde
+577,120,2,Parte delantera,800,,Blanco
+578,120,3,Parte trasera,900,,Blanco
+579,120,4,Cola,1300,,Rojo
+580,120,5,(Sin datos),900,,Verde
+581,120,6,(Sin datos),900,,Verde
+582,120,7,Estomago,1600,,Naranja
+583,121,0,Cabeza,260,,Rojo
+584,121,1,Estomago,350,,Naranja
+585,121,2,Cuello / Torso,180,,Naranja
+586,121,3,Cola,280,560,Verde
+587,121,4,Parte delantera (Izquierda),240,,Blanco
+588,121,5,Parte delantera (Derecha),220,,Blanco
+589,121,6,Parte trasera (Izquierda),240,,Blanco
+590,121,7,Parte trasera (Derecha),220,,Blanco
+591,122,0,Cabeza,270,,Rojo
+592,122,1,Estomago,120,,Naranja
+593,122,2,Cuello / Torso,340,,Naranja
+594,122,3,Cola,280,560,Verde
+595,122,4,Parte delantera (Izquierda),200,,Blanco
+596,122,5,Parte delantera (Derecha),220,,Blanco
+597,122,6,Parte trasera (Izquierda),200,,Blanco
+598,122,7,Parte trasera (Derecha),220,,Blanco
+599,123,0,Cabeza,380,,Rojo
+600,123,1,Ala (Izquierda),280,,Rojo
+601,123,2,Ala (Derecha),280,,Rojo
+602,123,3,Pata (Izquierda),200,,Blanco
+603,123,4,Pata (Derecha),200,,Blanco
+604,123,5,Cuello / Torso,230,,Verde
+605,123,6,Cola,400,400,Blanco
+606,123,7,Estomago,200,,Naranja
+607,124,0,Sensor (izquierdo),150,220,Rojo
+608,124,1,Sensor (derecho),150,220,Rojo
+609,124,2,Torso (Espalda),300,,Naranja
+610,124,3,Respirador (izquierdo),300,,Naranja
+611,124,4,Respirador (derecho),300,,Naranja
+612,124,5,Caparazón expuesto,180,,Verde
+613,124,6,Cabeza,500,800,Rojo
+614,124,7,Aleta / Cuerpo,350,,Blanco
+615,125,0,Torso,300,,Blanco
+616,125,1,(Sin datos),250,,Blanco
+617,125,2,(Sin datos),500,,Blanco
+618,125,3,Parte delantera (Izquierda),250,,Rojo
+619,125,4,Parte delantera (Derecha),250,,Rojo
+620,125,5,Cabeza,200,,Rojo
+621,125,6,Cola,300,,Naranja
+622,125,7,(Sin datos),200,,Blanco
+623,126,0,Garras,400,,Rojo
+624,126,1,Cola,250,,Blanco
+625,126,2,Cabeza,350,,Rojo
+626,126,3,Torso (Espalda),550,,Rojo
+627,126,4,Piernas (Izquierda),600,,Naranja
+628,126,5,Piernas (Derecha),600,,Naranja
+629,126,6,Torso,500,,Verde
+630,127,0,Cabeza,400,,Rojo
+631,127,1,Cuello,350,,Naranja
+632,127,2,Torso,350,,Naranja
+633,127,3,Ala (Izquierda),300,,Blanco
+634,127,4,Ala (Derecha),300,,Blanco
+635,127,5,Parte delantera,250,,Rojo
+636,127,6,Parte trasera,250,,Rojo
+637,127,7,Cola,400,300,Blanco
+638,128,0,Torso,700,220,Naranja
+639,128,1,Brazos,400,,Rojo
+640,128,2,Pie,360,,Blanco
+641,128,3,Alas,360,,Blanco
+642,128,4,Cuello,400,,Rojo
+643,128,5,Cabeza,500,190,Rojo
+644,128,6,Torso (Espalda),200,,Naranja
+645,128,7,Cola,240,,Blanco
+646,129,0,Torso,700,205,Naranja
+647,129,1,Brazos,450,,Rojo
+648,129,2,Pie,400,,Blanco
+649,129,3,Alas,400,,Blanco
+650,129,4,Cuello,400,,Rojo
+651,129,5,Cabeza,500,96,Rojo
+652,129,6,Torso (Espalda),200,,Naranja
+653,129,7,Cola,240,,Blanco
+654,130,0,Torso,700,205,Naranja
+655,130,1,Brazos,450,,Rojo
+656,130,2,Pie,400,,Blanco
+657,130,3,Alas,400,,Blanco
+658,130,4,Cuello,400,,Rojo
+659,130,5,Cabeza,500,96,Rojo
+660,130,6,Torso (Espalda),200,,Naranja
+661,130,7,Cola,240,,Blanco
