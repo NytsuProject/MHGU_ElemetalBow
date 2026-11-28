@@ -1,0 +1,9 @@
+{
+  "status": "stage_selected",
+  "stage": "Desviante_rareza_11",
+  "selected": {
+    "rawFactor": 1.0,
+    "elementOffset": 0.3
+  },
+  "gridRows": 24
+}

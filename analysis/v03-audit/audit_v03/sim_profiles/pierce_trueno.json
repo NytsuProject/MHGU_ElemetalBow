@@ -1,0 +1,2423 @@
+{
+  "status": "simulated_projections_not_recomp_measurements",
+  "formulaVersion": "MHGU bow component model 0.2 audit",
+  "buildCondition": "five locally catalogued G-rank armor pieces, recipe-backed jewels, no charms; Raw/element pairs spend the same jewelry slot count by pair; target skill activation remains unequal and incomplete",
+  "conditions": {
+    "charge": 3,
+    "combo": "one charged release + Power Shot release",
+    "missionMultiplier": 1.0,
+    "distanceMultiplier": 1.5,
+    "testActions": 60,
+    "actionDefinition": "individual bow releases; Power Shot is one release/action",
+    "state": "A",
+    "coatingMode": "auto under one-use-per-release baseline"
+  },
+  "scenarios": {
+    "A": "all impacts on same selected matchup zone (upper bound; Raw uses the same zone)",
+    "B": "configurable anatomical route over different zones on the same monster; route is not measured trajectory",
+    "C": "five fixed monster-zone matchups, same physical zone for Raw and elemental; pattern route distributed"
+  },
+  "profile": {
+    "profile": "Pierce/Trueno",
+    "bowId": 33,
+    "bowName": "Arko Du (Y)",
+    "pairBudgetSlots": 5,
+    "elementalActiveSkills": [
+      "Carga+",
+      "Crít. elemental",
+      "Perforante+",
+      "Disparo certero +1"
+    ],
+    "rawActiveSkills": [
+      "Carga+",
+      "Ataque +1",
+      "Perforante+",
+      "Disparo certero +1"
+    ],
+    "matchedJewelsElemental": [
+      {
+        "jewelId": 2730,
+        "equipment": "weapon"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "arms"
+      },
+      {
+        "jewelId": 2729,
+        "equipment": "chest"
+      }
+    ],
+    "matchedJewelsRaw": [
+      {
+        "jewelId": 2759,
+        "equipment": "arms"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "chest"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "helmet"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "legs"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "legs"
+      }
+    ],
+    "scenarioA": {
+      "elemental": {
+        "monsterId": 40,
+        "zoneId": 12,
+        "scenario": "all_impacts_same_zone",
+        "original": {
+          "weapon": {
+            "name": "Arko Du amarillo",
+            "familyName": "Arko Du amarillo",
+            "level": 8,
+            "raw": 260,
+            "element": "Trueno",
+            "elementValue": 34,
+            "affinity": 10,
+            "defense": 0,
+            "slots": 3,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 200.9,
+          "comboElement": 173.88,
+          "comboDamage": 371.0,
+          "coating": "element1",
+          "coatingCapacity": 20,
+          "testRaw": 6027.0,
+          "testElement": 4347.0,
+          "testDamage": 10200.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Pierce",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "raw": 86.1,
+              "element": 81.506,
+              "total": 165.0,
+              "uncoatedRaw": 86.1,
+              "uncoatedElement": 61.582,
+              "uncoatedTotal": 144.5,
+              "hitzones": [
+                12,
+                12,
+                12,
+                12,
+                12
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Pierce",
+              "shotLevel": 4,
+              "charge": 4,
+              "mvs": [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "raw": 114.8,
+              "element": 92.374,
+              "total": 206.0,
+              "uncoatedRaw": 114.8,
+              "uncoatedElement": 68.828,
+              "uncoatedTotal": 180.0,
+              "hitzones": [
+                12,
+                12,
+                12,
+                12,
+                12
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Arko Du amarillo",
+            "familyName": "Arko Du amarillo",
+            "level": 8,
+            "raw": 182,
+            "element": "Trueno",
+            "elementValue": 51,
+            "affinity": 10,
+            "defense": 0,
+            "slots": 3,
+            "rebalanceClass": "elemental"
+          },
+          "comboRaw": 139.4,
+          "comboElement": 324.214,
+          "comboDamage": 459.0,
+          "coating": "element2",
+          "coatingCapacity": 20,
+          "testRaw": 4182.0,
+          "testElement": 7552.92,
+          "testDamage": 11610.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Pierce",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "raw": 61.5,
+              "element": 144.9,
+              "total": 206.0,
+              "uncoatedRaw": 61.5,
+              "uncoatedElement": 95.996,
+              "uncoatedTotal": 155.0,
+              "hitzones": [
+                12,
+                12,
+                12,
+                12,
+                12
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Pierce",
+              "shotLevel": 4,
+              "charge": 4,
+              "mvs": [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "raw": 77.9,
+              "element": 179.314,
+              "total": 253.0,
+              "uncoatedRaw": 77.9,
+              "uncoatedElement": 119.543,
+              "uncoatedTotal": 196.0,
+              "hitzones": [
+                12,
+                12,
+                12,
+                12,
+                12
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": 23.72,
+        "v03Delta60Pct": 13.82,
+        "coatingConsumptionSensitivity": {
+          "release": {
+            "original": {
+              "damage60": 10200.0,
+              "requestedMode": "element1",
+              "actualCoating": "element1",
+              "capacityUnits": 20
+            },
+            "rebalance": {
+              "damage60": 11610.0,
+              "requestedMode": "element2",
+              "actualCoating": "element2",
+              "capacityUnits": 20
+            }
+          },
+          "sequence": {
+            "original": {
+              "damage60": 10665.0,
+              "requestedMode": "element1",
+              "actualCoating": "element1",
+              "capacityUnits": 20
+            },
+            "rebalance": {
+              "damage60": 12690.0,
+              "requestedMode": "element2",
+              "actualCoating": "element2",
+              "capacityUnits": 20
+            }
+          },
+          "projectile": {
+            "original": {
+              "damage60": 9828.0,
+              "requestedMode": "element1",
+              "actualCoating": "element1",
+              "capacityUnits": 20
+            },
+            "rebalance": {
+              "damage60": 10746.0,
+              "requestedMode": "element2",
+              "actualCoating": "element2",
+              "capacityUnits": 20
+            }
+          }
+        }
+      },
+      "raw": {
+        "monsterId": 40,
+        "zoneId": 12,
+        "scenario": "all_impacts_same_zone",
+        "original": {
+          "weapon": {
+            "name": "Houyi",
+            "familyName": "Houyi",
+            "level": 5,
+            "raw": 410,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": -25,
+            "defense": 0,
+            "slots": 0,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 300.0,
+          "comboElement": 0.0,
+          "comboDamage": 295.0,
+          "coating": "none",
+          "coatingCapacity": 0,
+          "testRaw": 9000.0,
+          "testElement": 0.0,
+          "testDamage": 8850.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Pierce",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "raw": 127.5,
+              "element": 0.0,
+              "total": 126.25,
+              "uncoatedRaw": 127.5,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 126.25,
+              "hitzones": [
+                12,
+                12,
+                12,
+                12,
+                12
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Pierce",
+              "shotLevel": 4,
+              "charge": 4,
+              "mvs": [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "raw": 172.5,
+              "element": 0.0,
+              "total": 168.75,
+              "uncoatedRaw": 172.5,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 168.75,
+              "hitzones": [
+                12,
+                12,
+                12,
+                12,
+                12
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Houyi",
+            "familyName": "Houyi",
+            "level": 5,
+            "raw": 410,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": -25,
+            "defense": 0,
+            "slots": 0,
+            "rebalanceClass": "raw"
+          },
+          "comboRaw": 300.0,
+          "comboElement": 0.0,
+          "comboDamage": 295.0,
+          "coating": "none",
+          "coatingCapacity": 0,
+          "testRaw": 9000.0,
+          "testElement": 0.0,
+          "testDamage": 8850.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Pierce",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "raw": 127.5,
+              "element": 0.0,
+              "total": 126.25,
+              "uncoatedRaw": 127.5,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 126.25,
+              "hitzones": [
+                12,
+                12,
+                12,
+                12,
+                12
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Pierce",
+              "shotLevel": 4,
+              "charge": 4,
+              "mvs": [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "raw": 172.5,
+              "element": 0.0,
+              "total": 168.75,
+              "uncoatedRaw": 172.5,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 168.75,
+              "hitzones": [
+                12,
+                12,
+                12,
+                12,
+                12
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": 0.0,
+        "v03Delta60Pct": 0.0,
+        "coatingConsumptionSensitivity": {
+          "release": {
+            "original": {
+              "damage60": 8850.0,
+              "requestedMode": "none",
+              "actualCoating": "none",
+              "capacityUnits": 0
+            },
+            "rebalance": {
+              "damage60": 8850.0,
+              "requestedMode": "none",
+              "actualCoating": "none",
+              "capacityUnits": 0
+            }
+          },
+          "sequence": {
+            "original": {
+              "damage60": 8850.0,
+              "requestedMode": "none",
+              "actualCoating": "none",
+              "capacityUnits": 0
+            },
+            "rebalance": {
+              "damage60": 8850.0,
+              "requestedMode": "none",
+              "actualCoating": "none",
+              "capacityUnits": 0
+            }
+          },
+          "projectile": {
+            "original": {
+              "damage60": 8850.0,
+              "requestedMode": "none",
+              "actualCoating": "none",
+              "capacityUnits": 0
+            },
+            "rebalance": {
+              "damage60": 8850.0,
+              "requestedMode": "none",
+              "actualCoating": "none",
+              "capacityUnits": 0
+            }
+          }
+        }
+      },
+      "v03ElementalVsRawComboPct": 55.59,
+      "v03ElementalVsRaw60Pct": 31.19
+    },
+    "scenarioB": {
+      "elemental": {
+        "monsterId": 40,
+        "zoneId": 12,
+        "scenario": "distributed",
+        "original": {
+          "weapon": {
+            "name": "Arko Du amarillo",
+            "familyName": "Arko Du amarillo",
+            "level": 8,
+            "raw": 260,
+            "element": "Trueno",
+            "elementValue": 34,
+            "affinity": 10,
+            "defense": 0,
+            "slots": 3,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 195.878,
+          "comboElement": 163.944,
+          "comboDamage": 355.5,
+          "coating": "element1",
+          "coatingCapacity": 20,
+          "testRaw": 5876.34,
+          "testElement": 4098.6,
+          "testDamage": 9815.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Pierce",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "raw": 83.948,
+              "element": 76.849,
+              "total": 157.8,
+              "uncoatedRaw": 83.948,
+              "uncoatedElement": 58.063,
+              "uncoatedTotal": 139.2,
+              "hitzones": [
+                8,
+                12,
+                12,
+                12,
+                12
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Pierce",
+              "shotLevel": 4,
+              "charge": 4,
+              "mvs": [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "raw": 111.93,
+              "element": 87.095,
+              "total": 197.7,
+              "uncoatedRaw": 111.93,
+              "uncoatedElement": 64.895,
+              "uncoatedTotal": 173.8,
+              "hitzones": [
+                8,
+                12,
+                12,
+                12,
+                12
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Arko Du amarillo",
+            "familyName": "Arko Du amarillo",
+            "level": 8,
+            "raw": 182,
+            "element": "Trueno",
+            "elementValue": 51,
+            "affinity": 10,
+            "defense": 0,
+            "slots": 3,
+            "rebalanceClass": "elemental"
+          },
+          "comboRaw": 135.915,
+          "comboElement": 305.687,
+          "comboDamage": 437.4,
+          "coating": "element2",
+          "coatingCapacity": 20,
+          "testRaw": 4077.45,
+          "testElement": 7121.33,
+          "testDamage": 11064.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Pierce",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "raw": 59.962,
+              "element": 136.62,
+              "total": 195.8,
+              "uncoatedRaw": 59.962,
+              "uncoatedElement": 90.511,
+              "uncoatedTotal": 147.8,
+              "hitzones": [
+                8,
+                12,
+                12,
+                12,
+                12
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Pierce",
+              "shotLevel": 4,
+              "charge": 4,
+              "mvs": [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "raw": 75.953,
+              "element": 169.067,
+              "total": 241.6,
+              "uncoatedRaw": 75.953,
+              "uncoatedElement": 112.712,
+              "uncoatedTotal": 186.7,
+              "hitzones": [
+                8,
+                12,
+                12,
+                12,
+                12
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": 23.04,
+        "v03Delta60Pct": 12.73
+      },
+      "raw": {
+        "monsterId": 40,
+        "zoneId": 12,
+        "scenario": "distributed",
+        "original": {
+          "weapon": {
+            "name": "Houyi",
+            "familyName": "Houyi",
+            "level": 5,
+            "raw": 410,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": -25,
+            "defense": 0,
+            "slots": 0,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 292.5,
+          "comboElement": 0.0,
+          "comboDamage": 287.5,
+          "coating": "none",
+          "coatingCapacity": 0,
+          "testRaw": 8775.0,
+          "testElement": 0.0,
+          "testDamage": 8625.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Pierce",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "raw": 124.312,
+              "element": 0.0,
+              "total": 122.5,
+              "uncoatedRaw": 124.312,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 122.5,
+              "hitzones": [
+                8,
+                12,
+                12,
+                12,
+                12
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Pierce",
+              "shotLevel": 4,
+              "charge": 4,
+              "mvs": [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "raw": 168.188,
+              "element": 0.0,
+              "total": 165.0,
+              "uncoatedRaw": 168.188,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 165.0,
+              "hitzones": [
+                8,
+                12,
+                12,
+                12,
+                12
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Houyi",
+            "familyName": "Houyi",
+            "level": 5,
+            "raw": 410,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": -25,
+            "defense": 0,
+            "slots": 0,
+            "rebalanceClass": "raw"
+          },
+          "comboRaw": 292.5,
+          "comboElement": 0.0,
+          "comboDamage": 287.5,
+          "coating": "none",
+          "coatingCapacity": 0,
+          "testRaw": 8775.0,
+          "testElement": 0.0,
+          "testDamage": 8625.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Pierce",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "raw": 124.312,
+              "element": 0.0,
+              "total": 122.5,
+              "uncoatedRaw": 124.312,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 122.5,
+              "hitzones": [
+                8,
+                12,
+                12,
+                12,
+                12
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Pierce",
+              "shotLevel": 4,
+              "charge": 4,
+              "mvs": [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "raw": 168.188,
+              "element": 0.0,
+              "total": 165.0,
+              "uncoatedRaw": 168.188,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 165.0,
+              "hitzones": [
+                8,
+                12,
+                12,
+                12,
+                12
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": 0.0,
+        "v03Delta60Pct": 0.0
+      },
+      "v03ElementalVsRawComboPct": 52.14,
+      "v03ElementalVsRaw60Pct": 28.28
+    },
+    "scenarioC": [
+      {
+        "monster": "Khezu",
+        "elemental": {
+          "monsterId": 65,
+          "zoneId": 240,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Arko Du amarillo",
+              "familyName": "Arko Du amarillo",
+              "level": 8,
+              "raw": 260,
+              "element": "Trueno",
+              "elementValue": 34,
+              "affinity": 10,
+              "defense": 0,
+              "slots": 3,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 105.473,
+            "comboElement": 0.0,
+            "comboDamage": 102.4,
+            "coating": "element1",
+            "coatingCapacity": 20,
+            "testRaw": 3164.19,
+            "testElement": 0.0,
+            "testDamage": 3072.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 45.203,
+                "element": 0.0,
+                "total": 43.1,
+                "uncoatedRaw": 45.203,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 43.1,
+                "hitzones": [
+                  240,
+                  241,
+                  242,
+                  244,
+                  242
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 60.27,
+                "element": 0.0,
+                "total": 59.3,
+                "uncoatedRaw": 60.27,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 59.3,
+                "hitzones": [
+                  240,
+                  241,
+                  242,
+                  244,
+                  242
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Arko Du amarillo",
+              "familyName": "Arko Du amarillo",
+              "level": 8,
+              "raw": 182,
+              "element": "Trueno",
+              "elementValue": 51,
+              "affinity": 10,
+              "defense": 0,
+              "slots": 3,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 73.186,
+            "comboElement": 0.0,
+            "comboDamage": 67.8,
+            "coating": "element1",
+            "coatingCapacity": 20,
+            "testRaw": 2195.58,
+            "testElement": 0.0,
+            "testDamage": 2034.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 32.288,
+                "element": 0.0,
+                "total": 29.8,
+                "uncoatedRaw": 32.288,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 29.8,
+                "hitzones": [
+                  240,
+                  241,
+                  242,
+                  244,
+                  242
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 40.898,
+                "element": 0.0,
+                "total": 38.0,
+                "uncoatedRaw": 40.898,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 38.0,
+                "hitzones": [
+                  240,
+                  241,
+                  242,
+                  244,
+                  242
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -33.79,
+          "v03Delta60Pct": -33.79
+        },
+        "raw": {
+          "monsterId": 65,
+          "zoneId": 240,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Houyi",
+              "familyName": "Houyi",
+              "level": 5,
+              "raw": 410,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": -25,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 157.5,
+            "comboElement": 0.0,
+            "comboDamage": 153.25,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 4725.0,
+            "testElement": 0.0,
+            "testDamage": 4597.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Pierce",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 66.938,
+                "element": 0.0,
+                "total": 65.25,
+                "uncoatedRaw": 66.938,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 65.25,
+                "hitzones": [
+                  240,
+                  241,
+                  242,
+                  244,
+                  242
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 90.562,
+                "element": 0.0,
+                "total": 88.0,
+                "uncoatedRaw": 90.562,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 88.0,
+                "hitzones": [
+                  240,
+                  241,
+                  242,
+                  244,
+                  242
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Houyi",
+              "familyName": "Houyi",
+              "level": 5,
+              "raw": 410,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": -25,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 157.5,
+            "comboElement": 0.0,
+            "comboDamage": 153.25,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 4725.0,
+            "testElement": 0.0,
+            "testDamage": 4597.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Pierce",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 66.938,
+                "element": 0.0,
+                "total": 65.25,
+                "uncoatedRaw": 66.938,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 65.25,
+                "hitzones": [
+                  240,
+                  241,
+                  242,
+                  244,
+                  242
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 90.562,
+                "element": 0.0,
+                "total": 88.0,
+                "uncoatedRaw": 90.562,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 88.0,
+                "hitzones": [
+                  240,
+                  241,
+                  242,
+                  244,
+                  242
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 0.0,
+          "v03Delta60Pct": 0.0
+        },
+        "v03ElementalVsRawComboPct": -55.76,
+        "v03ElementalVsRaw60Pct": -55.76
+      },
+      {
+        "monster": "Glavenus",
+        "elemental": {
+          "monsterId": 96,
+          "zoneId": 635,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Arko Du amarillo",
+              "familyName": "Arko Du amarillo",
+              "level": 8,
+              "raw": 260,
+              "element": "Trueno",
+              "elementValue": 34,
+              "affinity": 10,
+              "defense": 0,
+              "slots": 3,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 80.36,
+            "comboElement": 39.744,
+            "comboDamage": 117.2,
+            "coating": "element1",
+            "coatingCapacity": 20,
+            "testRaw": 2410.8,
+            "testElement": 993.6,
+            "testDamage": 3234.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 34.44,
+                "element": 18.63,
+                "total": 51.5,
+                "uncoatedRaw": 34.44,
+                "uncoatedElement": 14.076,
+                "uncoatedTotal": 44.4,
+                "hitzones": [
+                  635,
+                  635,
+                  638,
+                  641,
+                  638
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 45.92,
+                "element": 21.114,
+                "total": 65.7,
+                "uncoatedRaw": 45.92,
+                "uncoatedElement": 15.732,
+                "uncoatedTotal": 58.7,
+                "hitzones": [
+                  635,
+                  635,
+                  638,
+                  641,
+                  638
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Arko Du amarillo",
+              "familyName": "Arko Du amarillo",
+              "level": 8,
+              "raw": 182,
+              "element": "Trueno",
+              "elementValue": 51,
+              "affinity": 10,
+              "defense": 0,
+              "slots": 3,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 55.76,
+            "comboElement": 74.106,
+            "comboDamage": 126.0,
+            "coating": "element2",
+            "coatingCapacity": 20,
+            "testRaw": 1672.8,
+            "testElement": 1726.38,
+            "testDamage": 3278.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 24.6,
+                "element": 33.12,
+                "total": 56.7,
+                "uncoatedRaw": 24.6,
+                "uncoatedElement": 21.942,
+                "uncoatedTotal": 43.4,
+                "hitzones": [
+                  635,
+                  635,
+                  638,
+                  641,
+                  638
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 31.16,
+                "element": 40.986,
+                "total": 69.3,
+                "uncoatedRaw": 31.16,
+                "uncoatedElement": 27.324,
+                "uncoatedTotal": 57.5,
+                "hitzones": [
+                  635,
+                  635,
+                  638,
+                  641,
+                  638
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 7.51,
+          "v03Delta60Pct": 1.36
+        },
+        "raw": {
+          "monsterId": 96,
+          "zoneId": 635,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Houyi",
+              "familyName": "Houyi",
+              "level": 5,
+              "raw": 410,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": -25,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 120.0,
+            "comboElement": 0.0,
+            "comboDamage": 116.5,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 3600.0,
+            "testElement": 0.0,
+            "testDamage": 3495.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Pierce",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 51.0,
+                "element": 0.0,
+                "total": 48.75,
+                "uncoatedRaw": 51.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 48.75,
+                "hitzones": [
+                  635,
+                  635,
+                  638,
+                  641,
+                  638
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 69.0,
+                "element": 0.0,
+                "total": 67.75,
+                "uncoatedRaw": 69.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 67.75,
+                "hitzones": [
+                  635,
+                  635,
+                  638,
+                  641,
+                  638
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Houyi",
+              "familyName": "Houyi",
+              "level": 5,
+              "raw": 410,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": -25,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 120.0,
+            "comboElement": 0.0,
+            "comboDamage": 116.5,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 3600.0,
+            "testElement": 0.0,
+            "testDamage": 3495.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Pierce",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 51.0,
+                "element": 0.0,
+                "total": 48.75,
+                "uncoatedRaw": 51.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 48.75,
+                "hitzones": [
+                  635,
+                  635,
+                  638,
+                  641,
+                  638
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 69.0,
+                "element": 0.0,
+                "total": 67.75,
+                "uncoatedRaw": 69.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 67.75,
+                "hitzones": [
+                  635,
+                  635,
+                  638,
+                  641,
+                  638
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 0.0,
+          "v03Delta60Pct": 0.0
+        },
+        "v03ElementalVsRawComboPct": 8.15,
+        "v03ElementalVsRaw60Pct": -6.21
+      },
+      {
+        "monster": "Rajang",
+        "elemental": {
+          "monsterId": 113,
+          "zoneId": 877,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Arko Du amarillo",
+              "familyName": "Arko Du amarillo",
+              "level": 8,
+              "raw": 260,
+              "element": "Trueno",
+              "elementValue": 34,
+              "affinity": 10,
+              "defense": 0,
+              "slots": 3,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 135.607,
+            "comboElement": 0.0,
+            "comboDamage": 129.5,
+            "coating": "element1",
+            "coatingCapacity": 20,
+            "testRaw": 4068.21,
+            "testElement": 0.0,
+            "testDamage": 3885.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 58.117,
+                "element": 0.0,
+                "total": 55.3,
+                "uncoatedRaw": 58.117,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 55.3,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  881,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 77.49,
+                "element": 0.0,
+                "total": 74.2,
+                "uncoatedRaw": 77.49,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 74.2,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  881,
+                  877
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Arko Du amarillo",
+              "familyName": "Arko Du amarillo",
+              "level": 8,
+              "raw": 182,
+              "element": "Trueno",
+              "elementValue": 51,
+              "affinity": 10,
+              "defense": 0,
+              "slots": 3,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 94.095,
+            "comboElement": 0.0,
+            "comboDamage": 91.3,
+            "coating": "element1",
+            "coatingCapacity": 20,
+            "testRaw": 2822.85,
+            "testElement": 0.0,
+            "testDamage": 2739.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 41.512,
+                "element": 0.0,
+                "total": 40.9,
+                "uncoatedRaw": 41.512,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 40.9,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  881,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 52.583,
+                "element": 0.0,
+                "total": 50.4,
+                "uncoatedRaw": 52.583,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 50.4,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  881,
+                  877
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -29.5,
+          "v03Delta60Pct": -29.5
+        },
+        "raw": {
+          "monsterId": 113,
+          "zoneId": 877,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Houyi",
+              "familyName": "Houyi",
+              "level": 5,
+              "raw": 410,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": -25,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 202.5,
+            "comboElement": 0.0,
+            "comboDamage": 197.5,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 6075.0,
+            "testElement": 0.0,
+            "testDamage": 5925.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Pierce",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 86.062,
+                "element": 0.0,
+                "total": 84.25,
+                "uncoatedRaw": 86.062,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 84.25,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  881,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 116.438,
+                "element": 0.0,
+                "total": 113.25,
+                "uncoatedRaw": 116.438,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 113.25,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  881,
+                  877
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Houyi",
+              "familyName": "Houyi",
+              "level": 5,
+              "raw": 410,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": -25,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 202.5,
+            "comboElement": 0.0,
+            "comboDamage": 197.5,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 6075.0,
+            "testElement": 0.0,
+            "testDamage": 5925.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Pierce",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 86.062,
+                "element": 0.0,
+                "total": 84.25,
+                "uncoatedRaw": 86.062,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 84.25,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  881,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 116.438,
+                "element": 0.0,
+                "total": 113.25,
+                "uncoatedRaw": 116.438,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 113.25,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  881,
+                  877
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 0.0,
+          "v03Delta60Pct": 0.0
+        },
+        "v03ElementalVsRawComboPct": -53.77,
+        "v03ElementalVsRaw60Pct": -53.77
+      },
+      {
+        "monster": "Seltas",
+        "elemental": {
+          "monsterId": 40,
+          "zoneId": 12,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Arko Du amarillo",
+              "familyName": "Arko Du amarillo",
+              "level": 8,
+              "raw": 260,
+              "element": "Trueno",
+              "elementValue": 34,
+              "affinity": 10,
+              "defense": 0,
+              "slots": 3,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 195.878,
+            "comboElement": 163.944,
+            "comboDamage": 355.5,
+            "coating": "element1",
+            "coatingCapacity": 20,
+            "testRaw": 5876.34,
+            "testElement": 4098.6,
+            "testDamage": 9815.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 83.948,
+                "element": 76.849,
+                "total": 157.8,
+                "uncoatedRaw": 83.948,
+                "uncoatedElement": 58.063,
+                "uncoatedTotal": 139.2,
+                "hitzones": [
+                  8,
+                  12,
+                  12,
+                  12,
+                  12
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 111.93,
+                "element": 87.095,
+                "total": 197.7,
+                "uncoatedRaw": 111.93,
+                "uncoatedElement": 64.895,
+                "uncoatedTotal": 173.8,
+                "hitzones": [
+                  8,
+                  12,
+                  12,
+                  12,
+                  12
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Arko Du amarillo",
+              "familyName": "Arko Du amarillo",
+              "level": 8,
+              "raw": 182,
+              "element": "Trueno",
+              "elementValue": 51,
+              "affinity": 10,
+              "defense": 0,
+              "slots": 3,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 135.915,
+            "comboElement": 305.687,
+            "comboDamage": 437.4,
+            "coating": "element2",
+            "coatingCapacity": 20,
+            "testRaw": 4077.45,
+            "testElement": 7121.33,
+            "testDamage": 11064.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 59.962,
+                "element": 136.62,
+                "total": 195.8,
+                "uncoatedRaw": 59.962,
+                "uncoatedElement": 90.511,
+                "uncoatedTotal": 147.8,
+                "hitzones": [
+                  8,
+                  12,
+                  12,
+                  12,
+                  12
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 75.953,
+                "element": 169.067,
+                "total": 241.6,
+                "uncoatedRaw": 75.953,
+                "uncoatedElement": 112.712,
+                "uncoatedTotal": 186.7,
+                "hitzones": [
+                  8,
+                  12,
+                  12,
+                  12,
+                  12
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 23.04,
+          "v03Delta60Pct": 12.73
+        },
+        "raw": {
+          "monsterId": 40,
+          "zoneId": 12,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Houyi",
+              "familyName": "Houyi",
+              "level": 5,
+              "raw": 410,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": -25,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 292.5,
+            "comboElement": 0.0,
+            "comboDamage": 287.5,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 8775.0,
+            "testElement": 0.0,
+            "testDamage": 8625.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Pierce",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 124.312,
+                "element": 0.0,
+                "total": 122.5,
+                "uncoatedRaw": 124.312,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 122.5,
+                "hitzones": [
+                  8,
+                  12,
+                  12,
+                  12,
+                  12
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 168.188,
+                "element": 0.0,
+                "total": 165.0,
+                "uncoatedRaw": 168.188,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 165.0,
+                "hitzones": [
+                  8,
+                  12,
+                  12,
+                  12,
+                  12
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Houyi",
+              "familyName": "Houyi",
+              "level": 5,
+              "raw": 410,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": -25,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 292.5,
+            "comboElement": 0.0,
+            "comboDamage": 287.5,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 8775.0,
+            "testElement": 0.0,
+            "testDamage": 8625.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Pierce",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 124.312,
+                "element": 0.0,
+                "total": 122.5,
+                "uncoatedRaw": 124.312,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 122.5,
+                "hitzones": [
+                  8,
+                  12,
+                  12,
+                  12,
+                  12
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 168.188,
+                "element": 0.0,
+                "total": 165.0,
+                "uncoatedRaw": 168.188,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 165.0,
+                "hitzones": [
+                  8,
+                  12,
+                  12,
+                  12,
+                  12
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 0.0,
+          "v03Delta60Pct": 0.0
+        },
+        "v03ElementalVsRawComboPct": 52.14,
+        "v03ElementalVsRaw60Pct": 28.28
+      },
+      {
+        "monster": "Rathian",
+        "elemental": {
+          "monsterId": 67,
+          "zoneId": 266,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Arko Du amarillo",
+              "familyName": "Arko Du amarillo",
+              "level": 8,
+              "raw": 260,
+              "element": "Trueno",
+              "elementValue": 34,
+              "affinity": 10,
+              "defense": 0,
+              "slots": 3,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 138.119,
+            "comboElement": 84.456,
+            "comboDamage": 216.4,
+            "coating": "element1",
+            "coatingCapacity": 20,
+            "testRaw": 4143.57,
+            "testElement": 2111.42,
+            "testDamage": 6092.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 59.194,
+                "element": 39.589,
+                "total": 95.8,
+                "uncoatedRaw": 59.194,
+                "uncoatedElement": 29.912,
+                "uncoatedTotal": 86.5,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  270,
+                  266
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 78.925,
+                "element": 44.867,
+                "total": 120.6,
+                "uncoatedRaw": 78.925,
+                "uncoatedElement": 33.431,
+                "uncoatedTotal": 109.9,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  270,
+                  266
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Arko Du amarillo",
+              "familyName": "Arko Du amarillo",
+              "level": 8,
+              "raw": 182,
+              "element": "Trueno",
+              "elementValue": 51,
+              "affinity": 10,
+              "defense": 0,
+              "slots": 3,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 95.837,
+            "comboElement": 157.475,
+            "comboDamage": 249.5,
+            "coating": "element2",
+            "coatingCapacity": 20,
+            "testRaw": 2875.11,
+            "testElement": 3668.57,
+            "testDamage": 6429.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 42.281,
+                "element": 70.38,
+                "total": 110.3,
+                "uncoatedRaw": 42.281,
+                "uncoatedElement": 46.627,
+                "uncoatedTotal": 87.5,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  270,
+                  266
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 53.556,
+                "element": 87.095,
+                "total": 139.2,
+                "uncoatedRaw": 53.556,
+                "uncoatedElement": 58.064,
+                "uncoatedTotal": 109.2,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  270,
+                  266
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 15.3,
+          "v03Delta60Pct": 5.53
+        },
+        "raw": {
+          "monsterId": 67,
+          "zoneId": 266,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Houyi",
+              "familyName": "Houyi",
+              "level": 5,
+              "raw": 410,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": -25,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 206.25,
+            "comboElement": 0.0,
+            "comboDamage": 201.25,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 6187.5,
+            "testElement": 0.0,
+            "testDamage": 6037.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Pierce",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 87.656,
+                "element": 0.0,
+                "total": 84.25,
+                "uncoatedRaw": 87.656,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 84.25,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  270,
+                  266
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 118.594,
+                "element": 0.0,
+                "total": 117.0,
+                "uncoatedRaw": 118.594,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 117.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  270,
+                  266
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Houyi",
+              "familyName": "Houyi",
+              "level": 5,
+              "raw": 410,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": -25,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 206.25,
+            "comboElement": 0.0,
+            "comboDamage": 201.25,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 6187.5,
+            "testElement": 0.0,
+            "testDamage": 6037.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Pierce",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 87.656,
+                "element": 0.0,
+                "total": 84.25,
+                "uncoatedRaw": 87.656,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 84.25,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  270,
+                  266
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 118.594,
+                "element": 0.0,
+                "total": 117.0,
+                "uncoatedRaw": 118.594,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 117.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  270,
+                  266
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 0.0,
+          "v03Delta60Pct": 0.0
+        },
+        "v03ElementalVsRawComboPct": 23.98,
+        "v03ElementalVsRaw60Pct": 6.48
+      }
+    ]
+  }
+}

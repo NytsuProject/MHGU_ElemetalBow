@@ -1,0 +1,19 @@
+test_c4_changes_type_only_and_preserves_its_level (test_damage_model_audit.DamageFormulaFixtures.test_c4_changes_type_only_and_preserves_its_level) ... ok
+test_charge_physical_and_elemental_coefficients (test_damage_model_audit.DamageFormulaFixtures.test_charge_physical_and_elemental_coefficients) ... ok
+test_coatings_are_applied_to_only_their_component (test_damage_model_audit.DamageFormulaFixtures.test_coatings_are_applied_to_only_their_component) ... ok
+test_critical_boost_and_critical_element_are_separate (test_damage_model_audit.DamageFormulaFixtures.test_critical_boost_and_critical_element_are_separate) ... ok
+test_critical_element_and_hit_zone_order_fixture (test_damage_model_audit.DamageFormulaFixtures.test_critical_element_and_hit_zone_order_fixture) ... ok
+test_distributed_hitzones_are_taken_per_impact (test_damage_model_audit.DamageFormulaFixtures.test_distributed_hitzones_are_taken_per_impact) ... ok
+test_element_skill_plus_global_cap (test_damage_model_audit.DamageFormulaFixtures.test_element_skill_plus_global_cap) ... ok
+test_elemental_coating_depletes_after_twenty_releases (test_damage_model_audit.DamageFormulaFixtures.test_elemental_coating_depletes_after_twenty_releases) ... ok
+test_motion_values_for_all_shot_patterns (test_damage_model_audit.DamageFormulaFixtures.test_motion_values_for_all_shot_patterns) ... ok
+test_power_shot_is_followup_using_next_charge_not_the_c4_record_itself (test_damage_model_audit.DamageFormulaFixtures.test_power_shot_is_followup_using_next_charge_not_the_c4_record_itself) ... ok
+test_raw_element_rounding_fixture_and_separate_hitzones (test_damage_model_audit.DamageFormulaFixtures.test_raw_element_rounding_fixture_and_separate_hitzones) ... ok
+test_true_shot_up_and_valor_extra_are_raw_only (test_damage_model_audit.DamageFormulaFixtures.test_true_shot_up_and_valor_extra_are_raw_only) ... ok
+test_zero_element_raw_heavy_and_negative_affinity (test_damage_model_audit.DamageFormulaFixtures.test_zero_element_raw_heavy_and_negative_affinity) ... ok
+test_paired_builds_are_legal_and_use_equal_jewel_slots (test_damage_model_audit.RealBuildFixtures.test_paired_builds_are_legal_and_use_equal_jewel_slots) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.380s
+
+OK

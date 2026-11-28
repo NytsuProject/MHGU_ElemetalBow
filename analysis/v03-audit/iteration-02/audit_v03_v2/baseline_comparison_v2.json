@@ -1,0 +1,1577 @@
+{
+  "oldActiveTreeBooleanFalsePositivesRecomputed": [
+    {
+      "profile": "Rapid/Fuego",
+      "treeId": 27,
+      "targetPoints": 15,
+      "actualPoints": 10,
+      "actualThreshold": 10,
+      "actualSkillName": "Ataque fuego +1"
+    },
+    {
+      "profile": "Rapid/Hielo",
+      "treeId": 30,
+      "targetPoints": 15,
+      "actualPoints": 13,
+      "actualThreshold": 10,
+      "actualSkillName": "Ataque hielo +1"
+    },
+    {
+      "profile": "Spread/Fuego",
+      "treeId": 27,
+      "targetPoints": 15,
+      "actualPoints": 10,
+      "actualThreshold": 10,
+      "actualSkillName": "Ataque fuego +1"
+    },
+    {
+      "profile": "Spread/Agua",
+      "treeId": 28,
+      "targetPoints": 15,
+      "actualPoints": 11,
+      "actualThreshold": 10,
+      "actualSkillName": "Ataque agua +1"
+    },
+    {
+      "profile": "Spread/Hielo",
+      "treeId": 30,
+      "targetPoints": 15,
+      "actualPoints": 13,
+      "actualThreshold": 10,
+      "actualSkillName": "Ataque hielo +1"
+    },
+    {
+      "profile": "Spread/Dragon",
+      "treeId": 31,
+      "targetPoints": 15,
+      "actualPoints": 10,
+      "actualThreshold": 10,
+      "actualSkillName": "Ataque draco +1"
+    },
+    {
+      "profile": "Pierce/Fuego",
+      "treeId": 27,
+      "targetPoints": 15,
+      "actualPoints": 10,
+      "actualThreshold": 10,
+      "actualSkillName": "Ataque fuego +1"
+    },
+    {
+      "profile": "Pierce/Hielo",
+      "treeId": 30,
+      "targetPoints": 15,
+      "actualPoints": 13,
+      "actualThreshold": 10,
+      "actualSkillName": "Ataque hielo +1"
+    },
+    {
+      "profile": "Raw/Rapid",
+      "treeId": 18,
+      "targetPoints": 15,
+      "actualPoints": 13,
+      "actualThreshold": 10,
+      "actualSkillName": "Ataque +1"
+    },
+    {
+      "profile": "Raw/Spread",
+      "treeId": 18,
+      "targetPoints": 15,
+      "actualPoints": 14,
+      "actualThreshold": 10,
+      "actualSkillName": "Ataque +1"
+    },
+    {
+      "profile": "Raw/Pierce",
+      "treeId": 18,
+      "targetPoints": 15,
+      "actualPoints": 13,
+      "actualThreshold": 10,
+      "actualSkillName": "Ataque +1"
+    },
+    {
+      "profile": "Raw/Heavy",
+      "treeId": 18,
+      "targetPoints": 15,
+      "actualPoints": 13,
+      "actualThreshold": 10,
+      "actualSkillName": "Ataque +1"
+    }
+  ],
+  "oldLowerTierObjectiveCount": 12,
+  "bestFoundBuildsChangedFromIteration01": [
+    {
+      "profile": "Rapid/Fuego",
+      "oldArmorIds": [
+        1311681,
+        1377361,
+        1442899,
+        1508435,
+        1574098
+      ],
+      "newArmorIds": [
+        1311777,
+        1377039,
+        1442899,
+        1508111,
+        1573971
+      ],
+      "oldJewels": [
+        [
+          2757,
+          "chest"
+        ],
+        [
+          2758,
+          "arms"
+        ],
+        [
+          2759,
+          "legs"
+        ],
+        [
+          2759,
+          "waist"
+        ],
+        [
+          2759,
+          "waist"
+        ],
+        [
+          2759,
+          "waist"
+        ],
+        [
+          2759,
+          "weapon"
+        ]
+      ],
+      "newJewels": [
+        [
+          2757,
+          "arms"
+        ],
+        [
+          2757,
+          "legs"
+        ],
+        [
+          2772,
+          "arms"
+        ],
+        [
+          2772,
+          "chest"
+        ],
+        [
+          2772,
+          "legs"
+        ],
+        [
+          2772,
+          "waist"
+        ]
+      ]
+    },
+    {
+      "profile": "Rapid/Agua",
+      "oldArmorIds": [
+        1311681,
+        1377361,
+        1442899,
+        1508435,
+        1573843
+      ],
+      "newArmorIds": [
+        1311777,
+        1377329,
+        1442899,
+        1508435,
+        1573937
+      ],
+      "oldJewels": [
+        [
+          2688,
+          "waist"
+        ],
+        [
+          2757,
+          "chest"
+        ],
+        [
+          2758,
+          "arms"
+        ],
+        [
+          2759,
+          "legs"
+        ],
+        [
+          2765,
+          "waist"
+        ],
+        [
+          2765,
+          "weapon"
+        ]
+      ],
+      "newJewels": [
+        [
+          2757,
+          "chest"
+        ],
+        [
+          2757,
+          "chest"
+        ],
+        [
+          2759,
+          "helmet"
+        ],
+        [
+          2759,
+          "legs"
+        ],
+        [
+          2759,
+          "waist"
+        ],
+        [
+          2759,
+          "waist"
+        ],
+        [
+          2759,
+          "waist"
+        ],
+        [
+          2765,
+          "weapon"
+        ],
+        [
+          2766,
+          "arms"
+        ]
+      ]
+    },
+    {
+      "profile": "Rapid/Hielo",
+      "oldArmorIds": [
+        1311777,
+        1377151,
+        1442899,
+        1508435,
+        1573728
+      ],
+      "newArmorIds": [
+        1311777,
+        1377329,
+        1442899,
+        1508435,
+        1573937
+      ],
+      "oldJewels": [
+        [
+          2757,
+          "helmet"
+        ],
+        [
+          2757,
+          "legs"
+        ],
+        [
+          2759,
+          "legs"
+        ],
+        [
+          2759,
+          "waist"
+        ],
+        [
+          2759,
+          "waist"
+        ],
+        [
+          2759,
+          "weapon"
+        ],
+        [
+          2759,
+          "weapon"
+        ],
+        [
+          2765,
+          "waist"
+        ],
+        [
+          2766,
+          "arms"
+        ]
+      ],
+      "newJewels": [
+        [
+          2757,
+          "chest"
+        ],
+        [
+          2757,
+          "chest"
+        ],
+        [
+          2759,
+          "helmet"
+        ],
+        [
+          2759,
+          "legs"
+        ],
+        [
+          2759,
+          "waist"
+        ],
+        [
+          2759,
+          "waist"
+        ],
+        [
+          2759,
+          "waist"
+        ],
+        [
+          2765,
+          "weapon"
+        ],
+        [
+          2766,
+          "arms"
+        ]
+      ]
+    },
+    {
+      "profile": "Rapid/Trueno",
+      "oldArmorIds": [
+        1311681,
+        1377361,
+        1442899,
+        1508435,
+        1573843
+      ],
+      "newArmorIds": [
+        1311777,
+        1377329,
+        1442899,
+        1508435,
+        1573937
+      ],
+      "oldJewels": [
+        [
+          2689,
+          "chest"
+        ],
+        [
+          2690,
+          "weapon"
+        ],
+        [
+          2757,
+          "legs"
+        ],
+        [
+          2758,
+          "arms"
+        ],
+        [
+          2759,
+          "waist"
+        ],
+        [
+          2765,
+          "waist"
+        ],
+        [
+          2765,
+          "waist"
+        ]
+      ],
+      "newJewels": [
+        [
+          2757,
+          "chest"
+        ],
+        [
+          2757,
+          "chest"
+        ],
+        [
+          2759,
+          "helmet"
+        ],
+        [
+          2759,
+          "legs"
+        ],
+        [
+          2759,
+          "waist"
+        ],
+        [
+          2759,
+          "waist"
+        ],
+        [
+          2759,
+          "waist"
+        ],
+        [
+          2765,
+          "weapon"
+        ],
+        [
+          2766,
+          "arms"
+        ]
+      ]
+    },
+    {
+      "profile": "Rapid/Dragon",
+      "oldArmorIds": [
+        1311777,
+        1377363,
+        1442899,
+        1508508,
+        1573937
+      ],
+      "newArmorIds": [
+        1311777,
+        1377329,
+        1442899,
+        1508435,
+        1573937
+      ],
+      "oldJewels": [
+        [
+          2727,
+          "waist"
+        ],
+        [
+          2757,
+          "helmet"
+        ],
+        [
+          2757,
+          "legs"
+        ],
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "chest"
+        ],
+        [
+          2759,
+          "chest"
+        ],
+        [
+          2765,
+          "chest"
+        ]
+      ],
+      "newJewels": [
+        [
+          2757,
+          "arms"
+        ],
+        [
+          2757,
+          "arms"
+        ],
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "chest"
+        ],
+        [
+          2759,
+          "chest"
+        ],
+        [
+          2759,
+          "helmet"
+        ],
+        [
+          2759,
+          "legs"
+        ],
+        [
+          2766,
+          "waist"
+        ]
+      ]
+    },
+    {
+      "profile": "Spread/Fuego",
+      "oldArmorIds": [
+        1311777,
+        1377167,
+        1443004,
+        1508111,
+        1574098
+      ],
+      "newArmorIds": [
+        1311777,
+        1377177,
+        1442602,
+        1508540,
+        1574098
+      ],
+      "oldJewels": [
+        [
+          2731,
+          "arms"
+        ],
+        [
+          2731,
+          "waist"
+        ],
+        [
+          2732,
+          "weapon"
+        ],
+        [
+          2757,
+          "chest"
+        ],
+        [
+          2757,
+          "helmet"
+        ],
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "legs"
+        ],
+        [
+          2765,
+          "waist"
+        ]
+      ],
+      "newJewels": [
+        [
+          2757,
+          "arms"
+        ],
+        [
+          2757,
+          "chest"
+        ],
+        [
+          2759,
+          "helmet"
+        ],
+        [
+          2759,
+          "legs"
+        ],
+        [
+          2759,
+          "waist"
+        ],
+        [
+          2759,
+          "weapon"
+        ],
+        [
+          2759,
+          "weapon"
+        ],
+        [
+          2765,
+          "weapon"
+        ]
+      ]
+    },
+    {
+      "profile": "Spread/Agua",
+      "oldArmorIds": [
+        1311777,
+        1377167,
+        1442579,
+        1508111,
+        1574070
+      ],
+      "newArmorIds": [
+        1311777,
+        1377039,
+        1443004,
+        1508111,
+        1573937
+      ],
+      "oldJewels": [
+        [
+          2731,
+          "legs"
+        ],
+        [
+          2731,
+          "legs"
+        ],
+        [
+          2731,
+          "waist"
+        ],
+        [
+          2731,
+          "waist"
+        ],
+        [
+          2731,
+          "weapon"
+        ],
+        [
+          2731,
+          "weapon"
+        ],
+        [
+          2757,
+          "chest"
+        ],
+        [
+          2757,
+          "helmet"
+        ],
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "arms"
+        ]
+      ],
+      "newJewels": [
+        [
+          2757,
+          "arms"
+        ],
+        [
+          2757,
+          "arms"
+        ],
+        [
+          2765,
+          "chest"
+        ],
+        [
+          2765,
+          "chest"
+        ],
+        [
+          2765,
+          "helmet"
+        ],
+        [
+          2765,
+          "legs"
+        ],
+        [
+          2765,
+          "waist"
+        ],
+        [
+          2765,
+          "waist"
+        ],
+        [
+          2765,
+          "weapon"
+        ],
+        [
+          2765,
+          "weapon"
+        ]
+      ]
+    },
+    {
+      "profile": "Spread/Hielo",
+      "oldArmorIds": [
+        1311904,
+        1377039,
+        1442976,
+        1508111,
+        1573937
+      ],
+      "newArmorIds": [
+        1311777,
+        1377039,
+        1443004,
+        1508111,
+        1573937
+      ],
+      "oldJewels": [
+        [
+          2731,
+          "arms"
+        ],
+        [
+          2731,
+          "chest"
+        ],
+        [
+          2731,
+          "chest"
+        ],
+        [
+          2731,
+          "helmet"
+        ],
+        [
+          2731,
+          "helmet"
+        ],
+        [
+          2731,
+          "legs"
+        ],
+        [
+          2731,
+          "waist"
+        ],
+        [
+          2731,
+          "waist"
+        ],
+        [
+          2731,
+          "weapon"
+        ]
+      ],
+      "newJewels": [
+        [
+          2757,
+          "arms"
+        ],
+        [
+          2757,
+          "arms"
+        ],
+        [
+          2765,
+          "chest"
+        ],
+        [
+          2765,
+          "chest"
+        ],
+        [
+          2765,
+          "helmet"
+        ],
+        [
+          2765,
+          "legs"
+        ],
+        [
+          2765,
+          "waist"
+        ],
+        [
+          2765,
+          "waist"
+        ],
+        [
+          2765,
+          "weapon"
+        ]
+      ]
+    },
+    {
+      "profile": "Spread/Trueno",
+      "oldArmorIds": [
+        1311777,
+        1377167,
+        1443004,
+        1508540,
+        1573843
+      ],
+      "newArmorIds": [
+        1311777,
+        1377039,
+        1443004,
+        1508111,
+        1573937
+      ],
+      "oldJewels": [
+        [
+          2731,
+          "arms"
+        ],
+        [
+          2731,
+          "arms"
+        ],
+        [
+          2731,
+          "chest"
+        ],
+        [
+          2731,
+          "helmet"
+        ],
+        [
+          2731,
+          "legs"
+        ],
+        [
+          2731,
+          "waist"
+        ]
+      ],
+      "newJewels": [
+        [
+          2757,
+          "arms"
+        ],
+        [
+          2757,
+          "arms"
+        ],
+        [
+          2765,
+          "chest"
+        ],
+        [
+          2765,
+          "chest"
+        ],
+        [
+          2765,
+          "helmet"
+        ],
+        [
+          2765,
+          "legs"
+        ],
+        [
+          2765,
+          "waist"
+        ],
+        [
+          2765,
+          "waist"
+        ]
+      ]
+    },
+    {
+      "profile": "Spread/Dragon",
+      "oldArmorIds": [
+        1311900,
+        1377039,
+        1442921,
+        1508111,
+        1573937
+      ],
+      "newArmorIds": [
+        1311900,
+        1377361,
+        1442791,
+        1508111,
+        1573937
+      ],
+      "oldJewels": [
+        [
+          2731,
+          "chest"
+        ],
+        [
+          2731,
+          "chest"
+        ],
+        [
+          2731,
+          "helmet"
+        ],
+        [
+          2731,
+          "helmet"
+        ],
+        [
+          2731,
+          "legs"
+        ],
+        [
+          2731,
+          "waist"
+        ],
+        [
+          2731,
+          "waist"
+        ]
+      ],
+      "newJewels": [
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "chest"
+        ],
+        [
+          2765,
+          "helmet"
+        ],
+        [
+          2765,
+          "helmet"
+        ],
+        [
+          2765,
+          "legs"
+        ],
+        [
+          2765,
+          "waist"
+        ],
+        [
+          2765,
+          "waist"
+        ]
+      ]
+    },
+    {
+      "profile": "Pierce/Fuego",
+      "oldArmorIds": [
+        1311777,
+        1377177,
+        1442849,
+        1508514,
+        1574098
+      ],
+      "newArmorIds": [
+        1311777,
+        1377329,
+        1442849,
+        1508514,
+        1573937
+      ],
+      "oldJewels": [
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "chest"
+        ],
+        [
+          2759,
+          "helmet"
+        ],
+        [
+          2759,
+          "legs"
+        ],
+        [
+          2759,
+          "waist"
+        ]
+      ],
+      "newJewels": [
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "chest"
+        ],
+        [
+          2759,
+          "chest"
+        ],
+        [
+          2759,
+          "helmet"
+        ],
+        [
+          2759,
+          "legs"
+        ],
+        [
+          2765,
+          "waist"
+        ]
+      ]
+    },
+    {
+      "profile": "Pierce/Agua",
+      "oldArmorIds": [
+        1311777,
+        1377329,
+        1442849,
+        1508111,
+        1573937
+      ],
+      "newArmorIds": [
+        1311777,
+        1377329,
+        1442849,
+        1508514,
+        1573937
+      ],
+      "oldJewels": [
+        [
+          2729,
+          "chest"
+        ],
+        [
+          2729,
+          "chest"
+        ],
+        [
+          2729,
+          "legs"
+        ],
+        [
+          2729,
+          "waist"
+        ],
+        [
+          2729,
+          "waist"
+        ],
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "helmet"
+        ],
+        [
+          2765,
+          "weapon"
+        ],
+        [
+          2765,
+          "weapon"
+        ]
+      ],
+      "newJewels": [
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "chest"
+        ],
+        [
+          2759,
+          "chest"
+        ],
+        [
+          2759,
+          "helmet"
+        ],
+        [
+          2759,
+          "legs"
+        ],
+        [
+          2765,
+          "waist"
+        ],
+        [
+          2765,
+          "weapon"
+        ],
+        [
+          2765,
+          "weapon"
+        ]
+      ]
+    },
+    {
+      "profile": "Pierce/Hielo",
+      "oldArmorIds": [
+        1311777,
+        1377151,
+        1442849,
+        1508514,
+        1573728
+      ],
+      "newArmorIds": [
+        1311777,
+        1377329,
+        1442849,
+        1508514,
+        1573937
+      ],
+      "oldJewels": [
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "helmet"
+        ],
+        [
+          2759,
+          "legs"
+        ],
+        [
+          2759,
+          "legs"
+        ],
+        [
+          2759,
+          "waist"
+        ]
+      ],
+      "newJewels": [
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "chest"
+        ],
+        [
+          2759,
+          "chest"
+        ],
+        [
+          2759,
+          "helmet"
+        ],
+        [
+          2759,
+          "legs"
+        ],
+        [
+          2765,
+          "waist"
+        ]
+      ]
+    },
+    {
+      "profile": "Pierce/Trueno",
+      "oldArmorIds": [
+        1311825,
+        1377177,
+        1442849,
+        1508540,
+        1573843
+      ],
+      "newArmorIds": [
+        1311777,
+        1377329,
+        1442849,
+        1508514,
+        1573937
+      ],
+      "oldJewels": [
+        [
+          2729,
+          "chest"
+        ],
+        [
+          2730,
+          "weapon"
+        ],
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2765,
+          "legs"
+        ],
+        [
+          2765,
+          "waist"
+        ]
+      ],
+      "newJewels": [
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "chest"
+        ],
+        [
+          2759,
+          "chest"
+        ],
+        [
+          2759,
+          "helmet"
+        ],
+        [
+          2759,
+          "legs"
+        ],
+        [
+          2765,
+          "waist"
+        ],
+        [
+          2766,
+          "weapon"
+        ]
+      ]
+    },
+    {
+      "profile": "Pierce/Dragon",
+      "oldArmorIds": [
+        1311777,
+        1377329,
+        1442849,
+        1508111,
+        1573937
+      ],
+      "newArmorIds": [
+        1311777,
+        1377329,
+        1442849,
+        1508514,
+        1573937
+      ],
+      "oldJewels": [
+        [
+          2729,
+          "chest"
+        ],
+        [
+          2729,
+          "chest"
+        ],
+        [
+          2729,
+          "legs"
+        ],
+        [
+          2729,
+          "waist"
+        ],
+        [
+          2729,
+          "waist"
+        ],
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "helmet"
+        ]
+      ],
+      "newJewels": [
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "chest"
+        ],
+        [
+          2759,
+          "chest"
+        ],
+        [
+          2759,
+          "helmet"
+        ],
+        [
+          2759,
+          "legs"
+        ],
+        [
+          2765,
+          "waist"
+        ]
+      ]
+    },
+    {
+      "profile": "Raw/Rapid",
+      "oldArmorIds": [
+        1311777,
+        1377217,
+        1442899,
+        1508289,
+        1573971
+      ],
+      "newArmorIds": [
+        1311637,
+        1377217,
+        1442709,
+        1508433,
+        1573869
+      ],
+      "oldJewels": [
+        [
+          2757,
+          "chest"
+        ],
+        [
+          2757,
+          "helmet"
+        ],
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "legs"
+        ],
+        [
+          2759,
+          "weapon"
+        ],
+        [
+          2765,
+          "legs"
+        ],
+        [
+          2765,
+          "legs"
+        ]
+      ],
+      "newJewels": [
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "chest"
+        ],
+        [
+          2759,
+          "helmet"
+        ],
+        [
+          2759,
+          "legs"
+        ],
+        [
+          2759,
+          "weapon"
+        ]
+      ]
+    },
+    {
+      "profile": "Raw/Spread",
+      "oldArmorIds": [
+        1311777,
+        1377167,
+        1442753,
+        1508387,
+        1573843
+      ],
+      "newArmorIds": [
+        1311681,
+        1377039,
+        1442791,
+        1508433,
+        1573969
+      ],
+      "oldJewels": [
+        [
+          2731,
+          "legs"
+        ],
+        [
+          2731,
+          "waist"
+        ],
+        [
+          2731,
+          "weapon"
+        ],
+        [
+          2731,
+          "weapon"
+        ],
+        [
+          2757,
+          "arms"
+        ],
+        [
+          2757,
+          "chest"
+        ],
+        [
+          2759,
+          "helmet"
+        ]
+      ],
+      "newJewels": [
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "chest"
+        ],
+        [
+          2759,
+          "chest"
+        ],
+        [
+          2765,
+          "weapon"
+        ],
+        [
+          2765,
+          "weapon"
+        ]
+      ]
+    },
+    {
+      "profile": "Raw/Pierce",
+      "oldArmorIds": [
+        1311777,
+        1377217,
+        1442849,
+        1508289,
+        1573921
+      ],
+      "newArmorIds": [
+        1311637,
+        1377217,
+        1442709,
+        1508433,
+        1573869
+      ],
+      "oldJewels": [
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "chest"
+        ],
+        [
+          2759,
+          "helmet"
+        ],
+        [
+          2759,
+          "legs"
+        ],
+        [
+          2759,
+          "legs"
+        ]
+      ],
+      "newJewels": [
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "chest"
+        ],
+        [
+          2759,
+          "helmet"
+        ],
+        [
+          2759,
+          "legs"
+        ]
+      ]
+    },
+    {
+      "profile": "Raw/Heavy",
+      "oldArmorIds": [
+        1311637,
+        1377361,
+        1442753,
+        1508433,
+        1573969
+      ],
+      "newArmorIds": [
+        1311637,
+        1377217,
+        1442709,
+        1508433,
+        1573869
+      ],
+      "oldJewels": [
+        [
+          2733,
+          "arms"
+        ],
+        [
+          2733,
+          "chest"
+        ],
+        [
+          2733,
+          "helmet"
+        ]
+      ],
+      "newJewels": [
+        [
+          2759,
+          "arms"
+        ],
+        [
+          2759,
+          "chest"
+        ],
+        [
+          2759,
+          "helmet"
+        ],
+        [
+          2759,
+          "legs"
+        ]
+      ]
+    }
+  ],
+  "bestFoundBuildsChangedCount": 19,
+  "bestFoundBuildCountCompared": 19,
+  "modeAEquivalentPairCount": 0,
+  "modeAPairCount": 15,
+  "modeBEquivalentPairCount": 0,
+  "modeBPairCount": 15
+}
+

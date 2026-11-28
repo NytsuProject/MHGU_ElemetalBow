@@ -1,0 +1,1031 @@
+{
+  "status": "simulated_projections_not_recomp_measurements",
+  "formulaVersion": "MHGU bow component model 0.2 audit",
+  "buildCondition": "five locally catalogued G-rank armor pieces, recipe-backed jewels, no charms; Raw/element pairs spend the same jewelry slot count by pair; target skill activation remains unequal and incomplete",
+  "conditions": {
+    "charge": 3,
+    "combo": "one charged release + Power Shot release",
+    "missionMultiplier": 1.0,
+    "distanceMultiplier": 1.5,
+    "testActions": 60,
+    "actionDefinition": "individual bow releases; Power Shot is one release/action",
+    "state": "A",
+    "coatingMode": "auto under one-use-per-release baseline"
+  },
+  "scenarios": {
+    "A": "all impacts on same selected matchup zone (upper bound; Raw uses the same zone)",
+    "B": "configurable anatomical route over different zones on the same monster; route is not measured trajectory",
+    "C": "five fixed monster-zone matchups, same physical zone for Raw and elemental; pattern route distributed"
+  },
+  "rawHeavy": {
+    "profile": "Raw/Heavy",
+    "bowId": 108,
+    "bowName": "Harbinger's Battlebow",
+    "scenarioA": {
+      "monsterId": 128,
+      "zoneId": 1059,
+      "scenario": "all_impacts_same_zone",
+      "original": {
+        "weapon": {
+          "name": "Arco del presagio",
+          "familyName": "Arco del presagio",
+          "level": 6,
+          "raw": 350,
+          "element": "Ninguno",
+          "elementValue": 0,
+          "affinity": 0,
+          "defense": 0,
+          "slots": 0,
+          "rebalanceClass": "original"
+        },
+        "comboRaw": 277.55,
+        "comboElement": 0.0,
+        "comboDamage": 276.0,
+        "coating": "power2",
+        "coatingCapacity": 50,
+        "testRaw": 7865.0,
+        "testElement": 0.0,
+        "testDamage": 7810.0,
+        "attacks": [
+          {
+            "label": "Disparo cargado · carga 3",
+            "shotType": "Heavy",
+            "shotLevel": 5,
+            "charge": 3,
+            "mvs": [
+              20
+            ],
+            "raw": 131.3,
+            "element": 0.0,
+            "total": 131.0,
+            "uncoatedRaw": 87.75,
+            "uncoatedElement": 0.0,
+            "uncoatedTotal": 87.0,
+            "hitzones": [
+              1059
+            ]
+          },
+          {
+            "label": "Power Shot · carga 4",
+            "shotType": "Pierce",
+            "shotLevel": 4,
+            "charge": 4,
+            "mvs": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "raw": 146.25,
+            "element": 0.0,
+            "total": 145.0,
+            "uncoatedRaw": 97.5,
+            "uncoatedElement": 0.0,
+            "uncoatedTotal": 95.0,
+            "hitzones": [
+              1059,
+              1059,
+              1059,
+              1059,
+              1059
+            ]
+          }
+        ]
+      },
+      "rebalance": {
+        "weapon": {
+          "name": "Arco del presagio",
+          "familyName": "Arco del presagio",
+          "level": 6,
+          "raw": 350,
+          "element": "Ninguno",
+          "elementValue": 0,
+          "affinity": 0,
+          "defense": 0,
+          "slots": 0,
+          "rebalanceClass": "heavy"
+        },
+        "comboRaw": 273.65,
+        "comboElement": 0.0,
+        "comboDamage": 273.0,
+        "coating": "power2",
+        "coatingCapacity": 50,
+        "testRaw": 7751.25,
+        "testElement": 0.0,
+        "testDamage": 7730.0,
+        "attacks": [
+          {
+            "label": "Disparo cargado · carga 3",
+            "shotType": "Heavy",
+            "shotLevel": 5,
+            "charge": 3,
+            "mvs": [
+              20
+            ],
+            "raw": 131.3,
+            "element": 0.0,
+            "total": 131.0,
+            "uncoatedRaw": 87.75,
+            "uncoatedElement": 0.0,
+            "uncoatedTotal": 87.0,
+            "hitzones": [
+              1059
+            ]
+          },
+          {
+            "label": "Power Shot · carga 4",
+            "shotType": "Heavy",
+            "shotLevel": 4,
+            "charge": 4,
+            "mvs": [
+              19
+            ],
+            "raw": 142.35,
+            "element": 0.0,
+            "total": 142.0,
+            "uncoatedRaw": 94.25,
+            "uncoatedElement": 0.0,
+            "uncoatedTotal": 94.0,
+            "hitzones": [
+              1059
+            ]
+          }
+        ]
+      },
+      "v03DeltaSequencePct": -1.09,
+      "v03Delta60Pct": -1.02,
+      "coatingConsumptionSensitivity": {
+        "release": {
+          "original": {
+            "damage60": 7810.0,
+            "requestedMode": "power2",
+            "actualCoating": "power2",
+            "capacityUnits": 50
+          },
+          "rebalance": {
+            "damage60": 7730.0,
+            "requestedMode": "power2",
+            "actualCoating": "power2",
+            "capacityUnits": 50
+          }
+        },
+        "sequence": {
+          "original": {
+            "damage60": 8280.0,
+            "requestedMode": "power2",
+            "actualCoating": "power2",
+            "capacityUnits": 50
+          },
+          "rebalance": {
+            "damage60": 8190.0,
+            "requestedMode": "power2",
+            "actualCoating": "power2",
+            "capacityUnits": 50
+          }
+        },
+        "projectile": {
+          "original": {
+            "damage60": 6266.0,
+            "requestedMode": "power2",
+            "actualCoating": "power2",
+            "capacityUnits": 50
+          },
+          "rebalance": {
+            "damage60": 7730.0,
+            "requestedMode": "power2",
+            "actualCoating": "power2",
+            "capacityUnits": 50
+          }
+        }
+      }
+    },
+    "scenarioB": {
+      "monsterId": 128,
+      "zoneId": 1059,
+      "scenario": "distributed",
+      "original": {
+        "weapon": {
+          "name": "Arco del presagio",
+          "familyName": "Arco del presagio",
+          "level": 6,
+          "raw": 350,
+          "element": "Ninguno",
+          "elementValue": 0,
+          "affinity": 0,
+          "defense": 0,
+          "slots": 0,
+          "rebalanceClass": "original"
+        },
+        "comboRaw": 241.55,
+        "comboElement": 0.0,
+        "comboDamage": 240.0,
+        "coating": "power2",
+        "coatingCapacity": 50,
+        "testRaw": 6845.0,
+        "testElement": 0.0,
+        "testDamage": 6795.0,
+        "attacks": [
+          {
+            "label": "Disparo cargado · carga 3",
+            "shotType": "Heavy",
+            "shotLevel": 5,
+            "charge": 3,
+            "mvs": [
+              20
+            ],
+            "raw": 131.3,
+            "element": 0.0,
+            "total": 131.0,
+            "uncoatedRaw": 87.75,
+            "uncoatedElement": 0.0,
+            "uncoatedTotal": 87.0,
+            "hitzones": [
+              1059
+            ]
+          },
+          {
+            "label": "Power Shot · carga 4",
+            "shotType": "Pierce",
+            "shotLevel": 4,
+            "charge": 4,
+            "mvs": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "raw": 110.25,
+            "element": 0.0,
+            "total": 109.0,
+            "uncoatedRaw": 73.5,
+            "uncoatedElement": 0.0,
+            "uncoatedTotal": 72.0,
+            "hitzones": [
+              1059,
+              1060,
+              1059,
+              1063,
+              1059
+            ]
+          }
+        ]
+      },
+      "rebalance": {
+        "weapon": {
+          "name": "Arco del presagio",
+          "familyName": "Arco del presagio",
+          "level": 6,
+          "raw": 350,
+          "element": "Ninguno",
+          "elementValue": 0,
+          "affinity": 0,
+          "defense": 0,
+          "slots": 0,
+          "rebalanceClass": "heavy"
+        },
+        "comboRaw": 273.65,
+        "comboElement": 0.0,
+        "comboDamage": 273.0,
+        "coating": "power2",
+        "coatingCapacity": 50,
+        "testRaw": 7751.25,
+        "testElement": 0.0,
+        "testDamage": 7730.0,
+        "attacks": [
+          {
+            "label": "Disparo cargado · carga 3",
+            "shotType": "Heavy",
+            "shotLevel": 5,
+            "charge": 3,
+            "mvs": [
+              20
+            ],
+            "raw": 131.3,
+            "element": 0.0,
+            "total": 131.0,
+            "uncoatedRaw": 87.75,
+            "uncoatedElement": 0.0,
+            "uncoatedTotal": 87.0,
+            "hitzones": [
+              1059
+            ]
+          },
+          {
+            "label": "Power Shot · carga 4",
+            "shotType": "Heavy",
+            "shotLevel": 4,
+            "charge": 4,
+            "mvs": [
+              19
+            ],
+            "raw": 142.35,
+            "element": 0.0,
+            "total": 142.0,
+            "uncoatedRaw": 94.25,
+            "uncoatedElement": 0.0,
+            "uncoatedTotal": 94.0,
+            "hitzones": [
+              1059
+            ]
+          }
+        ]
+      },
+      "v03DeltaSequencePct": 13.75,
+      "v03Delta60Pct": 13.76
+    },
+    "scenarioC": [
+      {
+        "monster": "Khezu",
+        "result": {
+          "monsterId": 65,
+          "zoneId": 240,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Arco del presagio",
+              "familyName": "Arco del presagio",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 256.1,
+            "comboElement": 0.0,
+            "comboDamage": 254.0,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 7257.5,
+            "testElement": 0.0,
+            "testDamage": 7200.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Heavy",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  20
+                ],
+                "raw": 161.6,
+                "element": 0.0,
+                "total": 161.0,
+                "uncoatedRaw": 108.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 108.0,
+                "hitzones": [
+                  240
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 94.5,
+                "element": 0.0,
+                "total": 93.0,
+                "uncoatedRaw": 63.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 62.0,
+                "hitzones": [
+                  240,
+                  241,
+                  242,
+                  244,
+                  242
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Arco del presagio",
+              "familyName": "Arco del presagio",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "heavy"
+            },
+            "comboRaw": 336.8,
+            "comboElement": 0.0,
+            "comboDamage": 336.0,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 9540.0,
+            "testElement": 0.0,
+            "testDamage": 9520.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Heavy",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  20
+                ],
+                "raw": 161.6,
+                "element": 0.0,
+                "total": 161.0,
+                "uncoatedRaw": 108.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 108.0,
+                "hitzones": [
+                  240
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Heavy",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  19
+                ],
+                "raw": 175.2,
+                "element": 0.0,
+                "total": 175.0,
+                "uncoatedRaw": 116.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 116.0,
+                "hitzones": [
+                  240
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 32.28,
+          "v03Delta60Pct": 32.22
+        }
+      },
+      {
+        "monster": "Glavenus",
+        "result": {
+          "monsterId": 96,
+          "zoneId": 635,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Arco del presagio",
+              "familyName": "Arco del presagio",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 173.0,
+            "comboElement": 0.0,
+            "comboDamage": 172.0,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 4902.5,
+            "testElement": 0.0,
+            "testDamage": 4875.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Heavy",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  20
+                ],
+                "raw": 101.0,
+                "element": 0.0,
+                "total": 101.0,
+                "uncoatedRaw": 67.5,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 67.0,
+                "hitzones": [
+                  635
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 72.0,
+                "element": 0.0,
+                "total": 71.0,
+                "uncoatedRaw": 48.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 48.0,
+                "hitzones": [
+                  635,
+                  635,
+                  638,
+                  641,
+                  638
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Arco del presagio",
+              "familyName": "Arco del presagio",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "heavy"
+            },
+            "comboRaw": 210.5,
+            "comboElement": 0.0,
+            "comboDamage": 210.0,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 5962.5,
+            "testElement": 0.0,
+            "testDamage": 5945.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Heavy",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  20
+                ],
+                "raw": 101.0,
+                "element": 0.0,
+                "total": 101.0,
+                "uncoatedRaw": 67.5,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 67.0,
+                "hitzones": [
+                  635
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Heavy",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  19
+                ],
+                "raw": 109.5,
+                "element": 0.0,
+                "total": 109.0,
+                "uncoatedRaw": 72.5,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 72.0,
+                "hitzones": [
+                  635
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 22.09,
+          "v03Delta60Pct": 21.95
+        }
+      },
+      {
+        "monster": "Rajang",
+        "result": {
+          "monsterId": 113,
+          "zoneId": 877,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Arco del presagio",
+              "familyName": "Arco del presagio",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 242.7,
+            "comboElement": 0.0,
+            "comboDamage": 242.0,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 6877.5,
+            "testElement": 0.0,
+            "testDamage": 6860.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Heavy",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  20
+                ],
+                "raw": 121.2,
+                "element": 0.0,
+                "total": 121.0,
+                "uncoatedRaw": 81.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 81.0,
+                "hitzones": [
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 121.5,
+                "element": 0.0,
+                "total": 121.0,
+                "uncoatedRaw": 81.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 81.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  881,
+                  877
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Arco del presagio",
+              "familyName": "Arco del presagio",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "heavy"
+            },
+            "comboRaw": 252.6,
+            "comboElement": 0.0,
+            "comboDamage": 252.0,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 7155.0,
+            "testElement": 0.0,
+            "testDamage": 7140.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Heavy",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  20
+                ],
+                "raw": 121.2,
+                "element": 0.0,
+                "total": 121.0,
+                "uncoatedRaw": 81.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 81.0,
+                "hitzones": [
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Heavy",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  19
+                ],
+                "raw": 131.4,
+                "element": 0.0,
+                "total": 131.0,
+                "uncoatedRaw": 87.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 87.0,
+                "hitzones": [
+                  877
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 4.13,
+          "v03Delta60Pct": 4.08
+        }
+      },
+      {
+        "monster": "Seltas",
+        "result": {
+          "monsterId": 40,
+          "zoneId": 12,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Arco del presagio",
+              "familyName": "Arco del presagio",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 316.9,
+            "comboElement": 0.0,
+            "comboDamage": 316.0,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 8980.0,
+            "testElement": 0.0,
+            "testDamage": 8955.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Heavy",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  20
+                ],
+                "raw": 141.4,
+                "element": 0.0,
+                "total": 141.0,
+                "uncoatedRaw": 94.5,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 94.0,
+                "hitzones": [
+                  8
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 175.5,
+                "element": 0.0,
+                "total": 175.0,
+                "uncoatedRaw": 117.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 117.0,
+                "hitzones": [
+                  8,
+                  12,
+                  12,
+                  12,
+                  12
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Arco del presagio",
+              "familyName": "Arco del presagio",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "heavy"
+            },
+            "comboRaw": 294.7,
+            "comboElement": 0.0,
+            "comboDamage": 294.0,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 8347.5,
+            "testElement": 0.0,
+            "testDamage": 8325.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Heavy",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  20
+                ],
+                "raw": 141.4,
+                "element": 0.0,
+                "total": 141.0,
+                "uncoatedRaw": 94.5,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 94.0,
+                "hitzones": [
+                  8
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Heavy",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  19
+                ],
+                "raw": 153.3,
+                "element": 0.0,
+                "total": 153.0,
+                "uncoatedRaw": 101.5,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 101.0,
+                "hitzones": [
+                  8
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -6.96,
+          "v03Delta60Pct": -7.04
+        }
+      },
+      {
+        "monster": "Rathian",
+        "result": {
+          "monsterId": 67,
+          "zoneId": 266,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Arco del presagio",
+              "familyName": "Arco del presagio",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 265.15,
+            "comboElement": 0.0,
+            "comboDamage": 263.0,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 7513.75,
+            "testElement": 0.0,
+            "testDamage": 7455.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Heavy",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  20
+                ],
+                "raw": 141.4,
+                "element": 0.0,
+                "total": 141.0,
+                "uncoatedRaw": 94.5,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 94.0,
+                "hitzones": [
+                  266
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 123.75,
+                "element": 0.0,
+                "total": 122.0,
+                "uncoatedRaw": 82.5,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 82.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  270,
+                  266
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Arco del presagio",
+              "familyName": "Arco del presagio",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "heavy"
+            },
+            "comboRaw": 294.7,
+            "comboElement": 0.0,
+            "comboDamage": 294.0,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 8347.5,
+            "testElement": 0.0,
+            "testDamage": 8325.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Heavy",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  20
+                ],
+                "raw": 141.4,
+                "element": 0.0,
+                "total": 141.0,
+                "uncoatedRaw": 94.5,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 94.0,
+                "hitzones": [
+                  266
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Heavy",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  19
+                ],
+                "raw": 153.3,
+                "element": 0.0,
+                "total": 153.0,
+                "uncoatedRaw": 101.5,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 101.0,
+                "hitzones": [
+                  266
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 11.79,
+          "v03Delta60Pct": 11.67
+        }
+      }
+    ]
+  }
+}
