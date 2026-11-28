@@ -33,7 +33,7 @@ La rama se clasifica mirando la mejora final. Su raw se reduce ×0.70 en todos l
 | 31–40 | ×1.50 |
 | >40 | ×1.30 |
 
-El mismo factor se aplica a todos los niveles para mantener una progresión coherente. Se redondean los campos de estadísticas al entero más cercano. Afinidad, defensa, slots y niveles de carga se conservan inicialmente.
+El mismo factor se aplica a todos los niveles para mantener una progresión coherente. Se redondean los campos de estadísticas al entero más cercano (mitades hacia arriba). Afinidad, defensa, slots y niveles de carga se conservan inicialmente.
 
 La reducción del 30% pretende que una build raw no pueda utilizar el arco elemental casi como un arco físico y recibir elemento de regalo. El aumento elemental es intencionalmente mayor que la propuesta anterior.
 
