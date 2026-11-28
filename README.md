@@ -12,9 +12,10 @@ El proyecto conservará cuatro identidades de disparo —Rapid, Pierce, Spread y
 
 **Fase actual: diseño y preparación de datos.** Todavía no se han publicado cambios de balance ni se han modificado archivos del juego.
 
-- Inventario extraído: 107 arcos reales y 735 registros de nivel.
+- Inventario extraído: 107 ramas de arco y 735 registros reales de progresión (todas las rarezas y niveles).
 - Hitzones: 137 entradas (94 monstruos grandes y 43 pequeños).
-- El inventario de la última mejora de cada rama está en [arcos_ultima_mejora.csv](reference/arcos_ultima_mejora.csv).
+- El inventario de la última mejora de cada rama está en [arcos_ultima_mejora.csv](reference/arcos_ultima_mejora.csv); es un resumen y no sustituye la edición de los 735 registros de progresión.
+- La política de identidad de tercera/cuarta carga y de ajustes a todos los niveles está desarrollada en [Progresión completa y coherencia de cargas](docs/PROGRESION_Y_CARGAS.md).
 - Las cifras y limitaciones de la extracción están documentadas en [Baseline y límites de datos](docs/BASELINE_DATOS.md).
 - La propuesta de balance por fases está en [Diseño de balance](docs/DISENO_BALANCE.md).
 - La secuencia prevista para editar y probar los archivos está en [Plan de implementación](docs/IMPLEMENTACION.md).
@@ -27,8 +28,9 @@ La primera tarea de implementación está en [Issue #1 — v0.1](https://github.
 
 1. **Especialización:** raw alto sin elemento frente a elemento alto con raw reducido.
 2. **Variedad real:** Rapid, Pierce, Spread y Heavy deben tener opciones funcionales raw y elementales.
-3. **Progresión:** los cambios se aplicarán a los niveles de las ramas, no solo a la última mejora.
-4. **Balance global:** no se aumentarán indiscriminadamente los hitzones ni se aplicarán multiplicadores de raw a todo el daño elemental.
+3. **Progresión completa:** se editarán todos los niveles de las 107 ramas, desde la primera mejora hasta el máximo.
+4. **Identidad estable:** la cuarta carga conservará el tipo de la tercera, con o sin Load Up.
+5. **Balance global:** no se aumentarán indiscriminadamente los hitzones ni se aplicarán multiplicadores de raw a todo el daño elemental.
 5. **Iteración rápida:** cambios pequeños, identificables y fáciles de revertir.
 
 ## Alcance de la primera versión
