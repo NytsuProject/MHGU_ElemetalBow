@@ -39,18 +39,20 @@ Los tipos tampoco tienen el mismo comportamiento: Rapid concentra impactos, Pier
 
 ### 3.1 Habilidad del tipo de flecha
 
-Cuando el cazador tenga activa la habilidad correspondiente, el disparo recibirá:
+Cuando el cazador tenga activa la habilidad correspondiente, el disparo recibirá un bono elemental nuevo y moderado:
 
-| Habilidad existente | Tipo de flecha | Efecto propuesto en elemento |
-|---|---|---:|
-| Normal/Rapid Up | Rapid | ×1.10 |
-| Pierce Up | Pierce | ×1.10 |
-| Pellet/Spread Up | Spread | ×1.10 |
-| Heavy Up | Heavy | ×1.10 |
+| Habilidad existente | Tipo de flecha | Efecto raw actual que se conserva | Bono elemental nuevo propuesto |
+|---|---|---:|---:|
+| Normal/Rapid Up | Rapid | ×1.10 | ×1.05 |
+| Pierce Up | Pierce | ×1.10 | ×1.05 |
+| Pellet/Spread Up | Spread | ×1.30 | ×1.05 |
+| Heavy Up | Heavy | ×1.10 | ×1.05 |
 
-El modificador elemental es **un ×1.10 fijo**, aunque el multiplicador raw de la habilidad no sea igual en todos los tipos. Así se recompensa invertir en la habilidad correcta sin trasladar al elemento un posible multiplicador físico mayor, especialmente peligroso en Spread.
+Los modificadores raw se conservan como están. La propuesta añade **×1.05 solo al componente elemental** cuando la habilidad coincide con el tipo del arco. No se copia el multiplicador raw completo al elemento: Spread ya recibe un ×1.30 raw, y trasladar ese ×1.30 al elemento podría volverlo dominante porque el daño elemental se calcula por impactos y no con el motion value raw.
 
-Este es el cambio principal para hacer que una armadura orientada a un tipo de flecha también aporte valor a la build elemental.
+La fórmula conocida separa el cálculo raw (que incluye Shot-Type Up) del elemental (que no lo incluye en MHGen/MHGU, según la guía técnica citada más abajo). El ×1.05 nuevo es una decisión del mod, no una mecánica vanilla. Se aplica igual a los cuatro tipos para no crear otra ventaja de familia.
+
+Este es el cambio principal para que una armadura especializada en un tipo de flecha también aporte algo a una build elemental, sin quitarle el multiplicador raw a la build física.
 
 ### 3.2 Habilidades elementales y raw
 
@@ -59,7 +61,7 @@ Este es el cambio principal para hacer que una armadura orientada a un tipo de f
 - Mantener Critical Element como la vía para que la afinidad mejore el daño elemental; la afinidad por sí sola no debe dar elemento crítico gratis.
 - No modificar Focus ni Load Up en la primera pasada.
 
-No se propone todavía cambiar el reparto de puntos de cada pieza de armadura: el dataset recibido no contiene las tablas de armaduras. Primero se comprobará si la nueva sinergia de las habilidades existentes ya hace competitivas las builds elementales.
+No se propone todavía cambiar el reparto de puntos de cada pieza de armadura: el dataset recibido no contiene las tablas de armaduras. En la primera pasada se conservan los puntos de skill de las piezas y se modifica el efecto que produce la habilidad al activarse. Además del ×1.05 elemental de Shot Up, se mantienen las habilidades Element Atk Up, Fire/Water/Thunder/Ice/Dragon Atk y Critical Element en sus efectos actuales. Attack Up no se debilita. Si el ajuste no basta, la siguiente perilla debe ser el efecto bow-only de Element Atk Up, no regalar más raw a las armas elementales.
 
 ## 4. Reglas iniciales para estadísticas de armas
 
@@ -120,11 +122,12 @@ Las referencias consultadas indican que Power Lv. 1 y Lv. 2 tienen capacidad 50,
 
 - Element Coating Lv. 1: capacidad **20 → 50**.
 - Element Coating Lv. 2: capacidad **20 → 50**.
-- Mantener los modificadores conocidos de Element Coating: Lv. 1 ×1.35 y Lv. 2 ×1.50.
-- No cambiar los modificadores de Power Coating.
+- Mantener los multiplicadores actuales de Element Coating: Lv. 1 ×1.35 y Lv. 2 ×1.50.
+- No cambiar los multiplicadores de Power Coating.
 - Ampliar Element Coating Lv. 2 en arcos elementales elegidos de cada elemento y tipo de flecha.
 - Ampliar Power Coating Lv. 2 en arcos raw elegidos de Rapid, Pierce, Spread y Heavy.
-- No habilitar Element Coating en arcos puramente raw en esta primera versión.
+- Para especializar las armas, evitar que una misma rama tenga simultáneamente Element Lv. 2 y Power Lv. 2: el elemental recibe E2 y el raw recibe P2. Se puede conservar P1 en algunas ramas elementales como opción de emergencia, pero no P2.
+- No habilitar Element Coating en arcos puramente raw.
 - No dar automáticamente todos los recubrimientos de rango 2 a todas las armas: las opciones deben distinguir familias y progresión.
 
 El inventario actual señala 20 arcos elementales sin Element Lv. 2 y 15 arcos raw sin Power Lv. 2. Esos dos grupos son el punto de partida para ampliar disponibilidad.
@@ -135,18 +138,18 @@ La cobertura deseada a largo plazo es una matriz de **5 elementos × 4 tipos de 
 
 Prioridades de cobertura detectadas en el baseline:
 
-- Aumentar la variedad elemental de Heavy: no hay Heavy/Trueno y solo hay una rama Heavy para Agua, Hielo y Dragón.
-- Añadir más alternativas Pierce/Agua, que actualmente cuenta con una sola rama.
+- Crear una opción Heavy/Hielo, combinación que no existe en las mejoras finales actuales.
+- Añadir alternativas Pierce/Agua, que actualmente cuenta con una sola rama.
 - Mantener buenas rutas elementales para Rapid y Spread, que ya tienen una cobertura más amplia.
 - No concentrar los arcos raw buenos únicamente en Rapid/Pierce; los cuatro tipos deben conservar opciones raw.
 - Considerar la progresión completa, afinidad, slots y recubrimientos antes de elegir los representantes de cada combinación.
 
-La identidad se define por la tercera carga. La cuarta carga no será una familia diferente: si existe, tendrá el mismo tipo que la tercera y podrá conservar un nivel de carga superior. Queremos variedad entre arcos, no cambios de especialidad dentro de un mismo arco al activar Load Up.
+La identidad se define por la tercera carga. La cuarta carga no será una familia diferente: si existe, tendrá el mismo tipo que la tercera y podrá conservar su nivel de carga. Queremos variedad entre arcos, no cambios de especialidad dentro de un mismo arco al activar Load Up.
 
 
 ### Huecos prioritarios de cobertura detectados
 
-El inventario por identidad de tercera carga no registra Heavy/Trueno; Pierce/Agua aparece una vez y Heavy/Agua, Heavy/Hielo y Heavy/Dragón aparecen una vez cada una. Spread/Fuego sí tiene cuatro ramas, por lo que no debe tratarse como un hueco. La primera selección debe priorizar Heavy y Pierce/Agua antes de aumentar estadísticas a familias que ya tienen varias opciones.
+El inventario por identidad de tercera carga sí registra Heavy/Trueno (Archbeast Avatar). No existe Heavy/Hielo y Pierce/Agua aparece una sola vez. La primera selección debe priorizar la creación de una ruta Heavy/Hielo y una segunda opción Pierce/Agua antes de aumentar estadísticas a familias que ya tienen varias opciones.
 
 Como precedente de implementación, el mod comunitario [MHGU-Rebalanced-Mod](https://github.com/Potobc/MHGU-Rebalanced-Mod) también subió la capacidad de Element Coating de 20 a 50 y redistribuyó accesos a recubrimientos en arcos elementales. La propuesta de este repositorio toma ese cambio como referencia técnica, pero conserva sus propias reglas de especialización raw/elemento y su objetivo de evitar una ventaja global del arco.
 
