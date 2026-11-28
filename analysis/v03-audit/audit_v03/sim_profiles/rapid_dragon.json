@@ -1,0 +1,2351 @@
+{
+  "status": "simulated_projections_not_recomp_measurements",
+  "formulaVersion": "MHGU bow component model 0.2 audit",
+  "buildCondition": "five locally catalogued G-rank armor pieces, recipe-backed jewels, no charms; Raw/element pairs spend the same jewelry slot count by pair; target skill activation remains unequal and incomplete",
+  "conditions": {
+    "charge": 3,
+    "combo": "one charged release + Power Shot release",
+    "missionMultiplier": 1.0,
+    "distanceMultiplier": 1.5,
+    "testActions": 60,
+    "actionDefinition": "individual bow releases; Power Shot is one release/action",
+    "state": "A",
+    "coatingMode": "auto under one-use-per-release baseline"
+  },
+  "scenarios": {
+    "A": "all impacts on same selected matchup zone (upper bound; Raw uses the same zone)",
+    "B": "configurable anatomical route over different zones on the same monster; route is not measured trajectory",
+    "C": "five fixed monster-zone matchups, same physical zone for Raw and elemental; pattern route distributed"
+  },
+  "profile": {
+    "profile": "Rapid/Dragon",
+    "bowId": 674,
+    "bowName": "Triumph and Testament",
+    "pairBudgetSlots": 9,
+    "elementalActiveSkills": [
+      "Carga+",
+      "Normal/salva+",
+      "Crít. elemental",
+      "Disparo certero +1"
+    ],
+    "rawActiveSkills": [
+      "Carga+",
+      "Ataque +1",
+      "Normal/salva+",
+      "Disparo certero +1"
+    ],
+    "matchedJewelsElemental": [
+      {
+        "jewelId": 2757,
+        "equipment": "helmet"
+      },
+      {
+        "jewelId": 2757,
+        "equipment": "legs"
+      },
+      {
+        "jewelId": 2727,
+        "equipment": "waist"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "arms"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "arms"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "arms"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "chest"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "chest"
+      },
+      {
+        "jewelId": 2765,
+        "equipment": "chest"
+      }
+    ],
+    "matchedJewelsRaw": [
+      {
+        "jewelId": 2757,
+        "equipment": "chest"
+      },
+      {
+        "jewelId": 2757,
+        "equipment": "helmet"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "weapon"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "arms"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "arms"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "arms"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "legs"
+      },
+      {
+        "jewelId": 2765,
+        "equipment": "legs"
+      },
+      {
+        "jewelId": 2765,
+        "equipment": "legs"
+      }
+    ],
+    "scenarioA": {
+      "elemental": {
+        "monsterId": 67,
+        "zoneId": 266,
+        "scenario": "all_impacts_same_zone",
+        "original": {
+          "weapon": {
+            "name": "Victoria laureada",
+            "familyName": "Victoria laureada",
+            "level": 3,
+            "raw": 300,
+            "element": "Dragon",
+            "elementValue": 35,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 0,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 215.6,
+          "comboElement": 103.6,
+          "comboDamage": 315.0,
+          "coating": "none",
+          "coatingCapacity": 0,
+          "testRaw": 6468.0,
+          "testElement": 3108.0,
+          "testDamage": 9450.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                2
+              ],
+              "raw": 88.9,
+              "element": 49.0,
+              "total": 136.0,
+              "uncoatedRaw": 88.9,
+              "uncoatedElement": 49.0,
+              "uncoatedTotal": 136.0,
+              "hitzones": [
+                266,
+                266,
+                266,
+                266
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Rapid",
+              "shotLevel": 5,
+              "charge": 4,
+              "mvs": [
+                12,
+                4,
+                3,
+                3
+              ],
+              "raw": 126.7,
+              "element": 54.6,
+              "total": 179.0,
+              "uncoatedRaw": 126.7,
+              "uncoatedElement": 54.6,
+              "uncoatedTotal": 179.0,
+              "hitzones": [
+                266,
+                266,
+                266,
+                266
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Victoria laureada",
+            "familyName": "Victoria laureada",
+            "level": 3,
+            "raw": 210,
+            "element": "Dragon",
+            "elementValue": 53,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 0,
+            "rebalanceClass": "elemental"
+          },
+          "comboRaw": 147.0,
+          "comboElement": 260.4,
+          "comboDamage": 404.0,
+          "coating": "element2",
+          "coatingCapacity": 20,
+          "testRaw": 4410.0,
+          "testElement": 6048.0,
+          "testDamage": 10360.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                2
+              ],
+              "raw": 60.2,
+              "element": 116.2,
+              "total": 174.0,
+              "uncoatedRaw": 60.2,
+              "uncoatedElement": 77.0,
+              "uncoatedTotal": 135.0,
+              "hitzones": [
+                266,
+                266,
+                266,
+                266
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Rapid",
+              "shotLevel": 5,
+              "charge": 4,
+              "mvs": [
+                12,
+                4,
+                3,
+                3
+              ],
+              "raw": 86.8,
+              "element": 144.2,
+              "total": 230.0,
+              "uncoatedRaw": 86.8,
+              "uncoatedElement": 95.2,
+              "uncoatedTotal": 181.0,
+              "hitzones": [
+                266,
+                266,
+                266,
+                266
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": 28.25,
+        "v03Delta60Pct": 9.63,
+        "coatingConsumptionSensitivity": {
+          "release": {
+            "original": {
+              "damage60": 9450.0,
+              "requestedMode": "none",
+              "actualCoating": "none",
+              "capacityUnits": 0
+            },
+            "rebalance": {
+              "damage60": 10360.0,
+              "requestedMode": "element2",
+              "actualCoating": "element2",
+              "capacityUnits": 20
+            }
+          },
+          "sequence": {
+            "original": {
+              "damage60": 9450.0,
+              "requestedMode": "none",
+              "actualCoating": "none",
+              "capacityUnits": 0
+            },
+            "rebalance": {
+              "damage60": 11240.0,
+              "requestedMode": "element2",
+              "actualCoating": "element2",
+              "capacityUnits": 20
+            }
+          },
+          "projectile": {
+            "original": {
+              "damage60": 9450.0,
+              "requestedMode": "none",
+              "actualCoating": "none",
+              "capacityUnits": 0
+            },
+            "rebalance": {
+              "damage60": 9695.0,
+              "requestedMode": "element2",
+              "actualCoating": "element2",
+              "capacityUnits": 20
+            }
+          }
+        }
+      },
+      "raw": {
+        "monsterId": 67,
+        "zoneId": 266,
+        "scenario": "all_impacts_same_zone",
+        "original": {
+          "weapon": {
+            "name": "Dardo Nerscylla",
+            "familyName": "Dardo Nerscylla",
+            "level": 3,
+            "raw": 320,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": 30,
+            "defense": 0,
+            "slots": 1,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 383.774,
+          "comboElement": 0.0,
+          "comboDamage": 382.1,
+          "coating": "power2",
+          "coatingCapacity": 50,
+          "testRaw": 10866.075,
+          "testElement": 0.0,
+          "testDamage": 10801.5,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                3
+              ],
+              "raw": 167.807,
+              "element": 0.0,
+              "total": 167.4,
+              "uncoatedRaw": 109.865,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 107.5,
+              "hitzones": [
+                266,
+                266,
+                266,
+                266
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Spread",
+              "shotLevel": 3,
+              "charge": 4,
+              "mvs": [
+                4,
+                5,
+                5,
+                5,
+                4
+              ],
+              "raw": 215.967,
+              "element": 0.0,
+              "total": 214.7,
+              "uncoatedRaw": 144.48,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 142.3,
+              "hitzones": [
+                266,
+                266,
+                266,
+                266,
+                266
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Dardo Nerscylla",
+            "familyName": "Dardo Nerscylla",
+            "level": 3,
+            "raw": 320,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": 30,
+            "defense": 0,
+            "slots": 1,
+            "rebalanceClass": "raw"
+          },
+          "comboRaw": 364.21,
+          "comboElement": 0.0,
+          "comboDamage": 363.2,
+          "coating": "power2",
+          "coatingCapacity": 50,
+          "testRaw": 10309.25,
+          "testElement": 0.0,
+          "testDamage": 10264.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                3
+              ],
+              "raw": 167.807,
+              "element": 0.0,
+              "total": 167.4,
+              "uncoatedRaw": 109.865,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 107.5,
+              "hitzones": [
+                266,
+                266,
+                266,
+                266
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Rapid",
+              "shotLevel": 3,
+              "charge": 4,
+              "mvs": [
+                12,
+                4,
+                3
+              ],
+              "raw": 196.403,
+              "element": 0.0,
+              "total": 195.8,
+              "uncoatedRaw": 130.935,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 129.3,
+              "hitzones": [
+                266,
+                266,
+                266
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": -4.95,
+        "v03Delta60Pct": -4.98,
+        "coatingConsumptionSensitivity": {
+          "release": {
+            "original": {
+              "damage60": 10801.5,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            },
+            "rebalance": {
+              "damage60": 10264.0,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            }
+          },
+          "sequence": {
+            "original": {
+              "damage60": 11463.0,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            },
+            "rebalance": {
+              "damage60": 10896.0,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            }
+          },
+          "projectile": {
+            "original": {
+              "damage60": 8227.3,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            },
+            "rebalance": {
+              "damage60": 8020.9,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            }
+          }
+        }
+      },
+      "v03ElementalVsRawComboPct": 11.23,
+      "v03ElementalVsRaw60Pct": 0.94
+    },
+    "scenarioB": {
+      "elemental": {
+        "monsterId": 67,
+        "zoneId": 266,
+        "scenario": "distributed",
+        "original": {
+          "weapon": {
+            "name": "Victoria laureada",
+            "familyName": "Victoria laureada",
+            "level": 3,
+            "raw": 300,
+            "element": "Dragon",
+            "elementValue": 35,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 0,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 187.7,
+          "comboElement": 81.4,
+          "comboDamage": 265.0,
+          "coating": "none",
+          "coatingCapacity": 0,
+          "testRaw": 5631.0,
+          "testElement": 2442.0,
+          "testDamage": 7950.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                2
+              ],
+              "raw": 78.1,
+              "element": 38.5,
+              "total": 114.0,
+              "uncoatedRaw": 78.1,
+              "uncoatedElement": 38.5,
+              "uncoatedTotal": 114.0,
+              "hitzones": [
+                266,
+                267,
+                266,
+                267
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Rapid",
+              "shotLevel": 5,
+              "charge": 4,
+              "mvs": [
+                12,
+                4,
+                3,
+                3
+              ],
+              "raw": 109.6,
+              "element": 42.9,
+              "total": 151.0,
+              "uncoatedRaw": 109.6,
+              "uncoatedElement": 42.9,
+              "uncoatedTotal": 151.0,
+              "hitzones": [
+                266,
+                267,
+                266,
+                267
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Victoria laureada",
+            "familyName": "Victoria laureada",
+            "level": 3,
+            "raw": 210,
+            "element": "Dragon",
+            "elementValue": 53,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 0,
+            "rebalanceClass": "elemental"
+          },
+          "comboRaw": 128.7,
+          "comboElement": 204.6,
+          "comboDamage": 331.0,
+          "coating": "element2",
+          "coatingCapacity": 20,
+          "testRaw": 3861.0,
+          "testElement": 4752.0,
+          "testDamage": 8510.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                2
+              ],
+              "raw": 53.3,
+              "element": 91.3,
+              "total": 143.0,
+              "uncoatedRaw": 53.3,
+              "uncoatedElement": 60.5,
+              "uncoatedTotal": 111.0,
+              "hitzones": [
+                266,
+                267,
+                266,
+                267
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Rapid",
+              "shotLevel": 5,
+              "charge": 4,
+              "mvs": [
+                12,
+                4,
+                3,
+                3
+              ],
+              "raw": 75.4,
+              "element": 113.3,
+              "total": 188.0,
+              "uncoatedRaw": 75.4,
+              "uncoatedElement": 74.8,
+              "uncoatedTotal": 149.0,
+              "hitzones": [
+                266,
+                267,
+                266,
+                267
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": 24.91,
+        "v03Delta60Pct": 7.04
+      },
+      "raw": {
+        "monsterId": 67,
+        "zoneId": 266,
+        "scenario": "distributed",
+        "original": {
+          "weapon": {
+            "name": "Dardo Nerscylla",
+            "familyName": "Dardo Nerscylla",
+            "level": 3,
+            "raw": 320,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": 30,
+            "defense": 0,
+            "slots": 1,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 320.564,
+          "comboElement": 0.0,
+          "comboDamage": 318.6,
+          "coating": "power2",
+          "coatingCapacity": 50,
+          "testRaw": 9076.2,
+          "testElement": 0.0,
+          "testDamage": 9003.5,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                3
+              ],
+              "raw": 145.232,
+              "element": 0.0,
+              "total": 144.9,
+              "uncoatedRaw": 95.03,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 92.6,
+              "hitzones": [
+                266,
+                267,
+                266,
+                267
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Spread",
+              "shotLevel": 3,
+              "charge": 4,
+              "mvs": [
+                4,
+                5,
+                5,
+                5,
+                4
+              ],
+              "raw": 175.332,
+              "element": 0.0,
+              "total": 173.7,
+              "uncoatedRaw": 117.39,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 115.1,
+              "hitzones": [
+                266,
+                267,
+                266,
+                267,
+                266
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Dardo Nerscylla",
+            "familyName": "Dardo Nerscylla",
+            "level": 3,
+            "raw": 320,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": 30,
+            "defense": 0,
+            "slots": 1,
+            "rebalanceClass": "raw"
+          },
+          "comboRaw": 323.897,
+          "comboElement": 0.0,
+          "comboDamage": 323.2,
+          "coating": "power2",
+          "coatingCapacity": 50,
+          "testRaw": 9169.2,
+          "testElement": 0.0,
+          "testDamage": 9131.5,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                3
+              ],
+              "raw": 145.232,
+              "element": 0.0,
+              "total": 144.9,
+              "uncoatedRaw": 95.03,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 92.6,
+              "hitzones": [
+                266,
+                267,
+                266,
+                267
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Rapid",
+              "shotLevel": 3,
+              "charge": 4,
+              "mvs": [
+                12,
+                4,
+                3
+              ],
+              "raw": 178.665,
+              "element": 0.0,
+              "total": 178.3,
+              "uncoatedRaw": 119.325,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 117.7,
+              "hitzones": [
+                266,
+                267,
+                266
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": 1.44,
+        "v03Delta60Pct": 1.42
+      },
+      "v03ElementalVsRawComboPct": 2.41,
+      "v03ElementalVsRaw60Pct": -6.81
+    },
+    "scenarioC": [
+      {
+        "monster": "Khezu",
+        "elemental": {
+          "monsterId": 65,
+          "zoneId": 240,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Victoria laureada",
+              "familyName": "Victoria laureada",
+              "level": 3,
+              "raw": 300,
+              "element": "Dragon",
+              "elementValue": 35,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 218.5,
+            "comboElement": 14.8,
+            "comboDamage": 229.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 6555.0,
+            "testElement": 444.0,
+            "testDamage": 6870.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 90.8,
+                "element": 7.0,
+                "total": 96.0,
+                "uncoatedRaw": 90.8,
+                "uncoatedElement": 7.0,
+                "uncoatedTotal": 96.0,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 127.7,
+                "element": 7.8,
+                "total": 133.0,
+                "uncoatedRaw": 127.7,
+                "uncoatedElement": 7.8,
+                "uncoatedTotal": 133.0,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Victoria laureada",
+              "familyName": "Victoria laureada",
+              "level": 3,
+              "raw": 210,
+              "element": "Dragon",
+              "elementValue": 53,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 149.7,
+            "comboElement": 37.2,
+            "comboDamage": 183.0,
+            "coating": "element2",
+            "coatingCapacity": 20,
+            "testRaw": 4491.0,
+            "testElement": 864.0,
+            "testDamage": 5250.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 61.9,
+                "element": 16.6,
+                "total": 76.0,
+                "uncoatedRaw": 61.9,
+                "uncoatedElement": 11.0,
+                "uncoatedTotal": 71.0,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 87.8,
+                "element": 20.6,
+                "total": 107.0,
+                "uncoatedRaw": 87.8,
+                "uncoatedElement": 13.6,
+                "uncoatedTotal": 100.0,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -20.09,
+          "v03Delta60Pct": -23.58
+        },
+        "raw": {
+          "monsterId": 65,
+          "zoneId": 240,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 375.39,
+            "comboElement": 0.0,
+            "comboDamage": 373.4,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 10628.525,
+            "testElement": 0.0,
+            "testDamage": 10563.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 169.205,
+                "element": 0.0,
+                "total": 168.7,
+                "uncoatedRaw": 110.725,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 108.8,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 206.185,
+                "element": 0.0,
+                "total": 204.7,
+                "uncoatedRaw": 138.03,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 136.9,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241,
+                  240
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 375.927,
+            "comboElement": 0.0,
+            "comboDamage": 374.4,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 10641.95,
+            "testElement": 0.0,
+            "testDamage": 10588.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 169.205,
+                "element": 0.0,
+                "total": 168.7,
+                "uncoatedRaw": 110.725,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 108.8,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3
+                ],
+                "raw": 206.722,
+                "element": 0.0,
+                "total": 205.7,
+                "uncoatedRaw": 138.03,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 136.9,
+                "hitzones": [
+                  240,
+                  241,
+                  240
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 0.27,
+          "v03Delta60Pct": 0.24
+        },
+        "v03ElementalVsRawComboPct": -51.12,
+        "v03ElementalVsRaw60Pct": -50.42
+      },
+      {
+        "monster": "Glavenus",
+        "elemental": {
+          "monsterId": 96,
+          "zoneId": 635,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Victoria laureada",
+              "familyName": "Victoria laureada",
+              "level": 3,
+              "raw": 300,
+              "element": "Dragon",
+              "elementValue": 35,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 154.0,
+            "comboElement": 44.4,
+            "comboDamage": 194.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 4620.0,
+            "testElement": 1332.0,
+            "testDamage": 5820.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 63.5,
+                "element": 21.0,
+                "total": 83.0,
+                "uncoatedRaw": 63.5,
+                "uncoatedElement": 21.0,
+                "uncoatedTotal": 83.0,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 90.5,
+                "element": 23.4,
+                "total": 111.0,
+                "uncoatedRaw": 90.5,
+                "uncoatedElement": 23.4,
+                "uncoatedTotal": 111.0,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Victoria laureada",
+              "familyName": "Victoria laureada",
+              "level": 3,
+              "raw": 210,
+              "element": "Dragon",
+              "elementValue": 53,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 105.0,
+            "comboElement": 111.6,
+            "comboDamage": 212.0,
+            "coating": "element2",
+            "coatingCapacity": 20,
+            "testRaw": 3150.0,
+            "testElement": 2592.0,
+            "testDamage": 5640.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 43.0,
+                "element": 49.8,
+                "total": 90.0,
+                "uncoatedRaw": 43.0,
+                "uncoatedElement": 33.0,
+                "uncoatedTotal": 74.0,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 62.0,
+                "element": 61.8,
+                "total": 122.0,
+                "uncoatedRaw": 62.0,
+                "uncoatedElement": 40.8,
+                "uncoatedTotal": 102.0,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 9.28,
+          "v03Delta60Pct": -3.09
+        },
+        "raw": {
+          "monsterId": 96,
+          "zoneId": 635,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 274.124,
+            "comboElement": 0.0,
+            "comboDamage": 270.6,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 7761.475,
+            "testElement": 0.0,
+            "testDamage": 7655.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 119.862,
+                "element": 0.0,
+                "total": 118.8,
+                "uncoatedRaw": 78.475,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 76.1,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 154.262,
+                "element": 0.0,
+                "total": 151.8,
+                "uncoatedRaw": 103.2,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 101.9,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 260.149,
+            "comboElement": 0.0,
+            "comboDamage": 258.4,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 7363.725,
+            "testElement": 0.0,
+            "testDamage": 7302.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 119.862,
+                "element": 0.0,
+                "total": 118.8,
+                "uncoatedRaw": 78.475,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 76.1,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3
+                ],
+                "raw": 140.287,
+                "element": 0.0,
+                "total": 139.6,
+                "uncoatedRaw": 93.525,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 92.3,
+                "hitzones": [
+                  635,
+                  635,
+                  635
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -4.51,
+          "v03Delta60Pct": -4.61
+        },
+        "v03ElementalVsRawComboPct": -17.96,
+        "v03ElementalVsRaw60Pct": -22.76
+      },
+      {
+        "monster": "Rajang",
+        "elemental": {
+          "monsterId": 113,
+          "zoneId": 877,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Victoria laureada",
+              "familyName": "Victoria laureada",
+              "level": 3,
+              "raw": 300,
+              "element": "Dragon",
+              "elementValue": 35,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 184.8,
+            "comboElement": 0.0,
+            "comboDamage": 181.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 5544.0,
+            "testElement": 0.0,
+            "testDamage": 5430.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 76.2,
+                "element": 0.0,
+                "total": 74.0,
+                "uncoatedRaw": 76.2,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 74.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 108.6,
+                "element": 0.0,
+                "total": 107.0,
+                "uncoatedRaw": 108.6,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 107.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Victoria laureada",
+              "familyName": "Victoria laureada",
+              "level": 3,
+              "raw": 210,
+              "element": "Dragon",
+              "elementValue": 53,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 126.0,
+            "comboElement": 0.0,
+            "comboDamage": 123.0,
+            "coating": "element1",
+            "coatingCapacity": 20,
+            "testRaw": 3780.0,
+            "testElement": 0.0,
+            "testDamage": 3690.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 51.6,
+                "element": 0.0,
+                "total": 50.0,
+                "uncoatedRaw": 51.6,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 50.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 74.4,
+                "element": 0.0,
+                "total": 73.0,
+                "uncoatedRaw": 74.4,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 73.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -32.04,
+          "v03Delta60Pct": -32.04
+        },
+        "raw": {
+          "monsterId": 113,
+          "zoneId": 877,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 328.95,
+            "comboElement": 0.0,
+            "comboDamage": 325.1,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 9313.8,
+            "testElement": 0.0,
+            "testDamage": 9197.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 143.835,
+                "element": 0.0,
+                "total": 142.9,
+                "uncoatedRaw": 94.17,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 92.6,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 185.115,
+                "element": 0.0,
+                "total": 182.2,
+                "uncoatedRaw": 123.84,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 121.4,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 312.18,
+            "comboElement": 0.0,
+            "comboDamage": 310.6,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 8836.5,
+            "testElement": 0.0,
+            "testDamage": 8783.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 143.835,
+                "element": 0.0,
+                "total": 142.9,
+                "uncoatedRaw": 94.17,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 92.6,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3
+                ],
+                "raw": 168.345,
+                "element": 0.0,
+                "total": 167.7,
+                "uncoatedRaw": 112.23,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 111.1,
+                "hitzones": [
+                  877,
+                  877,
+                  877
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -4.46,
+          "v03Delta60Pct": -4.5
+        },
+        "v03ElementalVsRawComboPct": -60.4,
+        "v03ElementalVsRaw60Pct": -57.99
+      },
+      {
+        "monster": "Seltas",
+        "elemental": {
+          "monsterId": 40,
+          "zoneId": 12,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Victoria laureada",
+              "familyName": "Victoria laureada",
+              "level": 3,
+              "raw": 300,
+              "element": "Dragon",
+              "elementValue": 35,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 224.9,
+            "comboElement": 0.0,
+            "comboDamage": 222.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 6747.0,
+            "testElement": 0.0,
+            "testDamage": 6660.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 92.5,
+                "element": 0.0,
+                "total": 91.0,
+                "uncoatedRaw": 92.5,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 91.0,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 132.4,
+                "element": 0.0,
+                "total": 131.0,
+                "uncoatedRaw": 132.4,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 131.0,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Victoria laureada",
+              "familyName": "Victoria laureada",
+              "level": 3,
+              "raw": 210,
+              "element": "Dragon",
+              "elementValue": 53,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 153.1,
+            "comboElement": 0.0,
+            "comboDamage": 149.0,
+            "coating": "element1",
+            "coatingCapacity": 20,
+            "testRaw": 4593.0,
+            "testElement": 0.0,
+            "testDamage": 4470.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 62.5,
+                "element": 0.0,
+                "total": 60.0,
+                "uncoatedRaw": 62.5,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 60.0,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 90.6,
+                "element": 0.0,
+                "total": 89.0,
+                "uncoatedRaw": 90.6,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 89.0,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -32.88,
+          "v03Delta60Pct": -32.88
+        },
+        "raw": {
+          "monsterId": 40,
+          "zoneId": 12,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 404.845,
+            "comboElement": 0.0,
+            "comboDamage": 402.9,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 11462.725,
+            "testElement": 0.0,
+            "testDamage": 11395.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 175.332,
+                "element": 0.0,
+                "total": 175.0,
+                "uncoatedRaw": 114.81,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 113.1,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 229.513,
+                "element": 0.0,
+                "total": 227.9,
+                "uncoatedRaw": 153.51,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 151.5,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12,
+                  8
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 377.647,
+            "comboElement": 0.0,
+            "comboDamage": 377.1,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 10689.25,
+            "testElement": 0.0,
+            "testDamage": 10657.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 175.332,
+                "element": 0.0,
+                "total": 175.0,
+                "uncoatedRaw": 114.81,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 113.1,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3
+                ],
+                "raw": 202.315,
+                "element": 0.0,
+                "total": 202.1,
+                "uncoatedRaw": 134.805,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 132.9,
+                "hitzones": [
+                  8,
+                  12,
+                  8
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -6.4,
+          "v03Delta60Pct": -6.48
+        },
+        "v03ElementalVsRawComboPct": -60.49,
+        "v03ElementalVsRaw60Pct": -58.06
+      },
+      {
+        "monster": "Rathian",
+        "elemental": {
+          "monsterId": 67,
+          "zoneId": 266,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Victoria laureada",
+              "familyName": "Victoria laureada",
+              "level": 3,
+              "raw": 300,
+              "element": "Dragon",
+              "elementValue": 35,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 187.7,
+            "comboElement": 81.4,
+            "comboDamage": 265.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 5631.0,
+            "testElement": 2442.0,
+            "testDamage": 7950.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 78.1,
+                "element": 38.5,
+                "total": 114.0,
+                "uncoatedRaw": 78.1,
+                "uncoatedElement": 38.5,
+                "uncoatedTotal": 114.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 109.6,
+                "element": 42.9,
+                "total": 151.0,
+                "uncoatedRaw": 109.6,
+                "uncoatedElement": 42.9,
+                "uncoatedTotal": 151.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Victoria laureada",
+              "familyName": "Victoria laureada",
+              "level": 3,
+              "raw": 210,
+              "element": "Dragon",
+              "elementValue": 53,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 128.7,
+            "comboElement": 204.6,
+            "comboDamage": 331.0,
+            "coating": "element2",
+            "coatingCapacity": 20,
+            "testRaw": 3861.0,
+            "testElement": 4752.0,
+            "testDamage": 8510.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 53.3,
+                "element": 91.3,
+                "total": 143.0,
+                "uncoatedRaw": 53.3,
+                "uncoatedElement": 60.5,
+                "uncoatedTotal": 111.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 75.4,
+                "element": 113.3,
+                "total": 188.0,
+                "uncoatedRaw": 75.4,
+                "uncoatedElement": 74.8,
+                "uncoatedTotal": 149.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 24.91,
+          "v03Delta60Pct": 7.04
+        },
+        "raw": {
+          "monsterId": 67,
+          "zoneId": 266,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 320.564,
+            "comboElement": 0.0,
+            "comboDamage": 318.6,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 9076.2,
+            "testElement": 0.0,
+            "testDamage": 9003.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 145.232,
+                "element": 0.0,
+                "total": 144.9,
+                "uncoatedRaw": 95.03,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 92.6,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 175.332,
+                "element": 0.0,
+                "total": 173.7,
+                "uncoatedRaw": 117.39,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 115.1,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267,
+                  266
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 323.897,
+            "comboElement": 0.0,
+            "comboDamage": 323.2,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 9169.2,
+            "testElement": 0.0,
+            "testDamage": 9131.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 145.232,
+                "element": 0.0,
+                "total": 144.9,
+                "uncoatedRaw": 95.03,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 92.6,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3
+                ],
+                "raw": 178.665,
+                "element": 0.0,
+                "total": 178.3,
+                "uncoatedRaw": 119.325,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 117.7,
+                "hitzones": [
+                  266,
+                  267,
+                  266
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 1.44,
+          "v03Delta60Pct": 1.42
+        },
+        "v03ElementalVsRawComboPct": 2.41,
+        "v03ElementalVsRaw60Pct": -6.81
+      }
+    ]
+  }
+}

@@ -1,0 +1,2446 @@
+{
+  "status": "simulated_projections_not_recomp_measurements",
+  "formulaVersion": "MHGU bow component model 0.2 audit",
+  "buildCondition": "five locally catalogued G-rank armor pieces, recipe-backed jewels, no charms; Raw/element pairs spend the same jewelry slot count by pair; target skill activation remains unequal and incomplete",
+  "conditions": {
+    "charge": 3,
+    "combo": "one charged release + Power Shot release",
+    "missionMultiplier": 1.0,
+    "distanceMultiplier": 1.5,
+    "testActions": 60,
+    "actionDefinition": "individual bow releases; Power Shot is one release/action",
+    "state": "A",
+    "coatingMode": "auto under one-use-per-release baseline"
+  },
+  "scenarios": {
+    "A": "all impacts on same selected matchup zone (upper bound; Raw uses the same zone)",
+    "B": "configurable anatomical route over different zones on the same monster; route is not measured trajectory",
+    "C": "five fixed monster-zone matchups, same physical zone for Raw and elemental; pattern route distributed"
+  },
+  "profile": {
+    "profile": "Spread/Dragon",
+    "bowId": 665,
+    "bowName": "Heavensfall",
+    "pairBudgetSlots": 7,
+    "elementalActiveSkills": [
+      "Ataque draco +1",
+      "Crít. elemental",
+      "Disparo certero +1"
+    ],
+    "rawActiveSkills": [
+      "Carga+",
+      "Ataque +1",
+      "Perdigón/abanico+",
+      "Disparo certero +1"
+    ],
+    "matchedJewelsElemental": [
+      {
+        "jewelId": 2731,
+        "equipment": "legs"
+      },
+      {
+        "jewelId": 2731,
+        "equipment": "chest"
+      },
+      {
+        "jewelId": 2731,
+        "equipment": "chest"
+      },
+      {
+        "jewelId": 2731,
+        "equipment": "helmet"
+      },
+      {
+        "jewelId": 2731,
+        "equipment": "helmet"
+      },
+      {
+        "jewelId": 2731,
+        "equipment": "waist"
+      },
+      {
+        "jewelId": 2731,
+        "equipment": "waist"
+      }
+    ],
+    "matchedJewelsRaw": [
+      {
+        "jewelId": 2757,
+        "equipment": "arms"
+      },
+      {
+        "jewelId": 2757,
+        "equipment": "chest"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "helmet"
+      },
+      {
+        "jewelId": 2731,
+        "equipment": "legs"
+      },
+      {
+        "jewelId": 2731,
+        "equipment": "waist"
+      },
+      {
+        "jewelId": 2731,
+        "equipment": "weapon"
+      },
+      {
+        "jewelId": 2731,
+        "equipment": "weapon"
+      }
+    ],
+    "scenarioA": {
+      "elemental": {
+        "monsterId": 67,
+        "zoneId": 266,
+        "scenario": "all_impacts_same_zone",
+        "original": {
+          "weapon": {
+            "name": "Arco dragón del caos",
+            "familyName": "Arco dragón del caos",
+            "level": 3,
+            "raw": 250,
+            "element": "Dragon",
+            "elementValue": 26,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 0,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 247.8,
+          "comboElement": 108.5,
+          "comboDamage": 350.0,
+          "coating": "power1",
+          "coatingCapacity": 50,
+          "testRaw": 7091.0,
+          "testElement": 3255.0,
+          "testDamage": 10160.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                5,
+                5,
+                6,
+                5,
+                5
+              ],
+              "raw": 112.7,
+              "element": 54.25,
+              "total": 164.0,
+              "uncoatedRaw": 80.5,
+              "uncoatedElement": 54.25,
+              "uncoatedTotal": 133.0,
+              "hitzones": [
+                266,
+                266,
+                266,
+                266,
+                266
+              ]
+            },
+            {
+              "label": "Power Shot · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                5,
+                5,
+                6,
+                5,
+                5
+              ],
+              "raw": 135.1,
+              "element": 54.25,
+              "total": 186.0,
+              "uncoatedRaw": 98.7,
+              "uncoatedElement": 54.25,
+              "uncoatedTotal": 149.0,
+              "hitzones": [
+                266,
+                266,
+                266,
+                266,
+                266
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Arco dragón del caos",
+            "familyName": "Arco dragón del caos",
+            "level": 3,
+            "raw": 175,
+            "element": "Dragon",
+            "elementValue": 46,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 0,
+            "rebalanceClass": "elemental"
+          },
+          "comboRaw": 123.9,
+          "comboElement": 287.0,
+          "comboDamage": 405.0,
+          "coating": "element2",
+          "coatingCapacity": 20,
+          "testRaw": 3717.0,
+          "testElement": 6685.0,
+          "testDamage": 10250.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                5,
+                5,
+                6,
+                5,
+                5
+              ],
+              "raw": 55.3,
+              "element": 136.5,
+              "total": 188.0,
+              "uncoatedRaw": 55.3,
+              "uncoatedElement": 91.0,
+              "uncoatedTotal": 143.0,
+              "hitzones": [
+                266,
+                266,
+                266,
+                266,
+                266
+              ]
+            },
+            {
+              "label": "Power Shot · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                5,
+                5,
+                6,
+                5,
+                5
+              ],
+              "raw": 68.6,
+              "element": 150.5,
+              "total": 217.0,
+              "uncoatedRaw": 68.6,
+              "uncoatedElement": 99.75,
+              "uncoatedTotal": 167.0,
+              "hitzones": [
+                266,
+                266,
+                266,
+                266,
+                266
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": 15.71,
+        "v03Delta60Pct": 0.89,
+        "coatingConsumptionSensitivity": {
+          "release": {
+            "original": {
+              "damage60": 10160.0,
+              "requestedMode": "power1",
+              "actualCoating": "power1",
+              "capacityUnits": 50
+            },
+            "rebalance": {
+              "damage60": 10250.0,
+              "requestedMode": "element2",
+              "actualCoating": "element2",
+              "capacityUnits": 20
+            }
+          },
+          "sequence": {
+            "original": {
+              "damage60": 10500.0,
+              "requestedMode": "power1",
+              "actualCoating": "power1",
+              "capacityUnits": 50
+            },
+            "rebalance": {
+              "damage60": 11200.0,
+              "requestedMode": "element2",
+              "actualCoating": "element2",
+              "capacityUnits": 20
+            }
+          },
+          "projectile": {
+            "original": {
+              "damage60": 8800.0,
+              "requestedMode": "power1",
+              "actualCoating": "power1",
+              "capacityUnits": 50
+            },
+            "rebalance": {
+              "damage60": 9490.0,
+              "requestedMode": "element2",
+              "actualCoating": "element2",
+              "capacityUnits": 20
+            }
+          }
+        }
+      },
+      "raw": {
+        "monsterId": 67,
+        "zoneId": 266,
+        "scenario": "all_impacts_same_zone",
+        "original": {
+          "weapon": {
+            "name": "Kalifabra bosque salv.",
+            "familyName": "Kalifabra bosque salv.",
+            "level": 6,
+            "raw": 350,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 2,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 270.2,
+          "comboElement": 0.0,
+          "comboDamage": 267.0,
+          "coating": "none",
+          "coatingCapacity": 0,
+          "testRaw": 8106.0,
+          "testElement": 0.0,
+          "testDamage": 8010.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                4,
+                5,
+                6,
+                5,
+                4
+              ],
+              "raw": 144.2,
+              "element": 0.0,
+              "total": 142.0,
+              "uncoatedRaw": 144.2,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 142.0,
+              "hitzones": [
+                266,
+                266,
+                266,
+                266,
+                266
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Pierce",
+              "shotLevel": 4,
+              "charge": 4,
+              "mvs": [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "raw": 126.0,
+              "element": 0.0,
+              "total": 125.0,
+              "uncoatedRaw": 126.0,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 125.0,
+              "hitzones": [
+                266,
+                266,
+                266,
+                266,
+                266
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Kalifabra bosque salv.",
+            "familyName": "Kalifabra bosque salv.",
+            "level": 6,
+            "raw": 350,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 2,
+            "rebalanceClass": "raw"
+          },
+          "comboRaw": 345.8,
+          "comboElement": 0.0,
+          "comboDamage": 342.0,
+          "coating": "none",
+          "coatingCapacity": 0,
+          "testRaw": 10374.0,
+          "testElement": 0.0,
+          "testDamage": 10260.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                4,
+                5,
+                6,
+                5,
+                4
+              ],
+              "raw": 144.2,
+              "element": 0.0,
+              "total": 142.0,
+              "uncoatedRaw": 144.2,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 142.0,
+              "hitzones": [
+                266,
+                266,
+                266,
+                266,
+                266
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Spread",
+              "shotLevel": 4,
+              "charge": 4,
+              "mvs": [
+                4,
+                5,
+                6,
+                5,
+                4
+              ],
+              "raw": 201.6,
+              "element": 0.0,
+              "total": 200.0,
+              "uncoatedRaw": 201.6,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 200.0,
+              "hitzones": [
+                266,
+                266,
+                266,
+                266,
+                266
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": 28.09,
+        "v03Delta60Pct": 28.09,
+        "coatingConsumptionSensitivity": {
+          "release": {
+            "original": {
+              "damage60": 8010.0,
+              "requestedMode": "none",
+              "actualCoating": "none",
+              "capacityUnits": 0
+            },
+            "rebalance": {
+              "damage60": 10260.0,
+              "requestedMode": "none",
+              "actualCoating": "none",
+              "capacityUnits": 0
+            }
+          },
+          "sequence": {
+            "original": {
+              "damage60": 8010.0,
+              "requestedMode": "none",
+              "actualCoating": "none",
+              "capacityUnits": 0
+            },
+            "rebalance": {
+              "damage60": 10260.0,
+              "requestedMode": "none",
+              "actualCoating": "none",
+              "capacityUnits": 0
+            }
+          },
+          "projectile": {
+            "original": {
+              "damage60": 8010.0,
+              "requestedMode": "none",
+              "actualCoating": "none",
+              "capacityUnits": 0
+            },
+            "rebalance": {
+              "damage60": 10260.0,
+              "requestedMode": "none",
+              "actualCoating": "none",
+              "capacityUnits": 0
+            }
+          }
+        }
+      },
+      "v03ElementalVsRawComboPct": 18.42,
+      "v03ElementalVsRaw60Pct": -0.1
+    },
+    "scenarioB": {
+      "elemental": {
+        "monsterId": 67,
+        "zoneId": 266,
+        "scenario": "distributed",
+        "original": {
+          "weapon": {
+            "name": "Arco dragón del caos",
+            "familyName": "Arco dragón del caos",
+            "level": 3,
+            "raw": 250,
+            "element": "Dragon",
+            "elementValue": 26,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 0,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 207.0,
+          "comboElement": 89.9,
+          "comboDamage": 292.0,
+          "coating": "power1",
+          "coatingCapacity": 50,
+          "testRaw": 5924.0,
+          "testElement": 2697.0,
+          "testDamage": 8480.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                5,
+                5,
+                6,
+                5,
+                5
+              ],
+              "raw": 94.1,
+              "element": 44.95,
+              "total": 136.0,
+              "uncoatedRaw": 67.3,
+              "uncoatedElement": 44.95,
+              "uncoatedTotal": 111.0,
+              "hitzones": [
+                266,
+                267,
+                266,
+                267,
+                266
+              ]
+            },
+            {
+              "label": "Power Shot · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                5,
+                5,
+                6,
+                5,
+                5
+              ],
+              "raw": 112.9,
+              "element": 44.95,
+              "total": 156.0,
+              "uncoatedRaw": 82.5,
+              "uncoatedElement": 44.95,
+              "uncoatedTotal": 125.0,
+              "hitzones": [
+                266,
+                267,
+                266,
+                267,
+                266
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Arco dragón del caos",
+            "familyName": "Arco dragón del caos",
+            "level": 3,
+            "raw": 175,
+            "element": "Dragon",
+            "elementValue": 46,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 0,
+            "rebalanceClass": "elemental"
+          },
+          "comboRaw": 103.5,
+          "comboElement": 237.8,
+          "comboDamage": 335.0,
+          "coating": "element2",
+          "coatingCapacity": 20,
+          "testRaw": 3105.0,
+          "testElement": 5539.0,
+          "testDamage": 8510.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                5,
+                5,
+                6,
+                5,
+                5
+              ],
+              "raw": 46.3,
+              "element": 113.1,
+              "total": 156.0,
+              "uncoatedRaw": 46.3,
+              "uncoatedElement": 75.4,
+              "uncoatedTotal": 119.0,
+              "hitzones": [
+                266,
+                267,
+                266,
+                267,
+                266
+              ]
+            },
+            {
+              "label": "Power Shot · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                5,
+                5,
+                6,
+                5,
+                5
+              ],
+              "raw": 57.2,
+              "element": 124.7,
+              "total": 179.0,
+              "uncoatedRaw": 57.2,
+              "uncoatedElement": 82.65,
+              "uncoatedTotal": 139.0,
+              "hitzones": [
+                266,
+                267,
+                266,
+                267,
+                266
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": 14.73,
+        "v03Delta60Pct": 0.35
+      },
+      "raw": {
+        "monsterId": 67,
+        "zoneId": 266,
+        "scenario": "distributed",
+        "original": {
+          "weapon": {
+            "name": "Kalifabra bosque salv.",
+            "familyName": "Kalifabra bosque salv.",
+            "level": 6,
+            "raw": 350,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 2,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 217.4,
+          "comboElement": 0.0,
+          "comboDamage": 214.0,
+          "coating": "none",
+          "coatingCapacity": 0,
+          "testRaw": 6522.0,
+          "testElement": 0.0,
+          "testDamage": 6420.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                4,
+                5,
+                6,
+                5,
+                4
+              ],
+              "raw": 118.4,
+              "element": 0.0,
+              "total": 116.0,
+              "uncoatedRaw": 118.4,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 116.0,
+              "hitzones": [
+                266,
+                267,
+                266,
+                267,
+                266
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Pierce",
+              "shotLevel": 4,
+              "charge": 4,
+              "mvs": [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "raw": 99.0,
+              "element": 0.0,
+              "total": 98.0,
+              "uncoatedRaw": 99.0,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 98.0,
+              "hitzones": [
+                266,
+                267,
+                266,
+                270,
+                266
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Kalifabra bosque salv.",
+            "familyName": "Kalifabra bosque salv.",
+            "level": 6,
+            "raw": 350,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 2,
+            "rebalanceClass": "raw"
+          },
+          "comboRaw": 284.0,
+          "comboElement": 0.0,
+          "comboDamage": 280.0,
+          "coating": "none",
+          "coatingCapacity": 0,
+          "testRaw": 8520.0,
+          "testElement": 0.0,
+          "testDamage": 8400.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                4,
+                5,
+                6,
+                5,
+                4
+              ],
+              "raw": 118.4,
+              "element": 0.0,
+              "total": 116.0,
+              "uncoatedRaw": 118.4,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 116.0,
+              "hitzones": [
+                266,
+                267,
+                266,
+                267,
+                266
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Spread",
+              "shotLevel": 4,
+              "charge": 4,
+              "mvs": [
+                4,
+                5,
+                6,
+                5,
+                4
+              ],
+              "raw": 165.6,
+              "element": 0.0,
+              "total": 164.0,
+              "uncoatedRaw": 165.6,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 164.0,
+              "hitzones": [
+                266,
+                267,
+                266,
+                267,
+                266
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": 30.84,
+        "v03Delta60Pct": 30.84
+      },
+      "v03ElementalVsRawComboPct": 19.64,
+      "v03ElementalVsRaw60Pct": 1.31
+    },
+    "scenarioC": [
+      {
+        "monster": "Khezu",
+        "elemental": {
+          "monsterId": 65,
+          "zoneId": 240,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Arco dragón del caos",
+              "familyName": "Arco dragón del caos",
+              "level": 3,
+              "raw": 250,
+              "element": "Dragon",
+              "elementValue": 26,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 242.4,
+            "comboElement": 15.5,
+            "comboDamage": 256.0,
+            "coating": "power1",
+            "coatingCapacity": 50,
+            "testRaw": 6937.0,
+            "testElement": 465.0,
+            "testDamage": 7340.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  5,
+                  5,
+                  6,
+                  5,
+                  5
+                ],
+                "raw": 110.2,
+                "element": 7.75,
+                "total": 117.0,
+                "uncoatedRaw": 78.8,
+                "uncoatedElement": 7.75,
+                "uncoatedTotal": 85.0,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241,
+                  240
+                ]
+              },
+              {
+                "label": "Power Shot · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  5,
+                  5,
+                  6,
+                  5,
+                  5
+                ],
+                "raw": 132.2,
+                "element": 7.75,
+                "total": 139.0,
+                "uncoatedRaw": 96.6,
+                "uncoatedElement": 7.75,
+                "uncoatedTotal": 103.0,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241,
+                  240
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Arco dragón del caos",
+              "familyName": "Arco dragón del caos",
+              "level": 3,
+              "raw": 175,
+              "element": "Dragon",
+              "elementValue": 46,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 121.2,
+            "comboElement": 41.0,
+            "comboDamage": 156.0,
+            "coating": "element2",
+            "coatingCapacity": 20,
+            "testRaw": 3636.0,
+            "testElement": 955.0,
+            "testDamage": 4460.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  5,
+                  5,
+                  6,
+                  5,
+                  5
+                ],
+                "raw": 54.2,
+                "element": 19.5,
+                "total": 71.0,
+                "uncoatedRaw": 54.2,
+                "uncoatedElement": 13.0,
+                "uncoatedTotal": 65.0,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241,
+                  240
+                ]
+              },
+              {
+                "label": "Power Shot · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  5,
+                  5,
+                  6,
+                  5,
+                  5
+                ],
+                "raw": 67.0,
+                "element": 21.5,
+                "total": 85.0,
+                "uncoatedRaw": 67.0,
+                "uncoatedElement": 14.25,
+                "uncoatedTotal": 80.0,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241,
+                  240
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -39.06,
+          "v03Delta60Pct": -39.24
+        },
+        "raw": {
+          "monsterId": 65,
+          "zoneId": 240,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Kalifabra bosque salv.",
+              "familyName": "Kalifabra bosque salv.",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 214.6,
+            "comboElement": 0.0,
+            "comboDamage": 211.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 6438.0,
+            "testElement": 0.0,
+            "testDamage": 6330.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 139.0,
+                "element": 0.0,
+                "total": 137.0,
+                "uncoatedRaw": 139.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 137.0,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241,
+                  240
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 75.6,
+                "element": 0.0,
+                "total": 74.0,
+                "uncoatedRaw": 75.6,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 74.0,
+                "hitzones": [
+                  240,
+                  241,
+                  242,
+                  244,
+                  242
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Kalifabra bosque salv.",
+              "familyName": "Kalifabra bosque salv.",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 333.4,
+            "comboElement": 0.0,
+            "comboDamage": 330.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 10002.0,
+            "testElement": 0.0,
+            "testDamage": 9900.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 139.0,
+                "element": 0.0,
+                "total": 137.0,
+                "uncoatedRaw": 139.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 137.0,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241,
+                  240
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 194.4,
+                "element": 0.0,
+                "total": 193.0,
+                "uncoatedRaw": 194.4,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 193.0,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241,
+                  240
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 56.4,
+          "v03Delta60Pct": 56.4
+        },
+        "v03ElementalVsRawComboPct": -52.73,
+        "v03ElementalVsRaw60Pct": -54.95
+      },
+      {
+        "monster": "Glavenus",
+        "elemental": {
+          "monsterId": 96,
+          "zoneId": 635,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Arco dragón del caos",
+              "familyName": "Arco dragón del caos",
+              "level": 3,
+              "raw": 250,
+              "element": "Dragon",
+              "elementValue": 26,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 177.0,
+            "comboElement": 46.5,
+            "comboDamage": 222.0,
+            "coating": "power1",
+            "coatingCapacity": 50,
+            "testRaw": 5065.0,
+            "testElement": 1395.0,
+            "testDamage": 6405.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  5,
+                  5,
+                  6,
+                  5,
+                  5
+                ],
+                "raw": 80.5,
+                "element": 23.25,
+                "total": 103.0,
+                "uncoatedRaw": 57.5,
+                "uncoatedElement": 23.25,
+                "uncoatedTotal": 78.0,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              },
+              {
+                "label": "Power Shot · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  5,
+                  5,
+                  6,
+                  5,
+                  5
+                ],
+                "raw": 96.5,
+                "element": 23.25,
+                "total": 119.0,
+                "uncoatedRaw": 70.5,
+                "uncoatedElement": 23.25,
+                "uncoatedTotal": 93.0,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Arco dragón del caos",
+              "familyName": "Arco dragón del caos",
+              "level": 3,
+              "raw": 175,
+              "element": "Dragon",
+              "elementValue": 46,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 88.5,
+            "comboElement": 123.0,
+            "comboDamage": 208.0,
+            "coating": "element2",
+            "coatingCapacity": 20,
+            "testRaw": 2655.0,
+            "testElement": 2865.0,
+            "testDamage": 5440.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  5,
+                  5,
+                  6,
+                  5,
+                  5
+                ],
+                "raw": 39.5,
+                "element": 58.5,
+                "total": 97.0,
+                "uncoatedRaw": 39.5,
+                "uncoatedElement": 39.0,
+                "uncoatedTotal": 77.0,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              },
+              {
+                "label": "Power Shot · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  5,
+                  5,
+                  6,
+                  5,
+                  5
+                ],
+                "raw": 49.0,
+                "element": 64.5,
+                "total": 111.0,
+                "uncoatedRaw": 49.0,
+                "uncoatedElement": 42.75,
+                "uncoatedTotal": 91.0,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -6.31,
+          "v03Delta60Pct": -15.07
+        },
+        "raw": {
+          "monsterId": 96,
+          "zoneId": 635,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Kalifabra bosque salv.",
+              "familyName": "Kalifabra bosque salv.",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 160.6,
+            "comboElement": 0.0,
+            "comboDamage": 159.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 4818.0,
+            "testElement": 0.0,
+            "testDamage": 4770.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 103.0,
+                "element": 0.0,
+                "total": 102.0,
+                "uncoatedRaw": 103.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 102.0,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 57.6,
+                "element": 0.0,
+                "total": 57.0,
+                "uncoatedRaw": 57.6,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 57.0,
+                "hitzones": [
+                  635,
+                  635,
+                  638,
+                  641,
+                  638
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Kalifabra bosque salv.",
+              "familyName": "Kalifabra bosque salv.",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 247.0,
+            "comboElement": 0.0,
+            "comboDamage": 246.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 7410.0,
+            "testElement": 0.0,
+            "testDamage": 7380.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 103.0,
+                "element": 0.0,
+                "total": 102.0,
+                "uncoatedRaw": 103.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 102.0,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 144.0,
+                "element": 0.0,
+                "total": 144.0,
+                "uncoatedRaw": 144.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 144.0,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 54.72,
+          "v03Delta60Pct": 54.72
+        },
+        "v03ElementalVsRawComboPct": -15.45,
+        "v03ElementalVsRaw60Pct": -26.29
+      },
+      {
+        "monster": "Rajang",
+        "elemental": {
+          "monsterId": 113,
+          "zoneId": 877,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Arco dragón del caos",
+              "familyName": "Arco dragón del caos",
+              "level": 3,
+              "raw": 250,
+              "element": "Dragon",
+              "elementValue": 26,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 212.4,
+            "comboElement": 0.0,
+            "comboDamage": 209.0,
+            "coating": "power1",
+            "coatingCapacity": 50,
+            "testRaw": 6078.0,
+            "testElement": 0.0,
+            "testDamage": 5980.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  5,
+                  5,
+                  6,
+                  5,
+                  5
+                ],
+                "raw": 96.6,
+                "element": 0.0,
+                "total": 94.0,
+                "uncoatedRaw": 69.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 68.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  5,
+                  5,
+                  6,
+                  5,
+                  5
+                ],
+                "raw": 115.8,
+                "element": 0.0,
+                "total": 115.0,
+                "uncoatedRaw": 84.6,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 83.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Arco dragón del caos",
+              "familyName": "Arco dragón del caos",
+              "level": 3,
+              "raw": 175,
+              "element": "Dragon",
+              "elementValue": 46,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 106.2,
+            "comboElement": 0.0,
+            "comboDamage": 104.0,
+            "coating": "element1",
+            "coatingCapacity": 20,
+            "testRaw": 3186.0,
+            "testElement": 0.0,
+            "testDamage": 3120.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  5,
+                  5,
+                  6,
+                  5,
+                  5
+                ],
+                "raw": 47.4,
+                "element": 0.0,
+                "total": 47.0,
+                "uncoatedRaw": 47.4,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 47.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  5,
+                  5,
+                  6,
+                  5,
+                  5
+                ],
+                "raw": 58.8,
+                "element": 0.0,
+                "total": 57.0,
+                "uncoatedRaw": 58.8,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 57.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -50.24,
+          "v03Delta60Pct": -47.83
+        },
+        "raw": {
+          "monsterId": 113,
+          "zoneId": 877,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Kalifabra bosque salv.",
+              "familyName": "Kalifabra bosque salv.",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 220.8,
+            "comboElement": 0.0,
+            "comboDamage": 215.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 6624.0,
+            "testElement": 0.0,
+            "testDamage": 6450.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 123.6,
+                "element": 0.0,
+                "total": 121.0,
+                "uncoatedRaw": 123.6,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 121.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 97.2,
+                "element": 0.0,
+                "total": 94.0,
+                "uncoatedRaw": 97.2,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 94.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  881,
+                  877
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Kalifabra bosque salv.",
+              "familyName": "Kalifabra bosque salv.",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 296.4,
+            "comboElement": 0.0,
+            "comboDamage": 292.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 8892.0,
+            "testElement": 0.0,
+            "testDamage": 8760.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 123.6,
+                "element": 0.0,
+                "total": 121.0,
+                "uncoatedRaw": 123.6,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 121.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 172.8,
+                "element": 0.0,
+                "total": 171.0,
+                "uncoatedRaw": 172.8,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 171.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 35.81,
+          "v03Delta60Pct": 35.81
+        },
+        "v03ElementalVsRawComboPct": -64.38,
+        "v03ElementalVsRaw60Pct": -64.38
+      },
+      {
+        "monster": "Seltas",
+        "elemental": {
+          "monsterId": 40,
+          "zoneId": 12,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Arco dragón del caos",
+              "familyName": "Arco dragón del caos",
+              "level": 3,
+              "raw": 250,
+              "element": "Dragon",
+              "elementValue": 26,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 261.4,
+            "comboElement": 0.0,
+            "comboDamage": 254.0,
+            "coating": "power1",
+            "coatingCapacity": 50,
+            "testRaw": 7480.0,
+            "testElement": 0.0,
+            "testDamage": 7265.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  5,
+                  5,
+                  6,
+                  5,
+                  5
+                ],
+                "raw": 118.9,
+                "element": 0.0,
+                "total": 115.0,
+                "uncoatedRaw": 84.9,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 82.0,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12,
+                  8
+                ]
+              },
+              {
+                "label": "Power Shot · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  5,
+                  5,
+                  6,
+                  5,
+                  5
+                ],
+                "raw": 142.5,
+                "element": 0.0,
+                "total": 139.0,
+                "uncoatedRaw": 104.1,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 101.0,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12,
+                  8
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Arco dragón del caos",
+              "familyName": "Arco dragón del caos",
+              "level": 3,
+              "raw": 175,
+              "element": "Dragon",
+              "elementValue": 46,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 130.7,
+            "comboElement": 0.0,
+            "comboDamage": 128.0,
+            "coating": "element1",
+            "coatingCapacity": 20,
+            "testRaw": 3921.0,
+            "testElement": 0.0,
+            "testDamage": 3840.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  5,
+                  5,
+                  6,
+                  5,
+                  5
+                ],
+                "raw": 58.3,
+                "element": 0.0,
+                "total": 57.0,
+                "uncoatedRaw": 58.3,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 57.0,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12,
+                  8
+                ]
+              },
+              {
+                "label": "Power Shot · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  5,
+                  5,
+                  6,
+                  5,
+                  5
+                ],
+                "raw": 72.4,
+                "element": 0.0,
+                "total": 71.0,
+                "uncoatedRaw": 72.4,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 71.0,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12,
+                  8
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -49.61,
+          "v03Delta60Pct": -47.14
+        },
+        "raw": {
+          "monsterId": 40,
+          "zoneId": 12,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Kalifabra bosque salv.",
+              "familyName": "Kalifabra bosque salv.",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 293.2,
+            "comboElement": 0.0,
+            "comboDamage": 287.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 8796.0,
+            "testElement": 0.0,
+            "testDamage": 8610.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 152.8,
+                "element": 0.0,
+                "total": 150.0,
+                "uncoatedRaw": 152.8,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 150.0,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12,
+                  8
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 140.4,
+                "element": 0.0,
+                "total": 137.0,
+                "uncoatedRaw": 140.4,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 137.0,
+                "hitzones": [
+                  8,
+                  12,
+                  12,
+                  12,
+                  12
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Kalifabra bosque salv.",
+              "familyName": "Kalifabra bosque salv.",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 366.4,
+            "comboElement": 0.0,
+            "comboDamage": 362.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 10992.0,
+            "testElement": 0.0,
+            "testDamage": 10860.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 152.8,
+                "element": 0.0,
+                "total": 150.0,
+                "uncoatedRaw": 152.8,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 150.0,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12,
+                  8
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 213.6,
+                "element": 0.0,
+                "total": 212.0,
+                "uncoatedRaw": 213.6,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 212.0,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12,
+                  8
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 26.13,
+          "v03Delta60Pct": 26.13
+        },
+        "v03ElementalVsRawComboPct": -64.64,
+        "v03ElementalVsRaw60Pct": -64.64
+      },
+      {
+        "monster": "Rathian",
+        "elemental": {
+          "monsterId": 67,
+          "zoneId": 266,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Arco dragón del caos",
+              "familyName": "Arco dragón del caos",
+              "level": 3,
+              "raw": 250,
+              "element": "Dragon",
+              "elementValue": 26,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 207.0,
+            "comboElement": 89.9,
+            "comboDamage": 292.0,
+            "coating": "power1",
+            "coatingCapacity": 50,
+            "testRaw": 5924.0,
+            "testElement": 2697.0,
+            "testDamage": 8480.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  5,
+                  5,
+                  6,
+                  5,
+                  5
+                ],
+                "raw": 94.1,
+                "element": 44.95,
+                "total": 136.0,
+                "uncoatedRaw": 67.3,
+                "uncoatedElement": 44.95,
+                "uncoatedTotal": 111.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267,
+                  266
+                ]
+              },
+              {
+                "label": "Power Shot · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  5,
+                  5,
+                  6,
+                  5,
+                  5
+                ],
+                "raw": 112.9,
+                "element": 44.95,
+                "total": 156.0,
+                "uncoatedRaw": 82.5,
+                "uncoatedElement": 44.95,
+                "uncoatedTotal": 125.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267,
+                  266
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Arco dragón del caos",
+              "familyName": "Arco dragón del caos",
+              "level": 3,
+              "raw": 175,
+              "element": "Dragon",
+              "elementValue": 46,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 0,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 103.5,
+            "comboElement": 237.8,
+            "comboDamage": 335.0,
+            "coating": "element2",
+            "coatingCapacity": 20,
+            "testRaw": 3105.0,
+            "testElement": 5539.0,
+            "testDamage": 8510.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  5,
+                  5,
+                  6,
+                  5,
+                  5
+                ],
+                "raw": 46.3,
+                "element": 113.1,
+                "total": 156.0,
+                "uncoatedRaw": 46.3,
+                "uncoatedElement": 75.4,
+                "uncoatedTotal": 119.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267,
+                  266
+                ]
+              },
+              {
+                "label": "Power Shot · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  5,
+                  5,
+                  6,
+                  5,
+                  5
+                ],
+                "raw": 57.2,
+                "element": 124.7,
+                "total": 179.0,
+                "uncoatedRaw": 57.2,
+                "uncoatedElement": 82.65,
+                "uncoatedTotal": 139.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267,
+                  266
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 14.73,
+          "v03Delta60Pct": 0.35
+        },
+        "raw": {
+          "monsterId": 67,
+          "zoneId": 266,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Kalifabra bosque salv.",
+              "familyName": "Kalifabra bosque salv.",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 217.4,
+            "comboElement": 0.0,
+            "comboDamage": 214.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 6522.0,
+            "testElement": 0.0,
+            "testDamage": 6420.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 118.4,
+                "element": 0.0,
+                "total": 116.0,
+                "uncoatedRaw": 118.4,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 116.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267,
+                  266
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 99.0,
+                "element": 0.0,
+                "total": 98.0,
+                "uncoatedRaw": 99.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 98.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  270,
+                  266
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Kalifabra bosque salv.",
+              "familyName": "Kalifabra bosque salv.",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 284.0,
+            "comboElement": 0.0,
+            "comboDamage": 280.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 8520.0,
+            "testElement": 0.0,
+            "testDamage": 8400.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 118.4,
+                "element": 0.0,
+                "total": 116.0,
+                "uncoatedRaw": 118.4,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 116.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267,
+                  266
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 165.6,
+                "element": 0.0,
+                "total": 164.0,
+                "uncoatedRaw": 165.6,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 164.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267,
+                  266
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 30.84,
+          "v03Delta60Pct": 30.84
+        },
+        "v03ElementalVsRawComboPct": 19.64,
+        "v03ElementalVsRaw60Pct": 1.31
+      }
+    ]
+  }
+}

@@ -1,0 +1,2301 @@
+{
+  "status": "simulated_projections_not_recomp_measurements",
+  "formulaVersion": "MHGU bow component model 0.2 audit",
+  "buildCondition": "five locally catalogued G-rank armor pieces, recipe-backed jewels, no charms; Raw/element pairs spend the same jewelry slot count by pair; target skill activation remains unequal and incomplete",
+  "conditions": {
+    "charge": 3,
+    "combo": "one charged release + Power Shot release",
+    "missionMultiplier": 1.0,
+    "distanceMultiplier": 1.5,
+    "testActions": 60,
+    "actionDefinition": "individual bow releases; Power Shot is one release/action",
+    "state": "A",
+    "coatingMode": "auto under one-use-per-release baseline"
+  },
+  "scenarios": {
+    "A": "all impacts on same selected matchup zone (upper bound; Raw uses the same zone)",
+    "B": "configurable anatomical route over different zones on the same monster; route is not measured trajectory",
+    "C": "five fixed monster-zone matchups, same physical zone for Raw and elemental; pattern route distributed"
+  },
+  "profile": {
+    "profile": "Rapid/Fuego",
+    "bowId": 314,
+    "bowName": "Ashen Vainglory",
+    "pairBudgetSlots": 9,
+    "elementalActiveSkills": [
+      "Carga+",
+      "Normal/salva+",
+      "Ataque fuego +1",
+      "Disparo certero +1"
+    ],
+    "rawActiveSkills": [
+      "Carga+",
+      "Ataque +1",
+      "Normal/salva+",
+      "Disparo certero +1"
+    ],
+    "matchedJewelsElemental": [
+      {
+        "jewelId": 2758,
+        "equipment": "arms"
+      },
+      {
+        "jewelId": 2757,
+        "equipment": "chest"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "legs"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "weapon"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "waist"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "waist"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "waist"
+      }
+    ],
+    "matchedJewelsRaw": [
+      {
+        "jewelId": 2757,
+        "equipment": "chest"
+      },
+      {
+        "jewelId": 2757,
+        "equipment": "helmet"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "weapon"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "arms"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "arms"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "arms"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "legs"
+      },
+      {
+        "jewelId": 2765,
+        "equipment": "legs"
+      },
+      {
+        "jewelId": 2765,
+        "equipment": "legs"
+      }
+    ],
+    "scenarioA": {
+      "elemental": {
+        "monsterId": 65,
+        "zoneId": 240,
+        "scenario": "all_impacts_same_zone",
+        "original": {
+          "weapon": {
+            "name": "Vanagloria de ceniza",
+            "familyName": "Vanagloria de ceniza",
+            "level": 7,
+            "raw": 300,
+            "element": "Fuego",
+            "elementValue": 26,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 1,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 336.8,
+          "comboElement": 47.7,
+          "comboDamage": 382.0,
+          "coating": "power2",
+          "coatingCapacity": 50,
+          "testRaw": 9540.0,
+          "testElement": 1431.0,
+          "testDamage": 10890.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                2
+              ],
+              "raw": 153.6,
+              "element": 37.2,
+              "total": 189.0,
+              "uncoatedRaw": 101.6,
+              "uncoatedElement": 37.2,
+              "uncoatedTotal": 136.0,
+              "hitzones": [
+                240,
+                240,
+                240,
+                240
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Heavy",
+              "shotLevel": 5,
+              "charge": 4,
+              "mvs": [
+                20
+              ],
+              "raw": 183.2,
+              "element": 10.5,
+              "total": 193.0,
+              "uncoatedRaw": 122.4,
+              "uncoatedElement": 10.5,
+              "uncoatedTotal": 132.0,
+              "hitzones": [
+                240
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Vanagloria de ceniza",
+            "familyName": "Vanagloria de ceniza",
+            "level": 7,
+            "raw": 210,
+            "element": "Fuego",
+            "elementValue": 46,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 1,
+            "rebalanceClass": "elemental"
+          },
+          "comboRaw": 168.0,
+          "comboElement": 219.6,
+          "comboDamage": 385.0,
+          "coating": "element2",
+          "coatingCapacity": 20,
+          "testRaw": 5040.0,
+          "testElement": 5100.0,
+          "testDamage": 10030.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                2
+              ],
+              "raw": 68.8,
+              "element": 98.4,
+              "total": 166.0,
+              "uncoatedRaw": 68.8,
+              "uncoatedElement": 64.8,
+              "uncoatedTotal": 132.0,
+              "hitzones": [
+                240,
+                240,
+                240,
+                240
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Rapid",
+              "shotLevel": 5,
+              "charge": 4,
+              "mvs": [
+                12,
+                4,
+                3,
+                3
+              ],
+              "raw": 99.2,
+              "element": 121.2,
+              "total": 219.0,
+              "uncoatedRaw": 99.2,
+              "uncoatedElement": 80.4,
+              "uncoatedTotal": 177.0,
+              "hitzones": [
+                240,
+                240,
+                240,
+                240
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": 0.79,
+        "v03Delta60Pct": -7.9,
+        "coatingConsumptionSensitivity": {
+          "release": {
+            "original": {
+              "damage60": 10890.0,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            },
+            "rebalance": {
+              "damage60": 10030.0,
+              "requestedMode": "element2",
+              "actualCoating": "element2",
+              "capacityUnits": 20
+            }
+          },
+          "sequence": {
+            "original": {
+              "damage60": 11460.0,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            },
+            "rebalance": {
+              "damage60": 10790.0,
+              "requestedMode": "element2",
+              "actualCoating": "element2",
+              "capacityUnits": 20
+            }
+          },
+          "projectile": {
+            "original": {
+              "damage60": 9180.0,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            },
+            "rebalance": {
+              "damage60": 9456.0,
+              "requestedMode": "element2",
+              "actualCoating": "element2",
+              "capacityUnits": 20
+            }
+          }
+        }
+      },
+      "raw": {
+        "monsterId": 65,
+        "zoneId": 240,
+        "scenario": "all_impacts_same_zone",
+        "original": {
+          "weapon": {
+            "name": "Dardo Nerscylla",
+            "familyName": "Dardo Nerscylla",
+            "level": 3,
+            "raw": 320,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": 30,
+            "defense": 0,
+            "slots": 1,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 438.6,
+          "comboElement": 0.0,
+          "comboDamage": 437.2,
+          "coating": "power2",
+          "coatingCapacity": 50,
+          "testRaw": 12418.4,
+          "testElement": 0.0,
+          "testDamage": 12368.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                3
+              ],
+              "raw": 191.78,
+              "element": 0.0,
+              "total": 191.5,
+              "uncoatedRaw": 125.56,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 124.3,
+              "hitzones": [
+                240,
+                240,
+                240,
+                240
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Spread",
+              "shotLevel": 3,
+              "charge": 4,
+              "mvs": [
+                4,
+                5,
+                5,
+                5,
+                4
+              ],
+              "raw": 246.82,
+              "element": 0.0,
+              "total": 245.7,
+              "uncoatedRaw": 165.12,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 163.3,
+              "hitzones": [
+                240,
+                240,
+                240,
+                240,
+                240
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Dardo Nerscylla",
+            "familyName": "Dardo Nerscylla",
+            "level": 3,
+            "raw": 320,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": 30,
+            "defense": 0,
+            "slots": 1,
+            "rebalanceClass": "raw"
+          },
+          "comboRaw": 416.24,
+          "comboElement": 0.0,
+          "comboDamage": 415.4,
+          "coating": "power2",
+          "coatingCapacity": 50,
+          "testRaw": 11782.0,
+          "testElement": 0.0,
+          "testDamage": 11747.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                3
+              ],
+              "raw": 191.78,
+              "element": 0.0,
+              "total": 191.5,
+              "uncoatedRaw": 125.56,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 124.3,
+              "hitzones": [
+                240,
+                240,
+                240,
+                240
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Rapid",
+              "shotLevel": 3,
+              "charge": 4,
+              "mvs": [
+                12,
+                4,
+                3
+              ],
+              "raw": 224.46,
+              "element": 0.0,
+              "total": 223.9,
+              "uncoatedRaw": 149.64,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 148.1,
+              "hitzones": [
+                240,
+                240,
+                240
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": -4.99,
+        "v03Delta60Pct": -5.02,
+        "coatingConsumptionSensitivity": {
+          "release": {
+            "original": {
+              "damage60": 12368.0,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            },
+            "rebalance": {
+              "damage60": 11747.0,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            }
+          },
+          "sequence": {
+            "original": {
+              "damage60": 13116.0,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            },
+            "rebalance": {
+              "damage60": 12462.0,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            }
+          },
+          "projectile": {
+            "original": {
+              "damage60": 9457.1,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            },
+            "rebalance": {
+              "damage60": 9209.4,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            }
+          }
+        }
+      },
+      "v03ElementalVsRawComboPct": -7.32,
+      "v03ElementalVsRaw60Pct": -14.62
+    },
+    "scenarioB": {
+      "elemental": {
+        "monsterId": 65,
+        "zoneId": 240,
+        "scenario": "distributed",
+        "original": {
+          "weapon": {
+            "name": "Vanagloria de ceniza",
+            "familyName": "Vanagloria de ceniza",
+            "level": 7,
+            "raw": 300,
+            "element": "Fuego",
+            "elementValue": 26,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 1,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 320.6,
+          "comboElement": 44.6,
+          "comboDamage": 362.0,
+          "coating": "power2",
+          "coatingCapacity": 50,
+          "testRaw": 9081.0,
+          "testElement": 1338.0,
+          "testDamage": 10320.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                2
+              ],
+              "raw": 137.4,
+              "element": 34.1,
+              "total": 169.0,
+              "uncoatedRaw": 90.8,
+              "uncoatedElement": 34.1,
+              "uncoatedTotal": 122.0,
+              "hitzones": [
+                240,
+                241,
+                240,
+                241
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Heavy",
+              "shotLevel": 5,
+              "charge": 4,
+              "mvs": [
+                20
+              ],
+              "raw": 183.2,
+              "element": 10.5,
+              "total": 193.0,
+              "uncoatedRaw": 122.4,
+              "uncoatedElement": 10.5,
+              "uncoatedTotal": 132.0,
+              "hitzones": [
+                240
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Vanagloria de ceniza",
+            "familyName": "Vanagloria de ceniza",
+            "level": 7,
+            "raw": 210,
+            "element": "Fuego",
+            "elementValue": 46,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 1,
+            "rebalanceClass": "elemental"
+          },
+          "comboRaw": 149.7,
+          "comboElement": 201.3,
+          "comboDamage": 349.0,
+          "coating": "element2",
+          "coatingCapacity": 20,
+          "testRaw": 4491.0,
+          "testElement": 4675.0,
+          "testDamage": 9070.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                2
+              ],
+              "raw": 61.9,
+              "element": 90.2,
+              "total": 151.0,
+              "uncoatedRaw": 61.9,
+              "uncoatedElement": 59.4,
+              "uncoatedTotal": 120.0,
+              "hitzones": [
+                240,
+                241,
+                240,
+                241
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Rapid",
+              "shotLevel": 5,
+              "charge": 4,
+              "mvs": [
+                12,
+                4,
+                3,
+                3
+              ],
+              "raw": 87.8,
+              "element": 111.1,
+              "total": 198.0,
+              "uncoatedRaw": 87.8,
+              "uncoatedElement": 73.7,
+              "uncoatedTotal": 159.0,
+              "hitzones": [
+                240,
+                241,
+                240,
+                241
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": -3.59,
+        "v03Delta60Pct": -12.11
+      },
+      "raw": {
+        "monsterId": 65,
+        "zoneId": 240,
+        "scenario": "distributed",
+        "original": {
+          "weapon": {
+            "name": "Dardo Nerscylla",
+            "familyName": "Dardo Nerscylla",
+            "level": 3,
+            "raw": 320,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": 30,
+            "defense": 0,
+            "slots": 1,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 375.39,
+          "comboElement": 0.0,
+          "comboDamage": 373.4,
+          "coating": "power2",
+          "coatingCapacity": 50,
+          "testRaw": 10628.525,
+          "testElement": 0.0,
+          "testDamage": 10563.5,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                3
+              ],
+              "raw": 169.205,
+              "element": 0.0,
+              "total": 168.7,
+              "uncoatedRaw": 110.725,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 108.8,
+              "hitzones": [
+                240,
+                241,
+                240,
+                241
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Spread",
+              "shotLevel": 3,
+              "charge": 4,
+              "mvs": [
+                4,
+                5,
+                5,
+                5,
+                4
+              ],
+              "raw": 206.185,
+              "element": 0.0,
+              "total": 204.7,
+              "uncoatedRaw": 138.03,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 136.9,
+              "hitzones": [
+                240,
+                241,
+                240,
+                241,
+                240
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Dardo Nerscylla",
+            "familyName": "Dardo Nerscylla",
+            "level": 3,
+            "raw": 320,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": 30,
+            "defense": 0,
+            "slots": 1,
+            "rebalanceClass": "raw"
+          },
+          "comboRaw": 375.927,
+          "comboElement": 0.0,
+          "comboDamage": 374.4,
+          "coating": "power2",
+          "coatingCapacity": 50,
+          "testRaw": 10641.95,
+          "testElement": 0.0,
+          "testDamage": 10588.5,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                3
+              ],
+              "raw": 169.205,
+              "element": 0.0,
+              "total": 168.7,
+              "uncoatedRaw": 110.725,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 108.8,
+              "hitzones": [
+                240,
+                241,
+                240,
+                241
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Rapid",
+              "shotLevel": 3,
+              "charge": 4,
+              "mvs": [
+                12,
+                4,
+                3
+              ],
+              "raw": 206.722,
+              "element": 0.0,
+              "total": 205.7,
+              "uncoatedRaw": 138.03,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 136.9,
+              "hitzones": [
+                240,
+                241,
+                240
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": 0.27,
+        "v03Delta60Pct": 0.24
+      },
+      "v03ElementalVsRawComboPct": -6.78,
+      "v03ElementalVsRaw60Pct": -14.34
+    },
+    "scenarioC": [
+      {
+        "monster": "Khezu",
+        "elemental": {
+          "monsterId": 65,
+          "zoneId": 240,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Vanagloria de ceniza",
+              "familyName": "Vanagloria de ceniza",
+              "level": 7,
+              "raw": 300,
+              "element": "Fuego",
+              "elementValue": 26,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 320.6,
+            "comboElement": 44.6,
+            "comboDamage": 362.0,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 9081.0,
+            "testElement": 1338.0,
+            "testDamage": 10320.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 137.4,
+                "element": 34.1,
+                "total": 169.0,
+                "uncoatedRaw": 90.8,
+                "uncoatedElement": 34.1,
+                "uncoatedTotal": 122.0,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Heavy",
+                "shotLevel": 5,
+                "charge": 4,
+                "mvs": [
+                  20
+                ],
+                "raw": 183.2,
+                "element": 10.5,
+                "total": 193.0,
+                "uncoatedRaw": 122.4,
+                "uncoatedElement": 10.5,
+                "uncoatedTotal": 132.0,
+                "hitzones": [
+                  240
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Vanagloria de ceniza",
+              "familyName": "Vanagloria de ceniza",
+              "level": 7,
+              "raw": 210,
+              "element": "Fuego",
+              "elementValue": 46,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 149.7,
+            "comboElement": 201.3,
+            "comboDamage": 349.0,
+            "coating": "element2",
+            "coatingCapacity": 20,
+            "testRaw": 4491.0,
+            "testElement": 4675.0,
+            "testDamage": 9070.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 61.9,
+                "element": 90.2,
+                "total": 151.0,
+                "uncoatedRaw": 61.9,
+                "uncoatedElement": 59.4,
+                "uncoatedTotal": 120.0,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 87.8,
+                "element": 111.1,
+                "total": 198.0,
+                "uncoatedRaw": 87.8,
+                "uncoatedElement": 73.7,
+                "uncoatedTotal": 159.0,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -3.59,
+          "v03Delta60Pct": -12.11
+        },
+        "raw": {
+          "monsterId": 65,
+          "zoneId": 240,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 375.39,
+            "comboElement": 0.0,
+            "comboDamage": 373.4,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 10628.525,
+            "testElement": 0.0,
+            "testDamage": 10563.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 169.205,
+                "element": 0.0,
+                "total": 168.7,
+                "uncoatedRaw": 110.725,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 108.8,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 206.185,
+                "element": 0.0,
+                "total": 204.7,
+                "uncoatedRaw": 138.03,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 136.9,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241,
+                  240
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 375.927,
+            "comboElement": 0.0,
+            "comboDamage": 374.4,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 10641.95,
+            "testElement": 0.0,
+            "testDamage": 10588.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 169.205,
+                "element": 0.0,
+                "total": 168.7,
+                "uncoatedRaw": 110.725,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 108.8,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3
+                ],
+                "raw": 206.722,
+                "element": 0.0,
+                "total": 205.7,
+                "uncoatedRaw": 138.03,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 136.9,
+                "hitzones": [
+                  240,
+                  241,
+                  240
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 0.27,
+          "v03Delta60Pct": 0.24
+        },
+        "v03ElementalVsRawComboPct": -6.78,
+        "v03ElementalVsRaw60Pct": -14.34
+      },
+      {
+        "monster": "Glavenus",
+        "elemental": {
+          "monsterId": 96,
+          "zoneId": 635,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Vanagloria de ceniza",
+              "familyName": "Vanagloria de ceniza",
+              "level": 7,
+              "raw": 300,
+              "element": "Fuego",
+              "elementValue": 26,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 210.5,
+            "comboElement": 0.0,
+            "comboDamage": 209.0,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 5962.5,
+            "testElement": 0.0,
+            "testDamage": 5920.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 96.0,
+                "element": 0.0,
+                "total": 95.0,
+                "uncoatedRaw": 63.5,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 63.0,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Heavy",
+                "shotLevel": 5,
+                "charge": 4,
+                "mvs": [
+                  20
+                ],
+                "raw": 114.5,
+                "element": 0.0,
+                "total": 114.0,
+                "uncoatedRaw": 76.5,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 76.0,
+                "hitzones": [
+                  635
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Vanagloria de ceniza",
+              "familyName": "Vanagloria de ceniza",
+              "level": 7,
+              "raw": 210,
+              "element": "Fuego",
+              "elementValue": 46,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 105.0,
+            "comboElement": 0.0,
+            "comboDamage": 104.0,
+            "coating": "element1",
+            "coatingCapacity": 20,
+            "testRaw": 3150.0,
+            "testElement": 0.0,
+            "testDamage": 3120.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 43.0,
+                "element": 0.0,
+                "total": 42.0,
+                "uncoatedRaw": 43.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 42.0,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 62.0,
+                "element": 0.0,
+                "total": 62.0,
+                "uncoatedRaw": 62.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 62.0,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -50.24,
+          "v03Delta60Pct": -47.3
+        },
+        "raw": {
+          "monsterId": 96,
+          "zoneId": 635,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 274.124,
+            "comboElement": 0.0,
+            "comboDamage": 270.6,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 7761.475,
+            "testElement": 0.0,
+            "testDamage": 7655.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 119.862,
+                "element": 0.0,
+                "total": 118.8,
+                "uncoatedRaw": 78.475,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 76.1,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 154.262,
+                "element": 0.0,
+                "total": 151.8,
+                "uncoatedRaw": 103.2,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 101.9,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 260.149,
+            "comboElement": 0.0,
+            "comboDamage": 258.4,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 7363.725,
+            "testElement": 0.0,
+            "testDamage": 7302.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 119.862,
+                "element": 0.0,
+                "total": 118.8,
+                "uncoatedRaw": 78.475,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 76.1,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3
+                ],
+                "raw": 140.287,
+                "element": 0.0,
+                "total": 139.6,
+                "uncoatedRaw": 93.525,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 92.3,
+                "hitzones": [
+                  635,
+                  635,
+                  635
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -4.51,
+          "v03Delta60Pct": -4.61
+        },
+        "v03ElementalVsRawComboPct": -59.75,
+        "v03ElementalVsRaw60Pct": -57.27
+      },
+      {
+        "monster": "Rajang",
+        "elemental": {
+          "monsterId": 113,
+          "zoneId": 877,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Vanagloria de ceniza",
+              "familyName": "Vanagloria de ceniza",
+              "level": 7,
+              "raw": 300,
+              "element": "Fuego",
+              "elementValue": 26,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 252.6,
+            "comboElement": 7.95,
+            "comboDamage": 259.0,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 7155.0,
+            "testElement": 238.5,
+            "testDamage": 7340.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 115.2,
+                "element": 6.2,
+                "total": 120.0,
+                "uncoatedRaw": 76.2,
+                "uncoatedElement": 6.2,
+                "uncoatedTotal": 80.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Heavy",
+                "shotLevel": 5,
+                "charge": 4,
+                "mvs": [
+                  20
+                ],
+                "raw": 137.4,
+                "element": 1.75,
+                "total": 139.0,
+                "uncoatedRaw": 91.8,
+                "uncoatedElement": 1.75,
+                "uncoatedTotal": 93.0,
+                "hitzones": [
+                  877
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Vanagloria de ceniza",
+              "familyName": "Vanagloria de ceniza",
+              "level": 7,
+              "raw": 210,
+              "element": "Fuego",
+              "elementValue": 46,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 126.0,
+            "comboElement": 36.6,
+            "comboDamage": 159.0,
+            "coating": "element2",
+            "coatingCapacity": 20,
+            "testRaw": 3780.0,
+            "testElement": 850.0,
+            "testDamage": 4490.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 51.6,
+                "element": 16.4,
+                "total": 66.0,
+                "uncoatedRaw": 51.6,
+                "uncoatedElement": 10.8,
+                "uncoatedTotal": 60.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 74.4,
+                "element": 20.2,
+                "total": 93.0,
+                "uncoatedRaw": 74.4,
+                "uncoatedElement": 13.4,
+                "uncoatedTotal": 85.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -38.61,
+          "v03Delta60Pct": -38.83
+        },
+        "raw": {
+          "monsterId": 113,
+          "zoneId": 877,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 328.95,
+            "comboElement": 0.0,
+            "comboDamage": 325.1,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 9313.8,
+            "testElement": 0.0,
+            "testDamage": 9197.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 143.835,
+                "element": 0.0,
+                "total": 142.9,
+                "uncoatedRaw": 94.17,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 92.6,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 185.115,
+                "element": 0.0,
+                "total": 182.2,
+                "uncoatedRaw": 123.84,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 121.4,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 312.18,
+            "comboElement": 0.0,
+            "comboDamage": 310.6,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 8836.5,
+            "testElement": 0.0,
+            "testDamage": 8783.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 143.835,
+                "element": 0.0,
+                "total": 142.9,
+                "uncoatedRaw": 94.17,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 92.6,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3
+                ],
+                "raw": 168.345,
+                "element": 0.0,
+                "total": 167.7,
+                "uncoatedRaw": 112.23,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 111.1,
+                "hitzones": [
+                  877,
+                  877,
+                  877
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -4.46,
+          "v03Delta60Pct": -4.5
+        },
+        "v03ElementalVsRawComboPct": -48.81,
+        "v03ElementalVsRaw60Pct": -48.88
+      },
+      {
+        "monster": "Seltas",
+        "elemental": {
+          "monsterId": 40,
+          "zoneId": 12,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Vanagloria de ceniza",
+              "familyName": "Vanagloria de ceniza",
+              "level": 7,
+              "raw": 300,
+              "element": "Fuego",
+              "elementValue": 26,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 300.1,
+            "comboElement": 34.9,
+            "comboDamage": 333.0,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 8500.5,
+            "testElement": 1047.0,
+            "testDamage": 9485.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 139.8,
+                "element": 27.9,
+                "total": 166.0,
+                "uncoatedRaw": 92.5,
+                "uncoatedElement": 27.9,
+                "uncoatedTotal": 118.0,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Heavy",
+                "shotLevel": 5,
+                "charge": 4,
+                "mvs": [
+                  20
+                ],
+                "raw": 160.3,
+                "element": 7.0,
+                "total": 167.0,
+                "uncoatedRaw": 107.1,
+                "uncoatedElement": 7.0,
+                "uncoatedTotal": 114.0,
+                "hitzones": [
+                  8
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Vanagloria de ceniza",
+              "familyName": "Vanagloria de ceniza",
+              "level": 7,
+              "raw": 210,
+              "element": "Fuego",
+              "elementValue": 46,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 153.1,
+            "comboElement": 164.7,
+            "comboDamage": 315.0,
+            "coating": "element2",
+            "coatingCapacity": 20,
+            "testRaw": 4593.0,
+            "testElement": 3825.0,
+            "testDamage": 8330.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 62.5,
+                "element": 73.8,
+                "total": 135.0,
+                "uncoatedRaw": 62.5,
+                "uncoatedElement": 48.6,
+                "uncoatedTotal": 110.0,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 90.6,
+                "element": 90.9,
+                "total": 180.0,
+                "uncoatedRaw": 90.6,
+                "uncoatedElement": 60.3,
+                "uncoatedTotal": 149.0,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -5.41,
+          "v03Delta60Pct": -12.18
+        },
+        "raw": {
+          "monsterId": 40,
+          "zoneId": 12,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 404.845,
+            "comboElement": 0.0,
+            "comboDamage": 402.9,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 11462.725,
+            "testElement": 0.0,
+            "testDamage": 11395.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 175.332,
+                "element": 0.0,
+                "total": 175.0,
+                "uncoatedRaw": 114.81,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 113.1,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 229.513,
+                "element": 0.0,
+                "total": 227.9,
+                "uncoatedRaw": 153.51,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 151.5,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12,
+                  8
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 377.647,
+            "comboElement": 0.0,
+            "comboDamage": 377.1,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 10689.25,
+            "testElement": 0.0,
+            "testDamage": 10657.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 175.332,
+                "element": 0.0,
+                "total": 175.0,
+                "uncoatedRaw": 114.81,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 113.1,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3
+                ],
+                "raw": 202.315,
+                "element": 0.0,
+                "total": 202.1,
+                "uncoatedRaw": 134.805,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 132.9,
+                "hitzones": [
+                  8,
+                  12,
+                  8
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -6.4,
+          "v03Delta60Pct": -6.48
+        },
+        "v03ElementalVsRawComboPct": -16.47,
+        "v03ElementalVsRaw60Pct": -21.84
+      },
+      {
+        "monster": "Rathian",
+        "elemental": {
+          "monsterId": 67,
+          "zoneId": 266,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Vanagloria de ceniza",
+              "familyName": "Vanagloria de ceniza",
+              "level": 7,
+              "raw": 300,
+              "element": "Fuego",
+              "elementValue": 26,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 278.5,
+            "comboElement": 0.0,
+            "comboDamage": 276.0,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 7888.5,
+            "testElement": 0.0,
+            "testDamage": 7815.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 118.2,
+                "element": 0.0,
+                "total": 116.0,
+                "uncoatedRaw": 78.1,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 76.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Heavy",
+                "shotLevel": 5,
+                "charge": 4,
+                "mvs": [
+                  20
+                ],
+                "raw": 160.3,
+                "element": 0.0,
+                "total": 160.0,
+                "uncoatedRaw": 107.1,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 107.0,
+                "hitzones": [
+                  266
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Vanagloria de ceniza",
+              "familyName": "Vanagloria de ceniza",
+              "level": 7,
+              "raw": 210,
+              "element": "Fuego",
+              "elementValue": 46,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 128.7,
+            "comboElement": 0.0,
+            "comboDamage": 125.0,
+            "coating": "element1",
+            "coatingCapacity": 20,
+            "testRaw": 3861.0,
+            "testElement": 0.0,
+            "testDamage": 3750.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 53.3,
+                "element": 0.0,
+                "total": 51.0,
+                "uncoatedRaw": 53.3,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 51.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 75.4,
+                "element": 0.0,
+                "total": 74.0,
+                "uncoatedRaw": 75.4,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 74.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -54.71,
+          "v03Delta60Pct": -52.02
+        },
+        "raw": {
+          "monsterId": 67,
+          "zoneId": 266,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 320.564,
+            "comboElement": 0.0,
+            "comboDamage": 318.6,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 9076.2,
+            "testElement": 0.0,
+            "testDamage": 9003.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 145.232,
+                "element": 0.0,
+                "total": 144.9,
+                "uncoatedRaw": 95.03,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 92.6,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 175.332,
+                "element": 0.0,
+                "total": 173.7,
+                "uncoatedRaw": 117.39,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 115.1,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267,
+                  266
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 323.897,
+            "comboElement": 0.0,
+            "comboDamage": 323.2,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 9169.2,
+            "testElement": 0.0,
+            "testDamage": 9131.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 145.232,
+                "element": 0.0,
+                "total": 144.9,
+                "uncoatedRaw": 95.03,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 92.6,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3
+                ],
+                "raw": 178.665,
+                "element": 0.0,
+                "total": 178.3,
+                "uncoatedRaw": 119.325,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 117.7,
+                "hitzones": [
+                  266,
+                  267,
+                  266
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 1.44,
+          "v03Delta60Pct": 1.42
+        },
+        "v03ElementalVsRawComboPct": -61.32,
+        "v03ElementalVsRaw60Pct": -58.93
+      }
+    ]
+  }
+}
