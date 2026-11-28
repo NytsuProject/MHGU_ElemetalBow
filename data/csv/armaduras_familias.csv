@@ -1,0 +1,1235 @@
+id_familia,nombre_en,rareza,rango,tipo_cazador_familia,exclusivo_mhxx_jp
+1,Leather,1,Bajo,Ambos,0
+2,Chainmail,1,Bajo,Ambos,0
+3,Bherna,1,Bajo,Ambos,0
+4,Hunting,1,Bajo,Espadachin_Cabeza_Universal,0
+5,Hunting,1,Bajo,Artillero,0
+6,Mafumofu,1,Bajo,Ambos,0
+7,Yukumo,1,Bajo,Ambos,0
+8,Loc Lac,1,Bajo,Ambos,0
+9,Hunter's,1,Bajo,Espadachin_Cabeza_Universal,0
+10,Hunter's,1,Bajo,Artillero,0
+11,Bone,1,Bajo,Espadachin_Cabeza_Universal,0
+12,Bone,1,Bajo,Artillero,0
+13,Light Belt,1,Bajo,Ambos,0
+14,Iron Belt,1,Bajo,Ambos,0
+15,Chaos,1,Bajo,Espadachin_Cabeza_Universal,0
+16,Chaos,1,Bajo,Artillero,0
+18,Trapper's,1,Bajo,Artillero,0
+20,Maccao,1,Bajo,Artillero,0
+22,Jaggi,1,Bajo,Artillero,0
+23,Jaggi,1,Bajo,Espadachin_Cabeza_Universal,0
+24,Jaggi,1,Bajo,Artillero,0
+25,Maccao,1,Bajo,Espadachin_Cabeza_Universal,0
+26,Maccao,1,Bajo,Artillero,0
+27,Velociprey,1,Bajo,Espadachin_Cabeza_Universal,0
+28,Velociprey,1,Bajo,Artillero,0
+29,Giaprey,1,Bajo,Espadachin_Cabeza_Universal,0
+30,Giaprey,1,Bajo,Artillero,0
+31,Genprey,1,Bajo,Espadachin_Cabeza_Universal,0
+32,Genprey,1,Bajo,Artillero,0
+33,Vespoid,1,Bajo,Espadachin_Cabeza_Universal,0
+34,Vespoid,1,Bajo,Artillero,0
+35,Hornetaur,1,Bajo,Espadachin_Cabeza_Universal,0
+36,Hornetaur,1,Bajo,Artillero,0
+37,Bnahabra,1,Bajo,Espadachin_Cabeza_Universal,0
+38,Bnahabra,1,Bajo,Artillero,0
+39,Konchu,1,Bajo,Espadachin_Cabeza_Universal,0
+40,Konchu,1,Bajo,Artillero,0
+41,Mosswine,1,Bajo,Ambos,0
+42,Rhenoplos,1,Bajo,Espadachin_Cabeza_Universal,0
+43,Rhenoplos,1,Bajo,Artillero,0
+44,Bulldrome,1,Bajo,Espadachin_Cabeza_Universal,0
+45,Bulldrome,1,Bajo,Artillero,0
+46,Bullfango Mask,1,Bajo,Ambos,0
+47,Arzuros,1,Bajo,Espadachin_Cabeza_Universal,0
+48,Arzuros,1,Bajo,Artillero,0
+49,Cephalos,1,Bajo,Espadachin_Cabeza_Universal,0
+50,Cephalos,1,Bajo,Artillero,0
+51,Derring,2,Bajo,Ambos,0
+52,Alloy,2,Bajo,Espadachin_Cabeza_Universal,0
+53,Alloy,2,Bajo,Artillero,0
+54,Battle,2,Bajo,Espadachin_Cabeza_Universal,0
+55,Battle,2,Bajo,Artillero,0
+56,Ingot,2,Bajo,Espadachin_Cabeza_Universal,0
+57,Ingot,2,Bajo,Artillero,0
+58,High Metal,2,Bajo,Espadachin_Cabeza_Universal,0
+59,High Metal,2,Bajo,Artillero,0
+61,Metal Feet,2,Bajo,Artillero,0
+62,Melahoa,2,Bajo,Espadachin_Cabeza_Universal,0
+63,Melahoa,2,Bajo,Artillero,0
+64,Makluva,2,Bajo,Espadachin_Cabeza_Universal,0
+65,Makluva,2,Bajo,Artillero,0
+66,Bistro,2,Bajo,Espadachin_Cabeza_Universal,0
+67,Bistro,2,Bajo,Artillero,0
+68,Obituary,2,Bajo,Espadachin_Cabeza_Universal,0
+69,Obituary,2,Bajo,Artillero,0
+70,Butterfly,2,Bajo,Espadachin_Cabeza_Universal,0
+71,Butterfly,2,Bajo,Artillero,0
+72,Death Stench,2,Bajo,Espadachin_Cabeza_Universal,0
+73,Death Stench,2,Bajo,Artillero,0
+74,Acorn,2,Bajo,Espadachin_Cabeza_Universal,0
+75,Acorn,2,Bajo,Artillero,0
+76,Mosgharl,2,Bajo,Espadachin_Cabeza_Universal,0
+77,Mosgharl,2,Bajo,Artillero,0
+78,Edel,2,Bajo,Espadachin_Cabeza_Universal,0
+79,Edel,2,Bajo,Artillero,0
+80,Skalda,2,Bajo,Espadachin_Cabeza_Universal,0
+81,Skalda,2,Bajo,Artillero,0
+82,Spio,2,Bajo,Espadachin_Cabeza_Universal,0
+83,Spio,2,Bajo,Artillero,0
+85,Droth,2,Bajo,Artillero,0
+87,Uroktor,2,Bajo,Artillero,0
+88,Larinoth Mask,2,Bajo,Ambos,0
+89,Gargwa Mask,2,Bajo,Ambos,0
+90,Moofah,2,Bajo,Espadachin_Cabeza_Universal,0
+91,Moofah,2,Bajo,Artillero,0
+92,False Felyne,2,Bajo,Ambos,0
+93,Velociprey,2,Bajo,Espadachin_Cabeza_Universal,0
+94,Velociprey,2,Bajo,Artillero,0
+95,Genprey,2,Bajo,Espadachin_Cabeza_Universal,0
+96,Genprey,2,Bajo,Artillero,0
+97,Ioprey,2,Bajo,Espadachin_Cabeza_Universal,0
+98,Ioprey,2,Bajo,Artillero,0
+99,Remobra,2,Bajo,Espadachin_Cabeza_Universal,0
+100,Remobra,2,Bajo,Artillero,0
+101,Ioprey,2,Bajo,Espadachin_Cabeza_Universal,0
+102,Ioprey,2,Bajo,Artillero,0
+103,Kut-Ku,2,Bajo,Espadachin_Cabeza_Universal,0
+104,Kut-Ku,2,Bajo,Artillero,0
+105,Lagombi,2,Bajo,Espadachin_Cabeza_Universal,0
+106,Lagombi,2,Bajo,Artillero,0
+107,Gypceros,2,Bajo,Espadachin_Cabeza_Universal,0
+108,Gypceros,2,Bajo,Artillero,0
+109,Tetsucabra,2,Bajo,Espadachin_Cabeza_Universal,0
+110,Tetsucabra,2,Bajo,Artillero,0
+111,Hermitaur,2,Bajo,Espadachin_Cabeza_Universal,0
+112,Hermitaur,2,Bajo,Artillero,0
+113,Volvidon,2,Bajo,Espadachin_Cabeza_Universal,0
+114,Volvidon,2,Bajo,Artillero,0
+115,Ludroth,2,Bajo,Espadachin_Cabeza_Universal,0
+116,Ludroth,2,Bajo,Artillero,0
+117,Malfestio,2,Bajo,Espadachin_Cabeza_Universal,0
+118,Malfestio,2,Bajo,Artillero,0
+119,Khezu,2,Bajo,Espadachin_Cabeza_Universal,0
+120,Khezu,2,Bajo,Artillero,0
+121,Rathian,2,Bajo,Espadachin_Cabeza_Universal,0
+122,Rathian,2,Bajo,Artillero,0
+123,Nibelsnarf,2,Bajo,Espadachin_Cabeza_Universal,0
+124,Nibelsnarf,2,Bajo,Artillero,0
+125,Blango,2,Bajo,Espadachin_Cabeza_Universal,0
+126,Blango,2,Bajo,Artillero,0
+127,Ceanataur,2,Bajo,Espadachin_Cabeza_Universal,0
+128,Ceanataur,2,Bajo,Artillero,0
+129,Najarala,2,Bajo,Espadachin_Cabeza_Universal,0
+130,Najarala,2,Bajo,Artillero,0
+131,Nargacuga,2,Bajo,Espadachin_Cabeza_Universal,0
+132,Nargacuga,2,Bajo,Artillero,0
+133,Scholarly,2,Bajo,Espadachin_Cabeza_Universal,0
+134,Scholarly,2,Bajo,Artillero,0
+135,Vaik,3,Bajo,Espadachin_Cabeza_Universal,0
+136,Vaik,3,Bajo,Artillero,0
+138,Skull Mask,3,Bajo,Artillero,0
+139,Aelucanth,3,Bajo,Espadachin_Cabeza_Universal,0
+140,Aelucanth,3,Bajo,Artillero,0
+141,Rhopessa,3,Bajo,Espadachin_Cabeza_Universal,0
+142,Rhopessa,3,Bajo,Artillero,0
+144,Artian,3,Bajo,Artillero,0
+145,Garuga,3,Bajo,Espadachin_Cabeza_Universal,0
+146,Garuga,3,Bajo,Artillero,0
+147,Garuga Mask,3,Bajo,Ambos,0
+148,Uragaan,3,Bajo,Espadachin_Cabeza_Universal,0
+149,Uragaan,3,Bajo,Artillero,0
+150,Rathalos,3,Bajo,Espadachin_Cabeza_Universal,0
+151,Rathalos,3,Bajo,Artillero,0
+152,Lagiacrus,3,Bajo,Espadachin_Cabeza_Universal,0
+153,Lagiacrus,3,Bajo,Artillero,0
+154,Zinogre,3,Bajo,Espadachin_Cabeza_Universal,0
+155,Zinogre,3,Bajo,Artillero,0
+156,Mizutsune,3,Bajo,Espadachin_Cabeza_Universal,0
+157,Mizutsune,3,Bajo,Artillero,0
+158,Astalos,3,Bajo,Espadachin_Cabeza_Universal,0
+159,Astalos,3,Bajo,Artillero,0
+160,Gammoth,3,Bajo,Espadachin_Cabeza_Universal,0
+161,Gammoth,3,Bajo,Artillero,0
+162,Glavenus,3,Bajo,Espadachin_Cabeza_Universal,0
+163,Glavenus,3,Bajo,Artillero,0
+164,Gore,3,Bajo,Espadachin_Cabeza_Universal,0
+165,Gore,3,Bajo,Artillero,0
+166,Regios,3,Bajo,Espadachin_Cabeza_Universal,0
+167,Regios,3,Bajo,Artillero,0
+168,Tigrex,3,Bajo,Espadachin_Cabeza_Universal,0
+169,Tigrex,3,Bajo,Artillero,0
+170,Kirin,3,Bajo,Espadachin_Cabeza_Universal,0
+171,Kirin,3,Bajo,Artillero,0
+172,Brachydios,3,Bajo,Espadachin_Cabeza_Universal,0
+173,Brachydios,3,Bajo,Artillero,0
+174,Arc,3,Bajo,Espadachin_Cabeza_Universal,0
+175,Storge,3,Bajo,Espadachin_Cabeza_Universal,0
+176,Arc,3,Bajo,Artillero,0
+177,Storge,3,Bajo,Artillero,0
+178,Kushala,3,Bajo,Espadachin_Cabeza_Universal,0
+179,Kushala,3,Bajo,Artillero,0
+180,Mizuha,3,Bajo,Espadachin_Cabeza_Universal,0
+181,Cham,3,Bajo,Artillero,0
+182,Kaiser,3,Bajo,Espadachin_Cabeza_Universal,0
+183,Kaiser,3,Bajo,Artillero,0
+184,Skeletal,3,Bajo,Espadachin_Cabeza_Universal,0
+185,Decayed,3,Bajo,Artillero,0
+186,Black,3,Bajo,Espadachin_Cabeza_Universal,0
+187,Black,3,Bajo,Artillero,0
+188,Black Belt,3,Bajo,Espadachin_Cabeza_Universal,0
+189,Black Belt,3,Bajo,Artillero,0
+190,Guild Bard,3,Bajo,Espadachin_Cabeza_Universal,0
+191,Guild Bard,3,Bajo,Artillero,0
+192,Maiden's,3,Bajo,Espadachin_Cabeza_Universal,0
+193,French Maid,3,Bajo,Artillero,0
+194,Helper,3,Bajo,Espadachin_Cabeza_Universal,0
+195,Healer,3,Bajo,Artillero,0
+196,Dianthus,3,Bajo,Espadachin_Cabeza_Universal,0
+197,Campanile,3,Bajo,Artillero,0
+198,Bath,3,Bajo,Ambos,0
+199,Gourmew,3,Bajo,Espadachin_Cabeza_Universal,0
+200,Gourmew,3,Bajo,Artillero,0
+201,Leather S,4,Alto,Espadachin_Cabeza_Universal,0
+202,Chainmail S,4,Alto,Espadachin_Cabeza_Universal,0
+203,Bherna S,4,Alto,Espadachin_Cabeza_Universal,0
+204,Bherna S,4,Alto,Artillero,0
+205,Hunting S,4,Alto,Espadachin_Cabeza_Universal,0
+206,Hunting S,4,Alto,Artillero,0
+207,Mafumofu S,4,Alto,Espadachin_Cabeza_Universal,0
+208,Mafumofu S,4,Alto,Artillero,0
+209,Yukumo Sky,4,Alto,Espadachin_Cabeza_Universal,0
+210,Yukumo Land,4,Alto,Artillero,0
+211,Loc Lac S,4,Alto,Ambos,0
+212,Hunter's S,4,Alto,Espadachin_Cabeza_Universal,0
+213,Hunter's S,4,Alto,Artillero,0
+214,Hunter's R,4,Alto,Espadachin_Cabeza_Universal,0
+215,Hunter's R,4,Alto,Artillero,0
+216,Bone S,4,Alto,Espadachin_Cabeza_Universal,0
+217,Bone S,4,Alto,Artillero,0
+218,Light Belt S,4,Alto,Ambos,0
+219,Iron Belt S,4,Alto,Ambos,0
+221,Silver Feet,4,Alto,Artillero,0
+222,Chaos,4,Alto,Espadachin_Cabeza_Universal,0
+223,Chaos,4,Alto,Artillero,0
+224,Melahoa S,4,Alto,Espadachin_Cabeza_Universal,0
+225,Melahoa S,4,Alto,Artillero,0
+226,Melahoa U,4,Alto,Espadachin_Cabeza_Universal,0
+227,Melahoa U,4,Alto,Artillero,0
+228,Makluva S,4,Alto,Espadachin_Cabeza_Universal,0
+229,Makluva S,4,Alto,Artillero,0
+230,Makluva U,4,Alto,Espadachin_Cabeza_Universal,0
+231,Makluva U,4,Alto,Artillero,0
+232,Bistro S,4,Alto,Espadachin_Cabeza_Universal,0
+233,Bistro S,4,Alto,Artillero,0
+234,Acorn S,4,Alto,Espadachin_Cabeza_Universal,0
+235,Acorn S,4,Alto,Artillero,0
+236,Mosgharl S,4,Alto,Espadachin_Cabeza_Universal,0
+237,Mosgharl S,4,Alto,Artillero,0
+238,Edel S,4,Alto,Espadachin_Cabeza_Universal,0
+239,Edel S,4,Alto,Artillero,0
+240,Moofah S,4,Alto,Espadachin_Cabeza_Universal,0
+241,Moofah S,4,Alto,Artillero,0
+242,Slagtoth,4,Alto,Espadachin_Cabeza_Universal,0
+243,Slagtoth,4,Alto,Artillero,0
+244,Larinoth Mask S,4,Alto,Ambos,0
+245,Gargwa Mask S,4,Alto,Ambos,0
+246,False Felyne S,4,Alto,Ambos,0
+247,Velociprey S,4,Alto,Espadachin_Cabeza_Universal,0
+248,Velociprey S,4,Alto,Artillero,0
+249,Genprey S,4,Alto,Espadachin_Cabeza_Universal,0
+250,Genprey S,4,Alto,Artillero,0
+251,Ioprey S,4,Alto,Espadachin_Cabeza_Universal,0
+252,Ioprey S,4,Alto,Artillero,0
+253,Remobra S,4,Alto,Espadachin_Cabeza_Universal,0
+254,Remobra S,4,Alto,Artillero,0
+256,Trapper's S,4,Alto,Artillero,0
+258,Maccao S,4,Alto,Artillero,0
+260,Jaggi S,4,Alto,Artillero,0
+261,Mosswine S,4,Alto,Ambos,0
+262,Rhenoplos S,4,Alto,Espadachin_Cabeza_Universal,0
+263,Rhenoplos S,4,Alto,Artillero,0
+264,Jaggi S,4,Alto,Espadachin_Cabeza_Universal,0
+265,Jaggi S,4,Alto,Artillero,0
+267,Droth S,4,Alto,Artillero,0
+269,Uroktor S,4,Alto,Artillero,0
+270,Maccao S,4,Alto,Espadachin_Cabeza_Universal,0
+271,Maccao S,4,Alto,Artillero,0
+272,Velociprey S,4,Alto,Espadachin_Cabeza_Universal,0
+273,Velociprey S,4,Alto,Artillero,0
+274,Giaprey S,4,Alto,Espadachin_Cabeza_Universal,0
+275,Giaprey S,4,Alto,Artillero,0
+276,Genprey S,4,Alto,Espadachin_Cabeza_Universal,0
+277,Genprey S,4,Alto,Artillero,0
+278,EX Genprey,4,Alto,Espadachin_Cabeza_Universal,0
+279,EX Genprey,4,Alto,Artillero,0
+280,Ioprey S,4,Alto,Espadachin_Cabeza_Universal,0
+281,Ioprey S,4,Alto,Artillero,0
+282,EX Ioprey,4,Alto,Espadachin_Cabeza_Universal,0
+283,EX Ioprey,4,Alto,Artillero,0
+284,Vespoid S,4,Alto,Espadachin_Cabeza_Universal,0
+285,Vespoid S,4,Alto,Artillero,0
+286,EX Vespoid,4,Alto,Espadachin_Cabeza_Universal,0
+287,EX Vespoid,4,Alto,Artillero,0
+288,Hornetaur S,4,Alto,Espadachin_Cabeza_Universal,0
+289,Hornetaur S,4,Alto,Artillero,0
+290,EX Hornetaur,4,Alto,Espadachin_Cabeza_Universal,0
+291,EX Hornetaur,4,Alto,Artillero,0
+292,Hornetaur R,4,Alto,Espadachin_Cabeza_Universal,0
+293,Hornetaur R,4,Alto,Artillero,0
+294,Bnahabra S,4,Alto,Espadachin_Cabeza_Universal,0
+295,Bnahabra S,4,Alto,Artillero,0
+296,Konchu S,4,Alto,Espadachin_Cabeza_Universal,0
+297,Konchu S,4,Alto,Artillero,0
+298,Bulldrome S,4,Alto,Espadachin_Cabeza_Universal,0
+299,Bulldrome S,4,Alto,Artillero,0
+300,Bullfango Mask S,4,Alto,Ambos,0
+301,Arzuros S,4,Alto,Espadachin_Cabeza_Universal,0
+302,Arzuros S,4,Alto,Artillero,0
+303,Cephalos S,4,Alto,Espadachin_Cabeza_Universal,0
+304,Cephalos S,4,Alto,Artillero,0
+305,EX Cephalos,4,Alto,Espadachin_Cabeza_Universal,0
+306,EX Cephalos,4,Alto,Artillero,0
+307,Kut-Ku S,4,Alto,Espadachin_Cabeza_Universal,0
+308,Kut-Ku S,4,Alto,Artillero,0
+309,Kecha,4,Alto,Espadachin_Cabeza_Universal,0
+310,Kecha,4,Alto,Artillero,0
+311,Lagombi S,4,Alto,Espadachin_Cabeza_Universal,0
+312,Lagombi S,4,Alto,Artillero,0
+313,Gypceros S,4,Alto,Espadachin_Cabeza_Universal,0
+314,Gypceros S,4,Alto,Artillero,0
+315,Gypceros R,4,Alto,Espadachin_Cabeza_Universal,0
+316,Gypceros R,4,Alto,Artillero,0
+317,Tetsucabra S,4,Alto,Espadachin_Cabeza_Universal,0
+318,Tetsucabra S,4,Alto,Artillero,0
+319,Hermitaur S,4,Alto,Espadachin_Cabeza_Universal,0
+320,Hermitaur S,4,Alto,Artillero,0
+321,EX Hermitaur,4,Alto,Espadachin_Cabeza_Universal,0
+322,EX Hermitaur,4,Alto,Artillero,0
+323,Hermitaur R,4,Alto,Espadachin_Cabeza_Universal,0
+324,Hermitaur R,4,Alto,Artillero,0
+325,Volvidon S,4,Alto,Espadachin_Cabeza_Universal,0
+326,Volvidon S,4,Alto,Artillero,0
+327,Ludroth S,4,Alto,Espadachin_Cabeza_Universal,0
+328,Ludroth S,4,Alto,Artillero,0
+329,Ludroth R,4,Alto,Espadachin_Cabeza_Universal,0
+330,Ludroth R,4,Alto,Artillero,0
+331,Lecturer's,4,Alto,Espadachin_Cabeza_Universal,0
+332,Lecturer's,4,Alto,Artillero,0
+333,Alloy S,5,Alto,Espadachin_Cabeza_Universal,0
+334,Alloy S,5,Alto,Artillero,0
+335,Alloy R,5,Alto,Espadachin_Cabeza_Universal,0
+336,Alloy R,5,Alto,Artillero,0
+337,Battle S,5,Alto,Espadachin_Cabeza_Universal,0
+338,Battle S,5,Alto,Artillero,0
+339,Ingot S,5,Alto,Espadachin_Cabeza_Universal,0
+340,Ingot S,5,Alto,Artillero,0
+341,Ingot R,5,Alto,Espadachin_Cabeza_Universal,0
+342,Ingot R,5,Alto,Artillero,0
+343,High Metal S,5,Alto,Espadachin_Cabeza_Universal,0
+344,High Metal S,5,Alto,Artillero,0
+345,High Metal U,5,Alto,Espadachin_Cabeza_Universal,0
+346,High Metal U,5,Alto,Artillero,0
+348,Pink Metal Feet,5,Alto,Artillero,0
+349,Lobster,5,Alto,Espadachin_Cabeza_Universal,0
+350,Lobster,5,Alto,Artillero,0
+351,Obituary S,5,Alto,Espadachin_Cabeza_Universal,0
+352,Obituary S,5,Alto,Artillero,0
+353,Butterfly S,5,Alto,Espadachin_Cabeza_Universal,0
+354,Butterfly S,5,Alto,Artillero,0
+355,Death Stench S,5,Alto,Espadachin_Cabeza_Universal,0
+356,Death Stench S,5,Alto,Artillero,0
+357,Death Stench R,5,Alto,Espadachin_Cabeza_Universal,0
+358,Death Stench R,5,Alto,Artillero,0
+359,Vaik S,5,Alto,Espadachin_Cabeza_Universal,0
+360,Vaik S,5,Alto,Artillero,0
+361,Aelucanth S,5,Alto,Espadachin_Cabeza_Universal,0
+362,Aelucanth S,5,Alto,Artillero,0
+363,Rhopessa S,5,Alto,Espadachin_Cabeza_Universal,0
+364,Rhopessa S,5,Alto,Artillero,0
+365,Patissier's,5,Alto,Espadachin_Cabeza_Universal,0
+366,Patissier's,5,Alto,Artillero,0
+367,Skalda S,5,Alto,Espadachin_Cabeza_Universal,0
+368,Skalda S,5,Alto,Artillero,0
+369,Spio S,5,Alto,Espadachin_Cabeza_Universal,0
+370,Spio S,5,Alto,Artillero,0
+371,Malfestio S,5,Alto,Espadachin_Cabeza_Universal,0
+372,Malfestio S,5,Alto,Artillero,0
+373,Zamtrios,5,Alto,Espadachin_Cabeza_Universal,0
+374,Zamtrios,5,Alto,Artillero,0
+375,Khezu S,5,Alto,Espadachin_Cabeza_Universal,0
+376,Khezu S,5,Alto,Artillero,0
+377,Khezu R,5,Alto,Espadachin_Cabeza_Universal,0
+378,Khezu R,5,Alto,Artillero,0
+379,Rathian S,5,Alto,Espadachin_Cabeza_Universal,0
+380,Rathian S,5,Alto,Artillero,0
+381,EX Rathian,5,Alto,Espadachin_Cabeza_Universal,0
+382,EX Rathian,5,Alto,Artillero,0
+383,Rathian R,5,Alto,Espadachin_Cabeza_Universal,0
+384,Rathian R,5,Alto,Artillero,0
+385,Nibelsnarf S,5,Alto,Espadachin_Cabeza_Universal,0
+386,Nibelsnarf S,5,Alto,Artillero,0
+387,Plesioth,5,Alto,Espadachin_Cabeza_Universal,0
+388,Plesioth,5,Alto,Artillero,0
+389,Blango S,5,Alto,Espadachin_Cabeza_Universal,0
+390,Blango S,5,Alto,Artillero,0
+391,EX Blango,5,Alto,Espadachin_Cabeza_Universal,0
+392,EX Blango,5,Alto,Artillero,0
+393,Lavasioth,5,Alto,Espadachin_Cabeza_Universal,0
+394,Lavasioth,5,Alto,Artillero,0
+395,EX Lavasioth,5,Alto,Espadachin_Cabeza_Universal,0
+396,EX Lavasioth,5,Alto,Artillero,0
+397,Ceanataur S,5,Alto,Espadachin_Cabeza_Universal,0
+398,Ceanataur S,5,Alto,Artillero,0
+399,EX Ceanataur,5,Alto,Espadachin_Cabeza_Universal,0
+400,EX Ceanataur,5,Alto,Artillero,0
+401,Ceanataur R,5,Alto,Espadachin_Cabeza_Universal,0
+402,Ceanataur R,5,Alto,Artillero,0
+403,Najarala S,5,Alto,Espadachin_Cabeza_Universal,0
+404,Najarala S,5,Alto,Artillero,0
+405,Nargacuga S,5,Alto,Espadachin_Cabeza_Universal,0
+406,Nargacuga S,5,Alto,Artillero,0
+407,Garuga S,5,Alto,Espadachin_Cabeza_Universal,0
+408,Garuga S,5,Alto,Artillero,0
+409,Garuga Mask S,5,Alto,Ambos,0
+410,Uragaan S,5,Alto,Espadachin_Cabeza_Universal,0
+411,Uragaan S,5,Alto,Artillero,0
+412,Black Belt S,5,Alto,Espadachin_Cabeza_Universal,0
+413,Black Belt S,5,Alto,Artillero,0
+414,Guardian,5,Alto,Espadachin_Cabeza_Universal,0
+415,Guardian,5,Alto,Artillero,0
+416,Guardian U,5,Alto,Espadachin_Cabeza_Universal,0
+417,Guardian U,5,Alto,Artillero,0
+418,Scholar's,5,Alto,Espadachin_Cabeza_Universal,0
+419,Scholar's,5,Alto,Artillero,0
+420,Sailor,5,Alto,Espadachin_Cabeza_Universal,0
+421,Sailor,5,Alto,Artillero,0
+422,Luxury Bath,5,Alto,Ambos,0
+423,Kita Star,5,Alto,Espadachin_Cabeza_Universal,0
+424,Umi Ocean,5,Alto,Artillero,0
+425,Cunning Specs,5,Alto,Ambos,0
+426,Derring S,6,Alto,Espadachin_Cabeza_Universal,0
+427,Derring S,6,Alto,Artillero,0
+428,Dober,6,Alto,Espadachin_Cabeza_Universal,0
+429,Dober,6,Alto,Artillero,0
+430,Damascus,6,Alto,Espadachin_Cabeza_Universal,0
+431,Damascus,6,Alto,Artillero,0
+432,Damascus R,6,Alto,Espadachin_Cabeza_Universal,0
+433,Damascus R,6,Alto,Artillero,0
+435,Skull Mask S,6,Alto,Artillero,0
+437,Dark Metal Feet,6,Alto,Artillero,0
+439,Chrome Metal,6,Alto,Artillero,0
+440,Artian S,6,Alto,Espadachin_Cabeza_Universal,0
+441,Artian S,6,Alto,Artillero,0
+442,Artian R,6,Alto,Espadachin_Cabeza_Universal,0
+443,Artian R,6,Alto,Artillero,0
+444,Seltas,6,Alto,Espadachin_Cabeza_Universal,0
+445,Seltas,6,Alto,Artillero,0
+446,Rathalos S,6,Alto,Espadachin_Cabeza_Universal,0
+447,Rathalos S,6,Alto,Artillero,0
+448,EX Rathalos,6,Alto,Espadachin_Cabeza_Universal,0
+449,EX Rathalos,6,Alto,Artillero,0
+450,Rathalos R,6,Alto,Espadachin_Cabeza_Universal,0
+451,Rathalos R,6,Alto,Artillero,0
+452,Lagiacrus S,6,Alto,Espadachin_Cabeza_Universal,0
+453,Lagiacrus S,6,Alto,Artillero,0
+454,Lagiacrus R,6,Alto,Espadachin_Cabeza_Universal,0
+455,Lagiacrus R,6,Alto,Artillero,0
+456,Zinogre S,6,Alto,Espadachin_Cabeza_Universal,0
+457,Zinogre S,6,Alto,Artillero,0
+458,EX Zinogre,6,Alto,Espadachin_Cabeza_Universal,0
+459,EX Zinogre,6,Alto,Artillero,0
+460,Mizutsune S,6,Alto,Espadachin_Cabeza_Universal,0
+461,Mizutsune S,6,Alto,Artillero,0
+462,Astalos S,6,Alto,Espadachin_Cabeza_Universal,0
+463,Astalos S,6,Alto,Artillero,0
+464,Gammoth S,6,Alto,Espadachin_Cabeza_Universal,0
+465,Gammoth S,6,Alto,Artillero,0
+466,Glavenus S,6,Alto,Espadachin_Cabeza_Universal,0
+467,Glavenus S,6,Alto,Artillero,0
+468,Agnaktor,6,Alto,Espadachin_Cabeza_Universal,0
+469,Agnaktor,6,Alto,Artillero,0
+470,Gore S,6,Alto,Espadachin_Cabeza_Universal,0
+471,Gore S,6,Alto,Artillero,0
+472,EX Gore,6,Alto,Espadachin_Cabeza_Universal,0
+473,EX Gore,6,Alto,Artillero,0
+474,Gore R,6,Alto,Espadachin_Cabeza_Universal,0
+475,Gore R,6,Alto,Artillero,0
+476,Regios S,6,Alto,Espadachin_Cabeza_Universal,0
+477,Regios S,6,Alto,Artillero,0
+478,Duramboros,6,Alto,Espadachin_Cabeza_Universal,0
+479,Duramboros,6,Alto,Artillero,0
+480,Tigrex S,6,Alto,Espadachin_Cabeza_Universal,0
+481,Tigrex S,6,Alto,Artillero,0
+482,EX Tigrex,6,Alto,Espadachin_Cabeza_Universal,0
+483,EX Tigrex,6,Alto,Artillero,0
+484,Tigrex R,6,Alto,Espadachin_Cabeza_Universal,0
+485,Tigrex R,6,Alto,Artillero,0
+486,Kirin S,6,Alto,Espadachin_Cabeza_Universal,0
+487,Kirin S,6,Alto,Artillero,0
+488,Kirin R,6,Alto,Espadachin_Cabeza_Universal,0
+489,Kirin R,6,Alto,Artillero,0
+490,Brachydios S,6,Alto,Espadachin_Cabeza_Universal,0
+491,Brachydios,6,Alto,Artillero,0
+492,EX Brachydios,6,Alto,Espadachin_Cabeza_Universal,0
+493,EX Brachydios,6,Alto,Artillero,0
+494,Golden,6,Alto,Espadachin_Cabeza_Universal,0
+495,Puppeteer,6,Alto,Artillero,0
+496,Vangis,6,Alto,Espadachin_Cabeza_Universal,0
+497,Vangis,6,Alto,Artillero,0
+498,Guild Knight,6,Alto,Espadachin_Cabeza_Universal,0
+499,Guild Knight,6,Alto,Artillero,0
+500,Maiden's S,6,Alto,Espadachin_Cabeza_Universal,0
+501,French Maid S,6,Alto,Artillero,0
+502,Blue Guild,6,Alto,Espadachin_Cabeza_Universal,0
+503,Blue Guild,6,Alto,Artillero,0
+504,Red Guild,6,Alto,Espadachin_Cabeza_Universal,0
+505,Red Guild,6,Alto,Artillero,0
+506,Helper S,6,Alto,Espadachin_Cabeza_Universal,0
+507,Healer S,6,Alto,Artillero,0
+508,Helper U,6,Alto,Espadachin_Cabeza_Universal,0
+509,Healer U,6,Alto,Artillero,0
+510,Guild Bard S,6,Alto,Espadachin_Cabeza_Universal,0
+511,Guild Bard S,6,Alto,Artillero,0
+512,Chakra,6,Alto,Ambos,0
+515,Dianthus,6,Alto,Espadachin_Cabeza_Universal,0
+516,Campanile,6,Alto,Artillero,0
+517,Ace,6,Alto,Espadachin_Cabeza_Universal,0
+518,Ace,6,Alto,Artillero,0
+519,Sororal,6,Alto,Espadachin_Cabeza_Universal,0
+520,Sororal,6,Alto,Artillero,0
+521,Hawk,6,Alto,Espadachin_Cabeza_Universal,0
+522,Hawk,6,Alto,Artillero,0
+523,Gourmew S,6,Alto,Espadachin_Cabeza_Universal,0
+524,Gourmew S,6,Alto,Artillero,0
+525,Felyne Hairband,6,Alto,Ambos,0
+526,Scholarly S,6,Alto,Espadachin_Cabeza_Universal,0
+527,Scholarly S,6,Alto,Artillero,0
+528,Ranger's,6,Alto,Espadachin_Cabeza_Universal,0
+529,Archer's,6,Alto,Artillero,0
+530,Shinobi Heaven,7,Alto,Espadachin_Cabeza_Universal,0
+531,Shinobi Land,7,Alto,Artillero,0
+532,Shinobi Sky,7,Alto,Espadachin_Cabeza_Universal,0
+533,Shinobi Sea,7,Alto,Artillero,0
+534,Ancient,7,Alto,Espadachin_Cabeza_Universal,0
+535,Ancient,7,Alto,Artillero,0
+536,Master's,7,Alto,Espadachin_Cabeza_Universal,0
+537,Master's,7,Alto,Artillero,0
+538,Black S,7,Alto,Espadachin_Cabeza_Universal,0
+539,Black S,7,Alto,Artillero,0
+540,Toka,7,Alto,Espadachin_Cabeza_Universal,0
+541,Mitsuaoi,7,Alto,Artillero,0
+542,EX Rathian S,7,Alto,Espadachin_Cabeza_Universal,0
+543,EX Rathian S,7,Alto,Artillero,0
+544,EX Rathalos S,7,Alto,Espadachin_Cabeza_Universal,0
+545,EX Rathalos S,7,Alto,Artillero,0
+546,EX Tigrex S,7,Alto,Espadachin_Cabeza_Universal,0
+547,EX Tigrex S,7,Alto,Artillero,0
+548,Arc S,7,Alto,Espadachin_Cabeza_Universal,0
+549,Storge S,7,Alto,Espadachin_Cabeza_Universal,0
+550,Arc S,7,Alto,Artillero,0
+551,Storge S,7,Alto,Artillero,0
+552,EX Arc,7,Alto,Espadachin_Cabeza_Universal,0
+553,EX Storge,7,Alto,Espadachin_Cabeza_Universal,0
+554,EX Arc,7,Alto,Artillero,0
+555,EX Storge,7,Alto,Artillero,0
+556,Arc R,7,Alto,Espadachin_Cabeza_Universal,0
+557,Storge R,7,Alto,Espadachin_Cabeza_Universal,0
+558,Arc R,7,Alto,Artillero,0
+559,Storge R,7,Alto,Artillero,0
+560,Kushala S,7,Alto,Espadachin_Cabeza_Universal,0
+561,Kushala,7,Alto,Artillero,0
+562,EX Kushala,7,Alto,Espadachin_Cabeza_Universal,0
+563,EX Kushala,7,Alto,Artillero,0
+564,Kushala R,7,Alto,Espadachin_Cabeza_Universal,0
+565,Kushala,7,Alto,Artillero,0
+566,Mizuha S,7,Alto,Espadachin_Cabeza_Universal,0
+567,Cham S,7,Alto,Artillero,0
+568,EX Mizuha,7,Alto,Espadachin_Cabeza_Universal,0
+569,EX Cham,7,Alto,Artillero,0
+570,Kaiser S,7,Alto,Espadachin_Cabeza_Universal,0
+571,Kaiser S,7,Alto,Artillero,0
+572,EX Kaiser,7,Alto,Espadachin_Cabeza_Universal,0
+573,EX Kaiser,7,Alto,Artillero,0
+574,Silver,7,Alto,Espadachin_Cabeza_Universal,0
+575,Silver,7,Alto,Artillero,0
+576,EX Silver,7,Alto,Espadachin_Cabeza_Universal,0
+577,EX Silver,7,Alto,Artillero,0
+578,Silver R,7,Alto,Espadachin_Cabeza_Universal,0
+579,Silver R,7,Alto,Artillero,0
+580,Golden,7,Alto,Espadachin_Cabeza_Universal,0
+581,Golden,7,Alto,Artillero,0
+582,EX Golden,7,Alto,Espadachin_Cabeza_Universal,0
+583,EX Golden,7,Alto,Artillero,0
+584,Divine Ire,7,Alto,Espadachin_Cabeza_Universal,0
+585,Crusher,7,Alto,Artillero,0
+586,Esurient,7,Alto,Espadachin_Cabeza_Universal,0
+587,Esurient,7,Alto,Artillero,0
+588,Esurient R,7,Alto,Espadachin_Cabeza_Universal,0
+589,Esurient R,7,Alto,Artillero,0
+590,Akantor,7,Alto,Espadachin_Cabeza_Universal,0
+591,Akantor,7,Alto,Artillero,0
+592,Akantor R,7,Alto,Espadachin_Cabeza_Universal,0
+593,Akantor R,7,Alto,Artillero,0
+594,Ukanlos,7,Alto,Espadachin_Cabeza_Universal,0
+595,Ukanlos,7,Alto,Artillero,0
+596,Tempest,7,Alto,Espadachin_Cabeza_Universal,0
+597,Welkin,7,Alto,Artillero,0
+598,Tempest R,7,Alto,Espadachin_Cabeza_Universal,0
+599,Welkin R,7,Alto,Artillero,0
+600,Skeletal R,7,Alto,Espadachin_Cabeza_Universal,0
+601,Decayed R,7,Alto,Artillero,0
+602,Astral,7,Alto,Espadachin_Cabeza_Universal,0
+603,Astral,7,Alto,Artillero,0
+604,Escadora,7,Alto,Espadachin_Cabeza_Universal,0
+605,Escadora,7,Alto,Artillero,0
+606,Escadora R,7,Alto,Espadachin_Cabeza_Universal,0
+607,Escadora R,7,Alto,Artillero,0
+608,Caravaneer's Armlets,7,Alto,Ambos,0
+609,Dragonlord's Gaze,7,Alto,Ambos,0
+610,Takami Feather,7,Alto,Ambos,0
+611,Hayabusa Feather,7,Alto,Ambos,0
+612,Kakuju Feather,7,Alto,Ambos,0
+613,Sword Saint Earring,7,Alto,Ambos,0
+614,Barrage Earring,7,Alto,Ambos,0
+615,Strange,5,Alto,Espadachin_Cabeza_Universal,0
+616,Strange,5,Alto,Artillero,0
+617,Redhelm,11,Desviante,Espadachin_Cabeza_Universal,0
+618,Redhelm,11,Desviante,Artillero,0
+619,Snowbaron,11,Desviante,Espadachin_Cabeza_Universal,0
+620,Snowbaron,11,Desviante,Artillero,0
+621,Stonefist,11,Desviante,Espadachin_Cabeza_Universal,0
+622,Stonefist,11,Desviante,Artillero,0
+623,Dreadqueen,11,Desviante,Espadachin_Cabeza_Universal,0
+624,Dreadqueen,11,Desviante,Artillero,0
+625,Drilltusk,11,Desviante,Espadachin_Cabeza_Universal,0
+626,Drilltusk,11,Desviante,Artillero,0
+627,Silverwind,11,Desviante,Espadachin_Cabeza_Universal,0
+628,Silverwind,11,Desviante,Artillero,0
+629,Crystalbeard,11,Desviante,Espadachin_Cabeza_Universal,0
+630,Crystalbeard,11,Desviante,Artillero,0
+631,Deadeye,11,Desviante,Espadachin_Cabeza_Universal,0
+632,Deadeye,11,Desviante,Artillero,0
+633,Dreadking,11,Desviante,Espadachin_Cabeza_Universal,0
+634,Dreadking,11,Desviante,Artillero,0
+635,Thunderlord,11,Desviante,Espadachin_Cabeza_Universal,0
+636,Thunderlord,11,Desviante,Artillero,0
+637,Grimclaw,11,Desviante,Espadachin_Cabeza_Universal,0
+638,Grimclaw,11,Desviante,Artillero,0
+639,Hellblade,11,Desviante,Espadachin_Cabeza_Universal,0
+640,Hellblade,11,Desviante,Artillero,0
+641,Shadow Shades,5,Alto,Ambos,0
+643,Black Leather Pants,5,Alto,Artillero,0
+644,Ushio's Cut,7,Alto,Espadachin_Cabeza_Universal,0
+645,Ushio's Hair,7,Alto,Artillero,0
+647,X Gammoth Jersey,5,Alto,Artillero,0
+649,X Mizutsune Jersey,5,Alto,Artillero,0
+651,X Dino Jersey,5,Alto,Artillero,0
+653,X Astalos Jersey,5,Alto,Artillero,0
+655,Booyah,5,Alto,Artillero,0
+657,Biker Leather,5,Alto,Artillero,0
+658,Ultimate,7,Alto,Espadachin_Cabeza_Universal,0
+659,Ultimate,7,Alto,Artillero,0
+660,Champion's,7,Alto,Espadachin_Cabeza_Universal,0
+661,Strongman's,7,Alto,Artillero,0
+662,Zodias,7,Alto,Espadachin_Cabeza_Universal,0
+663,Zodias,7,Alto,Artillero,0
+664,Pirate J,6,Alto,Espadachin_Cabeza_Universal,0
+665,Pirate J,6,Alto,Artillero,0
+666,Buccaneer J,6,Alto,Espadachin_Cabeza_Universal,0
+667,Buccaneer J,6,Alto,Artillero,0
+668,Dynaqlo,6,Alto,Espadachin_Cabeza_Universal,0
+669,Dynaqlo,6,Alto,Artillero,0
+682,Hero,7,Alto,Espadachin_Cabeza_Universal,0
+683,Hero,7,Alto,Artillero,0
+684,Varia Suit,6,Alto,Espadachin_Cabeza_Universal,0
+685,Varia Suit,6,Alto,Artillero,0
+686,Zero Suit,6,Alto,Espadachin_Cabeza_Universal,0
+687,Zero Suit,6,Alto,Artillero,0
+688,Rage,7,Alto,Espadachin_Cabeza_Universal,0
+689,Rage,7,Alto,Artillero,0
+690,Anat,7,Alto,Espadachin_Cabeza_Universal,0
+691,Anat,7,Alto,Artillero,0
+693,Rider Leather,5,Alto,Artillero,0
+694,Mosgharl,2,Bajo,Espadachin_Cabeza_Universal,0
+695,Mosgharl,2,Bajo,Artillero,0
+700,Leather S,4,Alto,Artillero,0
+701,Chainmail S,4,Alto,Artillero,0
+702,Mosgharl S,4,Alto,Espadachin_Cabeza_Universal,0
+703,Mosgharl S,4,Alto,Artillero,0
+706,Blue Guild,6,Alto,Espadachin_Cabeza_Universal,0
+707,Blue Guild,6,Alto,Artillero,0
+708,Red Guild,6,Alto,Espadachin_Cabeza_Universal,0
+709,Red Guild,6,Alto,Artillero,0
+710,Gourmew S,6,Alto,Espadachin_Cabeza_Universal,0
+711,Gourmew S,6,Alto,Artillero,0
+718,Conga,4,Alto,Espadachin_Cabeza_Universal,0
+719,Conga,4,Alto,Artillero,0
+720,Giaprey,4,Alto,Espadachin_Cabeza_Universal,0
+721,Giaprey,4,Alto,Artillero,0
+722,Barroth,4,Alto,Espadachin_Cabeza_Universal,0
+723,Barroth,4,Alto,Artillero,0
+724,Basarios,5,Alto,Espadachin_Cabeza_Universal,0
+725,Basarios,5,Alto,Artillero,0
+726,Nerscylla,5,Alto,Espadachin_Cabeza_Universal,0
+727,Nerscylla,5,Alto,Artillero,0
+728,Barioth,6,Alto,Espadachin_Cabeza_Universal,0
+729,Barioth,6,Alto,Artillero,0
+730,Gravios,6,Alto,Espadachin_Cabeza_Universal,0
+731,Gravios,6,Alto,Artillero,0
+732,Cheerful,7,Alto,Espadachin_Cabeza_Universal,0
+733,Cheerful,7,Alto,Artillero,0
+734,Mariner,7,Alto,Espadachin_Cabeza_Universal,0
+735,Mariner,7,Alto,Artillero,0
+736,Jaggi Mask,5,Alto,Ambos,0
+738,Diablos,7,Alto,Espadachin_Cabeza_Universal,0
+739,Diablos,7,Alto,Artillero,0
+740,Diablos R,7,Alto,Espadachin_Cabeza_Universal,0
+741,Diablos R,7,Alto,Artillero,0
+742,Valstrax,7,Alto,Espadachin_Cabeza_Universal,0
+743,Valstrax,7,Alto,Artillero,0
+744,Wisdom,7,Alto,Espadachin_Cabeza_Universal,0
+745,Wisdom,7,Alto,Artillero,0
+746,Flame Earring,7,Alto,Ambos,0
+747,Shock Earring,7,Alto,Ambos,0
+748,Ice Earring,7,Alto,Ambos,0
+749,Water Earring,7,Alto,Ambos,0
+750,Comet Earring,7,Alto,Ambos,0
+751,Bherna X,8,G,Espadachin_Cabeza_Universal,0
+752,Bherna X,8,G,Artillero,0
+753,Hunting X,8,G,Espadachin_Cabeza_Universal,0
+754,Hunting X,8,G,Artillero,0
+755,Mafumofu X,8,G,Espadachin_Cabeza_Universal,0
+756,Mafumofu X,8,G,Artillero,0
+757,Yukumo Sky Goku,8,G,Espadachin_Cabeza_Universal,0
+758,Yukumo Land Goku,8,G,Artillero,0
+759,Slagtoth X,8,G,Espadachin_Cabeza_Universal,0
+760,Slagtoth X,8,G,Artillero,0
+761,Larinoth Mask X,8,G,Ambos,0
+762,Gargwa Mask X,8,G,Ambos,0
+763,Velociprey X,8,G,Espadachin_Cabeza_Universal,0
+764,Velociprey X,8,G,Artillero,0
+765,Genprey X,8,G,Espadachin_Cabeza_Universal,0
+766,Genprey X,8,G,Artillero,0
+767,Ioprey X,8,G,Espadachin_Cabeza_Universal,0
+768,Ioprey X,8,G,Artillero,0
+769,Remobra X,8,G,Espadachin_Cabeza_Universal,0
+770,Remobra X,8,G,Artillero,0
+772,Trapper's X,8,G,Artillero,0
+773,Mosswine X,8,G,Ambos,0
+774,Rhenoplos X,8,G,Espadachin_Cabeza_Universal,0
+775,Rhenoplos X,8,G,Artillero,0
+776,Jaggi X,8,G,Espadachin_Cabeza_Universal,0
+777,Jaggi X,8,G,Artillero,0
+778,Jaggi Mask X,8,G,Ambos,0
+781,Droth X,8,G,Artillero,0
+783,Uroktor X,8,G,Artillero,0
+784,Maccao X,8,G,Espadachin_Cabeza_Universal,0
+785,Maccao X,8,G,Artillero,0
+786,Velociprey X,8,G,Espadachin_Cabeza_Universal,0
+787,Velociprey X,8,G,Artillero,0
+788,Giaprey X,8,G,Espadachin_Cabeza_Universal,0
+789,Giaprey X,8,G,Artillero,0
+790,Genprey X,8,G,Espadachin_Cabeza_Universal,0
+791,Genprey X,8,G,Artillero,0
+792,Ioprey X,8,G,Espadachin_Cabeza_Universal,0
+793,Ioprey X,8,G,Artillero,0
+794,Vespoid X,8,G,Espadachin_Cabeza_Universal,0
+795,Vespoid X,8,G,Artillero,0
+796,Hornetaur X,8,G,Espadachin_Cabeza_Universal,0
+797,Hornetaur X,8,G,Artillero,0
+798,Bnahabra X,8,G,Espadachin_Cabeza_Universal,0
+799,Bnahabra X,8,G,Artillero,0
+800,Konchu X,8,G,Espadachin_Cabeza_Universal,0
+801,Konchu X,8,G,Artillero,0
+802,Bulldrome X,8,G,Espadachin_Cabeza_Universal,0
+803,Bulldrome X,8,G,Artillero,0
+804,Bullfango Mask X,8,G,Ambos,0
+805,Arzuros X,8,G,Espadachin_Cabeza_Universal,0
+806,Arzuros X,8,G,Artillero,0
+807,Cephalos X,8,G,Espadachin_Cabeza_Universal,0
+808,Cephalos X,8,G,Artillero,0
+809,Kut-Ku X,8,G,Espadachin_Cabeza_Universal,0
+810,Kut-Ku X,8,G,Artillero,0
+811,Kecha X,8,G,Espadachin_Cabeza_Universal,0
+812,Kecha X,8,G,Artillero,0
+813,Lagombi X,8,G,Espadachin_Cabeza_Universal,0
+814,Lagombi X,8,G,Artillero,0
+815,Gypceros X,8,G,Espadachin_Cabeza_Universal,0
+816,Gypceros X,8,G,Artillero,0
+817,Tetsucabra X,8,G,Espadachin_Cabeza_Universal,0
+818,Tetsucabra X,8,G,Artillero,0
+819,Hermitaur X,8,G,Espadachin_Cabeza_Universal,0
+820,Hermitaur X,8,G,Artillero,0
+821,Ludroth X,8,G,Espadachin_Cabeza_Universal,0
+822,Ludroth X,8,G,Artillero,0
+823,Gourmew X,8,G,Espadachin_Cabeza_Universal,0
+824,Gourmew X,8,G,Artillero,0
+825,Gourmew X,8,G,Espadachin_Cabeza_Universal,0
+826,Gourmew X,8,G,Artillero,0
+827,Moofah X,8,G,Espadachin_Cabeza_Universal,0
+828,Moofah X,8,G,Artillero,0
+829,Edel X,8,G,Espadachin_Cabeza_Universal,0
+830,Edel X,8,G,Artillero,0
+831,Acorn X,8,G,Espadachin_Cabeza_Universal,0
+832,Acorn X,8,G,Artillero,0
+833,Death Stench X,8,G,Espadachin_Cabeza_Universal,0
+834,Death Stench X,8,G,Artillero,0
+835,Skalda X,8,G,Espadachin_Cabeza_Universal,0
+836,Skalda X,8,G,Artillero,0
+837,Spio X,8,G,Espadachin_Cabeza_Universal,0
+838,Spio X,8,G,Artillero,0
+839,Hunter's XR,8,G,Espadachin_Cabeza_Universal,0
+840,Hunter's XR,8,G,Artillero,0
+841,Volvidon X,8,G,Espadachin_Cabeza_Universal,0
+842,Volvidon X,8,G,Artillero,0
+843,Conga X,8,G,Espadachin_Cabeza_Universal,0
+844,Conga X,8,G,Artillero,0
+845,Barroth X,8,G,Espadachin_Cabeza_Universal,0
+846,Barroth X,8,G,Artillero,0
+847,Basarios X,8,G,Espadachin_Cabeza_Universal,0
+848,Basarios X,8,G,Artillero,0
+849,Malfestio X,8,G,Espadachin_Cabeza_Universal,0
+850,Malfestio X,8,G,Artillero,0
+851,Zamtrios X,8,G,Espadachin_Cabeza_Universal,0
+852,Zamtrios X,8,G,Artillero,0
+853,Khezu X,8,G,Espadachin_Cabeza_Universal,0
+854,Khezu X,8,G,Artillero,0
+855,Nerscylla X,8,G,Espadachin_Cabeza_Universal,0
+856,Nerscylla X,8,G,Artillero,0
+857,Rathian X,8,G,Espadachin_Cabeza_Universal,0
+858,Rathian X,8,G,Artillero,0
+859,Nibelsnarf X,8,G,Espadachin_Cabeza_Universal,0
+860,Nibelsnarf X,8,G,Artillero,0
+861,Plesioth X,8,G,Espadachin_Cabeza_Universal,0
+862,Plesioth X,8,G,Artillero,0
+863,Blango X,8,G,Espadachin_Cabeza_Universal,0
+864,Blango X,8,G,Artillero,0
+865,Ceanataur X,8,G,Espadachin_Cabeza_Universal,0
+866,Ceanataur X,8,G,Artillero,0
+867,Najarala X,8,G,Espadachin_Cabeza_Universal,0
+868,Najarala X,8,G,Artillero,0
+869,Nargacuga X,8,G,Espadachin_Cabeza_Universal,0
+870,Nargacuga X,8,G,Artillero,0
+871,Gypceros XR,8,G,Espadachin_Cabeza_Universal,0
+872,Gypceros XR,8,G,Artillero,0
+873,Hermitaur XR,8,G,Espadachin_Cabeza_Universal,0
+874,Hermitaur XR,8,G,Artillero,0
+875,Ludroth XR,8,G,Espadachin_Cabeza_Universal,0
+876,Ludroth XR,8,G,Artillero,0
+877,Strange X,8,G,Espadachin_Cabeza_Universal,0
+878,Strange X,8,G,Artillero,0
+879,Bistro X,8,G,Espadachin_Cabeza_Universal,0
+880,Bistro X,8,G,Artillero,0
+881,Lecturer's X,8,G,Espadachin_Cabeza_Universal,0
+882,Lecturer's X,8,G,Artillero,0
+883,Patissier's X,8,G,Espadachin_Cabeza_Universal,0
+884,Patissier's X,8,G,Artillero,0
+885,Posh Bath,8,G,Ambos,0
+886,Maiden's X,8,G,Espadachin_Cabeza_Universal,0
+887,French Maid X,8,G,Artillero,0
+888,Dianthus,8,G,Espadachin_Cabeza_Universal,0
+889,Campanile,8,G,Artillero,0
+890,Conga GX,8,G,Espadachin_Cabeza_Universal,0
+891,Conga GX,8,G,Artillero,0
+892,Alloy XR,8,G,Espadachin_Cabeza_Universal,0
+893,Alloy XR,8,G,Artillero,0
+894,Ingot XR,8,G,Espadachin_Cabeza_Universal,0
+895,Ingot XR,8,G,Artillero,0
+896,Artian X,8,G,Espadachin_Cabeza_Universal,0
+897,Artian X,8,G,Artillero,0
+898,Lobster X,8,G,Espadachin_Cabeza_Universal,0
+899,Lobster X,8,G,Artillero,0
+900,Khezu XR,8,G,Espadachin_Cabeza_Universal,0
+901,Khezu XR,8,G,Artillero,0
+902,Ceanataur XR,8,G,Espadachin_Cabeza_Universal,0
+903,Ceanataur XR,8,G,Artillero,0
+904,Rathian XR,8,G,Espadachin_Cabeza_Universal,0
+905,Rathian XR,8,G,Artillero,0
+906,Lava X,8,G,Espadachin_Cabeza_Universal,0
+907,Lava X,8,G,Artillero,0
+908,Garuga X,8,G,Espadachin_Cabeza_Universal,0
+909,Garuga X,8,G,Artillero,0
+910,Uragaan X,8,G,Espadachin_Cabeza_Universal,0
+911,Uragaan X,8,G,Artillero,0
+912,Barioth X,9,G,Espadachin_Cabeza_Universal,0
+913,Barioth X,9,G,Artillero,0
+914,Seltas X,9,G,Espadachin_Cabeza_Universal,0
+915,Seltas X,9,G,Artillero,0
+916,Rathalos X,9,G,Espadachin_Cabeza_Universal,0
+917,Rathalos X,9,G,Artillero,0
+918,Lagiacrus X,9,G,Espadachin_Cabeza_Universal,0
+919,Lagiacrus X,9,G,Artillero,0
+920,Zinogre X,9,G,Espadachin_Cabeza_Universal,0
+921,Zinogre X,9,G,Artillero,0
+922,Gravios X,9,G,Espadachin_Cabeza_Universal,0
+923,Gravios X,9,G,Artillero,0
+924,Mizutsune X,9,G,Espadachin_Cabeza_Universal,0
+925,Mizutsune X,9,G,Artillero,0
+926,Astalos X,9,G,Espadachin_Cabeza_Universal,0
+927,Astalos X,9,G,Artillero,0
+928,Gammoth X,9,G,Espadachin_Cabeza_Universal,0
+929,Gammoth X,9,G,Artillero,0
+930,Glavenus X,9,G,Espadachin_Cabeza_Universal,0
+931,Glavenus X,9,G,Artillero,0
+932,Gore X,9,G,Espadachin_Cabeza_Universal,0
+933,Gore X,9,G,Artillero,0
+934,Kirin X,9,G,Espadachin_Cabeza_Universal,0
+935,Kirin X,9,G,Artillero,0
+936,Kirin XR,9,G,Espadachin_Cabeza_Universal,0
+937,Kirin XR,9,G,Artillero,0
+938,Auroros,10,G,Espadachin_Cabeza_Universal,0
+939,Borealis,10,G,Espadachin_Cabeza_Universal,0
+940,Genesis,10,G,Artillero,0
+941,Glyph,10,G,Artillero,0
+942,Auroros GX,10,G,Espadachin_Cabeza_Universal,0
+943,Borealis GX,10,G,Espadachin_Cabeza_Universal,0
+944,Genesis GX,10,G,Artillero,0
+945,Glyph GX,10,G,Artillero,0
+946,Auroros XR,10,G,Espadachin_Cabeza_Universal,0
+947,Borealis XR,10,G,Espadachin_Cabeza_Universal,0
+948,Genesis XR,10,G,Artillero,0
+949,Glyph XR,10,G,Artillero,0
+950,Scholar's X,8,G,Espadachin_Cabeza_Universal,0
+951,Scholar's X,8,G,Artillero,0
+952,Sailor X,8,G,Espadachin_Cabeza_Universal,0
+953,Sailor X,8,G,Artillero,0
+954,Hawk X,8,G,Espadachin_Cabeza_Universal,0
+955,Hawk X,8,G,Artillero,0
+956,Scholarly X,8,G,Espadachin_Cabeza_Universal,0
+957,Scholarly X,8,G,Artillero,0
+958,Research,9,G,Espadachin_Cabeza_Universal,0
+959,Research,9,G,Artillero,0
+960,Rathalos XR,9,G,Espadachin_Cabeza_Universal,0
+961,Rathalos XR,9,G,Artillero,0
+962,Lagiacrus XR,9,G,Espadachin_Cabeza_Universal,0
+963,Lagiacrus XR,9,G,Artillero,0
+964,Gore XR,9,G,Espadachin_Cabeza_Universal,0
+965,Gore XR,9,G,Artillero,0
+966,Agnaktor X,9,G,Espadachin_Cabeza_Universal,0
+967,Agnaktor X,9,G,Artillero,0
+968,Regios X,9,G,Espadachin_Cabeza_Universal,0
+969,Regios X,9,G,Artillero,0
+970,Duramboros X,9,G,Espadachin_Cabeza_Universal,0
+971,Duramboros X,9,G,Artillero,0
+972,Tigrex X,9,G,Espadachin_Cabeza_Universal,0
+973,Tigrex X,9,G,Artillero,0
+974,Tigrex XR,9,G,Espadachin_Cabeza_Universal,0
+975,Tigrex XR,9,G,Artillero,0
+976,Diablos X,9,G,Espadachin_Cabeza_Universal,0
+977,Diablos X,9,G,Artillero,0
+978,Diablos XR,9,G,Espadachin_Cabeza_Universal,0
+979,Diablos XR,9,G,Artillero,0
+980,Brachydios X,9,G,Espadachin_Cabeza_Universal,0
+981,Brachydios X,9,G,Artillero,0
+982,Arc X,9,G,Espadachin_Cabeza_Universal,0
+983,Storge X,9,G,Espadachin_Cabeza_Universal,0
+984,Arc X,9,G,Artillero,0
+985,Storge X,9,G,Artillero,0
+986,Arc XR,9,G,Espadachin_Cabeza_Universal,0
+987,Storge XR,9,G,Espadachin_Cabeza_Universal,0
+988,Arc XR,9,G,Artillero,0
+989,Storge XR,9,G,Artillero,0
+990,Valstrax X,9,G,Espadachin_Cabeza_Universal,0
+991,Valstrax X,9,G,Artillero,0
+992,Grand God's Peer,9,G,Espadachin_Cabeza_Universal,0
+993,Grand Hermit,9,G,Artillero,0
+994,Vangis X,9,G,Espadachin_Cabeza_Universal,0
+995,Vangis X,9,G,Artillero,0
+996,Kushala X,10,G,Espadachin_Cabeza_Universal,0
+997,Kushala,10,G,Artillero,0
+998,Kushala XR,10,G,Espadachin_Cabeza_Universal,0
+999,Kushala,10,G,Artillero,0
+1000,Grand Mizuha,10,G,Espadachin_Cabeza_Universal,0
+1001,Grand Cham,10,G,Artillero,0
+1002,Kaiser X,10,G,Espadachin_Cabeza_Universal,0
+1003,Kaiser X,10,G,Artillero,0
+1004,Silver Z,10,G,Espadachin_Cabeza_Universal,0
+1005,Silver Z,10,G,Artillero,0
+1006,Golden Z,10,G,Espadachin_Cabeza_Universal,0
+1007,Golden Z,10,G,Artillero,0
+1008,Yaksha,9,G,Espadachin_Cabeza_Universal,0
+1009,Carnage,9,G,Artillero,0
+1010,Guardian X,9,G,Espadachin_Cabeza_Universal,0
+1011,Guardian X,9,G,Artillero,0
+1012,Blue Guild X,9,G,Espadachin_Cabeza_Universal,0
+1013,Blue Guild X,9,G,Espadachin_Cabeza_Universal,0
+1014,Blue Guild X,9,G,Artillero,0
+1015,Blue Guild X,9,G,Artillero,0
+1016,Red Guild X,9,G,Espadachin_Cabeza_Universal,0
+1017,Red Guild X,9,G,Espadachin_Cabeza_Universal,0
+1018,Red Guild X,9,G,Artillero,0
+1019,Red Guild X,9,G,Artillero,0
+1020,G. Knight X,8,G,Espadachin_Cabeza_Universal,0
+1021,G. Knight X,8,G,Artillero,0
+1022,Guild Bard X,8,G,Espadachin_Cabeza_Universal,0
+1023,Guild Bard X,8,G,Artillero,0
+1024,Ace X,9,G,Espadachin_Cabeza_Universal,0
+1025,Ace X,9,G,Artillero,0
+1026,Sororal X,9,G,Espadachin_Cabeza_Universal,0
+1027,Sororal X,9,G,Artillero,0
+1028,Shinobi Heaven Goku,9,G,Espadachin_Cabeza_Universal,0
+1029,Shinobi Land Goku,9,G,Artillero,0
+1030,Kaiserin,9,G,Espadachin_Cabeza_Universal,0
+1031,Kaiserin,9,G,Artillero,0
+1032,Barmaid's,9,G,Espadachin_Cabeza_Universal,0
+1033,Barmaid's,9,G,Artillero,0
+1034,Barman's,9,G,Espadachin_Cabeza_Universal,0
+1035,Barman's,9,G,Artillero,0
+1036,Helios X,9,G,Espadachin_Cabeza_Universal,0
+1037,Selene X,9,G,Espadachin_Cabeza_Universal,0
+1038,Helios X,9,G,Artillero,0
+1039,Selene X,9,G,Artillero,0
+1040,Strider's,9,G,Espadachin_Cabeza_Universal,0
+1041,Deadeye's,9,G,Artillero,0
+1042,Damascus,9,G,Espadachin_Cabeza_Universal,0
+1043,Damascus X,9,G,Artillero,0
+1044,Chaos,9,G,Espadachin_Cabeza_Universal,0
+1045,Nephilim,9,G,Espadachin_Cabeza_Universal,0
+1046,Chaos,9,G,Artillero,0
+1047,Nephilim,9,G,Artillero,0
+1048,Grand Divine Ire,10,G,Espadachin_Cabeza_Universal,0
+1049,Grand,10,G,Artillero,0
+1050,Esurient Z,10,G,Espadachin_Cabeza_Universal,0
+1051,Esurient Z,10,G,Artillero,0
+1052,Brachydium,10,G,Espadachin_Cabeza_Universal,0
+1053,Brachydium,10,G,Artillero,0
+1054,Akantor X,10,G,Espadachin_Cabeza_Universal,0
+1055,Akantor X,10,G,Artillero,0
+1056,Akantor XR,10,G,Espadachin_Cabeza_Universal,0
+1057,Akantor XR,10,G,Artillero,0
+1058,Ukanlos X,10,G,Espadachin_Cabeza_Universal,0
+1059,Ukanlos X,10,G,Artillero,0
+1060,Grand Tempest,10,G,Espadachin_Cabeza_Universal,0
+1061,Grand Welkin,10,G,Artillero,0
+1062,Grand Skeletal,10,G,Espadachin_Cabeza_Universal,0
+1063,Grand Decayed,10,G,Artillero,0
+1064,Astral X,10,G,Espadachin_Cabeza_Universal,0
+1065,Astral X,10,G,Artillero,0
+1066,Neset,10,G,Espadachin_Cabeza_Universal,0
+1067,Neset,10,G,Artillero,0
+1068,Black X,9,G,Espadachin_Cabeza_Universal,0
+1069,Black X,9,G,Artillero,0
+1070,Escadora X,10,G,Espadachin_Cabeza_Universal,0
+1071,Escadora X,10,G,Artillero,0
+1072,Escadora XR,10,G,Espadachin_Cabeza_Universal,0
+1073,Escadora XR,10,G,Artillero,0
+1074,Fatalis,10,G,Espadachin_Cabeza_Universal,0
+1075,Fatalis,10,G,Artillero,0
+1076,GX Fatalis,10,G,Espadachin_Cabeza_Universal,0
+1077,GX Fatalis,10,G,Artillero,0
+1078,Fatalis XR,10,G,Espadachin_Cabeza_Universal,0
+1079,Fatalis XR,10,G,Artillero,0
+1080,Old Fatalis,10,G,Espadachin_Cabeza_Universal,0
+1081,Old Fatalis,10,G,Artillero,0
+1082,GX Old Fatalis,10,G,Espadachin_Cabeza_Universal,0
+1083,GX Old Fatalis,10,G,Artillero,0
+1084,Helper X,9,G,Espadachin_Cabeza_Universal,0
+1085,Healer X,9,G,Artillero,0
+1086,Ancient X,9,G,Espadachin_Cabeza_Universal,0
+1087,Ancient X,9,G,Artillero,0
+1088,Master's X,9,G,Espadachin_Cabeza_Universal,0
+1089,Master's X,9,G,Artillero,0
+1090,Grand Toka,9,G,Espadachin_Cabeza_Universal,0
+1091,Grand Mitsuaoi,9,G,Artillero,0
+1092,Blooming Bherna,9,G,Ambos,0
+1093,Verdant Kokoto,9,G,Ambos,0
+1094,Snowy Pokke,9,G,Ambos,0
+1095,Thermal Yukumo,9,G,Ambos,0
+1096,Black Belt X,9,G,Espadachin_Cabeza_Universal,0
+1097,Black Belt X,9,G,Artillero,0
+1098,Candid Earring,9,G,Ambos,0
+1099,Desire Earring,9,G,Ambos,0
+1100,Auroros R,10,G,Espadachin_Cabeza_Universal,0
+1101,Borealis R,10,G,Espadachin_Cabeza_Universal,0
+1102,Genesis R,10,G,Artillero,0
+1103,Glyph R,10,G,Artillero,0
+1104,Silver XR,10,G,Espadachin_Cabeza_Universal,0
+1105,Silver XR,10,G,Artillero,0
+1106,Esurient XR,10,G,Espadachin_Cabeza_Universal,0
+1107,Esurient XR,10,G,Artillero,0
+1108,Rustrazor,11,Desviante,Espadachin_Cabeza_Universal,0
+1109,Rustrazor,11,Desviante,Artillero,0
+1110,Nightcloak,11,Desviante,Espadachin_Cabeza_Universal,0
+1111,Nightcloak,11,Desviante,Artillero,0
+1112,Soulseer,11,Desviante,Espadachin_Cabeza_Universal,0
+1113,Soulseer,11,Desviante,Artillero,0
+1114,Boltreaver,11,Desviante,Espadachin_Cabeza_Universal,0
+1115,Boltreaver,11,Desviante,Artillero,0
+1116,Elderfrost,11,Desviante,Espadachin_Cabeza_Universal,0
+1117,Elderfrost,11,Desviante,Artillero,0
+1118,Bloodbath,11,Desviante,Espadachin_Cabeza_Universal,0
+1119,Bloodbath,11,Desviante,Artillero,0
+1122,Genprey GX,8,G,Espadachin_Cabeza_Universal,0
+1123,Genprey GX,8,G,Artillero,0
+1124,Ioprey GX,8,G,Espadachin_Cabeza_Universal,0
+1125,Ioprey GX,8,G,Artillero,0
+1126,Vespoid GX,8,G,Espadachin_Cabeza_Universal,0
+1127,Vespoid GX,8,G,Artillero,0
+1128,Hornetaur XR,8,G,Espadachin_Cabeza_Universal,0
+1129,Hornetaur XR,8,G,Artillero,0
+1130,Hornetaur GX,8,G,Espadachin_Cabeza_Universal,0
+1131,Hornetaur GX,8,G,Artillero,0
+1132,Cephalos GX,8,G,Espadachin_Cabeza_Universal,0
+1133,Cephalos GX,8,G,Artillero,0
+1134,Hermitaur GX,8,G,Espadachin_Cabeza_Universal,0
+1135,Hermitaur GX,8,G,Artillero,0
+1136,Rathian GX,8,G,Espadachin_Cabeza_Universal,0
+1137,Rathian GX,8,G,Artillero,0
+1138,Ceanataur GX,8,G,Espadachin_Cabeza_Universal,0
+1139,Ceanataur GX,8,G,Artillero,0
+1140,Blango GX,8,G,Espadachin_Cabeza_Universal,0
+1141,Blango GX,8,G,Artillero,0
+1142,Gore GX,9,G,Espadachin_Cabeza_Universal,0
+1143,Gore GX,9,G,Artillero,0
+1144,Zinogre GX,9,G,Espadachin_Cabeza_Universal,0
+1145,Zinogre GX,9,G,Artillero,0
+1146,Tigrex GX,9,G,Espadachin_Cabeza_Universal,0
+1147,Tigrex GX,9,G,Artillero,0
+1148,Brachydios GX,9,G,Espadachin_Cabeza_Universal,0
+1149,Brachydios GX,9,G,Artillero,0
+1150,Rathalos GX,9,G,Espadachin_Cabeza_Universal,0
+1151,Rathalos GX,9,G,Artillero,0
+1152,Arc GX,9,G,Espadachin_Cabeza_Universal,0
+1153,Arc GX,9,G,Artillero,0
+1154,Storge GX,9,G,Espadachin_Cabeza_Universal,0
+1155,Storge GX,9,G,Artillero,0
+1156,Kushala GX,10,G,Espadachin_Cabeza_Universal,0
+1157,Kushala,10,G,Artillero,0
+1158,Mizuha GX,10,G,Espadachin_Cabeza_Universal,0
+1159,Cham GX,10,G,Artillero,0
+1160,Kaiser GX,10,G,Espadachin_Cabeza_Universal,0
+1161,Kaiser GX,10,G,Artillero,0
+1162,Lavasioth GX,8,G,Espadachin_Cabeza_Universal,0
+1163,Lavasioth GX,8,G,Artillero,0
+1164,GX Silver,10,G,Espadachin_Cabeza_Universal,0
+1165,GX Silver,10,G,Artillero,0
+1166,GX Golden,10,G,Espadachin_Cabeza_Universal,0
+1167,GX Golden,10,G,Artillero,0
+1168,Tempest XR,10,G,Espadachin_Cabeza_Universal,0
+1169,Welkin XR,10,G,Artillero,0
+1170,Leather X,8,G,Espadachin_Cabeza_Universal,0
+1171,Leather X,8,G,Artillero,0
+1172,Chain X,8,G,Espadachin_Cabeza_Universal,0
+1173,Chainmail X,8,G,Artillero,0
+1174,Loc Lac X,8,G,Ambos,0
+1175,Hunter's X,8,G,Espadachin_Cabeza_Universal,0
+1176,Hunter's X,8,G,Artillero,0
+1177,Bone X,8,G,Espadachin_Cabeza_Universal,0
+1178,Bone X,8,G,Artillero,0
+1179,Dober X,8,G,Espadachin_Cabeza_Universal,0
+1180,Dober X,8,G,Artillero,0
+1181,Alloy X,8,G,Espadachin_Cabeza_Universal,0
+1182,Alloy X,8,G,Artillero,0
+1183,Ingot X,8,G,Espadachin_Cabeza_Universal,0
+1184,Ingot X,8,G,Artillero,0
+1185,Damascus XR,9,G,Espadachin_Cabeza_Universal,0
+1186,Damascus XR,9,G,Artillero,0
+1187,Battle X,8,G,Espadachin_Cabeza_Universal,0
+1188,Battle X,8,G,Artillero,0
+1189,High Metal X,8,G,Espadachin_Cabeza_Universal,0
+1190,High Metal X,8,G,Artillero,0
+1191,High Metal Z,8,G,Espadachin_Cabeza_Universal,0
+1192,High Metal Z,8,G,Artillero,0
+1193,Mosgharl X,8,G,Espadachin_Cabeza_Universal,0
+1194,Mosgharl X,8,G,Artillero,0
+1195,Mosgharl X,8,G,Espadachin_Cabeza_Universal,0
+1196,Mosgharl X,8,G,Artillero,0
+1197,Obituary X,8,G,Espadachin_Cabeza_Universal,0
+1198,Obituary X,8,G,Artillero,0
+1199,Butterfly X,8,G,Espadachin_Cabeza_Universal,0
+1200,Butterfly X,8,G,Artillero,0
+1201,Aelucanth X,8,G,Espadachin_Cabeza_Universal,0
+1202,Aelucanth X,8,G,Artillero,0
+1203,Rhopessa X,8,G,Espadachin_Cabeza_Universal,0
+1204,Rhopessa X,8,G,Artillero,0
+1205,Vaik X,8,G,Espadachin_Cabeza_Universal,0
+1206,Vaik X,8,G,Artillero,0
+1207,Guardian Z,9,G,Espadachin_Cabeza_Universal,0
+1208,Guardian Z,9,G,Artillero,0
+1209,Helper Z,9,G,Espadachin_Cabeza_Universal,0
+1210,Healer Z,9,G,Artillero,0
+1211,Death Stench XR,8,G,Espadachin_Cabeza_Universal,0
+1212,Death Stench XR,8,G,Artillero,0
+1213,Makluva X,8,G,Espadachin_Cabeza_Universal,0
+1214,Makluva X,8,G,Artillero,0
+1215,Makluva Z,8,G,Espadachin_Cabeza_Universal,0
+1216,Makluva Z,8,G,Artillero,0
+1217,Melahoa X,8,G,Espadachin_Cabeza_Universal,0
+1218,Melahoa X,8,G,Artillero,0
+1219,Melahoa Z,8,G,Espadachin_Cabeza_Universal,0
+1220,Melahoa Z,8,G,Artillero,0
+1221,Derring X,8,G,Espadachin_Cabeza_Universal,0
+1222,Derring X,8,G,Artillero,0
+1223,GX Kita Star,8,G,Espadachin_Cabeza_Universal,0
+1224,GX Umi Ocean,8,G,Artillero,0
+1225,Grand Chaos,8,G,Espadachin_Cabeza_Universal,0
+1226,Grand Chaos,8,G,Artillero,0
+1227,Wisdom X,9,G,Espadachin_Cabeza_Universal,0
+1228,Wisdom X,9,G,Artillero,0
+1229,Cheerful X,9,G,Espadachin_Cabeza_Universal,0
+1230,Cheerful X,9,G,Artillero,0
+1231,Mariner X,8,G,Espadachin_Cabeza_Universal,0
+1232,Mariner X,8,G,Artillero,0
+1234,Metal Feet X,8,G,Artillero,0
+1236,Dark Metal Feet X,8,G,Artillero,0
+1238,Pink Metal Feet X,8,G,Artillero,0
+1240,Chrome Metal X,8,G,Artillero,0
+1241,Giaprey X,8,G,Espadachin_Cabeza_Universal,0
+1242,Giaprey X,8,G,Artillero,0
+1243,Garuga Mask X,8,G,Ambos,0
+1244,Dragonlord's Gaze X,9,G,Ambos,0
+1245,Caravaneer's Armlets X,9,G,Ambos,0
+1246,Cunning Specs X,8,G,Ambos,0
+1248,Maccao X,8,G,Artillero,0
+1250,Jaggi X,8,G,Artillero,0
+1251,Artian XR,8,G,Espadachin_Cabeza_Universal,0
+1252,Artian XR,8,G,Artillero,0
+1253,Dragon,10,G,Espadachin_Cabeza_Universal,0
+1254,Dragon,10,G,Artillero,0
+1255,Criminal,9,G,Espadachin_Cabeza_Universal,0
+1256,Criminal,9,G,Artillero,0
+1271,Garo,10,G,Espadachin_Cabeza_Universal,0
+1272,Garo,10,G,Artillero,0
+1273,Varia Suit,6,Alto,Espadachin_Cabeza_Universal,0
+1274,Varia Suit,6,Alto,Artillero,0
+1275,Zero Suit,6,Alto,Espadachin_Cabeza_Universal,0
+1276,Zero Suit,6,Alto,Artillero,0
+1277,Lodestar,7,Alto,Espadachin_Cabeza_Universal,0
+1278,Lodestar,7,Alto,Artillero,0
+1279,Hylian,10,G,Espadachin_Cabeza_Universal,0
+1280,Hylian,10,G,Artillero,0
+1281,Hiryu Sky,7,Alto,Espadachin_Cabeza_Universal,0
+1282,Hiryu Land,7,Alto,Artillero,0
+1284,XX Valstrax Jersey,9,G,Artillero,0
+1286,XX Diablos Jersey,9,G,Artillero,0
+90001,MHXX JP DLC (Promising),3,Bajo,Evento_MHXX_JP,1
+90002,MHXX JP DLC (Halcyon),3,Bajo,Evento_MHXX_JP,1
+90003,MHXX JP DLC (Lucid),3,Bajo,Evento_MHXX_JP,1
+90004,MHXX JP DLC (Dreamy),3,Bajo,Evento_MHXX_JP,1
+90005,MHXX JP DLC (Arcfire),3,Bajo,Evento_MHXX_JP,1
+90006,MHXX JP DLC (Bonfire),3,Bajo,Evento_MHXX_JP,1
+90007,MHXX JP DLC (Waka),3,Bajo,Evento_MHXX_JP,1
+90008,MHXX JP DLC (Wagaku),3,Bajo,Evento_MHXX_JP,1
+90009,MHXX JP DLC (Gudetama),3,Bajo,Evento_MHXX_JP,1
+90010,MHXX JP DLC (Blue),6,Alto,Evento_MHXX_JP,1
+90011,MHXX JP DLC (Star),6,Alto,Evento_MHXX_JP,1
+90012,MHXX JP DLC (Star),7,Alto,Evento_MHXX_JP,1
+90013,MHXX JP DLC (Promising),7,Alto,Evento_MHXX_JP,1
+90014,MHXX JP DLC (Halcyon),7,Alto,Evento_MHXX_JP,1
+90015,MHXX JP DLC (Lucid),7,Alto,Evento_MHXX_JP,1
+90016,MHXX JP DLC (Dreamy),7,Alto,Evento_MHXX_JP,1
+90017,MHXX JP DLC (Ruler),7,Alto,Evento_MHXX_JP,1
+90018,MHXX JP DLC (Ruler),7,Alto,Evento_MHXX_JP,1
+90019,MHXX JP DLC (Ruler),7,Alto,Evento_MHXX_JP,1
+90020,MHXX JP DLC (Ruler),7,Alto,Evento_MHXX_JP,1
+90021,MHXX JP DLC (Gudetama),4,Alto,Evento_MHXX_JP,1
+90022,MHXX JP DLC (Gon),8,G,Evento_MHXX_JP,1
+90023,MHXX JP DLC (Supreme),10,G,Evento_MHXX_JP,1
+90024,MHXX JP DLC (Supreme),10,G,Evento_MHXX_JP,1
+90025,MHXX JP DLC (Supreme),10,G,Evento_MHXX_JP,1
+90026,MHXX JP DLC (Supreme),10,G,Evento_MHXX_JP,1
+90027,MHXX JP DLC (Gon),8,G,Evento_MHXX_JP,1
+90028,MHXX JP DLC (Gon),8,G,Evento_MHXX_JP,1
+90029,MHXX JP DLC (Gon),8,G,Evento_MHXX_JP,1

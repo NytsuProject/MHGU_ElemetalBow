@@ -1,0 +1,726 @@
+id_joya,variante_receta,id_material,nombre_material_es,nombre_material_en,nombre_material_ja,cantidad
+2638,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2638,A,616,Colmillo de Ioprey,Ioprey Fang,イーオスの毒牙,2
+2639,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2639,A,622,Piel de Iodrome,Iodrome Hide,イーオスの大皮,2
+2639,A,450,Vesícula lanzagritos,Screamer Sac,鳴き袋,2
+2639,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2639,B,452,Vesícula tóxica,Toxin Sac,猛毒袋,1
+2640,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2640,A,540,Caparazón Bnahabra,Bnahabra Shell,飛甲虫の甲殻,2
+2641,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2641,A,612,Colmillo de Gendrome,Gendrome Fang,ゲネポスの大牙,2
+2641,A,537,Fluido de monstruo,Monster Fluid,モンスターの体液,2
+2641,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2641,B,613,Colmillo Gendrome+,Gendrome Fang+,ゲネポスの大尖牙,1
+2642,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2642,A,707,Pluma celeste,Azurefeather,夜鳥の羽鱗,2
+2643,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2643,A,713,Espolón de Malfestio,Malfestio Wingtalon,夜鳥の翼爪,1
+2643,A,527,Piel cálida,Warm Pelt,暖かい毛皮,2
+2643,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2643,B,720,Pluma dorada Malfestio,Malfestio Goldfeather,夜鳥の金羽,1
+2644,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2644,A,571,Colmillo wyv. pájaro,Bird Wyvern Fang,鳥竜種の牙,3
+2645,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2645,A,596,Piel de Velocidrome,Velocidrome Hide,ランポスの大皮,1
+2645,A,639,Piel de Arzuros,Arzuros Pelt,青熊獣の毛,2
+2645,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2645,B,597,Piel de Velocidrome+,Velocidrome Hide+,ランポスの大上皮,2
+2646,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2646,A,1178,Membrana de Rathian,Rathian Webbing,雌火竜の翼膜,1
+2646,A,660,Oreja de Lagombi,Lagombi Ear,白兎獣の耳,1
+2646,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2646,B,1379,Coraza de Tigrex,Tigrex Carapace,轟竜の堅殻,2
+2647,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2647,A,1558,Púa de Chameleos,Chameleos Spike,霞龍の尖角,2
+2647,A,1110,Piel Khezu curtida,Pearl Hide,真珠色の柔皮,1
+2648,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2648,A,1247,Garra de Zinogre,Zinogre Claw,雷狼竜の爪,1
+2648,A,325,Dragonita,Dragonite Ore,ドラグライト鉱石,2
+2649,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2649,A,1542,Membrana de Daora,Daora Webbing,鋼龍の翼膜,1
+2649,A,329,Carbalita,Carbalite Ore,カブレライト鉱石,3
+2650,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2650,A,925,Aceite de prado,Paddock Oil,カワズの油,1
+2651,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2651,A,923,Cráneo señorial,Dignified Skull,厳めしい頭骨,1
+2651,A,392,Escarabajo brillante,Shiny Beetle,キラビートル,2
+2652,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2652,A,532,Caparazón Rhenoplos,Rhenoplos Shell,草食竜の甲殻,2
+2653,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2653,A,662,Peto de Lagombi,Lagombi Plastron,白兎獣の腹甲,1
+2653,A,325,Dragonita,Dragonite Ore,ドラグライト鉱石,2
+2654,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2654,A,322,Cristal de hielo,Ice Crystal,氷結晶,3
+2655,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2655,A,527,Piel cálida,Warm Pelt,暖かい毛皮,3
+2656,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2656,A,1298,Piel de Gammoth+,Gammoth Pelt+,巨獣の剛毛,2
+2657,A,343,Orbe firme,Adamant Orb,金剛原珠,1
+2657,A,1299,Pelaje de Gammoth,Gammoth Fur,巨獣の豪剛毛,2
+2657,A,333,Cristal puro,Purecrystal,ピュアクリスタル,1
+2658,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2658,A,897,Coraza de Agnaktor,Agnaktor Carapace,炎戈竜の堅殻,2
+2659,A,343,Orbe firme,Adamant Orb,金剛原珠,1
+2659,A,898,Placa de Agnaktor,Agnaktor Cortex,炎戈竜の重殻,2
+2659,A,1167,Ala de Gravios,Gravios Wing,鎧竜の翼,1
+2660,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2660,A,278,Vid Felyne,Felvine,マタタビ,3
+2661,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2661,A,304,Semilla armadura,Adamant Seed,忍耐の種,2
+2661,A,34,Catalizador,Catalyst,増強剤,2
+2662,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2662,A,1449,Talón Gore Magala,Gore Magala Ripclaw,黒蝕竜の惨爪,1
+2663,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2663,A,1446,Ala Gore Magala+,Gore Magala Wing+,黒蝕竜の上暗翼,1
+2663,A,1440,Escama Gore Magala+,Gore Magala Scale+,黒蝕竜の上鱗,2
+2664,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2664,A,680,Trenza Volvidon,Volvi Rickrack,赤甲獣の蛇腹甲,1
+2665,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2665,A,675,Coraza de Volvidon,Volvidon Carapace,赤甲獣の堅殻,2
+2665,A,1074,Brazal de Brach+,Brach Ebonshell+,砕竜の堅黒曜甲,2
+2666,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2666,A,998,Garra de Ceanataur,Ceanataur Claw,鎌蟹の爪,1
+2667,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2667,A,586,Escama de Jaggi,Jaggi Scale,ジャギィの鱗,2
+2667,A,303,Semilla de poder,Might Seed,怪力の種,1
+2668,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2668,A,1232,Garra de Rath,Rath Wingtalon,火竜の翼爪,2
+2668,A,17,Droga demoníaca,Demondrug,鬼人薬,1
+2669,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2669,A,1235,Médula de Rath,Rath Medulla,火竜の延髄,1
+2669,A,18,Megadroga demon.,Mega Demondrug,鬼人薬グレート,2
+2670,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2670,A,977,Caparazón Hermitaur,Hermitaur Shell,盾蟹の甲殻,1
+2670,A,304,Semilla armadura,Adamant Seed,忍耐の種,2
+2671,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2671,A,1055,Peto de Uragaan,Uragaan Scute,爆鎚竜の耐熱殻,1
+2671,A,20,Piel de armadura,Armorskin,硬化薬,2
+2671,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2671,B,1015,Coraza de Seltas,Seltas Carapace,徹甲虫の堅殻,2
+2671,B,21,Piel de armadura+,Mega Armorskin,硬化薬グレート,2
+2672,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2672,A,559,Caparazón de Konchu,Konchu Shell,盾虫の甲殻,1
+2673,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2673,A,274,Hierba de fuego,Fire Herb,火薬草,5
+2674,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2674,A,460,Vesícula flamígera,Flame Sac,火炎袋,2
+2674,A,409,Hueso monstruo gran.,Monster Bone L,竜骨【大】,3
+2675,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2675,A,362,Caballa cuchillo,Whetfish,キレアジ,3
+2676,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2676,A,468,Vesícula acuosa,Aqua Sac,水袋,2
+2676,A,409,Hueso monstruo gran.,Monster Bone L,竜骨【大】,3
+2677,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2677,A,387,Bicho eléctrico,Thunderbug,雷光虫,3
+2678,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2678,A,463,Vesícula eléctrica,Electro Sac,電気袋,2
+2678,A,409,Hueso monstruo gran.,Monster Bone L,竜骨【大】,3
+2679,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2679,A,632,Piel de Giaprey,Giaprey Hide,ギアノスの皮,3
+2680,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2680,A,783,Pelo de Blangonga,Blangonga Whisker,雪獅子の髭,2
+2680,A,409,Hueso monstruo gran.,Monster Bone L,竜骨【大】,3
+2681,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2681,A,306,Baya antidragón,Dragonfell Berry,龍殺しの実,3
+2682,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2682,A,427,Hueso de dragón,Dragonbone Relic,いにしえの龍骨,1
+2682,A,414,Hueso afilado,Monster Keenbone,尖竜骨,2
+2683,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2683,A,1528,Piel de Kirin+,Kirin Hide+,キリンの上皮,1
+2684,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2684,A,1626,Cortacielos roto,Broken Skypiercer,砕けた天角,1
+2685,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2685,A,1172,Escama de Rathian,Rathian Scale,雌火竜の鱗,2
+2686,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2686,A,461,Vesícula infernal,Inferno Sac,爆炎袋,1
+2686,A,675,Coraza de Volvidon,Volvidon Carapace,赤甲獣の堅殻,2
+2687,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2687,A,839,Piel de esponja,Spongy Hide,海綿質の皮,2
+2688,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2688,A,1031,Extracto de S. Reina,S.Queen Extract,重甲エキス,1
+2688,A,813,Escama Plesioth+,Plesioth Scale+,水竜の上鱗,2
+2689,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2689,A,1109,Piel flácida,Flabby Hide,ブヨブヨした皮,2
+2690,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2690,A,464,Vesícula rayo,Thunder Sac,電撃袋,1
+2690,A,1239,Coraza de Zinogre,Zinogre Carapace,雷狼竜の堅殻,1
+2691,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2691,A,657,Piel de Lagombi,Lagombi Pelt,白兎獣の毛,2
+2692,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2692,A,466,Vesícula congelante,Freezer Sac,凍結袋,1
+2692,A,663,Peto de Lagombi+,Lagombi Plastron+,白兎獣の堅腹甲,2
+2693,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2693,A,1462,Escama impura,Defiled Scale,穢れた竜鱗,1
+2694,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2694,A,427,Hueso de dragón,Dragonbone Relic,いにしえの龍骨,2
+2694,A,1206,Coraza de Rathalos,Rathalos Carapace,火竜の堅殻,2
+2695,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2695,A,1532,Cola de Kirin rayo,Kirin Thundertail,キリンの雷尾,1
+2696,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2696,A,1680,Brazal br. Nakarkos,Nakarkos Arm Brace,骸龍の口腕甲,2
+2696,A,1253,Capar. eléc. Zinogre+,Zinogre Shocker+,雷狼竜の高電殻,1
+2697,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2697,A,542,Ala de Bnahabra,Bnahabra Wing,飛甲虫の羽,3
+2697,A,603,Colmillo de Genprey,Genprey Fang,ゲネポスの麻痺牙,3
+2697,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2697,B,541,Coraza de Bnahabra,Bnahabra Carapace,飛甲虫の堅殻,1
+2697,B,565,Cuero de Remobra+,Remobra Hide+,翼蛇竜の上皮,1
+2698,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2698,A,1113,Carne de Khezu,Pale Steak,アルビノの霜降り,1
+2698,A,538,Caldo de monstruo,Monster Broth,モンスターの濃汁,2
+2699,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2699,A,576,Escama Gran Maccao,Great Maccao Scale,跳狗竜の鱗,2
+2699,A,320,Machalita,Machalite Ore,マカライト鉱石,2
+2700,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2700,A,1671,Caparazón Nakarkos,Nakarkos Shell,骸棘殻,3
+2700,A,1359,Trozo cola Glavenus,Glavenus Tailpiece,斬竜の尾刃片,2
+2700,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2700,B,1352,Colmillo Glavenus+,Glavenus Fang+,斬竜の鋭牙,2
+2701,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2701,A,1520,Saliva de Deviljho,Deviljho Saliva,恐暴竜の唾液,2
+2701,A,1610,Mandíb. pala Ukanlos,Ukanlos Shoveljaw,崩竜の削顎,2
+2702,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2702,A,995,Pata de Ceanataur,Ceanataur Leg,鎌蟹の脚,1
+2702,A,1238,Caparazón de Zinogre,Zinogre Shell,雷狼竜の甲殻,1
+2702,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2702,B,551,Ala interior Vespoid,Vespoid Innerwing,ランゴスタの薄羽,1
+2703,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2703,A,1051,Coraza Uragaan,Uragaan Carapace,爆鎚竜の堅殻,2
+2703,A,996,Pata de Ceanataur+,Ceanataur Leg+,鎌蟹の堅脚,1
+2704,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2704,A,737,Ala de Garuga,Garuga Wing,黒狼鳥の翼,1
+2704,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2704,B,538,Caldo de monstruo,Monster Broth,モンスターの濃汁,1
+2705,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2705,A,731,Coraza de Garuga,Garuga Carapace,黒狼鳥の堅殻,2
+2705,A,1390,Fauces de Tigrex,Tigrex Maw,轟竜のアギト,1
+2706,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2706,A,1351,Colmillo Glavenus,Glavenus Fang,斬竜の牙,1
+2706,A,56,Piedra de afilar,Whetstone,砥石,5
+2707,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2707,A,1352,Colmillo Glavenus+,Glavenus Fang+,斬竜の鋭牙,2
+2707,A,1596,Colmillo de Akantor,Akantor Tallfang,覇竜の大牙,1
+2708,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2708,A,413,Hueso monstruo+,Monster Bone+,上竜骨,2
+2709,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2709,A,1594,Zarpa de Akantor,Akantor Hardclaw,覇竜の剛爪,1
+2710,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2710,A,1414,Cercenador Seregios,Seregios Sunderer,千刃竜の刀角,1
+2710,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2710,B,1417,Espolón de Seregios,Seregios Wingtalon,千刃竜の翼爪,1
+2711,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2711,A,1410,Cortador Seregios,Seregios Carver,千刃竜の刻爪,1
+2711,A,1128,Cuchilla Narga,Narga Razor,迅竜の鋭刃翼,1
+2712,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2712,A,1055,Peto de Uragaan,Uragaan Scute,爆鎚竜の耐熱殻,1
+2712,A,413,Hueso monstruo+,Monster Bone+,上竜骨,2
+2712,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2712,B,918,Garra Tetsucabra+,Tetsucabra Claw+,鬼蛙の尖爪,1
+2713,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2713,A,1051,Coraza Uragaan,Uragaan Carapace,爆鎚竜の堅殻,2
+2713,A,941,Piel de Zamtrios+,Zamtrios Hide+,化け鮫の上皮,2
+2714,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2714,A,371,Atún glotón,Glutton Tuna,大食いマグロ,2
+2714,A,545,Estómago de Altaroth,Altaroth Stomach,甲虫の腹袋,1
+2714,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2714,B,587,Escama de Jaggi+,Jaggi Scale+,ジャギィの上鱗,2
+2715,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2715,A,549,Coraza de Vespoid,Vespoid Carapace,ランゴスタの堅殻,2
+2715,A,546,Vesícula preciosa,Quality Stomach,上質な腹袋,2
+2716,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2716,A,728,Escama Garuga+,Garuga Scale+,黒狼鳥の上鱗,2
+2719,A,343,Orbe firme,Adamant Orb,金剛原珠,1
+2719,A,1405,Esclascama Seregios+,Seregios Slavescale+,千刃竜の斬刃鱗,2
+2719,A,327,Piedra ardiente,Allfire Stone,真紅蓮石,1
+2721,A,344,Orbe soberano,Sovereign Orb,明王原珠,1
+2721,A,1419,Arañadora Seregios+,Seregios Scraper+,千刃竜の斬翼爪,2
+2721,A,338,Cristal de ultralita,Ultimas Crystal,アルティマ結晶,2
+2722,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2722,A,325,Dragonita,Dragonite Ore,ドラグライト鉱石,3
+2723,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2723,A,1127,Ala cuchilla de Narga,Nargacuga Cutwing,迅竜の刃翼,2
+2723,A,324,Cristal ligero,Lightcrystal,ライトクリスタル,2
+2723,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2723,B,1110,Piel Khezu curtida,Pearl Hide,真珠色の柔皮,2
+2724,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2724,A,855,Caparazón de Nibels,Nibelsnarf Shell,潜口竜の甲殻,2
+2724,A,845,Garra Ludroth Real,R.Ludroth Claw,水獣の爪,1
+2724,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2724,B,915,Coraza de Tetsu,Tetsucabra Carapace,鬼蛙の堅殻,1
+2725,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2725,A,941,Piel de Zamtrios+,Zamtrios Hide+,化け鮫の上皮,2
+2725,A,1301,Coraza de Gammoth,Gammoth Carapace,巨獣の堅殻,2
+2726,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2726,A,411,Cráneo desconocido,Unknown Skull,なぞの頭骨,2
+2727,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2727,A,1469,Caparazón S. Magala,S.Magala Shell,天廻龍の甲殻,2
+2728,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2728,A,1470,Coraza Shag. Magala,S.Magala Carapace,天廻龍の堅殻,3
+2728,A,415,Hueso escudo,Monster Hardbone,堅竜骨,2
+2729,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2729,A,880,Cuerno Lagiacrus,Lagiacrus Horn,海竜の角,1
+2729,A,393,Hercudrome,Hercudrome,ドスヘラクレス,2
+2730,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2730,A,881,Cuerno de Lagiacrus+,Lagiacrus Horn+,海竜の尖角,1
+2730,A,396,Escarabajo raro,Rare Scarab,マレコガネ,2
+2731,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2731,A,324,Cristal ligero,Lightcrystal,ライトクリスタル,1
+2731,A,432,Colmillo de wyvern,Wyvern Fang,竜の牙,5
+2732,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2732,A,1324,Pelo violeta Mizuts.+,Mizutsune Purplefur+,泡狐竜の紫上毛,1
+2732,A,334,Fucium,Fucium Ore,ユニオン鉱石,2
+2733,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2733,A,1308,Pelo Gammoth rojo,Gammoth Redfur,巨獣の赤毛,1
+2733,A,325,Dragonita,Dragonite Ore,ドラグライト鉱石,3
+2734,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2734,A,1304,Colmillo Gammoth+,Gammoth Fang+,巨獣の堅牙,1
+2734,A,425,Hueso robusto,Stoutbone,堅牢な骨,3
+2735,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2735,A,408,Hueso monstruo med.,Monster Bone M,竜骨【中】,2
+2736,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2736,A,413,Hueso monstruo+,Monster Bone+,上竜骨,2
+2736,A,376,Cortacuello azul,Blue Cutthroat,イチノタチウオ,2
+2736,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2736,B,420,Hueso ave fino,Avian Finebone,上質な鳥竜骨,1
+2736,B,425,Hueso robusto,Stoutbone,堅牢な骨,1
+2737,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2737,A,325,Dragonita,Dragonite Ore,ドラグライト鉱石,2
+2738,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2738,A,858,Piel de Nibelsnarf,Nibelsnarf Hide,潜口竜の皮,2
+2739,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2739,A,1205,Caparazón Rathalos,Rathalos Shell,火竜の甲殻,2
+2740,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2740,A,1053,Mandíbula Uragaan,Uragaan Jaw,爆鎚竜の顎,1
+2741,A,343,Orbe firme,Adamant Orb,金剛原珠,1
+2741,A,927,Crema de prado,Paddock Cream,カワズの大殿油,2
+2741,A,1080,Baba misteriosa,Mystery Slime,なぞの粘菌,2
+2742,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2742,A,451,Vesícula veneno,Poison Sac,毒袋,1
+2743,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2743,A,454,Vesícula paralizante,Paralysis Sac,麻痺袋,1
+2744,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2744,A,1273,Caparazón Astalos+,Astalos Shell+,電竜の堅棘殻,1
+2744,A,455,Vesícula neural,Omniplegia Sac,強力麻痺袋,1
+2745,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2745,A,457,Vesícula somnífera,Sleep Sac,睡眠袋,1
+2746,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2746,A,544,Mandíbula Altaroth,Altaroth Jaw,甲虫の大顎,1
+2746,A,293,Nitroseta,Nitroshroom,ニトロダケ,5
+2747,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2747,A,1015,Coraza de Seltas,Seltas Carapace,徹甲虫の堅殻,1
+2747,A,1029,Media luna S. Reina,S.Queen Crescent,重甲虫の円月尾,1
+2748,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2748,A,537,Fluido de monstruo,Monster Fluid,モンスターの体液,2
+2748,A,385,Bicho amargo,Bitterbug,にが虫,5
+2749,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2749,A,1031,Extracto de S. Reina,S.Queen Extract,重甲エキス,1
+2749,A,849,Cresta Lud. Real+,R.Ludroth Crest+,高級なトサカ,1
+2750,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2750,A,845,Garra Ludroth Real,R.Ludroth Claw,水獣の爪,1
+2750,A,839,Piel de esponja,Spongy Hide,海綿質の皮,1
+2751,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2751,A,375,Cansanchoa,Wanchovy,シンドイワシ,2
+2751,A,409,Hueso monstruo gran.,Monster Bone L,竜骨【大】,1
+2752,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2752,A,1080,Baba misteriosa,Mystery Slime,なぞの粘菌,1
+2753,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2753,A,1386,Colmillo de Tigrex,Tigrex Fang,轟竜の牙,2
+2753,A,1247,Garra de Zinogre,Zinogre Claw,雷狼竜の爪,2
+2753,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2753,B,1235,Médula de Rath,Rath Medulla,火竜の延髄,1
+2754,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2754,A,1610,Mandíb. pala Ukanlos,Ukanlos Shoveljaw,崩竜の削顎,1
+2754,A,1594,Zarpa de Akantor,Akantor Hardclaw,覇竜の剛爪,2
+2755,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2755,A,1414,Cercenador Seregios,Seregios Sunderer,千刃竜の刀角,1
+2755,A,413,Hueso monstruo+,Monster Bone+,上竜骨,2
+2756,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2756,A,1410,Cortador Seregios,Seregios Carver,千刃竜の刻爪,1
+2756,A,1276,Membrana Astalos+,Astalos Membrane+,電竜の高電膜,2
+2757,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2757,A,1517,Cuero cabell. Devil,Deviljho Scalp,恐暴竜の頭殻,1
+2758,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2758,A,1643,Vesícula de Amatsu,Storm Vesicle,嵐気胞,1
+2758,A,440,Piedra de wyvern,Wyvern Gem,竜玉,1
+2759,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2759,A,1130,Colmillo Nargacuga,Nargacuga Fang,迅竜の牙,2
+2760,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2760,A,378,Besugo acorazado,Armored Bream,ヨロイシダイ,2
+2761,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2761,A,993,Coraza de Ceanataur,Ceanataur Carapace,鎌蟹の堅殻,2
+2761,A,541,Coraza de Bnahabra,Bnahabra Carapace,飛甲虫の堅殻,2
+2762,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2762,A,436,Colmillo afilado,Sharp Fang,とがった牙,2
+2762,A,318,Hierro,Iron Ore,鉄鉱石,1
+2763,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2763,A,1127,Ala cuchilla de Narga,Nargacuga Cutwing,迅竜の刃翼,1
+2763,A,713,Espolón de Malfestio,Malfestio Wingtalon,夜鳥の翼爪,2
+2763,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2763,B,714,Espolón de Malfestio+,Malfestio Wingtalon+,夜鳥の鋭翼爪,1
+2764,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2764,A,1598,Púa de Akantor,Akantor Spike,覇竜の大棘,1
+2764,A,955,Coraza de Najarala,Najarala Carapace,絞蛇竜の堅殻,2
+2765,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2765,A,1208,Membrana Rathalos,Rathalos Webbing,火竜の翼膜,1
+2765,A,1180,Púa de Rathian,Rathian Spike,雌火竜の棘,1
+2765,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2765,B,1203,Escama de Rathalos+,Rathalos Scale+,火竜の上鱗,2
+2766,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2766,A,1596,Colmillo de Akantor,Akantor Tallfang,覇竜の大牙,1
+2766,A,1226,Coraza Rathalos Plat.,S.Rathalos Carapace,銀火竜の堅殻,2
+2767,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2767,A,1270,Escama de Astalos+,Astalos Scale+,電竜の上鱗,2
+2768,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2768,A,1637,Garra de Amatsu+,Amatsu Claw+,嵐龍の鋭爪,1
+2768,A,1273,Caparazón Astalos+,Astalos Shell+,電竜の堅棘殻,3
+2769,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2769,A,403,Kumori tóxico,Toxic Kumori,毒クモリ,2
+2769,A,964,Colmillo de Najarala,Najarala Fang,絞蛇竜の牙,1
+2770,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2770,A,955,Coraza de Najarala,Najarala Carapace,絞蛇竜の堅殻,2
+2770,A,404,Gran Kumori tóxico,Large Toxic Kumori,オオ毒クモリ,2
+2771,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2771,A,1739,Tela siniestra,Sinister Cloth,禍々しい布,2
+2771,A,1281,Cresta de Astalos,Astalos Crest,電竜の冠甲,1
+2772,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2772,A,1537,Coraza de Daora,Daora Carapace,鋼龍の堅殻,2
+2772,A,1740,Tela oscura siniestra,Sinister Darkcloth,禍々しい闇布,2
+2773,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2773,A,1810,Ticket de leyenda,Legend Ticket,デンセツチケット,2
+2774,A,344,Orbe soberano,Sovereign Orb,明王原珠,1
+2774,A,1809,Ticket experto G,Expert Ticket G,タツジンチケットＧ,2
+2775,A,344,Orbe soberano,Sovereign Orb,明王原珠,1
+2775,A,1302,Placa de Gammoth,Gammoth Cortex,巨獣の重殻,1
+2775,A,402,Lumiposa,Flutterfly,マボロシチョウ,2
+2777,A,344,Orbe soberano,Sovereign Orb,明王原珠,1
+2777,A,1427,Espinazo de Diablos,Diablos Chine,角竜の重甲,2
+2777,A,717,Oreja suerte Malfestio,Malfestio Luckear,夜鳥の福耳,1
+2778,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2778,A,917,Garra de Tetsucabra,Tetsucabra Claw,鬼蛙の爪,1
+2778,A,855,Caparazón de Nibels,Nibelsnarf Shell,潜口竜の甲殻,2
+2778,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2778,B,1376,Escama de Tigrex+,Tigrex Scale+,轟竜の上鱗,2
+2779,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2779,A,1489,Colmillo de Rajang+,Rajang Fang+,金獅子の鋭牙,1
+2779,A,955,Coraza de Najarala,Najarala Carapace,絞蛇竜の堅殻,2
+2780,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2780,A,845,Garra Ludroth Real,R.Ludroth Claw,水獣の爪,1
+2780,A,16,Megazumo,Mega Dash Juice,強走薬グレート,2
+2780,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2780,B,698,Piel elástica+,Rubbery Hide+,ゴム質の上皮,2
+2781,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2781,A,1584,Polvo de Teostra,Teostra Powder,炎龍の塵粉,1
+2781,A,846,Garra Lud. Real+,R.Ludroth Claw+,水獣の鋭爪,2
+2782,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2782,A,691,Pico gigante,Giant Beak,巨大なクチバシ,1
+2782,A,617,Escama de Ioprey,Ioprey Scale,イーオスの鱗,2
+2782,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2782,B,686,Coraza de Kut-Ku,Kut-Ku Carapace,怪鳥の堅殻,1
+2782,B,398,Gran mosca cornuda,Great Hornfly,オオツノアゲハ,2
+2783,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2783,A,781,Colmillo Blangonga+,Blangonga Fang+,雪獅子の鋭牙,2
+2783,A,621,Piel de Ioprey+,Ioprey Hide+,イーオスの上皮,2
+2784,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2784,A,1238,Caparazón de Zinogre,Zinogre Shell,雷狼竜の甲殻,2
+2784,A,408,Hueso monstruo med.,Monster Bone M,竜骨【中】,2
+2784,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2784,B,533,Coraza Rhenoplos,Rhenoplos Carapace,草食竜の堅殻,2
+2784,B,1773,Mención de honor,Commendation,勇気の証,1
+2785,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2785,A,1248,Garra de Zinogre+,Zinogre Claw+,雷狼竜の尖爪,1
+2785,A,414,Hueso afilado,Monster Keenbone,尖竜骨,2
+2786,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2786,A,1248,Garra de Zinogre+,Zinogre Claw+,雷狼竜の尖爪,2
+2787,A,344,Orbe soberano,Sovereign Orb,明王原珠,1
+2787,A,1249,Zarpa de Zinogre,Zinogre Hardclaw,雷狼竜の剛爪,2
+2787,A,417,Hueso aplastante,Monster Slogbone,重竜骨,2
+2789,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2789,A,662,Peto de Lagombi,Lagombi Plastron,白兎獣の腹甲,2
+2789,A,399,Escaraposa,Butterfly Beetle,オオクワアゲハ,2
+2789,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2789,B,1329,Aleta de Mizutsune,Mizutsune Fin,泡狐竜の錦ヒレ,1
+2790,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2790,A,1330,Aleta de Mizutsune+,Mizutsune Fin+,泡狐竜の上錦ヒレ,1
+2790,A,658,Piel de Lagombi+,Lagombi Pelt+,白兎獣の剛毛,2
+2791,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2791,A,1125,Colaclavo Narga,Narga Tailspike,迅竜の尾棘,1
+2791,A,542,Ala de Bnahabra,Bnahabra Wing,飛甲虫の羽,2
+2791,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2791,B,551,Ala interior Vespoid,Vespoid Innerwing,ランゴスタの薄羽,2
+2791,B,1120,Pelo de Narga negro,Nargacuga Blackfur,迅竜の黒毛,2
+2792,A,343,Orbe firme,Adamant Orb,金剛原珠,1
+2792,A,585,Colapúa de Maccao,Maccao Tailspear,跳狗竜の重尾棘,3
+2792,A,543,Afiala de Bnahabra,Bnahabra Razorwing,飛甲虫の斬羽,2
+2793,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2793,A,1335,Espuma burbujas+,Bubblefoam+,泡立つ上滑液,2
+2793,A,978,Coraza de Hermitaur,Hermitaur Carapace,盾蟹の堅殻,2
+2794,A,344,Orbe soberano,Sovereign Orb,明王原珠,1
+2794,A,1336,Espuma burbujas pura,Distilled Bubblefoam,泡立つ濃滑液,2
+2794,A,979,Placa de Hermitaur,Hermitaur Cortex,盾蟹の重殻,2
+2795,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2795,A,977,Caparazón Hermitaur,Hermitaur Shell,盾蟹の甲殻,2
+2795,A,559,Caparazón de Konchu,Konchu Shell,盾虫の甲殻,2
+2796,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2796,A,877,Caparazón de choque,Shell Shocker,海竜の背電殻,2
+2796,A,1359,Trozo cola Glavenus,Glavenus Tailpiece,斬竜の尾刃片,2
+2796,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2796,B,897,Coraza de Agnaktor,Agnaktor Carapace,炎戈竜の堅殻,3
+2797,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2797,A,326,Piedra de fuego,Firestone,紅蓮石,2
+2798,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2798,A,872,Piel Lagiacrus+,Lagiacrus Hide+,海竜の上皮,2
+2798,A,335,Piedra de lava,Firecell Stone,獄炎石,2
+2799,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2799,A,409,Hueso monstruo gran.,Monster Bone L,竜骨【大】,2
+2799,A,534,Cuero cabell. Rheno,Rhenoplos Scalp,草食竜の頭殻,2
+2800,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2800,A,1300,Caparazón Gammoth,Gammoth Shell,巨獣の甲殻,2
+2800,A,398,Gran mosca cornuda,Great Hornfly,オオツノアゲハ,2
+2800,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2800,B,425,Hueso robusto,Stoutbone,堅牢な骨,2
+2801,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2801,A,760,Colmillo Bulldrome,Bulldrome Tusk,大猪の牙,1
+2801,A,408,Hueso monstruo med.,Monster Bone M,竜骨【中】,1
+2802,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2802,A,1050,Caparazón Uragaan,Uragaan Shell,爆鎚竜の甲殻,3
+2802,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2802,B,761,Colmillo Bulldrome+,Bulldrome Tusk+,大猪の大牙,3
+2803,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2803,A,450,Vesícula lanzagritos,Screamer Sac,鳴き袋,2
+2803,A,265,Cuerno atrayente,Field Horn,角笛,1
+2804,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2804,A,368,Pez frágil,Scatterfish,カクサンデメキン,2
+2804,A,460,Vesícula flamígera,Flame Sac,火炎袋,2
+2805,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2805,A,328,Roca de lava,Lava Nugget,溶岩塊,1
+2805,A,1300,Caparazón Gammoth,Gammoth Shell,巨獣の甲殻,2
+2805,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2805,B,1019,Cuerno de Seltas+,Seltas Horn+,徹甲虫の尖角,1
+2806,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2806,A,1101,Cajacola Duram+,Duram Tailcase+,尾槌竜の堅尾甲,2
+2806,A,1021,Coraza de S. Reina,S.Queen Carapace,重甲虫の堅殻,2
+2807,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2807,A,90,Bomba barril gr.+,Barrel Bomb L+,大タル爆弾Ｇ,2
+2807,A,596,Piel de Velocidrome,Velocidrome Hide,ランポスの大皮,1
+2808,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2808,A,1244,Cuerno de Zinogre,Zinogre Horn,雷狼竜の角,2
+2808,A,1458,Sensor Gore Magala,Gore Magala Feeler,黒蝕竜の触角,1
+2808,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2808,B,1245,Cuerno de Zinogre+,Zinogre Horn+,雷狼竜の尖角,1
+2809,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2809,A,1635,Cuerno de Amatsu,Amatsu Horn,嵐龍の角,1
+2809,A,1242,Electropelo Zinogre,Zinogre Electrofur,雷狼竜の高電毛,2
+2810,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2810,A,1076,Cráneo de Brach,Brach Scalp,砕竜の頭殻,1
+2810,A,1383,Garra de Tigrex,Tigrex Claw,轟竜の爪,1
+2811,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2811,A,1084,Pata de Brachydios,Brach Pounder,砕竜の剛拳,1
+2811,A,1598,Púa de Akantor,Akantor Spike,覇竜の大棘,1
+2812,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2812,A,1483,Cuerno Shag. Magala,S.Magala Horn,天廻龍の角,1
+2812,A,1469,Caparazón S. Magala,S.Magala Shell,天廻龍の甲殻,2
+2813,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2813,A,1476,Caricia Shag. Magala,S.Magala Caress+,天廻龍の鋭浄爪,1
+2813,A,1612,Aleta de Ukanlos+,Ukanlos Fin+,崩竜の上ヒレ,1
+2814,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2814,A,1682,Colmillo Nakarkos,Nakarkos Fang,骸龍の喰砕牙,1
+2814,A,1678,Piel de Nakarkos,Nakarkos Hide,骸龍の青斑皮,2
+2815,A,344,Orbe soberano,Sovereign Orb,明王原珠,1
+2815,A,1670,Gran carcasa Nakarkos,Heavy Nakarkos Husk,重骸体殻,2
+2815,A,1684,Gran jibión de Nakarkos,Lrg Nakarkos Cuttlebone,骸龍の烏賊巨骨,2
+2816,A,344,Orbe soberano,Sovereign Orb,明王原珠,1
+2816,A,1693,Placa de Valstrax,Valstrax Cortex,天彗龍の重殻,2
+2816,A,428,Artefacto hueso dragón,Dragonbone Artifact,いにしえの巨龍骨,2
+2818,A,344,Orbe soberano,Sovereign Orb,明王原珠,1
+2818,A,1695,Zarpa de Valstrax,Valstrax Hardclaw,天彗龍の剛爪,2
+2818,A,1513,Colmillo duro Deviljho,Deviljho Hardfang,恐暴竜の重牙,1
+2819,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2819,A,973,Cuerno carm. podrido,Decayed Crimson Horn,朽ちた真紅の角,1
+2820,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2820,A,943,Escama de Zamtrios+,Zamtrios Scale+,化け鮫の上鱗,3
+2820,A,661,Oreja de Lagombi+,Lagombi Ear+,白兎獣の大耳,1
+2821,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2821,A,311,Supercalabazón,Bumblepumpkin,ペピポパンプキン,2
+2822,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2822,A,945,Aleta de Zamtrios+,Zamtrios Fin+,化け鮫の上ヒレ,1
+2822,A,734,Oreja larga Garuga,Garuga Auricle,黒狼鳥の地獄耳,1
+2823,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2823,A,1668,Carcasa Nakarkos,Nakarkos Husk,骸体殻,1
+2823,A,1674,Cráneo de Nakarkos,Nakarkos Skull,骸頭骨,1
+2824,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2824,A,1669,Carcasa Nakarkos+,Nakarkos Husk+,堅骸体殻,2
+2824,A,1672,Caparazón Nakarkos+,Nakarkos Shell+,尖骸棘殻,2
+2825,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2825,A,554,Coraza de Hornetaur,Hornetaur Carapace,カンタロスの堅殻,2
+2825,A,396,Escarabajo raro,Rare Scarab,マレコガネ,2
+2826,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2826,A,1517,Cuero cabell. Devil,Deviljho Scalp,恐暴竜の頭殻,1
+2826,A,1361,Bolsa solar,Solar Bursa,赤熱した紅焔嚢,1
+2827,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2827,A,1491,Piel Rajang negro,Rajang Blackfur,金獅子の黒毛,2
+2827,A,1489,Colmillo de Rajang+,Rajang Fang+,金獅子の鋭牙,1
+2828,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2828,A,1500,Nervio de Rajang,Rajang Nerve,金獅子の闘魂,1
+2828,A,1487,Cuerno de Rajang,Rajang Horn+,金獅子の尖角,2
+2829,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2829,A,523,Cuerno de Moofah,Moofah Horn,雲羊鹿の角,2
+2830,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2830,A,1797,Ticket camarada,Palico Ticket,オトモチケット,2
+2830,A,1783,Sello huella,Pawprint Stamp,肉球のスタンプ,2
+2831,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2831,A,1797,Ticket camarada,Palico Ticket,オトモチケット,3
+2831,A,580,Piel Gran Maccao+,Great Maccao Hide+,跳狗竜の上赤皮,2
+2832,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2832,A,1797,Ticket camarada,Palico Ticket,オトモチケット,3
+2832,A,34,Catalizador,Catalyst,増強剤,2
+2833,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2833,A,1797,Ticket camarada,Palico Ticket,オトモチケット,4
+2833,A,592,Escama Velociprey+,Velociprey Scale+,ランポスの上鱗,2
+2834,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2834,A,791,Hueso grande Kecha,Kecha Grandbone,奇猿狐の堅長骨,1
+2834,A,1017,Ala interior Seltas,Seltas Innerwing,徹甲虫の薄羽,1
+2835,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2835,A,666,Garra de Lagombi+,Lagombi Frozenclaw,白兎獣の凍爪,1
+2835,A,789,Piel de Kecha+,Kecha Pelt+,奇猿狐の剛毛,2
+2836,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2836,A,443,Sangre dragón pura,Pure Dragon Blood,古龍の浄血,1
+2836,A,1224,Escama Rath Plat.+,S.Rathalos Scale+,銀火竜の上鱗,2
+2837,A,343,Orbe firme,Adamant Orb,金剛原珠,1
+2837,A,1705,Fluido dragón carmesí,Shimmering Dragonfluid,赫い龍液,2
+2837,A,419,Gr. hueso dragón an.,Lrg ElderDragon Bone,太古龍骨,2
+2838,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2838,A,1178,Membrana de Rathian,Rathian Webbing,雌火竜の翼膜,2
+2841,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2841,A,33,Bebida de caza,Hunter's Drink,狩技ドリンク,2
+2842,A,344,Orbe soberano,Sovereign Orb,明王原珠,1
+2842,A,33,Bebida de caza,Hunter's Drink,狩技ドリンク,2
+2842,A,430,Hueso irreg. robusto,Irregular Stoutbone,異形の堅骨,2
+2844,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2844,A,718,Pluma cola Malfestio,Malfestio Tailfeather,夜鳥の尾羽,1
+2845,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2845,A,521,Pluma de Gargwa,Gargwa Feather,丸鳥の羽,2
+2845,A,8,Prismáticos,Binoculars,双眼鏡,1
+2846,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2846,A,363,Pez sushi,Sushifish,サシミウオ,1
+2846,A,45,Carne cruda,Raw Meat,生肉,2
+2847,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2847,A,471,Extracto de poder,Dash Extract,狂走エキス,1
+2848,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2848,A,1175,Caparazón de Rathian,Rathian Shell,雌火竜の甲殻,2
+2849,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2849,A,1196,Coraza Rathian Dor.,G.Rathian Carapace,金火竜の堅殻,2
+2849,A,1774,Mención de honor G,Commendation G,勇気の証Ｇ,1
+2850,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2850,A,1209,Ala de Rathalos,Rathalos Wing,火竜の翼,1
+2850,A,1355,Pirocapar. Glavenus+,Glavenus Pyroshell+,斬竜の焔状殻,1
+2851,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2851,A,1226,Coraza Rathalos Plat.,S.Rathalos Carapace,銀火竜の堅殻,3
+2851,A,1196,Coraza Rathian Dor.,G.Rathian Carapace,金火竜の堅殻,3
+2852,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2852,A,1109,Piel flácida,Flabby Hide,ブヨブヨした皮,2
+2852,A,526,Cuerno de Kelbi,Kelbi Horn,ケルビの角,2
+2853,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2853,A,1181,Púa de Rathian+,Rathian Spike+,雌火竜の上棘,1
+2853,A,29,Poción antigua,Ancient Potion,いにしえの秘薬,1
+2854,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2854,A,589,Piel de Jaggi,Jaggi Hide,ジャギィの皮,2
+2855,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2855,A,685,Caparazón de Kut-Ku,Kut-Ku Shell,怪鳥の甲殻,1
+2855,A,472,Extracto pálido,Pale Extract,アルビノエキス,2
+2855,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2855,B,626,Esc. violeta Iodrome+,Iodrome Violet Scale+,イーオスの上紫鱗,2
+2856,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2856,A,564,Cuero de Remobra,Remobra Hide,翼蛇竜の皮,1
+2857,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2857,A,693,Membrana de Kut-Ku,Kut-Ku Webbing,怪鳥の翼膜,1
+2857,B,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2857,B,1797,Ticket camarada,Palico Ticket,オトモチケット,1
+2857,B,374,Pececito dorado,Small Goldenfish,小金魚,2
+2858,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2858,A,689,Oreja larga Kut-Ku,Kut-Ku Auricle,怪鳥の地獄耳,1
+2858,A,31,Polvo de vida,Lifepowder,生命の粉塵,2
+2859,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2859,A,392,Escarabajo brillante,Shiny Beetle,キラビートル,1
+2859,A,50,Filete al punto,Well-done Steak,こんがり肉,1
+2860,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2860,A,424,Hueso descomunal,Jumbo Bone,大きな骨,1
+2861,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2861,A,858,Piel de Nibelsnarf,Nibelsnarf Hide,潜口竜の皮,2
+2861,A,642,Caparazón Arzuros,Arzuros Shell,青熊獣の甲殻,2
+2861,B,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2861,B,941,Piel de Zamtrios+,Zamtrios Hide+,化け鮫の上皮,1
+2862,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2862,A,1512,Colmillo de Deviljho,Deviljho Tallfang,恐暴竜の大牙,2
+2862,A,1387,Colmillo de Tigrex+,Tigrex Fang+,轟竜の鋭牙,2
+2863,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2863,A,808,Aleta de Cephalos+,Cephalos Fin+,砂竜の上ヒレ,1
+2863,A,433,Garra de wyvern,Wyvern Claw,竜の爪,3
+2864,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2864,A,1386,Colmillo de Tigrex,Tigrex Fang,轟竜の牙,2
+2865,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2865,A,1517,Cuero cabell. Devil,Deviljho Scalp,恐暴竜の頭殻,1
+2865,A,925,Aceite de prado,Paddock Oil,カワズの油,1
+2866,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2866,A,425,Hueso robusto,Stoutbone,堅牢な骨,3
+2866,A,298,Hongo dragón,Dragon Toadstool,マンドラゴラ,2
+2867,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2867,A,272,Hierba,Herb,薬草,5
+2868,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2868,A,1,Libro combos 1,Book of Combos 1,調合書①入門編,1
+2868,A,521,Pluma de Gargwa,Gargwa Feather,丸鳥の羽,1
+2869,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2869,A,374,Pececito dorado,Small Goldenfish,小金魚,2
+2870,A,340,Joya de Akito,Sunspire Jewel,陽翔原珠,1
+2870,A,858,Piel de Nibelsnarf,Nibelsnarf Hide,潜口竜の皮,1
+2870,A,84,Trampa choque,Shock Trap,シビレ罠,1
+2871,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2871,A,311,Supercalabazón,Bumblepumpkin,ペピポパンプキン,2
+2872,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2872,A,645,Brazal Arzuros,Arzuros Brace,青熊獣の腕甲,1
+2873,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2873,A,646,Brazal Arzuros+,Arzuros Brace+,青熊獣の堅腕甲,1
+2874,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2874,A,332,Cristal nova,Novacrystal,ノヴァクリスタル,1
+2874,A,1236,Elixir de Rath,Rath Gleam,火竜の煌液,1
+2875,A,344,Orbe soberano,Sovereign Orb,明王原珠,1
+2875,A,333,Cristal puro,Purecrystal,ピュアクリスタル,1
+2875,A,1085,Pata Brachydios+,Brach Pounder+,砕竜の剛鉄拳,1
+2876,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2876,A,318,Hierro,Iron Ore,鉄鉱石,2
+2877,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2877,A,438,Gema wyvern pájaro,Bird Wyvern Gem,鳥竜玉,1
+2877,A,446,Huevo de plata,Silver Egg,銀のたまご,2
+2878,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2878,A,1198,Púa Rathian Dorada+,G.Rathian Spike+,金火竜の上棘,2
+2878,A,447,Huevo de oro,Golden Egg,金のたまご,2
+2879,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2879,A,1509,Piel de Deviljho,Deviljho Hide,恐暴竜の黒皮,1
+2880,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2880,A,1622,Membrana de Alatreon,Alatreon Webbing,煌黒龍の翼膜,3
+2880,A,1637,Garra de Amatsu+,Amatsu Claw+,嵐龍の鋭爪,3
+2881,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2881,A,1773,Mención de honor,Commendation,勇気の証,1
+2881,A,1241,Electropiel Zinogre,Zinogre Shockfur,雷狼竜の帯電毛,1
+2882,A,342,Joya lapislázuli,Lazurite Jewel,瑠璃原珠,1
+2882,A,1774,Mención de honor G,Commendation G,勇気の証Ｇ,2
+2882,A,1581,Garra de Teostra+,Teostra Claw+,炎龍の尖爪,2
+2883,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2883,A,1785,Ticket de Bherna,Bherna Ticket,ベルナチケット,1
+2883,A,576,Escama Gran Maccao,Great Maccao Scale,跳狗竜の鱗,2
+2884,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2884,A,1787,Ticket de Kokoto,Kokoto Ticket,ココットチケット,1
+2884,A,682,Escama de Kut-Ku,Kut-Ku Scale,怪鳥の鱗,2
+2885,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2885,A,1789,Ticket Pokke,Pokke Ticket,ポッケチケット,1
+2885,A,320,Machalita,Machalite Ore,マカライト鉱石,2
+2886,A,339,Joya de Suiko,Aquaglow Jewel,水光原珠,1
+2886,A,1791,Ticket de Yukumo,Yukumo Ticket,ユクモチケット,1
+2886,A,639,Piel de Arzuros,Arzuros Pelt,青熊獣の毛,2
+2887,A,341,Joya campo batalla,Bloodrun Jewel,修羅原珠,1
+2887,A,1795,Ticket Flotatorio,Soaratorium Ticket,龍識船チケット,1
+2887,A,1080,Baba misteriosa,Mystery Slime,なぞの粘菌,1
+2888,A,343,Orbe firme,Adamant Orb,金剛原珠,1
+2888,A,1796,Ticket taberna,Pub Ticket,酒場チケット,1
+2888,A,1189,Escama R. Maldita+,Dreadqueen Scale+,紫毒姫の上鱗,1
