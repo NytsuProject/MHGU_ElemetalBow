@@ -50,7 +50,7 @@ Todos los arcos con Fuego, Agua, Hielo, Trueno o Dragón y cuya tercera carga se
 
 El multiplicador de elemento se decide una vez usando la última mejora y se aplica a todos los niveles de esa rama. Así, la progresión no cambia de regla entre niveles.
 
-Los valores finales se redondean al entero más cercano. La afinidad, defensa, ranuras y niveles de carga se conservan en este pase.
+Los valores finales se redondean al entero más cercano (mitades hacia arriba). La afinidad, defensa, ranuras y niveles de carga se conservan en este pase.
 
 El corte de raw es deliberadamente mayor que en la propuesta anterior. El arco elemental ya no debe conservar suficiente raw como para ser una alternativa competitiva en una build que ignora el elemento. El aumento elemental también es mayor, sobre todo en armas cuyo elemento original era bajo.
 
@@ -121,7 +121,7 @@ La cuarta carga cambia de tipo para coincidir con la tercera; su nivel se conser
 
 | Elemento | Arco | Antes raw/elem | Después raw/elem | Cuarta carga antes → después |
 |---|---|---:|---:|---|
-| Fuego | Rubescent Saule | 300 / 22 | **210 / 38** | Pierce 4 → Pierce 4 |
+| Fuego | Rubescent Saule | 300 / 22 | **210 / 39** | Pierce 4 → Pierce 4 |
 | Agua | Drothdymion | 300 / 24 | **210 / 42** | Pierce 4 → Pierce 4 |
 | Hielo | Altheos Incanonis | 280 / 26 | **196 / 46** | Rapid 3 → Pierce 3 |
 | Trueno | Arko Du (Y) | 260 / 34 | **182 / 51** | Pierce 4 → Pierce 4 |
