@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "stage": "Bajo_rango_proxy",
+  "family": "Rapid",
+  "status": "partial_candidate_not_approved",
+  "parameters": {
+    "rawFactor": 1.1,
+    "elementOffset": 0.1
+  },
+  "objectiveScore": 0.895914,
+  "metrics": {
+    "totalRows": 8,
+    "favorableRows": 8,
+    "excludedNonFavorableRows": 0,
+    "wins": 8,
+    "losses": 0,
+    "meanPct": 16.8552,
+    "medianPct": 13.4271,
+    "p10Pct": 5.7828,
+    "minimumPct": 5.7592,
+    "maximumPct": 39.1184,
+    "band": {
+      "clara": {
+        "n": 3,
+        "medianPct": 7.0213,
+        "meanPct": 15.0521,
+        "minimumPct": 5.7929,
+        "maximumPct": 32.342,
+        "targetLow": 10.0,
+        "targetHigh": 20.0,
+        "medianInRange": false
+      },
+      "muy_alta": {
+        "n": 5,
+        "medianPct": 17.9536,
+        "meanPct": 17.9371,
+        "minimumPct": 5.7592,
+        "maximumPct": 39.1184,
+        "targetLow": 15.0,
+        "targetHigh": 25.0,
+        "medianInRange": true
+      }
+    },
+    "profileMedians": {
+      "Rapid/Agua": 35.7302,
+      "Rapid/Fuego": 6.3902,
+      "Rapid/Hielo": 17.9536,
+      "Rapid/Trueno": 7.3467
+    },
+    "bandMediansInRange": false,
+    "p10Nonnegative": true,
+    "meetsCoreCriteria": false
+  },
+  "atSearchBoundary": true,
+  "selectionNote": "Best grid candidate has no losses and nonnegative p10, but one or more band medians are outside their targets.",
+  "calibrationPairCount": 4,
+  "calibrationMonsterIds": [
+    40,
+    65,
+    96,
+    113
+  ],
+  "profiles": [
+    "Rapid/Agua",
+    "Rapid/Fuego",
+    "Rapid/Hielo",
+    "Rapid/Trueno"
+  ],
+  "equivalenceStatus": "all_not_equivalent",
+  "config": {
+    "rawFactor": 0.7,
+    "elementOffset": 0.0,
+    "powerShotElement": 1.1,
+    "shotUpElement": 1.05,
+    "retypeC4": true,
+    "elementCoatingCapacity": 20,
+    "elementCoating1Multiplier": 1.35,
+    "elementCoating2Multiplier": 1.5,
+    "allowRawReferenceChanges": false,
+    "byStageFamily": {
+      "Bajo_rango_proxy/Rapid": {
+        "rawFactor": 1.1,
+        "elementOffset": 0.1
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "stage": "Alto_rango_proxy",
+  "family": "Spread",
+  "status": "calibrated_experimental_not_approved",
+  "parameters": {
+    "rawFactor": 1.0,
+    "elementOffset": 0.0
+  },
+  "objectiveScore": 0.0,
+  "metrics": {
+    "totalRows": 2,
+    "favorableRows": 2,
+    "excludedNonFavorableRows": 0,
+    "wins": 2,
+    "losses": 0,
+    "meanPct": 16.9569,
+    "medianPct": 16.9569,
+    "p10Pct": 16.9569,
+    "minimumPct": 16.9569,
+    "maximumPct": 16.9569,
+    "band": {
+      "muy_alta": {
+        "n": 2,
+        "medianPct": 16.9569,
+        "meanPct": 16.9569,
+        "minimumPct": 16.9569,
+        "maximumPct": 16.9569,
+        "targetLow": 15.0,
+        "targetHigh": 25.0,
+        "medianInRange": true
+      }
+    },
+    "profileMedians": {
+      "Spread/Hielo": 16.9569
+    },
+    "bandMediansInRange": true,
+    "p10Nonnegative": true,
+    "meetsCoreCriteria": true
+  },
+  "calibrationPairCount": 1,
+  "calibrationMonsterIds": [
+    113
+  ],
+  "profiles": [
+    "Spread/Hielo"
+  ],
+  "equivalenceStatus": "all_not_equivalent",
+  "config": {
+    "rawFactor": 0.7,
+    "elementOffset": 0.0,
+    "powerShotElement": 1.1,
+    "shotUpElement": 1.05,
+    "retypeC4": true,
+    "elementCoatingCapacity": 20,
+    "elementCoating1Multiplier": 1.35,
+    "elementCoating2Multiplier": 1.5,
+    "allowRawReferenceChanges": false,
+    "byStageFamily": {
+      "Alto_rango_proxy/Spread": {
+        "rawFactor": 1.0,
+        "elementOffset": 0.0
+      }
+    }
+  }
+}
