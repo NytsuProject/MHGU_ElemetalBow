@@ -135,18 +135,18 @@ La cobertura deseada a largo plazo es una matriz de **5 elementos × 4 tipos de 
 
 Prioridades de cobertura detectadas en el baseline:
 
-- Dar más opciones de agua y trueno para Spread/Heavy.
-- Dar más opciones de dragón para Pierce.
-- Mantener opciones de fuego para Heavy y Pierce sin que todo el valor recaiga en Rapid.
-- No concentrar los arcos raw buenos únicamente en Rapid/Pierce.
-- Considerar las cargas 3 y 4, Load Up, afinidad, slots y recubrimientos antes de elegir el representante de cada combinación.
+- Aumentar la variedad elemental de Heavy: no hay Heavy/Trueno y solo hay una rama Heavy para Agua, Hielo y Dragón.
+- Añadir más alternativas Pierce/Agua, que actualmente cuenta con una sola rama.
+- Mantener buenas rutas elementales para Rapid y Spread, que ya tienen una cobertura más amplia.
+- No concentrar los arcos raw buenos únicamente en Rapid/Pierce; los cuatro tipos deben conservar opciones raw.
+- Considerar la progresión completa, afinidad, slots y recubrimientos antes de elegir los representantes de cada combinación.
 
-No se forzará que todas las armas tengan cuatro cargas distintas ni que todos los arcos ofrezcan el mismo patrón. Queremos variedad funcional, no uniformidad.
+La identidad se define por la tercera carga. La cuarta carga no será una familia diferente: si existe, tendrá el mismo tipo que la tercera y podrá conservar un nivel de carga superior. Queremos variedad entre arcos, no cambios de especialidad dentro de un mismo arco al activar Load Up.
 
 
 ### Huecos prioritarios de cobertura detectados
 
-El inventario del cuarto disparo de cada rama no registra ninguna combinación Spread/Fuego ni Heavy/Trueno. Agua/Heavy aparece una vez y Dragón/Pierce una vez. La primera selección de armas para modificar debe priorizar estas brechas antes de aumentar estadísticas a familias que ya tienen varias opciones.
+El inventario por identidad de tercera carga no registra Heavy/Trueno; Pierce/Agua aparece una vez y Heavy/Agua, Heavy/Hielo y Heavy/Dragón aparecen una vez cada una. Spread/Fuego sí tiene cuatro ramas, por lo que no debe tratarse como un hueco. La primera selección debe priorizar Heavy y Pierce/Agua antes de aumentar estadísticas a familias que ya tienen varias opciones.
 
 Como precedente de implementación, el mod comunitario [MHGU-Rebalanced-Mod](https://github.com/Potobc/MHGU-Rebalanced-Mod) también subió la capacidad de Element Coating de 20 a 50 y redistribuyó accesos a recubrimientos en arcos elementales. La propuesta de este repositorio toma ese cambio como referencia técnica, pero conserva sus propias reglas de especialización raw/elemento y su objetivo de evitar una ventaja global del arco.
 
