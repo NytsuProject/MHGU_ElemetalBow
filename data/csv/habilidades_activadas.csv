@@ -1,0 +1,327 @@
+id_habilidad,id_arbol,puntos_requeridos,nombre_es,nombre_kiranico_es,nombre_en,nombre_ja,descripcion_es,descripcion_en,es_compuesta,efectos_compuestos_es
+1,1,10,Anula veneno,Anula veneno,Negate Poison,毒耐性,Reduce el efecto del veneno mortal y anula totalmente otros venenos menores.,Weakens the effects of Deadly Poison and completely prevents lesser Poisons.,0,
+2,1,-10,Doble veneno,Doble veneno,Double Poison,毒倍加,Duplica el daño recibido por veneno.,Doubles the damage received from Poison.,0,
+3,2,10,Anula parálisis,Anula parálisis,Negate Paralysis,麻痺無効,Previene la parálisis.,Prevents Paralysis.,0,
+4,2,-10,Doble parálisis,Doble parálisis,Double Paralysis,麻痺倍加,Dobla la duración de la parálisis.,Doubles the duration of Paralysis.,0,
+5,3,10,Anula sueño,Anula sueño,Negate Sleep,睡眠無効,Previene el sueño.,Prevents Sleep.,0,
+6,3,-10,Doble sueño,Doble sueño,Double Sleep,睡眠倍加,Dobla la duración del sueño.,Doubles the duration of Sleep.,0,
+7,4,15,Anula aturdimiento,Anula aturdimien.,Negate Stun,気絶無効,Previene el aturdimiento.,Prevents Stun.,0,
+8,4,10,Mitad aturdimiento,Mitad aturdimien.,Halve Stun,気絶確率半減,Reduce la probabilidad de ser aturdido un 50%.,Reduces the likelihood of being Stunned by 50%.,0,
+9,4,-10,Doble aturdimiento,Doble aturdimien.,Double Stun,気絶倍加,Dificulta la recuperación tras ser aturdido.,Makes it harder to recover from being Stunned.,0,
+10,5,15,Tapones +2,Tapones +2,HG Earplugs,高級耳栓,Anula el efecto de todos los rugidos de monstruos grandes.,Negates the effects of all large monsters' roars.,0,
+11,5,10,Tapones +1,Tapones +1,Earplugs,耳栓,Anula el efecto del rugido de algunos monstruos grandes.,Negates the effects of some large monsters' roars.,0,
+12,6,15,Resist. viento +2,Resist. viento +2,Windproof (Hi),風圧【大】無効,Anula la presión del viento de casi todos los monstruos.,Negates Wind Pressure from almost all monsters.,0,
+13,6,10,Resist. viento +1,Resist. viento +1,Windproof (Lo),風圧【小】無効,Reduce casi toda la presión del viento.,Lessens almost all Wind Pressure.,0,
+14,7,10,Resist. temblores,Resist. temblores,Tremor Res,耐震,Impide que los temblores provocados por monstruos grandes te hagan tambalear.,Prevents staggering from tremors created by large monsters.,0,
+15,8,10,Anula inmovilizac.,Anula inmovilizac.,Negate Bind,だるま無効,Anula los efectos de estados de atrapamiento como muñeco de nieve y burbujas.,Negates the effects of Bind statuses such as Snowman and bubbles that impede movement.,0,
+16,9,10,Anula el calor,Anula el calor,Heat Cancel,暑さ無効,Anula el daño provocado por calor y lava.,Negates the damage incurred from heat and lava.,0,
+17,9,-10,Aumentar calor,Aumentar calor,Heat Surge,暑さ倍加,Incrementa la salud que se pierde debido a calor.,Increases the amount of Health lost due to heat.,0,
+18,10,10,Anula el frío,Anula el frío,Cold Cancel,寒さ無効,Anula todo el frío.,Negates all cold.,0,
+19,10,-10,Aumentar frío,Aumentar frío,Cold Surge,寒さ倍加,Aumenta la velocidad a la que se agota la resistencia máxima por frío.,Increases the speed at which your maximum Stamina depletes from cold.,0,
+20,11,10,Cazador polar,Cazador polar,Polar Hunter,北風の狩人,Da energía en climas fríos. Si tomas una bebida fría...,Powers you up in the cold. If you drink a Cool Drink...,1,Anula el frío
+21,12,10,Cazador tropical,Cazador tropical,Tropic Hunter,南風の狩人,Da energía en climas áridos. Si tomas una bebida caliente...,Powers you up in the heat. If you drink a Hot Drink...,1,Anula el calor
+22,13,10,Antirrobo,Antirrobo,Anti-Theft,盗み無効,Previene el robo de objetos.,Prevents item theft.,0,
+23,14,10,Piel de hierro,Piel de hierro,Iron Skin,鉄面皮,Anula los efectos de defensa reducida.,Negates the effects of Defense Down.,0,
+24,15,10,Antivirus,Antivirus,Antivirus,無我の境地,Dificulta entrar en estado colérico y potencia la recuperación.,Makes it harder to become Frenzied and enhances recovery.,0,
+25,16,15,Biólogo,Biólogo,Bio Master,バイオドクター,"Aumenta la eficacia de las bombas boñiga, y protege del hedor, la plaga de nitro y la cólera.","Increases Dung Bomb efficacy, prevents Stench and Blastblight, and delays Virus onset.",0,
+26,16,10,Bioinvestigador,Bioinvestigador,Bio Researcher,細菌研究家,"Aumenta la eficacia de las bombas boñiga, y protege del hedor y la plaga de nitro.","Increases Dung Bomb efficacy, and prevents Stench and Blastblight.",0,
+27,17,10,Anula sangrado,Anula sangrado,Negate Bleeding,裂傷無効,Evita el sangrado.,Prevents Bleeding.,0,
+28,17,-10,Sangrado doble,Sangrado doble,Double Bleeding,裂傷倍加,Duplica el daño recibido por sangrado.,Doubles the damage received from Bleeding.,0,
+29,18,20,Ataque +3,Ataque +3,Attack Up (L),攻撃力UP【大】,Aumenta mucho el ataque.,Greatly increases Attack.,0,
+30,18,15,Ataque +2,Ataque +2,Attack Up (M),攻撃力UP【中】,Aumenta el ataque.,Increases Attack.,0,
+31,18,10,Ataque +1,Ataque +1,Attack Up (S),攻撃力UP【小】,Aumenta ligeramente el ataque.,Slightly increases Attack.,0,
+32,18,-10,Ataque -1,Ataque -1,Attack Down (S),攻撃力DOWN【小】,Reduce ligeramente el ataque.,Slightly decreases Attack.,0,
+33,18,-15,Ataque -2,Ataque -2,Attack Down (M),攻撃力DOWN【中】,Reduce el ataque.,Decreases Attack.,0,
+34,18,-20,Ataque -3,Ataque -3,Attack Down (L),攻撃力DOWN【大】,Reduce mucho el ataque.,Greatly decreases Attack.,0,
+35,19,20,Defensa +3,Defensa +3,Defense Up (L),防御力UP【大】,Aumenta mucho la defensa.,Greatly increases Defense.,0,
+36,19,15,Defensa +2,Defensa +2,Defense Up (M),防御力UP【中】,Aumenta la defensa.,Increases Defense.,0,
+37,19,10,Defensa +1,Defensa +1,Defense Up (S),防御力UP【小】,Aumenta ligeramente la defensa.,Slightly increases Defense.,0,
+38,19,-10,Defensa -1,Defensa -1,Defense Down (S),防御力DOWN【小】,Reduce ligeramente la defensa.,Slightly decreases Defense.,0,
+39,19,-15,Defensa -2,Defensa -2,Defense Down (M),防御力DOWN【中】,Reduce la defensa.,Decreases Defense.,0,
+40,19,-20,Defensa -3,Defensa -3,Defense Down (L),防御力DOWN【大】,Reduce mucho la defensa.,Greatly decreases Defense.,0,
+41,20,15,Salud +50,Salud +50,Health +50,体力+50,Aumenta la salud máxima en 50.,Increases maximum Health by 50.,0,
+42,20,10,Salud +20,Salud +20,Health +20,体力+20,Aumenta la salud máxima en 20.,Increases maximum Health by 20.,0,
+43,20,-10,Salud -10,Salud -10,Health -10,体力-10,Reduce la salud máxima en 10.,Decreases maximum Health by 10.,0,
+44,20,-15,Salud -30,Salud -30,Health -30,体力-30,Reduce la salud máxima en 30.,Decreases maximum Health by 30.,0,
+45,21,15,Resist. fuego +20,Resist. fuego +20,Fire Res +20,火耐性【大】,Aumenta la resistencia al fuego en 20.,Increases Fire Resistance by 20.,0,
+46,21,10,Resist. fuego +15,Resist. fuego +15,Fire Res +15,火耐性【小】,Aumenta la resistencia al fuego en 15.,Increases Fire Resistance by 15.,0,
+47,21,-10,Resist. fuego -20,Resist. fuego -20,Fire Res -20,火耐性弱化,Reduce la resistencia al fuego en 20.,Decreases Fire Resistance by 20.,0,
+48,22,15,Resist. agua +20,Resist. agua +20,Water Res +20,水耐性【大】,Aumenta la resistencia al agua en 20.,Increases Water Resistance by 20.,0,
+49,22,10,Resist. agua +15,Resist. agua +15,Water Res +15,水耐性【小】,Aumenta la resistencia al agua en 15.,Increases Water Resistance by 15.,0,
+50,22,-10,Resist. agua -20,Resist. agua -20,Water Res -20,水耐性弱化,Reduce la resistencia al agua en 20.,Decreases Water Resistance by 20.,0,
+51,23,15,Resist. rayo +20,Resist. rayo +20,Thunder Res +20,雷耐性【大】,Aumenta la resistencia al rayo en 20.,Increases Thunder Resistance by 20.,0,
+52,23,10,Resist. rayo +15,Resist. rayo +15,Thunder Res +15,雷耐性【小】,Aumenta la resistencia al rayo en 15.,Increases Thunder Resistance by 15.,0,
+53,23,-10,Resist. rayo -20,Resist. rayo -20,Thunder Res -20,雷耐性弱化,Reduce la resistencia al rayo en 20.,Decreases Thunder Resistance by 20.,0,
+54,24,15,Resist. hielo +20,Resist. hielo +20,Ice Res +20,氷耐性【大】,Aumenta la resistencia al hielo en 20.,Increases Ice Resistance by 20.,0,
+55,24,10,Resist. hielo +15,Resist. hielo +15,Ice Res +15,氷耐性【小】,Aumenta la resistencia al hielo en 15.,Increases Ice Resistance by 15.,0,
+56,24,-10,Resist. hielo -20,Resist. hielo -20,Ice Res -20,氷耐性弱化,Reduce la resistencia al hielo en 20.,Decreases Ice Resistance by 20.,0,
+57,25,15,Resist. draco +20,Resist. draco +20,Dragon Res +20,龍耐性【大】,Aumenta la resistencia al draco en 20.,Increases Dragon Resistance by 20.,0,
+58,25,10,Resist. draco +15,Resist. draco +15,Dragon Res +15,龍耐性【小】,Aumenta la resistencia al draco en 15.,Increases Dragon Resistance by 15.,0,
+59,25,-10,Resist. draco -20,Resist. draco -20,Dragon Res -20,龍耐性弱化,Reduce la resistencia al draco en 20.,Decreases Dragon Resistance by 20.,0,
+60,26,10,Anti daño elem.,Anti daño elem.,Blightproof,属性やられ無効,"Anula todas las plagas elementales (fuego, agua, rayo, hielo y draco).","Negates all elemental blights (Fire, Water, Thunder, Ice, and Dragon).",0,
+61,27,15,Ataque fuego +2,Ataque fuego +2,Fire Atk +2,火属性攻撃強化+2,Aumenta mucho la potencia de ataques de fuego y disparos llama (D llama).,Greatly increases the power of Fire attacks and Flaming shots (Flaming S).,0,
+62,27,10,Ataque fuego +1,Ataque fuego +1,Fire Atk +1,火属性攻撃強化+1,Aumenta la potencia de ataques de fuego y disparos llama (D llama).,Increases the power of Fire attacks and Flaming shots (Flaming S).,0,
+63,27,-10,Ataque fuego -1,Ataque fuego -1,Fire Atk Down,火属性攻撃弱化,Reduce la potencia de ataques de fuego y disparos llama (D llama).,Decreases the power of Fire attacks and Flaming shots (Flaming S).,0,
+64,28,15,Ataque agua +2,Ataque agua +2,Water Atk +2,水属性攻撃強化+2,Aumenta mucho la potencia de ataques de agua y disparos agua (D agua).,Greatly increases the power of Water attacks and Water shots (Water S).,0,
+65,28,10,Ataque agua +1,Ataque agua +1,Water Atk +1,水属性攻撃強化+1,Aumenta la potencia de ataques de agua y disparos agua (D agua).,Increases the power of Water attacks and Water shots (Water S).,0,
+66,28,-10,Ataque agua -1,Ataque agua -1,Water Atk Down,水属性攻撃弱化,Reduce la potencia de ataques de agua y disparos agua (D agua).,Decreases the power of Water attacks and Water shots (Water S).,0,
+67,29,15,Ataque rayo +2,Ataque rayo +2,Thunder Atk +2,雷属性攻撃強化+2,Aumenta mucho la potencia de ataques de rayo y disparos rayo (D rayo).,Greatly increases the power of Thunder attacks and Thunder shots (Thunder S).,0,
+68,29,10,Ataque rayo +1,Ataque rayo +1,Thunder Atk +1,雷属性攻撃強化+1,Aumenta la potencia de ataques de rayo y disparos rayo (D rayo).,Increases the power of Thunder attacks and Thunder shots (Thunder S).,0,
+69,29,-10,Ataque rayo -1,Ataque rayo -1,Thunder Atk Down,雷属性攻撃弱化,Reduce la potencia de ataques de rayo y disparos rayo (D rayo).,Decreases the power of Thunder attacks and Thunder shots (Thunder S).,0,
+70,30,15,Ataque hielo +2,Ataque hielo +2,Ice Atk +2,氷属性攻撃強化+2,Aumenta mucho la potencia de ataques de hielo y disparos congeladores (D congeladores).,Greatly increases the power of Ice attacks and Freeze shots (Freeze S).,0,
+71,30,10,Ataque hielo +1,Ataque hielo +1,Ice Atk +1,氷属性攻撃強化+1,Aumenta la potencia de ataques de hielo y disparos congeladores (D congeladores).,Increases the power of Ice attacks and Freeze shots (Freeze S).,0,
+72,30,-10,Ataque hielo -1,Ataque hielo -1,Ice Atk Down,氷属性攻撃弱化,Reduce la potencia de ataques de hielo y disparos congeladores (D congeladores).,Decreases the power of Ice attacks and Freeze shots (Freeze S).,0,
+73,31,15,Ataque draco +2,Ataque draco +2,Dragon Atk +2,龍属性攻撃強化+2,Aumenta mucho la potencia de los ataques de draco y los disparos de draco (D draco).,Greatly increases the power of Dragon attacks and Dragon shots (Dragon S).,0,
+74,31,10,Ataque draco +1,Ataque draco +1,Dragon Atk +1,龍属性攻撃強化+1,Aumenta la potencia de ataques de draco y disparos draco (D draco).,Increases the power of Dragon attacks and Dragon shots (Dragon S).,0,
+75,31,-10,Ataque draco -1,Ataque draco -1,Dragon Atk Down,龍属性攻撃弱化,Reduce la potencia de ataques de draco y disparos draco (D draco).,Decreases the power of Dragon attacks and Dragon shots (Dragon S).,0,
+76,32,10,Elemental +1,Elemental +1,Element Atk Up,属性攻撃強化,Aumenta la potencia de los ataques elementales.,Increases the power of elemental attacks.,0,
+77,32,-10,Elemental -1,Elemental -1,Element Atk Down,属性攻撃弱化,Reduce la potencia de ataques elementales.,Decreases the power of elemental attacks.,0,
+78,33,15,Estado anormal +2,Estad. anormal +2,Status Atk +2,状態異常攻撃+2,Aumenta mucho la potencia de los ataques de estado anormal.,Increases the potency of abnormal status attacks.,0,
+79,33,10,Estado anormal +1,Estad. anormal +1,Status Atk +1,状態異常攻撃+1,Aumenta la potencia de los ataques de estado anormal.,Slightly increases the potency of abnormal status attacks.,0,
+80,33,-10,Estado anormal -1,Estad. anormal -1,Status Atk Down,状態異常攻撃弱化,Reduce la potencia de los ataques de estado anormal.,Decreases the potency of abnormal status attacks.,0,
+81,34,10,Afilado rápido,Afilado rápido,Speed Sharpening,砥石使用高速化,Acelera el afilado de armas.,Speeds up weapon sharpening.,0,
+82,34,-10,Afilado lento,Afilado lento,Slow Sharpening,砥石使用低速化,Ralentiza el afilado de armas.,Slows down weapon sharpening.,0,
+83,35,15,Afilado +2,Afilado +2,Sharpness +2,斬れ味レベル+2,Alarga mucho la barra de afilado de tu arma.,Increases the length of your weapon's Sharpness Gauge.,0,
+84,35,10,Afilado +1,Afilado +1,Sharpness +1,斬れ味レベル+1,Alarga la barra de afilado de tu arma.,Slightly increases the length of your weapon's Sharpness Gauge.,0,
+85,36,10,Filo de cuchilla,Filo de cuchilla,Razor Sharp,業物,Divide por 2 la velocidad de pérdida de afilado del arma.,Halves the rate at which your weapon loses Sharpness.,0,
+86,36,-10,Filo romo,Filo romo,Blunt Edge,なまくら,Dobla la velocidad de pérdida de afilado del arma.,Doubles the rate at which your weapon loses Sharpness.,0,
+87,37,10,Ojo preciso,Ojo preciso,Mind's Eye,心眼,Evita que tus ataques sean rechazados.,Prevents your attacks from being deflected.,0,
+88,37,-10,Ojo ciego,Ojo ciego,Blind Eye,未熟,Tus ataques son rechazados más fácilmente.,Causes your attacks to be deflected more easily.,0,
+89,38,10,Pulido a fondo,Pulido a fondo,Heavy Polish,剛刃研磨,Usa una piedra de afilar para pulir un arma y aumentar brevemente su potencia.,Use a whetstone to polish a weapon and briefly increase its strength.,0,
+90,39,10,Cachiporra pesada,Cachiporra pesada,Bludgeoner,鈍器使い,Aumenta el ataque según lo desafilada que esté tu arma.,Increases Attack based on how low the Sharpness of your weapon is.,0,
+91,40,10,Desenf. especial,Desenf. especial,Critical Draw,抜刀術【技】,Aumenta la afinidad con todos los ataques de desenfundadura en un 100%.,Increases Affinity for all draw attacks by 100%.,0,
+92,41,10,Pena inmediata,Pena inmediata,Punishing Draw,抜刀術【力】,Los ataques de desenfundadura de las armas de corte pueden aturdir. Aumenta un poco el ataque.,"Can Stun monsters with draw attacks from cutting weapons, and slightly increases Attack.",0,
+93,42,10,Vaina rápida,Vaina rápida,Quick Sheath,納刀術,Aumenta la velocidad con la que enfundas las armas.,Increases weapon-sheathing speed.,0,
+94,43,10,Vaina desafiante,Afilado especial,Challenge Sheath,挑戦者の納刀,Podrás afilar el arma si la envainas cuando el monstruo esté furioso.,Sheathing when a monster is enraged gives a chance to sharpen your weapon.,0,
+95,44,10,Filoescama afilada,Escala de cuchilla,Bladescale Hone,刃鱗磨き,Esquiva con el arma desenvainada para conseguir diferentes efectos. Refuerza el revestimiento de alcance a los arcos.,Dodging while weapon is drawn will have various special effects. Improves C.Range Coating for bows.,0,
+96,45,20,Vel. recarga +3,Vel. recarga +3,Reload Speed +3,装填速度+3,Acelera mucho la recarga de ballesta y carga automáticamente los revestimientos de arco.,"Greatly speeds up Bowgun reloading, and auto-loads Bow coatings.",0,
+97,45,15,Vel. recarga +2,Vel. recarga +2,Reload Speed +2,装填速度+2,Acelera la recarga de ballesta y carga automáticamente los revestimientos de arco.,"Speeds up Bowgun reloading, and auto-loads Bow coatings.",0,
+98,45,10,Vel. recarga +1,Vel. recarga +1,Reload Speed +1,装填速度+1,Acelera ligeramente la recarga de la ballesta y la carga de revestimientos de arco.,"Slightly speeds up Bowgun reloading, and speeds up Bow-coating loading.",0,
+99,45,-10,Vel. recarga -1,Vel. recarga -1,Reload Speed -1,装填速度-1,Ralentiza ligeramente la recarga de la ballesta y la carga de revestimientos de arco.,Slightly slows down Bowgun reloading and Bow-coating loading.,0,
+100,45,-15,Vel. recarga -2,Vel. recarga -2,Reload Speed -2,装填速度-2,Ralentiza la recarga de ballesta y la carga de revestimientos de arco.,Slows down Bowgun reloading and Bow-coating loading.,0,
+101,45,-20,Vel. recarga -3,Vel. recarga -3,Reload Speed -3,装填速度-3,Ralentiza mucho la recarga de la ballesta y la carga de revestimientos de arco.,Greatly slows down Bowgun reloading and Bow-coating loading.,0,
+102,46,20,Cadencia +3,Cadencia +3,Recoil Down +3,反動軽減+3,Aumenta mucho la cadencia de la ballesta.,Greatly reduces Bowgun recoil.,0,
+103,46,15,Cadencia +2,Cadencia +2,Recoil Down +2,反動軽減+2,Aumenta la cadencia de la ballesta.,Reduces Bowgun recoil.,0,
+104,46,10,Cadencia +1,Cadencia +1,Recoil Down +1,反動軽減+1,Aumenta ligeramente la cadencia de la ballesta.,Slightly reduces Bowgun recoil.,0,
+105,46,-10,Cadencia -1,Cadencia -1,Recoil Down -1,反動軽減-1,Reduce ligeramente la cadencia de la ballesta.,Slightly increases Bowgun recoil.,0,
+106,46,-15,Cadencia -2,Cadencia -2,Recoil Down -2,反動軽減-2,Reduce la cadencia de la ballesta.,Increases Bowgun recoil.,0,
+107,46,-20,Cadencia -3,Cadencia -3,Recoil Down -3,反動軽減-3,Reduce mucho la cadencia de la ballesta.,Greatly increases Bowgun recoil.,0,
+108,47,15,Precisión +2,Precisión +2,Steadiness +2,ブレ抑制+2,Reduce mucho la desviación al disparar.,Greatly decreases Deviation when firing.,0,
+109,47,10,Precisión +1,Precisión +1,Steadiness +1,ブレ抑制+1,Reduce la desviación al disparar.,Decreases Deviation when firing.,0,
+110,47,-10,Precisión -1,Precisión -1,Steadiness -1,ブレ抑制-1,Aumenta la desviación al disparar.,Increases Deviation when firing.,0,
+111,47,-15,Precisión -2,Precisión -2,Steadiness -2,ブレ抑制-2,Aumenta mucho la desviación al disparar.,Greatly increases Deviation when firing.,0,
+112,48,10,Normal/salva+,Normal/salva+,Normal/Rapid Up,通常弾・連射矢UP,Aumenta la potencia de disparos normales y flechas en salva.,Increases the power of Normal shots (Normal S) and Rapid-type arrows.,0,
+113,49,10,Perforante+,Perforante+,Pierce/Pierce Up,貫通弾・貫通矢UP,Aumenta la potencia de disparos perforadores y flechas perforantes.,Increases the power of Pierce shots (Pierce S) and Pierce-type arrows.,0,
+114,50,10,Perdigón/abanico+,Perdigón/abanico+,Pellet/Spread Up,散弾・拡散矢UP,Aumenta la potencia de disparos de perdigón y de las flechas en abanico.,Increases the power of Pellet shots (Pellet S) and Spread-type arrows.,0,
+115,51,10,Peso pesado+,Peso pesado+,Heavy/Heavy Up,重撃弾・重射矢UP,Incrementa la potencia de disparos pesados y flechas pesadas.,Increases the power of Heavy shots (Heavy S) and Heavy arrows.,0,
+116,52,10,Mun. normal,Mun. normal,Use Any Normal S,通常弾全LV追加,Permite que se carguen todos los niveles de disparos normales.,Allows all levels of Normal shots (Normal S) to be loaded.,0,
+117,53,15,Mun. perforadora,Mun. perforadora,Use Any Pierce S,貫通弾全LV追加,Permite que se carguen todos los niveles de disparos perforadores.,Allows all levels of Pierce shots (Pierce S) to be loaded.,0,
+118,53,10,Mun. perfor. Nv1,Mun. perfor. Nv1,Use Lv1 Pierce S,貫通弾LV1追加,Permite que se carguen los disparos perforadores Nv1.,Allows Lv1 Pierce shots (Pierce S) to be loaded.,0,
+119,54,15,Mun. perdigón,Mun. perdigón,Use Any Pellet S,散弾全LV追加,Permite que se carguen todos los niveles de disparos de perdigón.,Allows all levels of Pellet shots (Pellet S) to be loaded.,0,
+120,54,10,Mun. perdigón Nv1,Mun. perdigón Nv1,Use Lv1 Pellet S,散弾LV1追加,Permite que se carguen los disparos de perdigón Nv1.,Allows Lv1 Pellet shots (Pellet S) to be loaded.,0,
+121,55,15,Mun. explosiva,Mun. explosiva,Use Any Crag S,徹甲榴弾全LV追加,Permite que se carguen todos los niveles de disparos explosivos.,Allows all levels of Crag shots (Crag S) to be loaded.,0,
+122,55,10,Mun. explosiva Nv1,Mun. explosiva Nv1,Use Lv1 Crag S,徹甲榴弾LV1追加,Permite que se carguen los disparos explosivos Nv1.,Allows Lv1 Crag shots (Crag S) to be loaded.,0,
+123,56,15,Mun. de grupo,Mun. de grupo,Use Any Clust S,拡散弾全LV追加,Permite que se carguen todos los niveles de disparos de grupo.,Allows all levels of Cluster shots (Clust S) to be loaded.,0,
+124,56,10,Mun. de grupo Nv1,Mun. de grupo Nv1,Use Lv1 Clust S,拡散弾LV1追加,Permite que se carguen los disparos de grupo Nv1.,Allows Lv1 Cluster shots (Clust S) to be loaded.,0,
+125,57,10,Rev. veneno,Rev. veneno,Use Poison Coat,毒ビン追加,Permite usar revestimientos de veneno cuando llevas un arco.,Allows Poison coatings to be set when equipped with a Bow.,0,
+126,58,10,Rev. paraliz.,Rev. paraliz.,Use Para Coat,麻痺ビン追加,Permite usar revestimientos paralizantes cuando llevas un arco.,Allows Paralysis coatings to be set when equipped with a Bow.,0,
+127,59,10,Rev. sueño,Rev. sueño,Use Sleep Coat,睡眠ビン追加,Permite usar revestimientos de sueño cuando llevas un arco.,Allows Sleep coatings to be set when equipped with a Bow.,0,
+128,60,15,Rev. poten. (todos),Rev. poten. (todos),Power Phial (All),強撃ビン全LV追加,Permite aplicar revestimientos de potencia de todos los niveles al usar un arco.,Allows Power coatings of all levels to be set when wielding a Bow.,0,
+129,60,10,Rev. poten. Nv1,Rev. poten. Nv1,Power Phial (Lv1),強撃ビンLV1追加,Permite aplicar revestimientos de potencia de Nv1 al usar un arco.,Allows Lv1 Power coatings to be set when wielding a Bow.,0,
+130,61,15,Rev. elem. (todos),Rev. elem. (todos),Element Phial (All),属強ビン全LV追加,Permite aplicar revestimientos elementales de todos los niveles al usar un arco.,Allows Elemental coatings of all levels to be set when wielding a Bow.,0,
+131,61,10,Rev. elemental Nv1,Rev. elemental Nv1,Element Phial (Lv1),属強ビンLV1追加,Permite aplicar rev. elementales de nivel 1 al utilizar un arco.,Allows Elem Coating Lv1 to be set when wielding a Bow.,0,
+132,62,10,Rev. alcance,Rev. alcance,Use C.Range Coat,接撃ビン追加,Permite usar revestimientos de alcance cuando llevas un arco.,Allows Close-range coatings to be set when equipped with a Bow.,0,
+133,63,10,Rev. fatiga,Rev. fatiga,Use Exhaust Coat,減気ビン追加,Permite usar revestimientos de fatiga cuando llevas un arco.,Allows Exhaust coatings to be set when equipped with a Bow.,0,
+134,64,10,Rev. nitro,Rev. nitro,Use Blast Coat,爆破ビン追加,Permite usar revestimientos de nitro cuando llevas un arco.,Allows Blast coatings to be set when equipped with a Bow.,0,
+135,65,10,Disparo bonus,Disparo bonus,Bonus Shot,連発数+1,Permite disparar un tiro más con el disparo rápido.,Allows one extra shot to be fired while Rapid Firing.,0,
+136,66,10,Potenciad. disparo,Potenciad. dispar.,Shot Booster,弾導強化,Alarga el tiempo durante el cual cierta munición y flechas impactan a plena potencia.,Prolongs the time window certain ammo and arrows can hit at maximum power.,0,
+137,67,10,Carga+,Carga+,Load Up,装填数UP,"Aumenta munición de ballesta y lanza pistola, niveles de carga de arco y energía de hacha cargada.","Increases Bowgun and Gunlance ammo, Bow charge levels, and Charge Blade energy.",0,
+138,68,10,Disparo certero +1,Disp. certero +1,TrueShot Up,特定射撃強化,"Mejora la potencia de la munición interna de ballesta, y el tiro en arco y disparo potente del arco.","Increases the power of Bowgun Internal Ammo, and the Bow's Arc Shot and Power Shot.",0,
+139,69,10,Ahorramunic.,Ahorramunic.,Ammo Saver,弾薬節約,A veces la munición o revestim. vuelven al inventario al disparar.,Occasionally returns ammo or phials to inventory when firing.,0,
+140,70,20,Ojo crítico +3,Ojo crítico +3,Critical Eye +3,見切り+3,Aumenta la afinidad en un 30%.,Increases Affinity by 30%.,0,
+141,70,15,Ojo crítico +2,Ojo crítico +2,Critical Eye +2,見切り+2,Aumenta la afinidad en un 20%.,Increases Affinity by 20%.,0,
+142,70,10,Ojo crítico +1,Ojo crítico +1,Critical Eye +1,見切り+1,Aumenta la afinidad en un 10%.,Increases Affinity by 10%.,0,
+143,70,-10,Ojo crítico -1,Ojo crítico -1,Critical Eye -1,見切り-1,Reduce la afinidad en un 5%.,Decreases Affinity by 5%.,0,
+144,70,-15,Ojo crítico -2,Ojo crítico -2,Critical Eye -2,見切り-2,Reduce la afinidad en un 10%.,Decreases Affinity by 10%.,0,
+145,70,-20,Ojo crítico -3,Ojo crítico -3,Critical Eye -3,見切り-3,Reduce la afinidad en un 15%.,Decreases Affinity by 15%.,0,
+146,71,10,Maza,Maza,Weakness Exploit,弱点特効,Aumenta la afinidad si golpeas partes del cuerpo contra las que tus ataques son muy eficaces.,Increases Affinity when striking body parts your attacks are highly effective against.,0,
+147,72,10,Atacante constante,Atacante constan.,Repeat Offender,連撃の心得,Aumenta la afinidad después de repetidos ataques.,Increases Affinity following repeated attacks.,0,
+148,73,10,Crít. estado,Crít. estado,Status Crit,会心撃【特殊】,"Aumenta la potencia de estados alterados (parálisis, veneno, sueño) en tus golpes críticos.","Increases abnormal status attack potency (Paralysis, Poison, Sleep) of your critical hits.",0,
+149,74,10,Crít. elemental,Crít. elemental,Elemental Crit,会心撃【属性】,"Aumenta el daño elemental (fuego, agua, rayo, hielo, draco) de tus golpes críticos.","Increases elemental damage (Fire, Water, Thunder, Ice, Dragon) of your critical hits.",0,
+150,75,10,Potenciador crítico,Potenciad. crítico,Critical Boost,超会心,Aumenta el daño de golpes críticos.,Increases the damage of critical hits.,0,
+151,76,10,Afinidad amarga,Crítico inverso,Bitter Affinity,痛恨会心,Los ataques de afinidad negativa tienen la posibilidad de convertirse en ataques de gran afinidad.,Negative Affinity attacks have a chance to be strong Affinity attacks.,0,
+152,77,10,Foco,Foco,Focus,集中,"Acelera indic. de esp. L/hacha C/ hacha S/espadas D/téc. esp. balles. lig., y at. carga de gr. espada/martillo/arco.","Speeds L.Sword/C.Blade/D.Blades/ S.Axe gauges, L.Bowgun Arts, and G.Sword/Hammer/Bow charge attacks.",0,
+153,77,-10,Distracción,Distracción,Distraction,雑念,"Ralentiza indicadores de esp. L/esp. D/ hacha S/hacha C/téc. esp. balles. lig., y at. carga de gr. espada/martillo/arco.","Slows L.Sword/D.Blades/S.Axe/C.Blade gauges, L.Bowgun Hunter Arts, and G.Sword/Hammer/Bow charge attacks.",0,
+154,78,10,Corredor +1,Corredor +1,Marathon Runner,ランナー,Ralentiza el uso de resistencia de acciones que requieren un consumo continuo (como correr).,Slows down Stamina depletion for actions which continuously drain Stamina (such as dashing).,0,
+155,78,-10,Corredor -1,Corredor -1,Short Sprinter,鈍足,Acelera el uso de resistencia de acciones que requieren un consumo continuo (como correr).,Speeds up Stamina depletion for actions which continuously drain Stamina (such as dashing).,0,
+156,79,15,Constitución +2,Constitución +2,Constitution +2,体術+2,"Ralentiza mucho el gasto de resistencia al esquivar, bloquear, etc.","Greatly slows down Stamina depletion when evading, blocking, etc.",0,
+157,79,10,Constitución +1,Constitución +1,Constitution +1,体術+1,"Ralentiza el gasto de resistencia al esquivar, bloquear, etc.","Slows down Stamina depletion when evading, blocking, etc.",0,
+158,79,-10,Constitución -1,Constitución -1,Constitution -1,体術-1,"Acelera el gasto de resistencia al esquivar, bloquear, etc.","Speeds up Stamina depletion when evading, blocking, etc.",0,
+159,79,-15,Constitución -2,Constitución -2,Constitution -2,体術-2,"Acelera mucho el gasto de resistencia al esquivar, bloquear, etc.","Greatly speeds up Stamina depletion when evading, blocking, etc.",0,
+160,80,10,Estado forma +1,Estado forma +1,Stam Recov Up,スタミナ急速回復,Aumenta la velocidad de recuperación de resistencia.,Increases Stamina recovery speed.,0,
+161,80,-10,Estado forma -1,Estado forma -1,Stam Recov Down,スタミナ回復遅延,Reduce la velocidad de recuperación de resistencia.,Decreases Stamina recovery speed.,0,
+162,81,10,Alargaesprint,Plan clave,Endurance Runner,キープラン,"Durante un esprint, detiene la pérdida de resistencia por debajo de cierto nivel, lo que permite correr más tiempo.","Stops Stamina depletion below a certain point while dashing, allowing for a longer dash.",0,
+163,82,15,Evasión +2,Evasión +2,Evasion +2,回避性能+2,Extiende el periodo de invulnerabilidad al esquivar.,Extends the invulnerability period when evading.,0,
+164,82,10,Evasión +1,Evasión +1,Evasion +1,回避性能+1,Extiende algo el periodo de invulnerabilidad al esquivar.,Slightly extends the invulnerability period when evading.,0,
+165,82,-10,Evasión -1,Evasión -1,Evasion Down,回避性能DOWN,Reduce el periodo de invulnerabilidad durante la evasión.,Reduces the invulnerability period when evading.,0,
+166,83,10,Distancia evasión,Distancia evasión,Evade Extender,回避距離UP,Aumenta la distancia de evasión.,Increases evade distance.,0,
+167,84,10,Danza burbujeante,Danza burbujean.,Bubbly Dance,泡沫の舞,"Esquivar te cubre de burbujas, lo cual aumenta tu capacidad para evitar ataques enemigos.","Evading covers you in bubbles, improving your ability to dodge enemy attacks.",0,
+168,85,15,Guardia +2,Guardia +2,Guard +2,ガード性能+2,Aumenta mucho la probabilidad de mantener la posición al bloquear un ataque.,Greatly increases the likelihood of standing your ground when blocking an attack.,0,
+169,85,10,Guardia +1,Guardia +1,Guard +1,ガード性能+1,Aumenta la probabilidad de mantener la posición al bloquear un ataque.,Increases the likelihood of standing your ground when blocking an attack.,0,
+170,85,-10,Guardia -1,Guardia -1,Guard -1,ガード性能-1,Reduce la probabilidad de mantener la posición al bloquear un ataque.,Decreases the likelihood of standing your ground when blocking an attack.,0,
+171,86,10,Escudo,Escudo,Guard Up,ガード強化,Hace que ataques que no eran bloqueables se hagan bloqueables.,Causes previously unblockable attacks to become blockable.,0,
+172,87,10,Boxeador,Boxeador,Knockout King,KO術,Facilita el aturdimiento de monstruos.,Makes it easier to stun monsters.,0,
+173,88,10,Robarresistencia,Robarresistencia,Stamina Thief,スタミナ奪取,Aumenta la capacidad de ciertos ataques de agotar a monstruos.,Increases certain attacks' ability to Exhaust monsters.,0,
+174,89,10,Músico,Músico,Horn Maestro,笛吹き名人,"Cuernos/flautas se rompen menos al tocarlos, y alarga el efecto de las melodías de cornamusa.","Decreases the likelihood of Horn/Flute items breaking, and increases the effect time of Hunting Horn melodies.",0,
+175,90,15,Artillería +2,Artillería +2,Artillery Expert,砲術王,"Potencia ráfagas de balista, disp. explos., rev. de impacto, munición, etc. Mejor control del ind. de calor.","Boosts Ballistae, Crag shots, Impact Phials, Shells, etc. Makes the Heat Gauge more manageable.",0,
+176,90,10,Artillería +1,Artillería +1,Artillery Novice,砲術師,"Mejora disp. de balista, explosivos, rev. de impacto, munición, etc. Mejor control del indic. de calor.","Slightly boosts Ballistae, Crag shots, Impact Phials, Shells, etc. Makes the Heat Gauge more manageable.",0,
+177,91,10,Destructor,Destructor,Partbreaker,破壊王,Hace más fácil romper o cortar partes de monstruos.,Makes it easier to break or sever parts of monsters.,0,
+178,92,10,Bombardero,Bombardero,Bombardier,ボマー,Aumenta el daño de bomba y la probabilidad de combinación de todas las bombas al 100%.,"Increases bomb damage, and raises the Combination success rate for all bombs to 100%.",0,
+179,93,15,Poder oculto +2,Poder oculto +2,Latent Power +2,力の解放+2,Te da gran poder durante un tiempo limitado cuando se dan unas condiciones determinadas.,Greatly empowers you for a limited time when certain conditions are met.,0,
+180,93,10,Poder oculto +1,Poder oculto +1,Latent Power +1,力の解放+1,Te da poder durante un tiempo limitado cuando se dan unas condiciones determinadas.,Empowers you for a limited time when certain conditions are met.,0,
+181,94,15,Espíritu +2,Espíritu +2,Challenger +2,挑戦者+2,Aumenta mucho ataque y afinidad cuando un monstruo grande se enfada en la misma área.,Greatly increases Attack and Affinity when a large monster in the same area becomes angry.,0,
+182,94,10,Espíritu +1,Espíritu +1,Challenger +1,挑戦者+1,Aumenta el ataque y la afinidad cuando un monstruo grande se enfada en la misma área.,Increases Attack and Affinity when a large monster in the same area becomes angry.,0,
+183,95,10,Plena forma,Plena forma,Peak Performance,フルチャージ,Aumenta el ataque cuando el indicador de salud está al máximo.,Increases Attack when your Health Gauge is full.,0,
+184,96,10,Carta ganadora,Carta ganadora,Trump Card,切り札,Aumenta la potencia de las técnicas de caza contra monstruos grandes cuando sea posible.,Increases Hunter Art power during fights with large monsters when the chance arises.,0,
+185,97,10,Corazón dragón,Instinto dragón,Dragonheart,龍気活性,"Aumentará tu ataque y la resistencia elemental cuando pierdas un tercio de la salud, pero sufrirás plaga de dragón.","When Health falls below 2/3, you'll get Dragonblight but elemental resistance and Attack increases.",0,
+186,98,15,Adrenalina +2,Adrenalina +2,Adrenaline +2,火事場力+2,Aumenta mucho ataque y defensa cuando la salud esté por debajo del 40% de su cantidad máxima.,Greatly increases Attack and Defense when Health is below 40% of the maximum amount.,0,
+187,98,10,Adrenalina +1,Adrenalina +1,Adrenaline +1,火事場力+1,Aumenta mucho la defensa cuando la salud está por debajo del 40% de su cantidad máxima.,Greatly increases Defense when Health is below 40% of the maximum amount.,0,
+188,98,-10,Agobiado,Agobiado,Worrywart,心配性,Reduce potenciador defensa y ataque cuando la salud está por debajo del 40% del máximo.,Decreases Defense boost and Attack when Health is below 40% of maximum.,0,
+189,99,10,Fortalecer,Fortalecer,Fortify,不屈,Aumenta tu ataque y defensa cada vez que caes en combate.,Increases your Attack and Defense every time you fall in battle.,0,
+190,100,10,Resentimiento,Resentimiento,Resentment,逆恨み,Aumenta el ataque cuando el indicador de salud está en rojo.,Increases Attack when your Health Gauge is in the red.,0,
+191,101,10,Resucitar,Resucitar,Resuscitate,死中に活,Aumenta el ataque cuando sufres un efecto anormal.,Increases Attack when you are suffering from abnormal status.,0,
+192,102,10,Tripas,Tripas,Guts,根性,Evita desmayarte una vez al recibir un golpe mortal si tienes cierta cantidad de salud.,Prevents fainting a single time if struck with a lethal blow when a certain amount of Health remains.,0,
+193,103,10,Sigilo,Sigilo,Sneak,隠密,Reduce la probabilidad de ser atacado por monstruos.,Decreases the likelihood of being targeted by monsters.,0,
+194,103,-10,Provocación,Provocación,Taunt,挑発,Aumenta la probabilidad de ser atacado por monstruos.,Increases the likelihood of being targeted by monsters.,0,
+195,104,10,Reunión camaradas,Reunión camarad.,Palico Rally,オトモへの采配,Aumenta el ataque y la defensa de los camaradas.,Increases the Attack and Defense of Palicoes.,0,
+196,105,10,Ovación camaradas,Ovación camarad.,Palico Cheer,オトモへの号令,"""Puño en alto"" llama a camaradas desmayados o en recuperación. No se puede usar repetidamente.","Allows ""Fist Pump"" gesture to call back fainted/recovering Palicoes. Cannot be used repeatedly.",0,
+197,106,10,Maestro de monta,Maestro de monta,Mounting Master,乗り名人,Facilita permanecer montado en un monstruo hasta derribarlo.,Makes it easier to mount and successfully topple a monster.,0,
+198,106,-10,Dolor de nalgas,Dolor de nalgas,Saddle Sore,乗り下手,Dificulta permanecer montado en un monstruo hasta derribarlo.,Makes it harder to mount and successfully topple a monster.,0,
+199,107,10,Transmisión aérea,Transm. aérea,Airborne,飛燕,Aumenta el daño de los ataques en salto.,Increases the damage caused by Jumping Attacks.,0,
+200,108,10,Compuesto,Compuesto,Composed,明鏡止水,"Facilita llenar el indicador de técnicas, el indicador de valor y el indicador de alquimia. ","Makes it easier to fill the Arts Gauge, Valor Gauge, and Alchemy Gauge.",0,
+201,109,10,Oportunista,Alerta,Chance Seizer,虎視眈々,"Rellena el indicador de técnicas, el indicador de valor y el indicador de alquimia cuando recibes daño.","Fills the Arts Gauge, Valor Gauge and Alchemy Gauge when damage is received.",0,
+202,110,10,Prolongación de SP,Extiende SP,Longer SP,ＳＰ時間延長,Alarga el tiempo del efecto SP iniciado por técnicas de caza SP. ,Extends the effect time of the SP State triggered by SP Hunter Arts.,0,
+203,111,15,Autorrastreador,Autorrastreador,Autotracker,自動マーキング,"Los monstruos grandes siempre aparecen en el mapa, como si estuviesen marcados.","Large monsters always display on the Map, as if they were marked.",0,
+204,111,10,Detectar,Detectar,Detect,探知,Aumenta la información en el mapa cuando hay monstruos grandes marcados.,Increases the information displayed on the Map when large monsters are marked.,0,
+205,112,10,Gurú de captura,Gurú de captura,Capture Guru,捕獲の見極め,Aporta conocimiento sobre cuándo se puede capturar a un monstruo grande.,Grants knowledge of when a large monster can be captured.,0,
+206,113,10,Soldado,Soldado,Outdoorsman,ハンター生活,"Muestra el mapa siempre, hasta cuando no tienes. Así es más fácil pescar y cocinar.","Always shows the Map, even if you don't have one. Easier to fish and BBQ meat.",0,
+207,114,10,Porteador experto,Portead. experto,Pro Transporter,運搬の達人,Mejora la velocidad al transportar objetos y reduce la probabilidad de que se te caigan.,Increases your speed while transporting items and decreases the likelihood of dropping them.,0,
+208,115,10,Bendición divina,Bendición divina,Divine Blessing,精霊の加護,A veces reduce el daño recibido.,Sometimes decreases damage taken.,0,
+209,115,-10,Bendic. demoníaca,Bendic. demoníac.,Demonic Blessing,悪霊の加護,A veces aumenta el daño recibido.,Sometimes increases damage taken.,0,
+210,116,10,Talismán de héroe,Talismán de héroe,Hero's Talisman,英雄の護り,Anula el daño de ataques menores del enemigo.,Negates the damage from minor enemy attacks.,0,
+211,117,10,Curación +1,Curación +1,Recovery Up,体力回復量UP,Aumenta la cantidad recuperada al recuperar salud.,Increases the amount recovered when recovering Health.,0,
+212,117,-10,Curación -1,Curación -1,Recovery Down,体力回復量DOWN,Reduce la cantidad recuperada al recuperar salud.,Decreases the amount recovered when recovering Health.,0,
+213,118,15,Recuperación +2,Recuperación +2,Recovery Spd +2,回復速度+2,Acelera mucho la recuperación del daño temporal (parte roja del indicador de salud).,Greatly speeds recovery from temporary damage (the red portion of the Health Gauge).,0,
+214,118,10,Recuperación +1,Recuperación +1,Recovery Spd +1,回復速度+1,Acelera la recuperación del daño temporal (parte roja del indicador de salud).,Speeds recovery from temporary damage (the red portion of the Health Gauge).,0,
+215,118,-10,Recuperación -1,Recuperación -1,Recovery Spd -1,回復速度-1,Frena la recuperación del daño temporal (parte roja del indicador de salud).,Slows recovery from temporary damage (the red portion of the Health Gauge).,0,
+216,118,-15,Recuperación -2,Recuperación -2,Recovery Spd -2,回復速度-2,Frena mucho la recuperación del daño temporal (parte roja del indicador de salud).,Greatly slows recovery from temporary damage (the red portion of the Health Gauge).,0,
+217,119,10,Efecto objeto +1,Efecto objeto +1,Item Use Up,アイテム使用強化,Aumenta el tiempo de efecto de ciertos objetos.,Increases the effect time of certain items.,0,
+218,119,-10,Efecto objeto -1,Efecto objeto -1,Item Use Down,アイテム使用弱化,Reduce el tiempo de efecto de ciertos objetos.,Decreases the effect time of certain items.,0,
+219,120,15,Efecto área +2,Efecto área +2,Wide-Range +2,広域化+2,Transfiere los efectos de ciertos objetos a los camaradas en la zona.,Transfers the effects of certain items to companions in the same area.,0,
+220,120,10,Efecto área +1,Efecto área +1,Wide-Range +1,広域化+1,Transfiere parte de los efectos de ciertos objetos a los camaradas en la zona.,Transfers a portion of the effects of certain items to companions in the same area.,0,
+221,121,15,Anula hambre,Anula hambre,Negate Hunger,腹減り無効,Anula el gasto de resistencia con el tiempo.,Negates maximum Stamina depletion over time.,0,
+222,121,10,Mitad hambre,Mitad hambre,Halve Hunger,腹減り半減,Reduce a la mitad el ritmo de gasto máximo de resistencia con el tiempo.,Halves the speed of maximum Stamina depletion over time.,0,
+223,121,-10,Aumenta hambre,Aumenta hambre,Raise Hunger,腹減り倍加【小】,Acelera el gasto de resistencia con el tiempo.,Speeds maximum Stamina depletion over time.,0,
+224,121,-15,Doble hambre,Doble hambre,Double Hunger,腹減り倍加【大】,Acelera mucho el gasto de resistencia con el tiempo.,Greatly speeds up maximum Stamina depletion over time.,0,
+225,122,15,Carroñero,Carroñero,Scavenger,拾い食い,Dota cualquier objeto que comas o bebas de potencia para subir tu resistencia máxima.,Gives any item you eat or drink the potential to also raise your maximum Stamina.,0,
+226,122,10,Glotón,Glotón,Gourmand,まんぷく,"Aumenta la eficacia de la carne, que sube la resistencia máxima.",Increases the efficacy of meat that raises maximum Stamina.,0,
+227,123,15,Consumir +2,Consumir +2,Speed Eating +2,早食い+2,Aumenta la velocidad de consumo de carne y objetos.,Increases meat-eating and item-consuming speed.,0,
+228,123,10,Consumir +1,Consumir +1,Speed Eating +1,早食い+1,Aumenta la velocidad de consumo de carne.,Increases meat-eating speed.,0,
+229,123,-10,Consumir -1,Consumir -1,Slow Eater,スローライフ,Reduce la velocidad de consumo de carne.,Decreases meat-eating speed.,0,
+230,124,10,Repartidor,Repartidor,Rationer,満足感,Te permite reutilizar algunos objetos tras haberlos comido o bebido.,Sometimes allows you to reuse items after you eat and drink them.,0,
+231,125,10,Carnívoro,Carnívoro,Meat Lover,お肉大好き,Puedes comer carne cruda. Los bistecs poco hechos y al punto te dan resistencia ilimitada temporal.,Raw Meat becomes edible. Rare and Well-done Steaks temporarily grant unlimited Stamina.,0,
+232,126,10,Micólogo,Micólogo,Mushromancer,キノコ大好き,Permite consumir setas para obtener ciertos beneficios de ellas.,Allows the consumption of mushrooms which grant certain benefits as a result.,0,
+233,127,15,Herb. avanzada,Ultra Herbología,Pro Herbology,薬草超強化,Aumenta aún más la cantidad de salud recuperada al ingerir hierbas respecto a la habilidad Herbología.,Increases the amount of Health recovered from eating Herbs even more than the Herbology skill.,0,
+234,127,10,Herbología,Herbología,Herbology,薬草強化,Aumenta la cantidad de salud recuperada al comer hierbas.,Increases the amount of Health recovered from eating Herbs.,0,
+235,128,15,Combinación +45%,Combinación +45%,Combination +45%,調合成功率+45%,Mejora la probabilidad de éxito de las combinaciones en un 45%.,Increases your Combination success rate by 45%.,0,
+236,128,10,Combinación +20%,Combinación +20%,Combination +20%,調合成功率+20%,Mejora la probabilidad de éxito de las combinaciones en un 20%.,Increases your Combination success rate by 20%.,0,
+237,128,-10,Combinación -10%,Combinación -10%,Combination -10%,調合成功率-10%,Reduce la probabilidad de éxito de las combinaciones en un 10%.,Decreases your Combination success rate by 10%.,0,
+238,128,-15,Combinación -20%,Combinación -20%,Combination -20%,調合成功率-20%,Reduce la probabilidad de éxito de las combinaciones en un 20%.,Decreases your Combination success rate by 20%.,0,
+239,129,10,Combinación+,Combinación+,Combination Pro,最大数生産,Garantiza los mejores resultados con combinaciones que producen más de un objeto a la vez.,Guarantees maximum results with Combinations that can produce more than one item at a time.,0,
+240,130,10,Trampero,Trampero,Trap Master,罠師,"Hace que las combinaciones de trampa funcionen, y acelera la colocación de trampas y bombas.","Guarantees trap Combinations will succeed, and speeds up trap- and bomb-setting time.",0,
+241,131,15,Recogida +2,Recogida +2,Gathering +2,採取+2,A menudo aumenta el número de veces que puedes recoger objetos en zonas de recogida.,Often raises the number of times items can be gathered at Gathering Points.,0,
+242,131,10,Recogida +1,Recogida +1,Gathering +1,採取+1,A veces aumenta el número de veces que puedes recoger objetos en zonas de recogida.,Sometimes raises the number of times items can be gathered at Gathering Points.,0,
+243,131,-10,Recogida -1,Recogida -1,Gathering -1,採取-1,A veces reduce el número de veces que puedes recoger objetos en zonas de recogida.,Sometimes lowers the number of times items can be gathered at Gathering Points.,0,
+244,132,10,Cazamiel,Cazamiel,Honey Hunter,ハニーハンター,Te permite recoger dos cajas de miel o de jalea real a la vez.,Allows you to gather two Honeys or Royal Honeys at once.,0,
+245,133,15,Buscamuletos,Buscamuletos,Charm Chaser,お守りハンター,"Te permite extraer dos amuletos a la vez... Bueno, quizás.",Allows you to mine two Charms at once... Maybe.,0,
+246,133,10,Recogeamuletos,Recogeamuletos,Charm Collector,お守り収集,"Te permite extraer dos amuletos a la vez... Bueno, quizááás...",Allows you to mine two Charms at once... Maaaybe.,0,
+247,134,15,Capricho +2,Capricho +2,Divine Whim,神の気まぐれ,"Reduce mucho la probabilidad de rotura de picos, redes de bichos, bumeranes, flautas y cuernos.","Greatly decreases the likelihood of Pickaxes, Bug Nets, Boomerangs, Flutes, and Horns breaking.",0,
+248,134,10,Capricho +1,Capricho +1,Spirit's Whim,精霊の気まぐれ,"Reduce la probabilidad de rotura de picos, redes de bichos, bumeranes, flautas y cuernos.","Decreases the likelihood of Pickaxes, Bug Nets, Boomerangs, Flutes, and Horns breaking.",0,
+249,134,-10,Capricho -1,Capricho -1,Spectre's Whim,悪霊の気まぐれ,"Aumenta la probabilidad de rotura de picos, redes de bichos, bumeranes, flautas y cuernos.","Increases the likelihood of Pickaxes, Bug Nets, Boomerang, Flutes, and Horns breaking.",0,
+250,134,-15,Capricho -2,Capricho -2,Devil's Whim,悪魔の気まぐれ,"Aumenta mucho la probabilidad de rotura de picos, redes de bichos, bumeranes, flautas y cuernos.","Greatly increases the likelihood of Pickaxes, Bug Nets, Boomerangs, Flutes, and Horns breaking.",0,
+251,135,20,Suerte +2,Suerte +2,Miraculous Luck,激運,Muy a menudo aumenta el número de objetos de recompensa recibidos al final de una misión.,Very often increases the number of Reward Items received at the end of a Quest.,0,
+252,135,15,Suerte +1,Suerte +1,Great Luck,強運,Suele aumentar el número de objetos de recompensa recibidos al final de una misión.,Often increases the number of Reward Items received at the end of a Quest.,0,
+253,135,10,Suerte,Suerte,Good Luck,幸運,A veces aumenta el número de objetos de recompensa al final de una misión.,Sometimes increases the number of Reward Items received at the end of a Quest.,0,
+254,135,-10,Suerte -1,Suerte -1,Bad Luck,不運,A veces reduce el número de objetos de recompensa recibidos al final de una misión.,Sometimes decreases the number of Reward Items received at the end of a Quest.,0,
+255,135,-15,Suerte -2,Suerte -2,Horrible Luck,災難,A menudo reduce el número de objetos de recompensa recibidos al final de una misión.,Often decreases the number of Reward Items received at the end of a Quest.,0,
+256,136,15,Célebre cortante,Célebre cortante,Carving Celebrity,剥ぎ取り名人,Aumenta las posibilidades de corte y previene envites mientras estés cortando.,Increases the number of carving chances by one and prevents knockbacks while carving.,0,
+257,136,10,Experto cortador,Experto cortador,Carving Pro,剥ぎ取り鉄人,Previene envites mientras estés cortando.,Prevents knockbacks from attacks while carving.,0,
+258,137,15,Maestro capturas,Maestro capturas,Capture Master,捕獲名人,Aumenta mucho la probabilidad de obtener más objetos de recompensa por capturas.,Often increases the number of Reward Items received for captures.,0,
+259,137,10,Experto capturas,Experto capturas,Capture Expert,捕獲達人,Aumenta la probabilidad de obtener más objetos de recompensa por capturas.,Sometimes increases the number of Reward Items received for captures.,0,
+260,138,10,Alma de Bherna,Alma de Bherna,Soul of Bherna,ベルナの心,"Combina los efectos de ""resistencia al fuego +15"" y ""mitad hambre"".","Combines the effects of ""Fire Res +15"" and ""Halve Hunger.""",1,Resist. fuego +15 + Mitad hambre
+261,139,10,Alma de Kokoto,Alma de Kokoto,Soul of Kokoto,ココットの心,"Combina los efectos de ""capricho +1"" y ""resistencia al rayo +15"".","Combines the effects of ""Spirit's Whim"" and ""Thunder Res +15.""",1,Resist. rayo +15 + Capricho +1
+262,140,10,Alma de Pokke,Alma de Pokke,Soul of Pokke,ポッケの心,"Combina los efectos de ""resistencia al hielo +15"" y ""glotón"".","Combines the effects of ""Ice Res +15"" and ""Gourmand.""",1,Resist. hielo +15 + Glotón
+263,141,10,Alma de Yukumo,Alma de Yukumo,Soul of Yukumo,ユクモの心,"Combina los efectos de ""cazamiel"" y ""resistencia al agua +15"".","Combines the effects of ""Honey Hunter"" and ""Water Res +15.""",1,Resist. agua +15 + Cazamiel
+264,142,10,Alma de Flotatorio,Alma de Wynave,Soaratorium Soul,龍識船の心,"Combina los efectos de ""resistencia al draco +15"" y ""bioinvestigador"".","Combines the effects of ""Bio Researcher"" and ""Dragon Res +15"".",1,Resist. draco +15 + Bioinvestigador
+265,143,10,Alma de taberna,Alma de Taberna,Flying Pub Soul,飛行酒場の心,"Combina los efectos de ""boxeador"" y ""músico"".","Combines the effects of ""Knockout King"" and ""Horn Maestro"".",1,Boxeador + Músico
+266,144,10,Alma de Ámbar,Alma de ámbar,Redhelm Soul,紅兜の魂,"Combina los efectos de ""foco"" y ""resentimiento"".","Combines the effects of ""Focus"" and ""Resentment.""",1,Resentimiento + Foco
+267,145,10,Alma de Alud,Alma de Alud,Snowbaron Soul,大雪主の魂,"Combina los efectos de ""distancia evasión"" y ""estado de forma +1"".","Combines the effects of ""Evade Extender"" and ""Stam Recov Up.""",1,Distancia evasión + Estado forma +1
+268,146,10,Alma de Pétreo,Alma de Pétreo,Stonefist Soul,矛砕の魂,"Combina los efectos de ""filo de cuchilla"", ""cadencia +2"" y ""bendición divina"".","Combines the effects of ""Razor Sharp,"" ""Recoil Down +2,"" and ""Divine Blessing.""",1,Filo de cuchilla + Cadencia +2 + Bendición divina
+269,147,10,Alma de Toro,Alma de Toro,Drilltusk Soul,岩穿の魂,"Combina los efectos de ""adrenalina +2"" y ""carroñero"".","Combines the effects of ""Adrenaline +2"" and ""Scavenger.""",1,Adrenalina +2 + Carroñero
+270,148,10,Alma de Maldita,Alma de Maldita,Dreadqueen Soul,紫毒姫の魂,"Combina los efectos de ""estado anormal +2"" y ""efecto área +2"".","Combines the effects of ""Status Atk +2"" and ""Wide-Range +2.""",1,Estado anormal +2 + Efecto área +2
+271,149,10,Alma de Vítreo,Alma de Vítreo,Crystalbeard Soul,宝纏の魂,"Combina los efectos de ""buscamuletos"" y ""anula hambre"".","Combines the effects of ""Charm Chaser"" and ""Negate Hunger.""",1,Buscamuletos + Anula hambre
+272,150,10,Alma de Argénteo,Alma de Argénteo,Silverwind Soul,白疾風の魂,"Combina los efectos de ""evasión +2"" y ""ojo crítico +3"".","Combines the effects of ""Evasion +2"" and ""Critical Eye +3.""",1,Evasión +2 + Ojo crítico +3
+273,151,10,Alma de Cíclope,Alma de Cíclope,Deadeye Soul,隻眼の魂,"Combina los efectos de ""anula aturdimiento"" y ""espíritu +2"".","Combines the effects of ""Negate Stun"" and ""Challenger +2.""",1,Anula aturdimiento + Espíritu +2
+274,152,10,Alma de Maldito,Alma de Maldito,Dreadking Soul,黒炎王の魂,"Combina los efectos de ""ataque +3"" y ""resistencia al viento +2"".","Combines the effects of ""Attack Up (L)"" and ""Windproof (Hi).""",1,Resist. viento +2 + Ataque +3
+275,153,10,Alma de Tormenta,Alma de Tormenta,Thunderlord Soul,金雷公の魂,"Combina los efectos de ""poder oculto +2"" y ""constitución +2"".","Combines the effects of ""Latent Power +2"" and ""Constitution +2.""",1,Poder oculto +2 + Constitución +2
+276,154,10,Alma de Guadaña,Alma de Guadaña,Grimclaw Soul,荒鉤爪の魂,"Combina los efectos de ""tapones +2"" y ""consumir +2"".","Combines the effects of ""HG Earplugs"" and ""Speed Eating +2.""",1,Consumir +2 + Tapones +2
+277,155,10,Alma de Inferno,Alma de Inferno,Hellblade Soul,燼滅刃の魂,"Combina los efectos de ""afilado +2"", ""potenciador de disparo"" y ""afilado rápido"".","Combines the effects of ""Sharpness +2,"" ""Shot Booster,"" and ""Speed Sharpening.""",1,Afilado +2 + Potenciad. disparo + Afilado rápido
+278,156,10,Alma de Nébula,Alma de Bruma,Nightcloak Soul,朧隠の魂,"Combina los efectos de ""tapones +2"", ""velocidad de recarga +3"" y ""mano firme"".","Combines the effects of ""HG Earplugs,"" ""Reload Speed +3,"" and ""Steady Hand.""",1,Tapones +2 + Vel. recarga +3 + Mano firme
+279,157,10,Alma de Férreo,Alma de Triturador,Rustrazor Soul,鎧裂の魂,"Combina los efectos de ""Guardia +2"" y ""vaina rápida"".","Combines the effects of ""Guard +2"" and ""Quick Sheath.""",1,Guardia +2 + Vaina rápida
+280,158,10,Alma de Tengen,Alma de Vidente,Soulseer Soul,天眼の魂,"Combina los efectos de ""ojo crítico +3"" y ""espíritu +1"".","Combines the effects of ""Critical Eye +3"" and ""Challenger +1.""",1,Ojo crítico +3 + Espíritu +1
+281,159,10,Alma de Fulmen,Alma de Celeste,Boltreaver Soul,青電主の魂,"Combina los efectos de ""potenciador crítico"", ""disparo bonus"" y ""afilado +1"".","Combines the effects of ""Critical Boost,"" ""Bonus Shot,"" and ""Sharpness +1.""",1,Potenciador crítico + Disparo bonus + Afilado +1
+282,160,10,Alma de Glacial,Alma de Nevado,Elderfrost Soul,銀嶺の魂,"Combina los efectos de ""corredor +1"", ""cachiporra pesada"" y ""normal/salva+"".","Combines the effects of ""Marathon Runner,"" ""Bludgeoner,"" and ""Normal/Rapid Up.""",1,Corredor +1 + Cachiporra pesada + Normal/salva+
+283,161,10,Alma Sanguinario,Alma de Masacre,Bloodbath Soul,鏖魔の魂,"Combina los efectos de ""ataque+ (G)"" y ""evasión +2"".","Combines the effects of ""Attack Up (L)"" and ""Evasion +2.""",1,Ataque +3 + Evasión +2
+284,162,10,Alma de Ámbar X,Alma Ambar G,Redhelm Soul X,真・紅兜の魂,"Combina los efectos de ""resentimiento"", ""foco"" y ""corredor +1"".","Combines the effects of ""Resentment,"" ""Focus,"" and ""Marathon Runner.""",1,Resentimiento + Foco + Corredor +1
+285,163,10,Alma de Alud X,Alma Alud G,Snowbaron Soul X,真・大雪主の魂,"Combina los efectos de ""distancia evasión"", ""maestro de monta"" y ""estado forma +1"".","Combines the effects of ""Evade Extender,"" ""Mounting Master,"" and ""Stam Recov Up.""",1,Distancia evasión + Maestro de monta + Estado forma +1
+286,164,10,Alma de Pétreo X,Alma Pétreo G,Stonefist Soul X,真・矛砕の魂,"Combina los efectos de ""filo de cuchilla"", ""cadencia +2"", ""bendición divina"" y ""constitución +1"".","Combines the effects of ""Razor Sharp,"" ""Recoil Down +2,"" ""Divine Blessing,"" and ""Constitution +1.""",1,Filo de cuchilla + Cadencia +2 + Bendición divina + Constitución +1
+287,165,10,Alma de Toro X,Alma Toro G,Drilltusk Soul X,真・岩穿の魂,"Combina los efectos de ""adrenalina +2"", ""carroñero"" y ""artillería +2"".","Combines the effects of ""Adrenaline +2,"" ""Scavenger,"" and ""Artillery Expert.""",1,Adrenalina +2 + Carroñero + Artillería +2
+288,166,10,Alma de Maldita X,Alma Maldita G,D.queen Soul X,真・紫毒姫の魂,"Combina los efectos de ""estado anormal +2"", ""efecto área +2"" y ""herbología avanzada"".","Combines the effects of ""Status Atk +2,"" ""Wide-Range +2,"" and ""Pro Herbology.""",1,Estado anormal +2 + Efecto área +2 + Herb. avanzada
+289,167,10,Alma de Vítreo X,Alma Vítreo G,C.beard Soul X,真・宝纏の魂,"Combina los efectos de ""buscamuletos"", ""talismán de héroe"" y ""anula hambre"".","Combines the effects of ""Charm Chaser,"" ""Hero's Talisman,"" and ""Negate Hunger.""",1,Buscamuletos + Talismán de héroe + Anula hambre
+290,168,10,Alma Argénteo X,Alma Argénteo G,Silverwind Soul X,真・白疾風の魂,"Combina los efectos de ""evasión +2"", ""ojo crítico +3"" y ""sigilo"".","Combines the effects of ""Evasion +2,"" ""Critical Eye +3,"" and ""Sneak.""",1,Evasión +2 + Ojo crítico +3 + Sigilo
+291,169,10,Alma de Cíclope X,Alma Ciclope G,Deadeye Soul X,真・隻眼の魂,"Combina los efectos de ""anula aturdimiento"", ""espíritu +2"" y ""fortalecer"".","Combines the effects of ""Negate Stun,"" ""Challenger +2,"" and ""Fortify.""",1,Anula aturdimiento + Espíritu +2 + Fortalecer
+292,170,10,Alma de Maldito X,Alma Maldito G,Dreadking Soul X,真・黒炎王の魂,"Combina los efectos de ""resistencia al viento +2"", ""ataque+ (G)"" y ""adrenalina +1"".","Combines the effects of ""Windproof (Hi),"" ""Attack Up (L),"" and ""Adrenaline +1.""",1,Resist. viento +2 + Ataque +3 + Adrenalina +1
+293,171,10,Alma Tormenta X,Alma Tormenta G,Thunderlord Soul X,真・金雷公の魂,"Combina los efectos de ""poder oculto +2"", ""constitución +2"" y ""foco"".","Combines the effects of ""Latent Power +2,"" ""Constitution +2,"" and ""Focus.""",1,Poder oculto +2 + Constitución +2 + Foco
+294,172,10,Alma Guadaña X,Alma Guadaña G,Grimclaw Soul X,真・荒鉤爪の魂,"Combina los efectos de ""consumir +2"", ""tapones +2"" y ""prolongación de SP"".","Combines the effects of ""Speed Eating +2,"" ""HG Earplugs,"" and ""Longer SP.""",1,Consumir +2 + Tapones +2 + Prolongación de SP
+295,173,10,Alma de Inferno X,Alma Inferno G,Hellblade Soul X,真・燼滅刃の魂,"Combina los efectos de ""afilado +2"", ""bombardero"", ""potenciador de disparo"" y ""afilado rápido"".","Combines the effects of ""Sharpness +2,"" ""Bombardier,"" ""Shot Booster,"" and ""Speed Sharpening.""",1,Afilado +2 + Bombardero + Potenciad. disparo + Afilado rápido
+296,174,10,Alma de Nébula X,Alma Bruma G,Nightcloak Soul X,真・朧隠の魂,"Combina los efectos de ""tapones +2"", ""velocidad de recarga +3"", ""mano firme"" y ""trampero"".","Combines the effects of ""HG Earplugs,"" ""Reload Speed +3,"" ""Steady Hand,"" and ""Trap Master.""",1,Tapones +2 + Vel. recarga +3 + Mano firme + Trampero
+297,175,10,Alma de Férreo X,Alma Triturador G,Rustrazor Soul X,真・鎧裂の魂,"Combina los efectos de ""guardia +2"", ""vaina rápida"" y ""filoescama afilada"".","Combines the effects of ""Guard +2,"" ""Quick Sheath,"" and ""Bladescale Hone.""",1,Guardia +2 + Vaina rápida + Filoescama afilada
+298,176,10,Alma de Tengen X,Alma Vidente G,Soulseer Soul X,真・天眼の魂,"Combina los efectos de ""ojo crítico +3"", y ""espíritu +2"".","Combines the effects of ""Critical Eye +3"" and ""Challenger +2.""",1,Ojo crítico +3 + Espíritu +2
+299,177,10,Alma de Fulmen X,Alma Celeste G,Boltreaver Soul X,真・青電主の魂,"Combina los efectos de ""potenciador crítico"", ""disparo bonus +1"", ""afilado +1"" y ""oportunista"".","Combines the effects of ""Critical Boost,"" ""Bonus Shot,"" ""Sharpness +1,"" and ""Chance Seizer.""",1,Potenciador crítico + Disparo bonus + Afilado +1 + Oportunista
+300,178,10,Alma de Glacial X,Alma Nevado G,Elderfrost Soul X,真・銀嶺の魂,"Combina los efectos de ""corredor +1"", ""cachiporra pesada"", ""Normal/salva+"" y ""ataque +2"".","Combines the effects of ""Marathon Runner,"" ""Bludgeoner,"" ""Normal/Rapid Up,"" and ""Attack Up (M).""",1,Corredor +1 + Cachiporra pesada + Normal/salva+ + Ataque +2
+301,179,10,Alma Sanguinario X,Alma Masacre G,Bloodbath Soul X,真・鏖魔の魂,"Combina los efectos de ""ataque+ (G)"", ""evasión +2"" y ""compuesto"".","Combines the effects of ""Attack Up (L),"" ""Evasion +2,"" and ""Composed.""",1,Ataque +3 + Evasión +2 + Compuesto
+302,180,10,Esgrimista sucio,Esgrimista sucio,Pro Dirty Fencer,ネバネバ剣法,"Combina los efectos de ""fortalecer"", ""corredor +1"" y ""robarresistencia"".","Combines the effects of ""Fortify,"" ""Marathon Runner,"" and ""Stamina Thief.""",1,Fortalecer + Corredor +1 + Robarresistencia
+303,181,10,Mano firme,Mano firme,Steady Hand,心剣一体,"Combina los efectos de ""ojo preciso"" y ""filo de cuchilla"".","Combines the effects of ""Mind's Eye"" and ""Razor Sharp.""",1,Ojo preciso + Filo de cuchilla
+304,182,10,Gourmet,Gastrónomo,Alloy Stomach,グルメ,"Combina los efectos de ""consumir +2"", ""carnívoro"" y ""micólogo"".","Combines the effects of ""Speed Eating +2,"" ""Meat Lover,"" and ""Mushromancer.""",1,Consumir +2 + Carnívoro + Micólogo
+305,183,10,Colocaexplosivos,Colocaexplosivos,Explosive Trapper,トラップマスター,"Combina los efectos de ""bombardero"" y ""trampero"".","Combines the effects of ""Bombardier"" and ""Trap Master.""",1,Bombardero + Trampero
+306,184,10,Golpe demoledor,Pegando fuerte,Crushing Blow,痛打,"Combina los efectos de ""robarresistencia"" y ""boxeador"".","Combines the effects of ""Stamina Thief"" and ""Knockout King.""",1,Robarresistencia + Boxeador
+307,185,10,Bendición,Bendición,Benediction,祝福,"Combina los efectos de ""curación +1"" y ""bendición divina"".","Combines the effects of ""Recovery Up"" and ""Divine Blessing.""",1,Curación +1 + Bendición divina
+308,186,10,Clandestino,Clandestino,Clandestine,暗躍,"Combina los efectos de ""carga+"", ""combinación +20%"" y ""sigilo"".","Combines the effects of ""Load Up,"" ""Combination +20%,"" and ""Sneak.""",1,Carga+ + Combinación +20% + Sigilo
+309,187,10,Punzante,Punzante,Honed Blade,真打,"Combina los efectos de ""afilado +1"" y ""ataque+ (G)"".","Combines the effects of ""Sharpness +1"" and ""Attack Up (L).""",1,Afilado +1 + Ataque +3
+310,188,10,Pulso firme,Pulso firme,Silver Bullet,剛弾,"Combina los efectos de ""normal/ salva+"", ""perforante+"" y ""perdigón/abanico+"".","Combines the effects of ""Normal/Rapid Up,"" ""Pierce/Pierce Up,"" and ""Pellet/Spread Up.""",1,Normal/salva+ + Perforante+ + Perdigón/abanico+
+311,189,10,Bienestar,Bienestar,Wellness,護法,"Combina los efectos de ""anula veneno"", ""anula parálisis"", ""anula sueño"" y ""anula aturdimiento"".","Combines the effects of ""Negate Poison,"" ""Negate Paralysis,"" ""Negate Sleep,"" and ""Negate Stun.""",1,Anula veneno + Anula parálisis + Anula sueño + Anula aturdimiento
+312,190,10,Furia,Furia,Wrath Awoken,逆鱗,"Combina los efectos de ""adrenalina +2"" y ""tripas"".","Combines the effects of ""Adrenaline +2"" and ""Guts.""",1,Adrenalina +2 + Tripas
+313,191,10,Acróbata,Acróbata,Acrobat,軽業師,"Combina los efectos de ""constitución +1"" y ""evasión +1"".","Combines the effects of ""Constitution +1"" and ""Evasion +1.""",1,Constitución +1 + Evasión +1
+314,192,10,Iai-jutsu,Lai-jutsu,Sheath Control,居合術【力】,"Combina los efectos de ""pena inmediata"" y ""vaina rápida"".","Combines the effects of ""Punishing Draw"" and ""Quick Sheath.""",1,Pena inmediata + Vaina rápida
+315,193,10,Muro de hierro,Muro de hierro,Iron Wall,鉄壁,"Combina los efectos de ""defensa +2"" y ""piel de hierro"".","Combines the effects of ""Defense Up (M)"" and ""Iron Skin.""",1,Defensa +2 + Piel de hierro
+316,194,10,Crueldad,Crueldad,Ruthlessness,無慈悲,"Combina los efectos de ""ojo crítico +2"" y ""maza"".","Combines the effects of ""Critical Eye +2"" and ""Weakness Exploit.""",1,Ojo crítico +2 + Maza
+317,195,10,Portaescudos,Porta escudo,Shield Bearer,盾使い,"Combina los efectos de ""escudo"" y ""estado forma +1"".","Combines the effects of ""Guard Up"" and ""Stam Recov Up.""",1,Escudo + Estado forma +1
+318,196,10,Pies veloces,Pies veloces,Fleet Feet,舞闘家,"Combina los efectos de ""plena forma"" y ""distancia evasión"".","Combines the effects of ""Peak Performance"" and ""Evade Extender.""",1,Plena forma + Distancia evasión
+319,197,10,Elementalidad,Elementalidad,Elementality,属物強化,"Combina los efectos de ""elemental +1"" y ""efecto objeto +1"".","Combines the effects of ""Element Atk Up"" and ""Item Use Up.""",1,Elemental +1 + Efecto objeto +1
+320,198,10,Rataque,Retaque,Pack Rat,お守りマニア,"Combina los efectos de ""buscamuletos"" y ""recogida +1"".","Combines the effects of ""Charm Chaser"" and ""Gathering +1.""",1,Buscamuletos + Recogida +1
+321,199,10,Cazarrecompensas,Cazarrecompenzas,Bounty Hunter,増収,"Combina los efectos de ""suerte +1"" y ""experto capturas"".","Combines the effects of ""Great Luck"" and ""Capture Expert.""",1,Suerte +1 + Experto capturas
+322,200,10,Talismán glacipelo,Caparazón acero,Hazefur Talisman,霞皮の護り,"Combina los efectos de ""cazador polar"", ""resistencia al viento +2"" y ""anula inmovilizaciones"".","Combines the effects of ""Polar Hunter,"" ""Windproof (Hi),"" and ""Negate Bind.""",1,Cazador polar + Resist. viento +2 + Anula inmovilizac.
+323,201,10,Talism. piroescama,Defensa bruma,Pyroscale Talisman,炎鱗の護り,"Combina los efectos de ""anula veneno"", ""antirrobo"" y ""autorrastreador"".","Combines the effects of ""Negate Poison,"" ""Anti-Theft,"" and ""Autotracker.""",1,Anula veneno + Antirrobo + Autorrastreador
+324,202,10,Talism. ferrenácar,Defensa ardiente,Steelshell Talisman,鋼殻の護り,"Combina los efectos de ""cazador tropical"", ""resistencia al fuego +20"" y ""bioinvestigador"".","Combines the effects of ""Tropic Hunter,"" ""Fire Res +20,"" and ""Bio Researcher.""",1,Cazador tropical + Resist. fuego +20 + Bioinvestigador
+326,204,10,Habilidad +2,Habilidad +2,Skill +2,スキル加点+2,Las habilidades a las que hayas añadido puntos recibirán dos puntos de habilidad más.,Adds a further two Skill Points to all skills with points invested.,0,
+327,205,10,Talismán doble,Talisman+,Double Talisman,護石系統倍加,Duplica el número de puntos de habilidad que puedes obtener gracias a los talismanes.,Doubles the amount of Skill Points gained through talismans.,0,

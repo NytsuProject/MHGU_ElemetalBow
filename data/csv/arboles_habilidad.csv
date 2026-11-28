@@ -1,0 +1,206 @@
+id_arbol,nombre_es,nombre_kiranico_es,nombre_en,nombre_ja,es_clave_arco,url_kiranico_es
+1,Veneno,Veneno,Poison,毒,0,https://mhxx.kiranico.com/es/skill/d46a4
+2,Parálisis,Parálisis,Paralysis,麻痺,0,https://mhxx.kiranico.com/es/skill/74954
+3,Sueño,Sueño,Sleep,睡眠,0,https://mhxx.kiranico.com/es/skill/a43e4
+4,Aturdir,Aturdir,Stun,気絶,0,https://mhxx.kiranico.com/es/skill/34e04
+5,Oído,Oído,Hearing,聴覚保護,0,https://mhxx.kiranico.com/es/skill/b4054
+6,Res. viento,Res. viento,Wind Res,風圧,0,https://mhxx.kiranico.com/es/skill/d4864
+7,Res. temblor,Res. temblor,Tremor Res,耐震,0,https://mhxx.kiranico.com/es/skill/d4d84
+8,Res. atrap.,Res. atrap.,Bind Res,だるま,0,https://mhxx.kiranico.com/es/skill/847b4
+9,Res. calor,Res. calor,Heat Res,耐暑,0,https://mhxx.kiranico.com/es/skill/04b34
+10,Res. frío,Res. frío,Cold Res,耐寒,0,https://mhxx.kiranico.com/es/skill/d4ae4
+11,Sangre fría,Sangre fría,ColdBlooded,寒冷適応,0,https://mhxx.kiranico.com/es/skill/459d4
+12,Apasionado,Apasionado,HotBlooded,炎熱適応,0,https://mhxx.kiranico.com/es/skill/46aa4
+13,Antirrobo,Antirrobo,Anti-Theft,盗み無効,0,https://mhxx.kiranico.com/es/skill/49854
+14,Piel dura,Piel dura,Def Lock,対防御DOWN,0,https://mhxx.kiranico.com/es/skill/43de4
+15,Res. cólera,Res. cólera,Frenzy Res,狂撃耐性,0,https://mhxx.kiranico.com/es/skill/4ea04
+16,Biólogo,Biólogo,Biology,細菌学,0,https://mhxx.kiranico.com/es/skill/40754
+17,Sangrado,Sangrado,Bleeding,裂傷,0,https://mhxx.kiranico.com/es/skill/48064
+18,Ataque,Ataque,Attack,攻撃,1,https://mhxx.kiranico.com/es/skill/4da84
+19,Defensa,Defensa,Defense,防御,0,https://mhxx.kiranico.com/es/skill/47db4
+20,Salud,Salud,Health,体力,0,https://mhxx.kiranico.com/es/skill/4bb34
+21,Res. fuego,Res. fuego,Fire Res,火耐性,0,https://mhxx.kiranico.com/es/skill/4a0e4
+22,Res. agua,Res. agua,Water Res,水耐性,0,https://mhxx.kiranico.com/es/skill/45ad4
+23,Res. rayo,Res. rayo,Thunder Res,雷耐性,0,https://mhxx.kiranico.com/es/skill/463a4
+24,Res. hielo,Res. hielo,Ice Res,氷耐性,0,https://mhxx.kiranico.com/es/skill/49554
+25,Res. draco,Res. draco,Dragon Res,龍耐性,0,https://mhxx.kiranico.com/es/skill/435e4
+26,Res. plaga,Res. plaga,Blight Res,属性耐性,0,https://mhxx.kiranico.com/es/skill/4eb04
+27,Atq. fuego,Atq. fuego,Fire Atk,火属性攻撃,1,https://mhxx.kiranico.com/es/skill/40b54
+28,Atq. agua,Atq. agua,Water Atk,水属性攻撃,1,https://mhxx.kiranico.com/es/skill/48764
+29,Atq. rayo,Atq. rayo,Thunder Atk,雷属性攻撃,1,https://mhxx.kiranico.com/es/skill/4d684
+30,Atq. hielo,Atq. hielo,Ice Atk,氷属性攻撃,1,https://mhxx.kiranico.com/es/skill/478b4
+31,Atq. draco,Atq. draco,Dragon Atk,龍属性攻撃,1,https://mhxx.kiranico.com/es/skill/4ba34
+32,Atq. elem.,Atq. elem.,Elemental,属性攻撃,1,https://mhxx.kiranico.com/es/skill/4a8e4
+33,Estado,Estado,Status,特殊攻撃,0,https://mhxx.kiranico.com/es/skill/450d4
+34,Afilador,Afilador,Sharpener,研ぎ師,0,https://mhxx.kiranico.com/es/skill/468a4
+35,Artesano,Artesano,Handicraft,匠,0,https://mhxx.kiranico.com/es/skill/49654
+36,Afilado,Afilado,Sharpness,斬れ味,0,https://mhxx.kiranico.com/es/skill/43ee4
+37,Esgrima,Esgrima,Fencing,剣術,0,https://mhxx.kiranico.com/es/skill/4ed04
+38,Amolador,Amolador,Grinder,研磨術,0,https://mhxx.kiranico.com/es/skill/40654
+39,Impacto,Impacto,Blunt,鈍器,0,https://mhxx.kiranico.com/es/skill/48564
+40,Desenfunde,Desenfunde,Crit Draw,抜刀会心,0,https://mhxx.kiranico.com/es/skill/4de84
+41,Pena inmed.,Pena inmed.,Punish Draw,抜刀減気,0,https://mhxx.kiranico.com/es/skill/477b4
+42,Vaina veloz,Vaina veloz,Sheathing,納刀,0,https://mhxx.kiranico.com/es/skill/4bd34
+43,Vaina afilada,Afilado esp.,Sheathe Sharpen,納刀研磨,0,https://mhxx.kiranico.com/es/skill/4abe4
+44,Filoescama,Escalpelo,Bladescale,刃鱗,0,https://mhxx.kiranico.com/es/skill/457d4
+45,Vel. recarg.,Vel. recarg.,Reload Spd,装填速度,0,https://mhxx.kiranico.com/es/skill/465a4
+46,Cadencia,Cadencia,Recoil,反動,0,https://mhxx.kiranico.com/es/skill/49354
+47,Precisión,Precisión,Precision,精密射撃,0,https://mhxx.kiranico.com/es/skill/437e4
+48,Disparo+,Disparo+,Normal Up,通常弾強化,1,https://mhxx.kiranico.com/es/skill/4e004
+49,Perforar+,Perforar+,Pierce Up,貫通弾強化,1,https://mhxx.kiranico.com/es/skill/40954
+50,Perdigón+,Perdigón+,Pellet Up,散弾強化,1,https://mhxx.kiranico.com/es/skill/48a64
+51,Pesado+,Pesado+,Heavy Up,重撃弾強化,1,https://mhxx.kiranico.com/es/skill/4db84
+52,Mun. normal,Mun. normal,Normal S+,通常弾追加,0,https://mhxx.kiranico.com/es/skill/476b4
+53,Mun. perfor.,Mun. perfor.,Pierce S+,貫通弾追加,0,https://mhxx.kiranico.com/es/skill/4b034
+54,Mun. perdig.,Mun. perdig.,Pellet S+,散弾追加,0,https://mhxx.kiranico.com/es/skill/4a7e4
+55,Mun. explos.,Mun. explos.,Crag S+,榴弾追加,0,https://mhxx.kiranico.com/es/skill/455d4
+56,Mun. grupo,Mun. grupo,Clust S+,拡散弾追加,0,https://mhxx.kiranico.com/es/skill/466a4
+57,Rv. veneno,Rv. veneno,Poison C+,毒瓶追加,0,https://mhxx.kiranico.com/es/skill/49a54
+58,Rv. paraliz.,Rv. paraliz.,Para C+,麻痺瓶追加,0,https://mhxx.kiranico.com/es/skill/433e4
+59,Rv. sueño,Rv. sueño,Sleep C+,睡眠瓶追加,0,https://mhxx.kiranico.com/es/skill/4e704
+60,Rv. energía,Rv. energía,Power C+,強撃瓶追加,1,https://mhxx.kiranico.com/es/skill/40554
+61,Rv. elem.,Rv. elem.,Elem C+,属強瓶追加,1,https://mhxx.kiranico.com/es/skill/48364
+62,Rv. alcance,Rv. alcance,C.Range C+,接撃瓶追加,1,https://mhxx.kiranico.com/es/skill/4d784
+63,Rv. fatiga,Rv. fatiga,Exhaust C+,減気瓶追加,0,https://mhxx.kiranico.com/es/skill/479b4
+64,Rv. nitro,Rv. nitro,Blast C+,爆破瓶追加,0,https://mhxx.kiranico.com/es/skill/4b734
+65,Fuego rápido,Disp. bonus,Rapid Fire,速射,0,https://mhxx.kiranico.com/es/skill/4aae4
+66,Puntería,Puntería,Dead Eye,射法,1,https://mhxx.kiranico.com/es/skill/45ed4
+67,Recargando,Recargando,Loading,装填数,1,https://mhxx.kiranico.com/es/skill/460a4
+68,Aleatorio,Aleatorio,Haphazard,変則射撃,1,https://mhxx.kiranico.com/es/skill/49954
+69,Ahorramun.,Ahorramun.,Ammo Saver,弾薬節約,1,https://mhxx.kiranico.com/es/skill/43ae4
+70,Experto,Experto,Expert,達人,1,https://mhxx.kiranico.com/es/skill/4ee04
+71,Maza,Maza,Tenderizer,痛撃,1,https://mhxx.kiranico.com/es/skill/40054
+72,Serie crítica,Serie crítica,Chain Crit,連撃,1,https://mhxx.kiranico.com/es/skill/48664
+73,Crít. est.,Crít. est.,Crit Status,特殊会心,0,https://mhxx.kiranico.com/es/skill/4d384
+74,Crít. elm.,Crít. elm.,Crit Element,属性会心,1,https://mhxx.kiranico.com/es/skill/47ab4
+75,Crítico +1,Crítico +1,Critical Up,会心強化,1,https://mhxx.kiranico.com/es/skill/4b634
+76,Críticos negativos,Afin. negat.,Negative Crit,裏会心,0,https://mhxx.kiranico.com/es/skill/4a5e4
+77,Carga veloz,Carga veloz,FastCharge,溜め短縮,1,https://mhxx.kiranico.com/es/skill/456d4
+78,Resistencia,Resistencia,Stamina,スタミナ,1,https://mhxx.kiranico.com/es/skill/469a4
+79,Constitución,Constitución,Constitution,体術,1,https://mhxx.kiranico.com/es/skill/49054
+80,Estad. forma,Estad. forma,Stam Recov,気力回復,1,https://mhxx.kiranico.com/es/skill/438e4
+81,Carrera de fondo,Plan clave,Distance Runner,走行継続,0,https://mhxx.kiranico.com/es/skill/4e504
+82,Evasión,Evasión,Evasion,回避性能,1,https://mhxx.kiranico.com/es/skill/40354
+83,Dis. evasión,Dist. evasión,Evade Dist,回避距離,0,https://mhxx.kiranico.com/es/skill/48e64
+84,Burbuja,Burbuja,Bubble,泡沫,0,https://mhxx.kiranico.com/es/skill/4d884
+85,Guardia,Guardia,Guard,ガード性能,0,https://mhxx.kiranico.com/es/skill/473b4
+86,Escudo,Escudo,Guard Up,ガード強化,0,https://mhxx.kiranico.com/es/skill/4be34
+87,Boxeador,Boxeador,KO,KO,0,https://mhxx.kiranico.com/es/skill/4a3e4
+88,Robarresis.,Robarresis.,Stam Drain,減気攻撃,0,https://mhxx.kiranico.com/es/skill/45bd4
+89,Músico,Músico,Maestro,笛,0,https://mhxx.kiranico.com/es/skill/46ba4
+90,Artillería,Artillería,Artillery,砲術,0,https://mhxx.kiranico.com/es/skill/49b54
+91,Destructor,Destructor,Destroyer,重撃,0,https://mhxx.kiranico.com/es/skill/43be4
+92,Bombardero,Bombardero,Bomb Boost,爆弾強化,0,https://mhxx.kiranico.com/es/skill/4e304
+93,Poder,Poder,Gloves Off,本気,0,https://mhxx.kiranico.com/es/skill/40a54
+94,Espíritu,Espíritu,Spirit,闘魂,1,https://mhxx.kiranico.com/es/skill/48b64
+95,Ileso,Ileso,Unscathed,無傷,1,https://mhxx.kiranico.com/es/skill/4d984
+96,Pegaso,Pegaso,Chance,チャンス,0,https://mhxx.kiranico.com/es/skill/47bb4
+97,Dracoenergía,Inst. dragón,Dragon Spirit,龍気,0,https://mhxx.kiranico.com/es/skill/4b534
+98,Potencial,Potencial,Potential,底力,0,https://mhxx.kiranico.com/es/skill/4ade4
+99,Superviv.,Superviv.,Survivor,逆境,0,https://mhxx.kiranico.com/es/skill/453d4
+100,Furor,Furor,Furor,逆上,0,https://mhxx.kiranico.com/es/skill/45394
+101,Crisis,Crisis,Crisis,窮地,0,https://mhxx.kiranico.com/es/skill/46e34
+102,Tripas,Tripas,Guts,根性,0,https://mhxx.kiranico.com/es/skill/49d64
+103,Sentido,Sentido,Sense,気配,0,https://mhxx.kiranico.com/es/skill/43674
+104,En equipo,En equipo,Team Player,采配,0,https://mhxx.kiranico.com/es/skill/4e874
+105,Liderazgo,Liderazgo,TeamLeader,号令,0,https://mhxx.kiranico.com/es/skill/40d04
+106,Monta,Monta,Mounting,乗り,0,https://mhxx.kiranico.com/es/skill/488e4
+107,Impulso,Impulso,Vault,跳躍,0,https://mhxx.kiranico.com/es/skill/4d094
+108,Conocimiento,Conocimiento,Insight,無心,0,https://mhxx.kiranico.com/es/skill/47004
+109,Perseverancia,Consciente,Endurance,我慢,0,https://mhxx.kiranico.com/es/skill/4b384
+110,SP prolongado,SP+,Prolong SP,ＳＰ延長,0,https://mhxx.kiranico.com/es/skill/4ae64
+111,Lucidez,Lucidez,Psychic,千里眼,0,https://mhxx.kiranico.com/es/skill/45894
+112,Percepción,Percepción,Perception,観察眼,0,https://mhxx.kiranico.com/es/skill/46734
+113,Soldado,Soldado,Ranger,狩人,0,https://mhxx.kiranico.com/es/skill/49e64
+114,Porteador,Porteador,Transporter,運搬,0,https://mhxx.kiranico.com/es/skill/43974
+115,Protección,Protección,Protection,加護,0,https://mhxx.kiranico.com/es/skill/4e974
+116,Heroísmo,Heroísmo,Hero Shield,英雄の盾,0,https://mhxx.kiranico.com/es/skill/40804
+117,Curación,Curación,Rec Level,回復量,0,https://mhxx.kiranico.com/es/skill/489e4
+118,Recuperac.,Recuperac.,Rec Speed,回復速度,0,https://mhxx.kiranico.com/es/skill/4d594
+119,Duración,Duración,Lasting Pwr,効果持続,0,https://mhxx.kiranico.com/es/skill/47504
+120,Efecto área,Efecto área,Wide-Range,広域,0,https://mhxx.kiranico.com/es/skill/4b884
+121,Hambre,Hambre,Hunger,腹減り,0,https://mhxx.kiranico.com/es/skill/4a066
+122,Glotonería,Glotonería,Gluttony,食いしん坊,0,https://mhxx.kiranico.com/es/skill/459d9
+123,Consumir,Consumir,Eating,食事,0,https://mhxx.kiranico.com/es/skill/46ad3
+124,Dieta,Dieta,Light Eater,節食,0,https://mhxx.kiranico.com/es/skill/49876
+125,Carnívoro,Carnívoro,Carnivore,肉食,0,https://mhxx.kiranico.com/es/skill/43d07
+126,Micología,Micología,Mycology,茸食,0,https://mhxx.kiranico.com/es/skill/4ea67
+127,Botánica,Botánica,Botany,野草知識,0,https://mhxx.kiranico.com/es/skill/407e0
+128,Combinación,Combinación,Combo Rate,調合成功率,0,https://mhxx.kiranico.com/es/skill/480de
+129,Combinac.+,Combinac.+,Combo Plus,調合数,0,https://mhxx.kiranico.com/es/skill/4dad9
+130,Trampero,Trampero,Speed Setup,高速設置,0,https://mhxx.kiranico.com/es/skill/47de0
+131,Recogida,Recogida,Gathering,採取,0,https://mhxx.kiranico.com/es/skill/4bb98
+132,Miel,Miel,Honey,ハチミツ,0,https://mhxx.kiranico.com/es/skill/4a006
+133,Amuleto,Amuleto,Charmer,護石王,0,https://mhxx.kiranico.com/es/skill/45999
+134,Capricho,Capricho,Whim,気まぐれ,0,https://mhxx.kiranico.com/es/skill/46aa3
+135,Suerte,Suerte,Fate,運気,0,https://mhxx.kiranico.com/es/skill/49886
+136,Cortador,Cortador,Carving,剥ぎ取り,0,https://mhxx.kiranico.com/es/skill/43dd7
+137,Capturas,Capturas,Capturer,捕獲,0,https://mhxx.kiranico.com/es/skill/4eaa7
+138,Bherna,Bherna,Bherna,ベルナ,0,https://mhxx.kiranico.com/es/skill/40770
+139,Kokoto,Kokoto,Kokoto,ココット,0,https://mhxx.kiranico.com/es/skill/4800e
+140,Pokke,Pokke,Pokke,ポッケ,0,https://mhxx.kiranico.com/es/skill/4daa9
+141,Yukumo,Yukumo,Yukumo,ユクモ,0,https://mhxx.kiranico.com/es/skill/47dd0
+142,Flotatorio,Wynave,Soaratorium,龍識船,0,https://mhxx.kiranico.com/es/skill/4bbb8
+143,Taberna volante,Taberna,Flying Pub,飛行酒場,0,https://mhxx.kiranico.com/es/skill/4a086
+144,Ámbar,Ambar,Redhelm,紅兜,0,https://mhxx.kiranico.com/es/skill/459a9
+145,Alud,Alud,Snowbaron,大雪主,0,https://mhxx.kiranico.com/es/skill/46a33
+146,Pétreo,Pétreo,Stonefist,矛砕,0,https://mhxx.kiranico.com/es/skill/49856
+147,Toro,Toro,Drilltusk,岩穿,0,https://mhxx.kiranico.com/es/skill/43d57
+148,Maldita,Maldita,Dreadqueen,紫毒姫,0,https://mhxx.kiranico.com/es/skill/4eab7
+149,Vítreo,Vítreo,C.beard,宝纏,0,https://mhxx.kiranico.com/es/skill/407b0
+150,Argénteo,Argénteo,Silverwind,白疾風,0,https://mhxx.kiranico.com/es/skill/4807e
+151,Cíclope,Cíclope,Deadeye,隻眼,0,https://mhxx.kiranico.com/es/skill/4da69
+152,Maldito,Maldito,Dreadking,黒炎王,0,https://mhxx.kiranico.com/es/skill/47d80
+153,Tormenta,Tormenta,Thunderlord,金雷公,0,https://mhxx.kiranico.com/es/skill/4bba8
+154,Guadaña,Guadaña,Grimclaw,荒鉤爪,0,https://mhxx.kiranico.com/es/skill/4a0b6
+155,Inferno,Inferno,Hellblade,燼滅刃,0,https://mhxx.kiranico.com/es/skill/45909
+156,Nébula,Bruma,Nightcloak,朧隠,0,https://mhxx.kiranico.com/es/skill/46a83
+157,Férreo,Triturador,Rustrazor,鎧裂,0,https://mhxx.kiranico.com/es/skill/49866
+158,Tengen,Vidente,Soulseer,天眼,0,https://mhxx.kiranico.com/es/skill/43de7
+159,Fulmen,Celeste,Boltreaver,青電主,0,https://mhxx.kiranico.com/es/skill/4ead7
+160,Glacial,Nevado,Elderfrost,銀嶺,0,https://mhxx.kiranico.com/es/skill/40760
+161,Sanguinario,Masacre,Bloodbath,鏖魔,0,https://mhxx.kiranico.com/es/skill/4805e
+162,Ámbar X,Ambar G,Redhelm X,真・紅兜,0,https://mhxx.kiranico.com/es/skill/4dae9
+163,Alud X,Alud G,Snowbaron X,真・大雪主,0,https://mhxx.kiranico.com/es/skill/47d70
+164,Pétreo X,Pétreo G,Stonefist X,真・矛砕,0,https://mhxx.kiranico.com/es/skill/4bbd8
+165,Toro X,Toro G,Drilltusk X,真・岩穿,0,https://mhxx.kiranico.com/es/skill/4a076
+166,Maldita X,Maldita G,Dreadqueen X,真・紫毒姫,0,https://mhxx.kiranico.com/es/skill/45979
+167,Vítreo X,Vítreo G,Crystalbeard X,真・宝纏,0,https://mhxx.kiranico.com/es/skill/46a53
+168,Argénteo X,Argénteo G,Silverwind X,真・白疾風,0,https://mhxx.kiranico.com/es/skill/49836
+169,Cíclope X,Ciclope G,Deadeye X,真・隻眼,0,https://mhxx.kiranico.com/es/skill/43d77
+170,Maldito X,Maldito G,Dreadking X,真・黒炎王,0,https://mhxx.kiranico.com/es/skill/4ea07
+171,Tormenta X,Tormenta G,Thunderlord X,真・金雷公,0,https://mhxx.kiranico.com/es/skill/40790
+172,Guadaña X,Guadaña G,Grimclaw X,真・荒鉤爪,0,https://mhxx.kiranico.com/es/skill/480ae
+173,Inferno X,Inferno G,Hellblade X,真・燼滅刃,0,https://mhxx.kiranico.com/es/skill/4dab9
+174,Nébula X,Bruma G,Nightcloak X,真・朧隠,0,https://mhxx.kiranico.com/es/skill/47d60
+175,Férreo X,Triturador G,Rustrazor X,真・鎧裂,0,https://mhxx.kiranico.com/es/skill/4bb08
+176,Tengen X,Vidente G,Soulseer X,真・天眼,0,https://mhxx.kiranico.com/es/skill/4a0a6
+177,Fulmen X,Celeste G,Boltreaver X,真・青電主,0,https://mhxx.kiranico.com/es/skill/45959
+178,Glacial X,Nevado G,Elderfrost X,真・銀嶺,0,https://mhxx.kiranico.com/es/skill/46a63
+179,Sanguinario X,Masacre G,Bloodbath X,真・鏖魔,0,https://mhxx.kiranico.com/es/skill/498a6
+180,Esgrima s.,Esgrima s.,D. Fencing,北辰納豆流,0,https://mhxx.kiranico.com/es/skill/43d37
+181,Saber filo,Saber filo,Edge Lore,斬術,0,https://mhxx.kiranico.com/es/skill/4ea77
+182,Comepoder,Comedor,PowerEater,食欲,0,https://mhxx.kiranico.com/es/skill/40750
+183,Mecánico,Mecánico,Mechanic,職工,0,https://mhxx.kiranico.com/es/skill/4803e
+184,Músculos,Músculos,Brawn,剛腕,0,https://mhxx.kiranico.com/es/skill/4da79
+185,Oración,Bendecido,Prayer,祈願,0,https://mhxx.kiranico.com/es/skill/47d90
+186,Encubierto,Encubierto,Covert,裏稼業,0,https://mhxx.kiranico.com/es/skill/4bb78
+187,Punzante,Punzante,Edgemaster,刀匠,0,https://mhxx.kiranico.com/es/skill/4a056
+188,Pulso firme,Pulso firme,SteadyHand,射手,0,https://mhxx.kiranico.com/es/skill/459e9
+189,Bienestar,Bienestar,Status Res,状態耐性,0,https://mhxx.kiranico.com/es/skill/46a03
+190,Furia,Furia,Fury,怒,0,https://mhxx.kiranico.com/es/skill/49896
+191,Destreza,Destreza,Nimbleness,回避術,0,https://mhxx.kiranico.com/es/skill/43da7
+192,Iai-do,Lai-do,Readiness,居合,0,https://mhxx.kiranico.com/es/skill/4eae7
+193,Resiliencia,Resistencia,Resilience,頑強,0,https://mhxx.kiranico.com/es/skill/40700
+194,Brutalidad,Brutalidad,Brutality,剛撃,0,https://mhxx.kiranico.com/es/skill/4806e
+195,Lealtad,Lealtad,Stalwart,盾持,0,https://mhxx.kiranico.com/es/skill/4da39
+196,Prudencia,Prudencia,Prudence,潔癖,0,https://mhxx.kiranico.com/es/skill/47da0
+197,Amplificar,Amplificar,Amplify,増幅,0,https://mhxx.kiranico.com/es/skill/4bb68
+198,Acaparar,Acaparar,Hoarding,護石収集,0,https://mhxx.kiranico.com/es/skill/4a036
+199,Codicia,Codicia,Avarice,強欲,0,https://mhxx.kiranico.com/es/skill/45969
+200,Antikushala,Antiacero,Anti-Kushala,対鋼龍,0,https://mhxx.kiranico.com/es/skill/4596a
+201,Antichameleos,Antineblina,Anti-Chameleos,対霞龍,0,https://mhxx.kiranico.com/es/skill/46a98
+202,Antiteostra,Antifuego,Anti-Teostra,対炎龍,0,https://mhxx.kiranico.com/es/skill/49803
+203,Torso+,Torso+,Torso Up,胴系統倍加,0,https://mhxx.kiranico.com/es/skill/43d83
+204,Técnicas secretas,Misterio,Secret Arts,秘術,0,https://mhxx.kiranico.com/es/skill/4ea5e
+205,Mejora de talismán,Talisman+,Talisman Boost,護石強化,0,https://mhxx.kiranico.com/es/skill/40733
