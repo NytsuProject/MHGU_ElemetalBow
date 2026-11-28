@@ -37,6 +37,7 @@ Crear especialistas elementales Rapid, Spread y Pierce que destaquen por element
 - [Diseño de balance v0.3](docs/DISENO_BALANCE.md)
 - [Progresión y cargas](docs/PROGRESION_Y_CARGAS.md)
 - [Informe de ejemplos antes/después v0.3](docs/INFORME_EJEMPLO_ANTES_DESPUES.md)
+- [Mejores arcos por progreso (LR/HR/G)](docs/MEJORES_ARCOS_POR_PROGRESO.md)
 - [Plan de implementación](docs/IMPLEMENTACION.md)
 - [Inventario histórico de mejoras finales](reference/arcos_ultima_mejora.csv) · [Versión corregida](data/csv/arcos_ultima_mejora_corregido.csv)
 
