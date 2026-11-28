@@ -181,7 +181,7 @@ Raw gana las 900/900 comparaciones neutrales o resistentes con todos los paquete
 
 ## Riesgos y límites que permanecen
 
-- La carpeta original y el repositorio clonado son copias separadas; la sincronización final no implica commit ni push.
+- La carpeta original y el repositorio clonado son copias separadas; la publicación se realizó desde el clonado y no alteró la carpeta original.
 - La base de arcos del repositorio no es la del manifiesto de Iteración 03.
 - Los parámetros E/F/G son candidatos experimentales, no balance aprobado.
 - Igualdad de ranuras no equivale a equivalencia de habilidades.
@@ -192,11 +192,11 @@ Raw gana las 900/900 comparaciones neutrales o resistentes con todos los paquete
 
 ## Estado Git y punto exacto de continuación
 
-- Rama de trabajo: `iteration-04-recuperacion`.
+- Rama de trabajo y publicación: `iteration-04-recuperacion`.
 - Commit base: `505269cd858e0c7aeaca024724ba03df4ad31bd5`.
-- `main` no se modificó.
-- Los análisis de Iteración 03 e Iteración 04 se sincronizaron al repositorio clonado sin commit, push, merge ni publicación de datos locales.
-- Estado del árbol tras la sincronización: `iteration-03/` y `iteration-04/` aparecen como directorios nuevos sin seguimiento; 14 y 244 archivos respectivamente, excluyendo `__pycache__`, con todos los SHA-256 verificados contra la carpeta original.
+- Publicación en `origin`: 2026-11-28; commit de contenido `151de15a27ffe1d82f781b1899b53a460c8639f4`.
+- `main` no se modificó y permanece en `c4fa55214b2f7c55a4f60871c3302f85be5f0f06`.
+- Los análisis de Iteración 03 e Iteración 04 se incluyeron en commits y se empujaron en la rama de trabajo, sin merge ni modificación de `main`: 14 y 244 archivos respectivamente, excluyendo `__pycache__`, con todos los SHA-256 verificados contra la carpeta original.
 - No se copiaron bases de datos ni cachés de Python.
 
 La Iteración 04 queda **completa y documentada**. La próxima ejecución no debe rehacer este estudio: debe comenzar por la nueva iteración etapa × familia descrita en `RECOMENDACION_FINAL.md`, incorporar curvas de mejora y recetas verificadas, usar un split nuevo y validar primero las mecánicas en Recomp.
