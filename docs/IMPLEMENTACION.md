@@ -1,113 +1,75 @@
 # Plan de implementación
 
-**Estado:** planificación; no se ha editado ningún recurso del juego.
+**Estado:** planificación; todavía no se ha modificado ningún recurso del juego.
 
-## 1. Situación actual del repositorio
+## 1. Situación actual
 
-El repositorio estaba vacío. Se inició `main` con documentación:
+El repositorio contiene la documentación del rediseño v0.3. El trabajo será sobre 735 registros reales de nivel en 107 ramas, con un inventario resumen de mejoras finales publicado en `reference/arcos_ultima_mejora.csv`.
 
-- `README.md`: objetivo, alcance y enlaces.
-- `docs/BASELINE_DATOS.md`: inventario de arcos, recubrimientos y hitzones.
-- `docs/DISENO_BALANCE.md`: reglas y constantes propuestas para el primer rebalanceo.
+## 2. Clasificación obligatoria
 
-No se ha subido ningún binario original del juego ni se ha creado todavía un parche instalable.
+La clasificación depende del tipo de la tercera carga de la mejora final y del tipo de elemento:
 
-## 2. Archivos de referencia recibidos
+1. **Elemental:** Rapid/Spread/Pierce + Fuego/Agua/Hielo/Trueno/Dragón. Raw ×0.70 y elemento según bandas; sin Power Coatings; Element Coatings según progresión.
+2. **Físico Heavy:** Heavy. Raw ×1.00; si tenía elemento, valor testimonial 3; sin Element Coatings; Power Coatings.
+3. **Raw puro:** elemento Ninguno. Raw y elemento sin cambio; Power Coatings.
+4. **Blast:** tipo Explosión. Mantener separado del daño elemental normal; no aplicar factores elementales.
 
-El archivo `datos_juego.rar` contiene:
+No se crea una categoría híbrida.
 
-- `arcos/arcos.json`
-- `arcos/arcos_base.csv`
-- `arcos/arcos_niveles.csv`
-- `arcos/original/weapon10BaseData.w10d`
-- `arcos/original/weapon10LevelData.w10d`
-- `arcos/original/weapon10MsgData_eng.gmd`
-- `arcos/original/weaponCreateW10.wcd`
-- `arcos/original/weaponProcessW10.wpd`
-- `hitzonas/hitzonas.json`, los JSON por monstruo, CSV, esquema y manifiesto.
+## 3. Estadísticas por nivel
 
-Los nombres de los campos de las exportaciones JSON/CSV son útiles como referencia, pero algunos campos de reserva y bytes crudos no tienen semántica documentada. No se modificarán por intuición.
+Para cada rama elemental, leer el elemento de su mejora final y elegir el factor:
+- 0–20: ×2.00
+- 21–30: ×1.75
+- 31–40: ×1.50
+- >40: ×1.30
 
-## 3. Flujo técnico propuesto
+Aplicar raw ×0.70 y el mismo factor elemental en cada nivel. Redondear al entero más cercano y mantener los demás campos intactos.
 
-### Paso A — fijar baseline
+Para Heavy con elemento, fijar el valor testimonial en 3 en cada nivel donde el elemento exista; conservar tipo y raw. No modificar raw puro ni Blast en esta pasada.
 
-1. Conservar intacta la extracción de referencia.
-2. Trabajar sobre los **735 registros reales** de `arcos_niveles.csv` (107 ramas; excluir únicamente el registro vacío ID 0).
-3. Registrar SHA-256 de cada recurso original que se vaya a editar.
-4. Mantener una tabla de cambios por `id_arma` y nivel con valores original y propuesto.
-5. Mantener `registro_hex` y campos desconocidos sin cambios salvo que su función esté demostrada.
+## 4. Cargas
 
-### Paso B — primera pasada de recursos
+Para cada fila con cuarta carga:
+- establecer `carga4_tipo = carga3_tipo`;
+- conservar `carga4_nivel`;
+- regenerar `carga4_raw` con el encoder confirmado.
 
-Primero se localizará cómo MHGU Recomp carga y reemplaza los datos de armas y objetos. Después se prepararán cambios puntuales para **cada nivel de cada rama**, no solo la mejora final:
+Las filas sin cuarta carga continúan sin ella. No cambiar niveles 1–3.
 
-- raw y elemento por nivel de cada rama;
-- compatibilidad con Power Lv. 2 y Element Lv. 2;
-- capacidad de Element Coating Lv. 1/Lv. 2;
-- fijar `carga4_tipo = carga3_tipo` en todos los niveles que ya tengan cuarta carga, manteniendo `carga4_nivel` y actualizando su valor codificado con el encoder verificado.
+## 5. Recubrimientos
 
-No se tocarán las cadenas de nombres ni las tablas de hitzones en esta pasada.
+- Elemental Rapid/Spread/Pierce: bloquear Power Lv. 1 y 2; mantener/habilitar Element Lv. 1 y 2 gradualmente, alineados con el progreso de la rama.
+- Raw puro y Heavy: bloquear Element Lv. 1 y 2; habilitar Power Lv. 1 y 2 según progreso.
+- Blast: mantener su recubrimiento Blast y opciones físicas específicas de la rama; sin Element Coatings.
 
-### Paso C — fórmula elemental del arco
+Element Lv. 1 y 2 se ajustan a capacidad 50. No se modifican los multiplicadores de recubrimiento.
 
-La sinergia `Shot Up → Element ×1.10` requiere encontrar el lugar exacto donde Recomp calcula o modifica el daño del arco. Antes de implementar:
+## 6. Power Shot y habilidades
 
-1. identificar si el proyecto permite cambiar una tabla de datos o requiere un hook/código;
-2. confirmar que el efecto se limita al componente elemental del arco;
-3. evitar alterar la fórmula elemental de otras armas;
-4. mantener separados Power Coating, Critical Distance y afinidad normal del daño elemental, salvo Critical Element.
+El objetivo es aplicar ×1.10 relativo al coeficiente **solo elemental** del movimiento Power Shot/follow-up. Antes de editar se debe identificar si el dato de Recomp separa daño elemental de estados. Si el campo también afecta veneno/parálisis/sueño/agotamiento/Blast, no se modificará directamente.
 
-Si no existe una ruta aislada y segura, se deja la fórmula intacta y se continúa con las estadísticas y recubrimientos.
+Shot Up mantiene su multiplicador raw original y recibe ×1.05 elemental solo para Rapid/Spread/Pierce elemental correspondiente. Heavy Up no obtiene bono elemental. No se cambian los puntos de habilidad ni Attack Up.
 
-### Paso D — armaduras y hitzones
+## 7. Registro de cambios
 
-- Armaduras: solicitar/extraer la tabla de skills y puntos de las piezas de artillero antes de tocar armaduras.
-- Hitzones: resolver nombres anatómicos e índices de partes y verificar tablas secundarias antes de generar un parche.
-- No introducir cambios globales de hitzones como atajo para mejorar al arco.
+Cada cambio debe quedar registrado por `id_arma` + `nivel`:
+- raw original/nuevo;
+- elemento original/nuevo;
+- carga 3/4 antes/después y nivel de carga;
+- recubrimientos antes/después;
+- motivo y regla aplicada.
 
-## 4. Regla de progreso y tipo de disparo
+Conservar `registro_hex` y bytes desconocidos salvo que la estructura haya sido demostrada. Guardar archivos de entrada intactos.
 
-La tercera carga es la identidad de la rama. En la extracción, su tipo permanece constante a lo largo de las 107 ramas. El tipo de la cuarta carga difiere de la tercera en 471 de 717 registros que sí tienen cuarto disparo, repartidos en 69 ramas. La implementación debe eliminar ese cambio en todos los niveles. Los 18 registros donde no existe cuarta carga se dejan ausentes.
+## 8. Secuencia de trabajo
 
-Cada ajuste de estadísticas se aplica a todos los niveles de la rama. Una revisión de v0.1 no puede estar cerrada si solo cambió la mejora final o si los niveles de entrada/intermedios de una rama elemental quedan sin una opción razonable. El CSV de última mejora se usa como resumen, nunca como fuente única de edición.
+1. Mapear los campos CSV con `weapon10LevelData.w10d` y confirmar encoder.
+2. Producir un parche de prueba de lectura/escritura para un registro.
+3. Generar la tabla de cambios completa de 735 filas.
+4. Aplicar las reglas de estadísticas y recubrimientos.
+5. Localizar el parámetro del Power Shot y confirmar si elemento/estado comparten coeficiente.
+6. Generar recursos modificados y documentación de cambios.
 
-## 5. Tabla de cambios obligatoria
-
-Cada modificación de arma deberá quedar registrada con:
-
-| Campo | Contenido |
-|---|---|
-| `id_arma` | ID estable de la rama |
-| `nivel` | Nivel de la rama |
-| `nombre` | Nombre registrado en ese nivel |
-| `raw_original` / `raw_nuevo` | Valores antes y después |
-| `elemento_original` / `elemento_nuevo` | Valores antes y después |
-| `recubrimientos_originales` / `recubrimientos_nuevos` | Disponibilidad antes y después |
-| `motivo` | Raw specialist, elemental specialist, coverage, etc. |
-| `versión` | Versión del mod donde se aplica |
-
-Los datos desconocidos se conservan byte por byte. Los archivos de juego nunca se sobrescriben en el directorio de origen.
-
-## 6. Versionado rápido
-
-- `v0.1`: primera tanda de armas y recubrimientos.
-- `v0.2`: sinergia elemental de habilidades de tipo de flecha, si hay una ruta técnica confirmada.
-- `v0.3`: correcciones de cobertura por elemento/tipo de flecha.
-- `v0.4`: habilidades/puntos de armaduras.
-- `v0.5`: hitzones opcionales, solo después de resolver sus límites.
-
-Los cambios deben ser pequeños y reversibles. No se exige una simulación exhaustiva. Sí se conservará una comprobación estructural básica de los archivos producidos y una comparación de los valores previstos para no publicar recursos corruptos.
-
-## 7. Lo que no se hará en esta etapa
-
-- No modificar los ejecutables de Recomp.
-- No modificar archivos de armas sin identificar su estructura binaria y la ruta correcta de instalación.
-- No subir recursos originales extraídos del juego.
-- No afirmar que una combinación es meta ni que el balance está demostrado.
-- No hacer una simulación completa de DPS ni una auditoría exhaustiva de todas las builds.
-- No cambiar el daño de otras armas, ni aplicar buffs generales de hitzones.
-
-## 8. Próximo hito
-
-**Preparar el parche de datos v0.1** después de mapear los 735 registros de progresión al binario, confirmar la codificación de la cuarta carga y su sincronización con `carga3_tipo`, y confirmar dónde debe instalarse el recurso modificado en MHGU Recomp.
+No se requiere simulación exhaustiva de DPS. Sí se necesita confirmar que los bytes que se cambian son los campos correctos y que el archivo resultante puede ser leído por Recomp.
