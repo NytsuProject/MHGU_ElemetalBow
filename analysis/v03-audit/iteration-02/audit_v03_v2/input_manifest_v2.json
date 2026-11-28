@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 2,
+  "runUtc": "2026-11-28T16:54:49.129349+00:00",
+  "python": "3.13.17",
+  "platform": "Windows-10-10.0.19044-SP0",
+  "reference": {
+    "repository": "NytsuProject/MHGU_ElemetalBow",
+    "baseBranch": "review/v03-audit-results",
+    "baseCommit": "3f703fd96c65982a1844bdf36d5df36754f854eb",
+    "targetBranch": "review/v03-audit-fixes",
+    "localCheckoutHasGitMetadata": false
+  },
+  "sourceDocuments": {
+    "remoteReadme": {
+      "repositoryPath": "analysis/v03-audit/README.md",
+      "ref": "review/v03-audit-fixes",
+      "baseCommit": "3f703fd96c65982a1844bdf36d5df36754f854eb",
+      "read": true
+    },
+    "publishedPackageReadme": "publish_package_v03/README.md"
+  },
+  "constraints": {
+    "sqliteOpenedReadOnly": true,
+    "gameDataModified": false,
+    "sqliteIncludedInPackage": false,
+    "v04Implemented": false,
+    "v03FinalMultipliersChanged": false,
+    "talismansInvented": false,
+    "manifestSelfHashExcluded": true
+  },
+  "legacyInputManifestVerification": {
+    "manifest": "audit_v03/input_manifest_final_v3.json",
+    "listedFiles": 24,
+    "allHashesMatch": true,
+    "checkedFiles": {
+      "damage_model.py": {
+        "expectedSha256": "be2d4579feef87576f134e7995713833df7774d112a3a28f5d231ce0331f0abc",
+        "actualSha256": "be2d4579feef87576f134e7995713833df7774d112a3a28f5d231ce0331f0abc",
+        "matches": true
+      },
+      "damage_model_pre_audit_snapshot.py": {
+        "expectedSha256": "271ed5d7038977f14bd8eeba878857c1d5e9327857ce2d6c6c752a88cb356856",
+        "actualSha256": "271ed5d7038977f14bd8eeba878857c1d5e9327857ce2d6c6c752a88cb356856",
+        "matches": true
+      },
+      "simulacion_v03_builds_equivalentes.md": {
+        "expectedSha256": "48ab6ec9946b7d6d5b1f6d8a5c50839ba4698f8ad64525524275c7251b5599b2",
+        "actualSha256": "48ab6ec9946b7d6d5b1f6d8a5c50839ba4698f8ad64525524275c7251b5599b2",
+        "matches": true
+      },
+      "DB/mhgu_elemental_bow.sqlite": {
+        "expectedSha256": "533fc6dc97007f9a66f8099108c9c23630fedd979269b46fe4f5ffdfa6afd868",
+        "actualSha256": "533fc6dc97007f9a66f8099108c9c23630fedd979269b46fe4f5ffdfa6afd868",
+        "matches": true
+      },
+      "DB/mhgu_armaduras_joyas.sqlite": {
+        "expectedSha256": "522384fe5beeb3ee0142c3d691981373141935d9bf20a63a0122c2e7d6265dac",
+        "actualSha256": "522384fe5beeb3ee0142c3d691981373141935d9bf20a63a0122c2e7d6265dac",
+        "matches": true
+      },
+      "scripts/reproduce_v03_pre_audit.py": {
+        "expectedSha256": "ad03a895c54155b80d535e68f2279c96d4c199a88ad789eee3c4f18abc2dfc82",
+        "actualSha256": "ad03a895c54155b80d535e68f2279c96d4c199a88ad789eee3c4f18abc2dfc82",
+        "matches": true
+      },
+      "scripts/solve_real_builds.py": {
+        "expectedSha256": "20da5d1370f3b205eec90498a46a81a35f308899a41e6f71c807200cbead9020",
+        "actualSha256": "20da5d1370f3b205eec90498a46a81a35f308899a41e6f71c807200cbead9020",
+        "matches": true
+      },
+      "scripts/match_build_slot_budgets.py": {
+        "expectedSha256": "8dac2a6e8aa7854d2e1031c938e3455eb87998dbb347f1600231d79da8309191",
+        "actualSha256": "8dac2a6e8aa7854d2e1031c938e3455eb87998dbb347f1600231d79da8309191",
+        "matches": true
+      },
+      "scripts/generate_v03_audit_results.py": {
+        "expectedSha256": "a50424a4cbb1c1beedfaa1cf18d5a73f5c3642b37e417402f318a771d0226042",
+        "actualSha256": "a50424a4cbb1c1beedfaa1cf18d5a73f5c3642b37e417402f318a771d0226042",
+        "matches": true
+      },
+      "scripts/sensitivity_v04.py": {
+        "expectedSha256": "a89f40ceeab90ead723b78b2d00424be755efdf8f4912c152209bfab18067a12",
+        "actualSha256": "a89f40ceeab90ead723b78b2d00424be755efdf8f4912c152209bfab18067a12",
+        "matches": true
+      },
+      "scripts/write_audit_docs.py": {
+        "expectedSha256": "a049de508f35cbfb55ba4c0ed23cb91698960fa53da21b8e33d495f9d417c028",
+        "actualSha256": "a049de508f35cbfb55ba4c0ed23cb91698960fa53da21b8e33d495f9d417c028",
+        "matches": true
+      },
+      "scripts/append_build_validation_details.py": {
+        "expectedSha256": "40ee24ac9288e174fec88bca82dbaba89fbf6bae04a8b1138aa84716d5fabd69",
+        "actualSha256": "40ee24ac9288e174fec88bca82dbaba89fbf6bae04a8b1138aa84716d5fabd69",
+        "matches": true
+      },
+      "tests/test_damage_model_audit.py": {
+        "expectedSha256": "03d97e7d1e58b626996b5a6c1059c4ab9e9fc9c688a2cc7c7ee930968255d268",
+        "actualSha256": "03d97e7d1e58b626996b5a6c1059c4ab9e9fc9c688a2cc7c7ee930968255d268",
+        "matches": true
+      },
+      "audit_v03/test_results.txt": {
+        "expectedSha256": "3d70186be439a770843261fcb46f881fd0cb5fa813df10dc226622d0032e1ef0",
+        "actualSha256": "3d70186be439a770843261fcb46f881fd0cb5fa813df10dc226622d0032e1ef0",
+        "matches": true
+      },
+      "audit_v03/pre_audit_reproduction.json": {
+        "expectedSha256": "d7e4bf77beaa59585b7f93953fbfe5e929c1fa34073d3ee3cd3fa90fc384ca22",
+        "actualSha256": "d7e4bf77beaa59585b7f93953fbfe5e929c1fa34073d3ee3cd3fa90fc384ca22",
+        "matches": true
+      },
+      "audit_v03/real_builds_verified.json": {
+        "expectedSha256": "b38c1100cbdf3ef4f0fa6d991832f0fa6d799b7bd34aa7e92a851f6c743ef532",
+        "actualSha256": "b38c1100cbdf3ef4f0fa6d991832f0fa6d799b7bd34aa7e92a851f6c743ef532",
+        "matches": true
+      },
+      "audit_v03/equal_slot_builds_verified.json": {
+        "expectedSha256": "99c1b8994f823c4005dbd1e66555f973f5e68a237fa1228c1a795b312ab706ff",
+        "actualSha256": "99c1b8994f823c4005dbd1e66555f973f5e68a237fa1228c1a795b312ab706ff",
+        "matches": true
+      },
+      "audit_v03/input_manifest_final_v2.json": {
+        "expectedSha256": "fc53f03c12c63c661cf10d66a4c520e6906eb1c4fb981528d279a33da569df3d",
+        "actualSha256": "fc53f03c12c63c661cf10d66a4c520e6906eb1c4fb981528d279a33da569df3d",
+        "matches": true
+      },
+      "audit_v03/sim_results_verified.json": {
+        "expectedSha256": "46cfa8d5c3c7f76045140455038faa01469b01d25655d65cb3f715b5c8bbf858",
+        "actualSha256": "46cfa8d5c3c7f76045140455038faa01469b01d25655d65cb3f715b5c8bbf858",
+        "matches": true
+      },
+      "audit_v03/sensitivity_v04.json": {
+        "expectedSha256": "b689d073198f148ae8118bf76987b927c3e43adf3b335dd9d0e44f5d95569e96",
+        "actualSha256": "b689d073198f148ae8118bf76987b927c3e43adf3b335dd9d0e44f5d95569e96",
+        "matches": true
+      },
+      "docs/AUDITORIA_SIMULACION_V03.md": {
+        "expectedSha256": "ae1353a3c5169f28823e857c4d5a5139fc7a2cb79e112f53d469591f23049c0a",
+        "actualSha256": "ae1353a3c5169f28823e857c4d5a5139fc7a2cb79e112f53d469591f23049c0a",
+        "matches": true
+      },
+      "docs/VALIDACION_BUILDS_V03.md": {
+        "expectedSha256": "391e9b11d9d53bde8fa781d5f70417720818283f409c8261173f7e41d08ff4f0",
+        "actualSha256": "391e9b11d9d53bde8fa781d5f70417720818283f409c8261173f7e41d08ff4f0",
+        "matches": true
+      },
+      "docs/RESULTADOS_BALANCE_V03.md": {
+        "expectedSha256": "36fc5d298886e57d211e833cfe62768918cadb4bf2a2cc816a73505253b8bd41",
+        "actualSha256": "36fc5d298886e57d211e833cfe62768918cadb4bf2a2cc816a73505253b8bd41",
+        "matches": true
+      },
+      "docs/PROPUESTA_BALANCE_V04.md": {
+        "expectedSha256": "b4f50a187d350e988243ae5419b997d4b386341df0a4397c8b1dcd563e989b42",
+        "actualSha256": "b4f50a187d350e988243ae5419b997d4b386341df0a4397c8b1dcd563e989b42",
+        "matches": true
+      }
+    }
+  },
+  "inputSha256": {
+    "audit_v03/input_manifest_final_v3.json": "2bf34142cc2378172adaa5e4c4b0b56872a9e4852a538e077048d5f1b67c4107",
+    "publish_package_v03/README.md": "98ab9ff3fdd4b7b8a36817cb2c8d0761049931407106ea42ec09c41d15634af4",
+    "damage_model.py": "be2d4579feef87576f134e7995713833df7774d112a3a28f5d231ce0331f0abc",
+    "damage_model_pre_audit_snapshot.py": "271ed5d7038977f14bd8eeba878857c1d5e9327857ce2d6c6c752a88cb356856",
+    "scripts/solve_real_builds.py": "20da5d1370f3b205eec90498a46a81a35f308899a41e6f71c807200cbead9020",
+    "scripts/match_build_slot_budgets.py": "8dac2a6e8aa7854d2e1031c938e3455eb87998dbb347f1600231d79da8309191",
+    "scripts/generate_v03_audit_results.py": "a50424a4cbb1c1beedfaa1cf18d5a73f5c3642b37e417402f318a771d0226042",
+    "scripts/sensitivity_v04.py": "a89f40ceeab90ead723b78b2d00424be755efdf8f4912c152209bfab18067a12",
+    "tests/test_damage_model_audit.py": "03d97e7d1e58b626996b5a6c1059c4ab9e9fc9c688a2cc7c7ee930968255d268",
+    "audit_v03/real_builds_verified.json": "b38c1100cbdf3ef4f0fa6d991832f0fa6d799b7bd34aa7e92a851f6c743ef532",
+    "audit_v03/equal_slot_builds_verified.json": "99c1b8994f823c4005dbd1e66555f973f5e68a237fa1228c1a795b312ab706ff",
+    "audit_v03/sim_results_verified.json": "46cfa8d5c3c7f76045140455038faa01469b01d25655d65cb3f715b5c8bbf858",
+    "audit_v03/sensitivity_v04.json": "b689d073198f148ae8118bf76987b927c3e43adf3b335dd9d0e44f5d95569e96"
+  },
+  "databaseInputs": {
+    "DB/mhgu_elemental_bow.sqlite": {
+      "sha256": "533fc6dc97007f9a66f8099108c9c23630fedd979269b46fe4f5ffdfa6afd868",
+      "readOnly": true,
+      "included": false
+    },
+    "DB/mhgu_armaduras_joyas.sqlite": {
+      "sha256": "522384fe5beeb3ee0142c3d691981373141935d9bf20a63a0122c2e7d6265dac",
+      "readOnly": true,
+      "included": false
+    }
+  },
+  "modelSha256": {
+    "damage_model.py": "be2d4579feef87576f134e7995713833df7774d112a3a28f5d231ce0331f0abc",
+    "analysis/v03-audit/iteration-02/damage_model_v2.py": "3df01d9d151e59e231b20c5eab34f00a34705a7b9f47968053827740ec6f0df5"
+  },
+  "scriptSha256": {
+    "analysis/v03-audit/iteration-02/scripts/generate_results_v2.py": "533a07ef4c456969a4dff3c8142b6594f2c687c27c2387904413753128f034bb",
+    "analysis/v03-audit/iteration-02/scripts/match_build_slot_budgets_v2.py": "2e572fafa7442cc277a718be59870f27abb7a051f563ed4f8e26a0dbd0c08423",
+    "analysis/v03-audit/iteration-02/scripts/sensitivity_v2.py": "15aa4e15353fbb33765117e6a6f0fccf7d1eb133a9eab8a2fe0fb5ebd03122c8",
+    "analysis/v03-audit/iteration-02/scripts/solve_real_builds_v2.py": "5868f955bf73020f42143fc493581e92c50765b7eae18daab86f215ad18cc3fe"
+  },
+  "testScriptSha256": {
+    "analysis/v03-audit/iteration-02/tests/test_audit_iteration_02.py": "1eeaa7310ea638d65465232e7839596f6c181e3dd475b15c0715718ecbbdabde"
+  },
+  "documentationSha256": {
+    "analysis/v03-audit/iteration-02/docs/AUDITORIA_FINAL_V03.md": "8114f3edcf2d6628e5a25bab797453d9584ce4f49d1f96198b5271f84cfa1112",
+    "analysis/v03-audit/iteration-02/docs/CORRECCION_OPTIMIZADOR_BUILDS.md": "1c3cf0aecb00d4b1c9f891ab527b1bd4cab8a71a3d890c9584d7fc5c93e7439b",
+    "analysis/v03-audit/iteration-02/docs/RESULTADOS_BALANCE_V2.md": "f15354d8a2c1cc1aff08261b1335a6f503a290e3820a4eb6031a924014a69f39",
+    "analysis/v03-audit/iteration-02/docs/SENSIBILIDAD_V2.md": "6326347ebaeefa986bf914048a309466b98f71156e1faa93e3c5be2ef5a2a3e6",
+    "analysis/v03-audit/iteration-02/docs/VALIDACION_BUILDS_V2.md": "e1ef90d7b097b4c8bca62c5eec7b0173c9254596aa23c1660125b66866855b66",
+    "analysis/v03-audit/iteration-02/README.md": "9c0cac1086d85bc626bc57efd2d33ced18e258e59ab4248c21be89633f9215e8"
+  },
+  "resultSha256": {
+    "analysis/v03-audit/iteration-02/audit_v03_v2/baseline_comparison_v2.json": "4809208064c61e6d1f035bd38c511f98990d192a5bea63ac86fe7fc62411f820",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/equal_slot_builds_v2.json": "acb7b15b4ada578d1f8b630954d08145e89b352cd7f0a17b0a4935d34e53a127",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/equal_slot_builds_v2.json.gz.b64": "0cb960137e9cb801586fb9df86c3fb4fb5d793b4ec242939b74f4a16ccd97dff",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/real_builds_v2.json": "96172769a2efa53676cd5132b1dccb7026185f6394fc1eea5f5a80c35ec6a018",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/real_builds_v2.json.gz": "b41621abfcf38990342ef7750fd155c7f09f2b26156ae4053dee1805ac2da4da",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/real_builds_v2.json.gz.b64": "9d7d263a1d80450697269478bd7423e5bbd75cfc90a89588191792a26414f013",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2.json": "5bce20cffb50d1a2f2958600ec8bd42843af1c75d9351f0cf0764871b93cc6f5",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2.json.gz.b64": "c4320bcc1539bc433cd21e679ad3711ecc9c3fae5298a3cd5f791e51203d168e",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2_preview_initial.json": "a83c8b07f5dce92c0666eafc5e0f26f36ee6dd1ec7fa1915fd0b7e26c3503a1a",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2_preview_initial.json.gz.b64": "1260832d6d85760041e0489f2271d8be5f3dafd2d6602e9808fabdca5948c77d",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sim_results_v2.json.gz": "3e167875857992499916fc27fe3876875c60d59ff6751cf6badcd705b0b657e5",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sim_results_v2.json.gz.b64": "a76d754ec1b321b6fffc4ab28af042a28742cc4c6cb94abb3a208bf15bc642ef",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sim_results_v2_index.json": "ba4b58453026db5c6df453c260da195506a901c4d9089a075308c637464bb585",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/test_results_v2.txt": "a6c553888ae4d61a6009fa6264eef923390923a92453e48771e6ae883cf6ec35"
+  },
+  "allIteration02PackageFilesSha256": {
+    "analysis/v03-audit/iteration-02/build_optimizer.py": "eb210c8f2a1e5d6055a6cfa6b5637b25ff0173646ed5b32552deea4e41069ee1",
+    "analysis/v03-audit/iteration-02/damage_model_v2.py": "3df01d9d151e59e231b20c5eab34f00a34705a7b9f47968053827740ec6f0df5",
+    "analysis/v03-audit/iteration-02/README.md": "9c0cac1086d85bc626bc57efd2d33ced18e258e59ab4248c21be89633f9215e8",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/baseline_comparison_v2.json": "4809208064c61e6d1f035bd38c511f98990d192a5bea63ac86fe7fc62411f820",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/equal_slot_builds_v2.json": "acb7b15b4ada578d1f8b630954d08145e89b352cd7f0a17b0a4935d34e53a127",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/equal_slot_builds_v2.json.gz.b64": "0cb960137e9cb801586fb9df86c3fb4fb5d793b4ec242939b74f4a16ccd97dff",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/real_builds_v2.json": "96172769a2efa53676cd5132b1dccb7026185f6394fc1eea5f5a80c35ec6a018",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/real_builds_v2.json.gz": "b41621abfcf38990342ef7750fd155c7f09f2b26156ae4053dee1805ac2da4da",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/real_builds_v2.json.gz.b64": "9d7d263a1d80450697269478bd7423e5bbd75cfc90a89588191792a26414f013",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2.json": "5bce20cffb50d1a2f2958600ec8bd42843af1c75d9351f0cf0764871b93cc6f5",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2.json.gz.b64": "c4320bcc1539bc433cd21e679ad3711ecc9c3fae5298a3cd5f791e51203d168e",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2_preview_initial.json": "a83c8b07f5dce92c0666eafc5e0f26f36ee6dd1ec7fa1915fd0b7e26c3503a1a",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2_preview_initial.json.gz.b64": "1260832d6d85760041e0489f2271d8be5f3dafd2d6602e9808fabdca5948c77d",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sim_results_v2.json.gz": "3e167875857992499916fc27fe3876875c60d59ff6751cf6badcd705b0b657e5",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sim_results_v2.json.gz.b64": "a76d754ec1b321b6fffc4ab28af042a28742cc4c6cb94abb3a208bf15bc642ef",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sim_results_v2_index.json": "ba4b58453026db5c6df453c260da195506a901c4d9089a075308c637464bb585",
+    "analysis/v03-audit/iteration-02/audit_v03_v2/test_results_v2.txt": "a6c553888ae4d61a6009fa6264eef923390923a92453e48771e6ae883cf6ec35",
+    "analysis/v03-audit/iteration-02/docs/AUDITORIA_FINAL_V03.md": "8114f3edcf2d6628e5a25bab797453d9584ce4f49d1f96198b5271f84cfa1112",
+    "analysis/v03-audit/iteration-02/docs/CORRECCION_OPTIMIZADOR_BUILDS.md": "1c3cf0aecb00d4b1c9f891ab527b1bd4cab8a71a3d890c9584d7fc5c93e7439b",
+    "analysis/v03-audit/iteration-02/docs/RESULTADOS_BALANCE_V2.md": "f15354d8a2c1cc1aff08261b1335a6f503a290e3820a4eb6031a924014a69f39",
+    "analysis/v03-audit/iteration-02/docs/SENSIBILIDAD_V2.md": "6326347ebaeefa986bf914048a309466b98f71156e1faa93e3c5be2ef5a2a3e6",
+    "analysis/v03-audit/iteration-02/docs/VALIDACION_BUILDS_V2.md": "e1ef90d7b097b4c8bca62c5eec7b0173c9254596aa23c1660125b66866855b66",
+    "analysis/v03-audit/iteration-02/scripts/generate_results_v2.py": "533a07ef4c456969a4dff3c8142b6594f2c687c27c2387904413753128f034bb",
+    "analysis/v03-audit/iteration-02/scripts/match_build_slot_budgets_v2.py": "2e572fafa7442cc277a718be59870f27abb7a051f563ed4f8e26a0dbd0c08423",
+    "analysis/v03-audit/iteration-02/scripts/sensitivity_v2.py": "15aa4e15353fbb33765117e6a6f0fccf7d1eb133a9eab8a2fe0fb5ebd03122c8",
+    "analysis/v03-audit/iteration-02/scripts/solve_real_builds_v2.py": "5868f955bf73020f42143fc493581e92c50765b7eae18daab86f215ad18cc3fe",
+    "analysis/v03-audit/iteration-02/tests/test_audit_iteration_02.py": "1eeaa7310ea638d65465232e7839596f6c181e3dd475b15c0715718ecbbdabde"
+  },
+  "repositoryTransportPayloads": {
+    "analysis/v03-audit/iteration-02/audit_v03_v2/real_builds_v2.json.gz.b64": {
+      "encoding": "base64(gzip(bytes))",
+      "decodedGzipSha256": "b41621abfcf38990342ef7750fd155c7f09f2b26156ae4053dee1805ac2da4da",
+      "decompressedContentSha256": "96172769a2efa53676cd5132b1dccb7026185f6394fc1eea5f5a80c35ec6a018",
+      "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/real_builds_v2.json.gz"
+    },
+    "analysis/v03-audit/iteration-02/audit_v03_v2/equal_slot_builds_v2.json.gz.b64": {
+      "encoding": "base64(gzip(bytes))",
+      "decodedGzipSha256": "6403a0a041c9fe7c3869fa5ad59e3f12f945d226af6d6be1bd7f9d1b0cb729be",
+      "decompressedContentSha256": "acb7b15b4ada578d1f8b630954d08145e89b352cd7f0a17b0a4935d34e53a127",
+      "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/equal_slot_builds_v2.json.gz"
+    },
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sim_results_v2.json.gz.b64": {
+      "encoding": "base64(gzip(bytes))",
+      "decodedGzipSha256": "3e167875857992499916fc27fe3876875c60d59ff6751cf6badcd705b0b657e5",
+      "decompressedContentSha256": "2c0dfb0b494a8eca59d4ac348966f21b159b82134be36cfbee50da9543a53394",
+      "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/sim_results_v2.json.gz"
+    },
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2.json.gz.b64": {
+      "encoding": "base64(gzip(bytes))",
+      "decodedGzipSha256": "077b5997b51ec3249bea362e41a2290aefdc0c3fde8e10ca643473e90340c497",
+      "decompressedContentSha256": "5bce20cffb50d1a2f2958600ec8bd42843af1c75d9351f0cf0764871b93cc6f5",
+      "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2.json.gz"
+    },
+    "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2_preview_initial.json.gz.b64": {
+      "encoding": "base64(gzip(bytes))",
+      "decodedGzipSha256": "bd54a0a61b2c52af859f6043c8f3c4746b55373c1b5f48f7308993b32c7ee7c8",
+      "decompressedContentSha256": "a83c8b07f5dce92c0666eafc5e0f26f36ee6dd1ec7fa1915fd0b7e26c3503a1a",
+      "sourceFile": "analysis/v03-audit/iteration-02/audit_v03_v2/sensitivity_v2_preview_initial.json.gz"
+    }
+  },
+  "search": {
+    "armorBeamWidth": 600,
+    "armorCandidateFrontier": 8,
+    "jewelBeamPerCost": 32,
+    "profileCandidatesPerUsedSlotCost": 16,
+    "optimalityProven": false,
+    "profiles": 19,
+    "armorPiecesPerBuild": 5,
+    "talismanTablePresent": false,
+    "buildFrontierOptimalityProven": false
+  },
+  "comparisons": {
+    "elementalProfiles": 15,
+    "rawProfiles": 4,
+    "modeAPairs": 15,
+    "modeAFullEquivalentPairs": 0,
+    "modeBPairCount": 15,
+    "scenarioCount": 3,
+    "scenarioCMatchupsPerProfile": 5,
+    "sensitivityConfigurations": 11,
+    "sensitivityComparisons": 1650,
+    "sensitivityComparisonsPerConfigPerMode": 75
+  },
+  "sensitivityConfigurations": [
+    {
+      "name": "base_v03",
+      "rawFactor": 0.7,
+      "elementOffset": 0.0,
+      "powerShotElement": 1.1,
+      "shotUpElement": 1.05,
+      "retypeC4": true
+    },
+    {
+      "name": "raw_factor_065",
+      "rawFactor": 0.65,
+      "elementOffset": 0.0,
+      "powerShotElement": 1.1,
+      "shotUpElement": 1.05,
+      "retypeC4": true
+    },
+    {
+      "name": "raw_factor_075",
+      "rawFactor": 0.75,
+      "elementOffset": 0.0,
+      "powerShotElement": 1.1,
+      "shotUpElement": 1.05,
+      "retypeC4": true
+    },
+    {
+      "name": "element_bands_minus_010",
+      "rawFactor": 0.7,
+      "elementOffset": -0.1,
+      "powerShotElement": 1.1,
+      "shotUpElement": 1.05,
+      "retypeC4": true
+    },
+    {
+      "name": "element_bands_plus_010",
+      "rawFactor": 0.7,
+      "elementOffset": 0.1,
+      "powerShotElement": 1.1,
+      "shotUpElement": 1.05,
+      "retypeC4": true
+    },
+    {
+      "name": "power_shot_element_100",
+      "rawFactor": 0.7,
+      "elementOffset": 0.0,
+      "powerShotElement": 1.0,
+      "shotUpElement": 1.05,
+      "retypeC4": true
+    },
+    {
+      "name": "power_shot_element_110",
+      "rawFactor": 0.7,
+      "elementOffset": 0.0,
+      "powerShotElement": 1.1,
+      "shotUpElement": 1.05,
+      "retypeC4": true
+    },
+    {
+      "name": "shot_up_element_100",
+      "rawFactor": 0.7,
+      "elementOffset": 0.0,
+      "powerShotElement": 1.1,
+      "shotUpElement": 1.0,
+      "retypeC4": true
+    },
+    {
+      "name": "shot_up_element_105",
+      "rawFactor": 0.7,
+      "elementOffset": 0.0,
+      "powerShotElement": 1.1,
+      "shotUpElement": 1.05,
+      "retypeC4": true
+    },
+    {
+      "name": "fourth_charge_retype_off",
+      "rawFactor": 0.7,
+      "elementOffset": 0.0,
+      "powerShotElement": 1.1,
+      "shotUpElement": 1.05,
+      "retypeC4": false
+    },
+    {
+      "name": "fourth_charge_retype_on",
+      "rawFactor": 0.7,
+      "elementOffset": 0.0,
+      "powerShotElement": 1.1,
+      "shotUpElement": 1.05,
+      "retypeC4": true
+    }
+  ],
+  "testExecution": {
+    "command1": "python -m unittest discover -s tests -p test_damage_model_audit.py -v",
+    "command2": "python -m unittest discover -s analysis/v03-audit/iteration-02/tests -v",
+    "suiteCounts": [
+      14,
+      15
+    ],
+    "totalTests": 29,
+    "allPassed": true,
+    "fullLog": "analysis/v03-audit/iteration-02/audit_v03_v2/test_results_v2.txt"
+  }
+}
+
