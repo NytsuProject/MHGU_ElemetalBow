@@ -69,6 +69,20 @@ No son nerfs ni buffs ya aprobados:
 
 La utilidad real de cada candidato depende también de sus cuatro cargas, afinidad, recubrimientos, slots, requisitos de Load Up y estilo de juego.
 
+
+### Cobertura elemento × tipo del cuarto disparo
+
+Conteo de arcos por tipo del cuarto registro. Explosión se deja separada y las tres ramas sin tipo en el cuarto registro no se incluyen aquí.
+
+| Tipo | Raw (sin elemento) | Fuego | Agua | Hielo | Trueno | Dragón | Explosión | Total |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Rapid | 11 | 2 | 2 | 6 | 5 | 4 | 2 | 32 |
+| Spread | 10 | 0 | 3 | 2 | 2 | 4 | 1 | 22 |
+| Pierce | 14 | 5 | 4 | 2 | 4 | 1 | 2 | 32 |
+| Heavy | 9 | 3 | 1 | 2 | 0 | 2 | 1 | 18 |
+
+Los huecos más evidentes en el cuarto registro son **Spread/Fuego** y **Heavy/Trueno** (cero arcos en ambos casos). Agua también tiene poca cobertura Heavy (un arco), y Dragón tiene poca cobertura Pierce (un arco). Son prioridades para revisar ramas y asignaciones; no implica que las otras cargas de esas armas tampoco tengan esas familias.
+
 ## 2. Hitzones
 
 El manifiesto declara:
