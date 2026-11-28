@@ -1,50 +1,45 @@
 # MHGU Elemental Bow Rebalance
 
-Rebalanceo incremental de los arcos de **Monster Hunter Generations Ultimate (MHGU)** para **MHGU Recomp**.
+Rebalanceo incremental de arcos para **MHGU Recomp**.
 
 ## Objetivo
 
-Hacer que los arcos elementales sean una elección especializada y competitiva, sin convertir al arco en un arma dominante frente al resto del arsenal ni borrar las builds de raw.
+Crear especialistas elementales Rapid, Spread y Pierce que destaquen por elemento y no sirvan como arcos raw con elemento gratis. Los arcos Heavy serán principalmente físicos. Los arcos raw puros conservarán su lugar, y Blast será una categoría separada.
 
-El proyecto conservará cuatro identidades de disparo —Rapid, Pierce, Spread y Heavy— y buscará opciones raw y elementales en cada una. Un arco elemental debe ganar por inversión elemental y enfrentamientos adecuados, no por conservar el mismo raw que un arco físico y recibir elemento gratis.
+## Reglas centrales v0.3
 
-## Estado del proyecto
+- **Elementales Rapid/Spread/Pierce:** raw ×0.70; elemento aumentado entre ×1.30 y ×2.00 según el valor elemental final de la rama; solo Element Coatings.
+- **Heavy:** raw intacto y elemento testimonial (3 en la escala del archivo, si originalmente tenía elemento); solo Power Coatings.
+- **Raw puro:** estadísticas conservadas; solo Power Coatings.
+- **Blast:** no se trata como elemento normal.
+- **Cargas:** la cuarta carga conserva el tipo de la tercera y mantiene su nivel.
+- **Progresión:** cambios para los 735 registros reales de las 107 ramas, no solo las mejoras finales.
+- **Power Shot:** propuesta de ×1.10 solo al componente elemental del seguimiento, sin subir raw ni estados.
+- **Armaduras:** Shot Up conserva raw y añade ×1.05 elemental cuando coincide con un arco elemental Rapid/Spread/Pierce.
 
-**Fase actual: diseño y preparación de datos.** Todavía no se han publicado cambios de balance ni se han modificado archivos del juego.
+## Inventario
 
-- Inventario verificado en [`data/`](data/):
-  - Base relacional SQLite: [`data/mhgu_elemental_bow.sqlite`](data/mhgu_elemental_bow.sqlite).
-  - **Arcos:** **107 ramas** y **735 registros de nivel** completos (sin materiales de forja) en [`data/csv/`](data/csv/) y [`data/json/arcos.json`](data/json/arcos.json).
-  - **Monstruos y hitzones:** **130 monstruos** (**94 grandes** = 76 estándar + 18 Desviantes, y **36 pequeños**), con **1.098 filas de hitzones** verificadas por estado (`A`/`B`/`C`), elegibilidad de *Weakness Exploit* (`Disparo >= 45`), **661 partes del cuerpo** y **752 registros de estado anormal** en [`data/csv/`](data/csv/) y [`data/json/hitzonas.json`](data/json/hitzonas.json).
-  - Scripts reproducibles de ETL y validación: [`scripts/build_database.py`](scripts/build_database.py) y [`scripts/validate_database.py`](scripts/validate_database.py).
-- La extracción histórica inicial de la última mejora se conserva en [`reference/arcos_ultima_mejora.csv`](reference/arcos_ultima_mejora.csv); la versión auditada y corregida está en [`data/csv/arcos_ultima_mejora_corregido.csv`](data/csv/arcos_ultima_mejora_corregido.csv).
-- El esquema detallado y las 131 discrepancias resueltas están en [Esquema y auditoría de datos](docs/ESQUEMA_Y_AUDITORIA_DATOS.md).
-- Las cifras base y límites de alcance están documentadas en [Baseline y límites de datos](docs/BASELINE_DATOS.md).
-- La propuesta de balance por fases está en [Diseño de balance](docs/DISENO_BALANCE.md).
-- La secuencia prevista para editar y probar los archivos está en [Plan de implementación](docs/IMPLEMENTACION.md).
+- 107 ramas, 735 registros reales de nivel.
+- 50 ramas elementales Rapid/Spread/Pierce.
+- 5 ramas Heavy con elemento que pasarán a físicas con elemento testimonial.
+- 46 ramas raw puras.
+- 6 ramas Blast.
 
-## Seguimiento
+## Documentos y datos verificados
 
-La primera tarea de implementación está en [Issue #1 — v0.1](https://github.com/NytsuProject/MHGU_ElemetalBow/issues/1). El proyecto está todavía en fase documental: no hay parche instalado ni recursos del juego modificados.
+- **Base de datos canónica (`data/`):**
+  - SQLite relacional: [`data/mhgu_elemental_bow.sqlite`](data/mhgu_elemental_bow.sqlite)
+  - CSVs normalizados (`107` ramas, `735` niveles sin materiales de forja, `130` monstruos = `94` grandes + `36` pequeños, `1.098` hitzones, `661` partes y `752` estados): [`data/csv/`](data/csv/)
+  - JSONs jerárquicos: [`data/json/arcos.json`](data/json/arcos.json) y [`data/json/hitzonas.json`](data/json/hitzonas.json)
+  - Scripts reproducibles: [`scripts/build_database.py`](scripts/build_database.py) y [`scripts/validate_database.py`](scripts/validate_database.py)
+- [Esquema y auditoría de fuentes (131 discrepancias resueltas)](docs/ESQUEMA_Y_AUDITORIA_DATOS.md)
+- [Baseline de datos](docs/BASELINE_DATOS.md)
+- [Diseño de balance v0.3](docs/DISENO_BALANCE.md)
+- [Progresión y cargas](docs/PROGRESION_Y_CARGAS.md)
+- [Informe de ejemplos antes/después v0.3](docs/INFORME_EJEMPLO_ANTES_DESPUES.md)
+- [Plan de implementación](docs/IMPLEMENTACION.md)
+- [Inventario histórico de mejoras finales](reference/arcos_ultima_mejora.csv) · [Versión corregida](data/csv/arcos_ultima_mejora_corregido.csv)
 
-## Principios
+## Estado
 
-1. **Especialización:** raw alto sin elemento frente a elemento alto con raw reducido.
-2. **Variedad real:** Rapid, Pierce, Spread y Heavy deben tener opciones funcionales raw y elementales.
-3. **Progresión:** los cambios se aplicarán a los niveles de las ramas, no solo a la última mejora.
-4. **Balance global:** no se aumentarán indiscriminadamente los hitzones ni se aplicarán multiplicadores de raw a todo el daño elemental.
-5. **Iteración rápida:** cambios pequeños, identificables y fáciles de revertir.
-
-## Alcance de la primera versión
-
-La primera versión se centrará en el daño elemental de las flechas normales, las estadísticas de los arcos, el acceso a recubrimientos elementales y su capacidad. Los hitzones de monstruos y los datos de armaduras quedan separados hasta que sus estructuras estén verificadas.
-
-## Fuentes y atribución
-
-- Datos de referencia local: extracción declarada como **MHGU 1.4.0 – MHGU Recomp**.
-- Validación cruzada de armas, monstruos, hitzones y estados: [Kiranico MHXX/MHGU (ES)](https://mhxx.kiranico.com/es) y [`GatheringHallStudios/MHGenDatabase`](https://github.com/GatheringHallStudios/MHGenDatabase) (licencia MIT).
-- Mecánicas generales de arco: [manual oficial de Monster Hunter Generations](https://game.capcom.com/manual/MH_Gen/en/page-123.html).
-- Fórmulas y valores de referencia: [Laxaria — Bow Damage Calculation & Motion Values](https://laxgg.blogspot.com/p/mhgen-damage-calculation-motion-values.html) y [Yet Another Weapon Guide — Bow (MHGU)](https://docs.google.com/document/d/1vuDNCYYhNvSPHMqPwoC2cyjF-qcuXztYsipi9jUZHa0/mobilebasic).
-- Precedente comunitario de cambios de recubrimientos y distribución de arcos: [MHGU-Rebalanced-Mod](https://github.com/Potobc/MHGU-Rebalanced-Mod). Se consulta como referencia, no como base para copiar cambios.
-
-Los documentos distinguen entre datos extraídos, referencias externas y propuestas todavía no implementadas.
+El proyecto está en fase de diseño y preparación del parche. No se han modificado archivos del juego ni se presenta este balance como probado.

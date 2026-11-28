@@ -1,167 +1,118 @@
 # Diseño de balance propuesto
 
-**Versión de diseño:** 0.1  
-**Estado:** propuesta inicial; ningún valor de esta página está aplicado al juego.
+**Versión de diseño:** 0.3  
+**Estado:** reemplaza la clasificación híbrida anterior. Propuesta inicial; no está aplicada al juego.
 
 ## 1. Filosofía
 
-El arco debe ganar variedad y valor de build, no una ventaja absoluta sobre las demás armas.
+No queremos arcos híbridos. Cada rama será raw o elemental según su tercera carga y tipo de elemento:
 
-- **Raw:** mucho daño físico, sin elemento gratuito. La build invierte en ataque, afinidad y el tipo de flecha.
-- **Elemental:** raw deliberadamente menor, elemento superior y acceso útil a recubrimientos elementales. La build invierte en el elemento correcto y aprovecha los hitzones.
-- **Híbrido:** solo como excepción con compromisos claros. No debe igualar el raw de un arco raw y además sumar un elemento competitivo.
-- **Rapid, Pierce, Spread y Heavy:** todos deben tener opciones raw y elementales utilizables. No hace falta que rindan igual en todos los monstruos ni a todas las distancias.
-- **Progresión:** revisar las ramas completas para que el arco elegido tenga sentido antes del endgame, no solo en su última mejora.
+- Rapid/Spread/Pierce con Fuego/Agua/Hielo/Trueno/Dragón: especialistas elementales. Raw ×0.70 y elemento elevado por bandas. Solo Element Coatings.
+- Cualquier arco Heavy: especialista físico. Raw sin reducción; si tenía elemento, se reduce a un valor testimonial de 3. Solo Power Coatings.
+- Arcos con Ninguno: especialistas raw, se mantienen sus estadísticas. Solo Power Coatings.
+- Explosión: categoría Blast separada, no entra en la fórmula de los cinco elementos normales.
 
-El objetivo no es que todos los arcos sean iguales. Es que haya elecciones reales y que la especialización sea visible en las estadísticas.
+La tercera carga define la identidad y la cuarta carga debe coincidir con ella conservando su nivel.
 
-## 2. Qué hace actualmente cada parte del daño
+## 2. Datos que determinan la cobertura
 
-Las referencias de arco para MHGen/MHGU separan el daño físico del elemental. Como modelo de trabajo:
+La tercera carga define las cuatro familias: 37 Rapid, 30 Spread, 29 Pierce y 11 Heavy. Entre las 107 ramas, hay 50 ramas elementales Rapid/Spread/Pierce, cinco Heavy con elemento, 46 raw puros y seis Blast.
 
-- El **raw** incorpora raw verdadero, afinidad, habilidad del tipo de flecha, modificador de carga, distancia crítica, recubrimiento de poder, motion value y hitzone Shot.
-- El **elemento** incorpora el elemento del arma, crítico elemental si está activo, modificador elemental de carga, recubrimiento elemental y número de impactos. No usa automáticamente el motion value físico ni la afinidad normal.
+No vamos a inventar Heavy/Dragón porque Heavy no será un tipo elemental. Para variedad elemental, las prioridades son Pierce/Agua (una sola rama) y combinaciones poco pobladas de Rapid/Spread (como Rapid/Fuego o Spread/Hielo).
 
-Los modificadores de carga publicados como referencia son:
+## 3. Estadísticas de armas
 
-| Carga | Raw | Elemento |
+### 3.1 Especialistas elementales Rapid, Spread y Pierce
+
+La rama se clasifica mirando la mejora final. Su raw se reduce ×0.70 en todos los niveles. El elemento se multiplica según el elemento final de la rama:
+
+| Elemento final | Factor elemental |
+|---|---:|
+| ≤20 | ×2.00 |
+| 21–30 | ×1.75 |
+| 31–40 | ×1.50 |
+| >40 | ×1.30 |
+
+El mismo factor se aplica a todos los niveles para mantener una progresión coherente. Se redondean los campos de estadísticas al entero más cercano (mitades hacia arriba). Afinidad, defensa, slots y niveles de carga se conservan inicialmente.
+
+La reducción del 30% pretende que una build raw no pueda utilizar el arco elemental casi como un arco físico y recibir elemento de regalo. El aumento elemental es intencionalmente mayor que la propuesta anterior.
+
+### 3.2 Heavy físico
+
+Todos los arcos cuya tercera carga sea Heavy conservan raw ×1.00. Los que tenían Fuego, Agua, Trueno o Dragón reducen su elemento a 3 (escala del archivo), como valor testimonial. Los que ya eran raw permanecen en elemento 0.
+
+No recibirán Element Coatings ni bono elemental de Shot Up. Tendrán Power Coating Lv. 1 y Lv. 2 según su progreso.
+
+### 3.3 Raw puro
+
+Las ramas sin elemento conservan raw, afinidad, carga y elemento en 0. Se completa selectivamente Power Coating Lv. 2 en las ramas físicas que lo necesiten.
+
+### 3.4 Blast
+
+Las seis ramas Blast permanecen fuera de la clasificación elemental normal. No se sube Blast con los factores de Fuego/Agua/Hielo/Trueno/Dragón. Se conserva y se revisa aparte.
+
+## 4. Recubrimientos
+
+La distribución será excluyente:
+
+| Familia | Power Lv. 1/2 | Element Lv. 1/2 |
+|---|---|---|
+| Elemental Rapid/Spread/Pierce | No | Sí |
+| Raw puro | Sí | No |
+| Heavy físico | Sí | No |
+| Blast | Según rama | No |
+
+Element Coating Lv. 1 y Lv. 2 pasan de 20 a 50 usos. Sus multiplicadores se conservan en ×1.35 y ×1.50. Power Coating mantiene capacidad 50 y multiplicadores ×1.35/×1.50.
+
+Los recubrimientos de nivel 2 se desbloquean de acuerdo con el progreso de la rama; no se entregan indiscriminadamente desde la primera mejora.
+
+## 5. Multiplicador elemental de Power Shot
+
+No se cambian los multiplicadores elementales de carga de flechas normales: 0.70/0.85/1.00/1.125 para cargas 1–4.
+
+La propuesta añade **×1.10 relativo al coeficiente elemental actual** del movimiento Power Shot/follow-up (剛射 y seguimientos), solo para el componente de daño elemental. No aumenta motion values raw, número de flechas, distancia crítica ni consumo de stamina.
+
+En Valor hay coeficientes separados para sus Power Shots. Una referencia comunitaria de MHGU-Rebalanced-Mod documenta un par 1.0 + 1.3 y su propia modificación a 0.6 + 0.8. Si Recomp mantiene el par base 1.0 + 1.3, el ×1.10 relativo lo dejaría en 1.10 + 1.43. Es un ejemplo de cálculo, no un valor confirmado del binario local.
+
+**Seguridad del cambio:** no modificar directamente un parámetro compartido de elemento y estados. El README de MHGU-Rebalanced-Mod aclara que su “ailment modifier” afecta tanto elemento como estados. El bono ×1.10 debe aislarse para daño elemental; no debe aumentar veneno, parálisis, sueño, agotamiento o Blast. Si la ruta técnica solo expone un multiplicador compartido, el bono no se aplica hasta poder separar el componente elemental.
+
+## 6. Habilidades de armadura
+
+Los multiplicadores raw de tipo de flecha se conservan; se añade un bono elemental pequeño cuando la habilidad coincide con una rama elemental:
+
+| Habilidad | Efecto raw conservado | Nuevo efecto elemental |
 |---|---:|---:|
-| 1 | ×0.40 | ×0.70 |
-| 2 | ×1.00 | ×0.85 |
-| 3 | ×1.50 | ×1.00 |
-| 4 | ×1.70 | ×1.125 |
+| Normal/Rapid Up | ×1.10 | ×1.05 en arcos Rapid elementales |
+| Pierce Up | ×1.10 | ×1.05 en arcos Pierce elementales |
+| Pellet/Spread Up | ×1.30 | ×1.05 en arcos Spread elementales |
+| Heavy Up | ×1.10 | Ninguno; Heavy es físico |
 
-Los tipos tampoco tienen el mismo comportamiento: Rapid concentra impactos, Pierce atraviesa varias partes, Spread reparte varios impactos a corta distancia y Heavy concentra el daño físico en un impacto. Eso ya crea diferencias naturales en cuánto aprovechan el elemento.
+El bono ×1.05 no se aplica a los arcos Heavy, raw puros ni Blast. No se copia el ×1.30 raw de Spread al elemento.
 
-**Decisión:** no multiplicar el elemento por todo el motion value físico. Eso confundiría dos componentes distintos y podría crear resultados extremos. Se reutilizará la identidad de la habilidad del tipo de flecha, con un multiplicador elemental controlado.
+Se mantienen los valores actuales de Element Atk Up, ataques elementales específicos, Critical Element, Attack Up, Focus y Load Up. No se redistribuyen los puntos de habilidad de las piezas de armadura en esta versión: el dataset no contiene una tabla editable de puntos por armadura.
 
-## 3. Reglas iniciales de la fórmula
+## 7. Cuarta carga e identidad
 
-### 3.1 Habilidad del tipo de flecha
+Para todos los registros de cada rama que ya tengan cuarta carga:
 
-Cuando el cazador tenga activa la habilidad correspondiente, el disparo recibirá:
+`carga4_tipo = carga3_tipo`
 
-| Habilidad existente | Tipo de flecha | Efecto propuesto en elemento |
-|---|---|---:|
-| Normal/Rapid Up | Rapid | ×1.10 |
-| Pierce Up | Pierce | ×1.10 |
-| Pellet/Spread Up | Spread | ×1.10 |
-| Heavy Up | Heavy | ×1.10 |
+Se conserva `carga4_nivel` y se actualiza el valor codificado mediante el encoder verificado. Los registros sin cuarta carga permanecen sin ella.
 
-El modificador elemental es **un ×1.10 fijo**, aunque el multiplicador raw de la habilidad no sea igual en todos los tipos. Así se recompensa invertir en la habilidad correcta sin trasladar al elemento un posible multiplicador físico mayor, especialmente peligroso en Spread.
+## 8. Progresión completa
 
-Este es el cambio principal para hacer que una armadura orientada a un tipo de flecha también aporte valor a la build elemental.
+Todas las modificaciones de raw, elemento, cuarta carga y recubrimientos deben cubrir los 735 registros reales de nivel. El factor raw/elemento de una rama se decide con su mejora final y se aplica a toda la rama.
 
-### 3.2 Habilidades elementales y raw
+La primera pasada debe mantener una ruta útil en progreso inicial, intermedio y final:
+- Los elementos bajos de una rama temprana también se benefician del factor elemental.
+- Los arcos raw no pierden raw para financiar elemento.
+- Los niveles de coating superiores se habilitan gradualmente.
+- El cuarto disparo no cambia de familia al obtener Load Up.
 
-- Mantener operativas las habilidades existentes de elemento general y de Fuego/Agua/Hielo/Trueno/Dragón.
-- No aumentar globalmente Attack Up: debe seguir siendo una inversión de raw.
-- Mantener Critical Element como la vía para que la afinidad mejore el daño elemental; la afinidad por sí sola no debe dar elemento crítico gratis.
-- No modificar Focus ni Load Up en la primera pasada.
+## 9. Límites
 
-No se propone todavía cambiar el reparto de puntos de cada pieza de armadura: el dataset recibido no contiene las tablas de armaduras. Primero se comprobará si la nueva sinergia de las habilidades existentes ya hace competitivas las builds elementales.
-
-## 4. Reglas iniciales para estadísticas de armas
-
-La clasificación se hará por **rama completa**, usando el elemento de la última mejora como referencia. El multiplicador elegido para la rama se aplicará a sus niveles anteriores para conservar una progresión coherente.
-
-### 4.1 Arcos sin elemento: especialistas raw
-
-- Conservar elemento en 0.
-- Conservar su identidad de raw; no recibir un elemento adicional.
-- Favorecer el acceso a Power Coating Lv. 2 en representantes de los cuatro tipos de flecha.
-- Mantener diferencias entre raw, afinidad, slots y cargas.
-
-### 4.2 Arcos elementales: especialistas elementales
-
-Primera regla de partida, sujeta a ajuste manual por arma:
-
-| Elemento de la última mejora de la rama | Raw de la rama | Elemento de la rama |
-|---|---:|---:|
-| 18 o menos | ×0.92 | ×1.20 |
-| 19–25 | ×0.92 | ×1.12 |
-| 26 o más | ×0.92 | ×1.05 |
-
-La regla busca tres cosas: reducir la ventaja raw de un arco elemental en una build física, levantar los valores elementales bajos y evitar inflar demasiado armas que ya tienen mucho elemento.
-
-**Excepción de híbridos fuertes:** si la última mejora tiene raw de 320 o más y elemento de 20 o más, partir de ×0.88 de raw en vez de ×0.92. El elemento se conserva en su banda correspondiente. Es una regla para revisar casos como Hamal Bow, Beyond the Firmaments, Archbeast Avatar, Elderfrost Marksman y Orcus Sagittus; no afirma que todos estén desbalanceados.
-
-### 4.3 Explosión
-
-Las seis armas clasificadas como Explosión quedan fuera de las reglas de Fuego/Agua/Hielo/Trueno/Dragón. Explosión es un estado/efecto distinto y se revisará por separado para no tratar su valor como elemento normal.
-
-### 4.4 No cambiar cargas por cambiar
-
-En la primera pasada se conservan los patrones de carga existentes. Solo se tocarán si, al ordenar las opciones, un tipo de flecha o una combinación elemental sigue sin una alternativa razonable. Así reducimos el número de variables por versión.
-
-## 5. Recubrimientos
-
-Las referencias consultadas indican que Power Lv. 1 y Lv. 2 tienen capacidad 50, mientras que Element Lv. 1 y Lv. 2 tienen capacidad 20. La primera modificación global propuesta es:
-
-- Element Coating Lv. 1: capacidad **20 → 50**.
-- Element Coating Lv. 2: capacidad **20 → 50**.
-- Mantener los modificadores conocidos de Element Coating: Lv. 1 ×1.35 y Lv. 2 ×1.50.
-- No cambiar los modificadores de Power Coating.
-- Ampliar Element Coating Lv. 2 en arcos elementales elegidos de cada elemento y tipo de flecha.
-- Ampliar Power Coating Lv. 2 en arcos raw elegidos de Rapid, Pierce, Spread y Heavy.
-- No habilitar Element Coating en arcos puramente raw en esta primera versión.
-- No dar automáticamente todos los recubrimientos de rango 2 a todas las armas: las opciones deben distinguir familias y progresión.
-
-El inventario actual señala 20 arcos elementales sin Element Lv. 2 y 15 arcos raw sin Power Lv. 2. Esos dos grupos son el punto de partida para ampliar disponibilidad.
-
-## 6. Variedad de tipos y elementos
-
-La cobertura deseada a largo plazo es una matriz de **5 elementos × 4 tipos de flecha**, además de opciones raw para los cuatro tipos. No significa que cada combinación deba ser la mejor en cualquier enfrentamiento.
-
-Prioridades de cobertura detectadas en el baseline verificado:
-
-- Dar más opciones de agua y trueno para Spread/Heavy.
-- Dar más opciones de **hielo para Pierce** (el cuarto disparo solo registra una opción, *Amber Arc Valanga* con Pierce 3; tras corregir la inversión Hielo/Dragón del CSV inicial, Dragón dispone en realidad de dos arcos Pierce).
-- Mantener opciones de fuego para Heavy y Pierce sin que todo el valor recaiga en Rapid, y cubrir **Spread/Fuego** (cero en cuarto disparo).
-- No concentrar los arcos raw buenos únicamente en Rapid/Pierce.
-- Considerar las cargas 3 y 4, Load Up, afinidad, slots y recubrimientos antes de elegir el representante de cada combinación.
-
-No se forzará que todas las armas tengan cuatro cargas distintas ni que todos los arcos ofrezcan el mismo patrón. Queremos variedad funcional, no uniformidad.
-
-
-### Huecos prioritarios de cobertura detectados
-
-El inventario verificado del cuarto disparo de cada rama no registra ninguna combinación **Spread/Fuego** ni **Heavy/Trueno**. **Agua/Heavy** aparece una vez y **Hielo/Pierce** una vez (*Amber Arc Valanga*). La primera selección de armas para modificar debe priorizar estas brechas antes de aumentar estadísticas a familias que ya tienen varias opciones.
-
-Como precedente de implementación, el mod comunitario [MHGU-Rebalanced-Mod](https://github.com/Potobc/MHGU-Rebalanced-Mod) también subió la capacidad de Element Coating de 20 a 50 y redistribuyó accesos a recubrimientos en arcos elementales. La propuesta de este repositorio toma ese cambio como referencia técnica, pero conserva sus propias reglas de especialización raw/elemento y su objetivo de evitar una ventaja global del arco.
-
-## 7. Hitzones de monstruos
-
-**No se modifican en la primera versión.**
-
-Aunque la base de datos verificada en [`data/`](../data/) ya resuelve los nombres anatómicos, las condiciones de los estados `A`/`B`/`C` y la elegibilidad de *Weakness Exploit* (`Disparo >= 45`) para los 94 monstruos grandes, tocar hitzones requiere verificar además el mapeo binario en `dttune`/`resident.arc` y puede mejorar el daño elemental de todas las armas, no solo del arco.
-
-Una futura fase podrá considerar pequeños aumentos selectivos de hitzones elementales solo cuando:
-1. las partes estén identificadas de forma fiable;
-2. la tabla que se edite esté verificada;
-3. el cambio no cree una ventaja general desproporcionada para todas las armas elementales.
-
-No se aplicará un aumento global indiscriminado.
-
-## 8. Límite de poder
-
-Para evitar que el arco quede por encima del resto de armas:
-
-- Los cambios de fórmula son exclusivos del componente elemental del arco.
-- No se aumenta el raw base global de los arcos.
-- Los arcos elementales pierden raw y los raw puros no reciben elemento.
-- No se suben hitzones globales en la primera versión.
-- Se conserva el modificador base de carga y el efecto actual de Power Coating.
-- Los cambios se aplican por rama, en incrementos pequeños y reversibles.
-
-## 9. Cómo se ajustará en la práctica
-
-No se hará una batería de simulaciones ni una optimización exhaustiva. Se trabajará con versiones pequeñas:
-
-1. **v0.1 — base jugable:** disponibilidad/capacidad de recubrimientos y estadísticas raw/elemento por rama.
-2. **v0.2 — habilidad de tipo de flecha:** aplicar el ×1.10 elemental cuando esté activa la habilidad correspondiente, si la ruta técnica de Recomp permite modificar esa parte de la fórmula de forma aislada.
-3. **v0.3 — cobertura:** corregir las combinaciones de elemento/tipo de flecha que sigan sin opción.
-4. **v0.4 — armaduras:** revisar puntos de habilidad de piezas artillero cuando se disponga de sus tablas.
-5. **v0.5 — hitzones opcionales:** solo con nombres de partes y tablas verificadas.
-
-Los números de este documento son valores iniciales de diseño, no afirmaciones de balance demostrado. Cada ajuste posterior debe explicar qué arma o familia corrige y por qué.
+- No se modifican hitzones de monstruos.
+- No se aumentan los motion values físicos base de las flechas.
+- No se nerfea Attack Up para otras armas.
+- No se aumentan los estados de forma accidental al subir el coeficiente elemental de Power Shot.
+- Los números son una propuesta de diseño; no implican una simulación o balance validado.

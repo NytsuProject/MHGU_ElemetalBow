@@ -1,123 +1,102 @@
 # Baseline de datos: arcos y hitzones
 
-**Estado:** inventario de referencia; no es una propuesta de valores modificados.  
-**Dataset aportado:** `datos_juego.rar`. Su manifiesto declara **Monster Hunter Generations Ultimate 1.4.0 – MHGU Recomp**. La extracción se hizo en modo lectura.
+**Estado:** extracción de referencia. Las estadísticas descritas aquí son los datos originales, no los valores modificados.
 
 ## 1. Arcos
 
-El archivo `arcos/arcos.json` de la extracción inicial declara esquema 1 y contiene 108 registros base (el ID 0 es vacío; quedan **107 arcos** y **735 registros de nivel**).
+El archivo aportado `datos_juego.rar` contiene:
+- 108 registros base en `arcos/arcos_base.csv`; ID 0 es el registro vacío, quedan **107 ramas**.
+- **735 registros reales de nivel** en `arcos/arcos_niveles.csv`, excluyendo el registro vacío ID 0.
+- Cada rama tiene entre 3 y 15 niveles.
 
-La base de datos verificada y cruzada con Kiranico ES y `mhgu.db` está publicada en:
+### Distribución verificada por tipo de la tercera carga en las mejoras finales
 
-- SQLite: [`data/mhgu_elemental_bow.sqlite`](../data/mhgu_elemental_bow.sqlite)
-- CSVs completos (`107` ramas y `735` niveles, sin materiales de forja): [`data/csv/arcos_ramas.csv`](../data/csv/arcos_ramas.csv), [`data/csv/arcos_niveles.csv`](../data/csv/arcos_niveles.csv) y [`data/csv/arcos_ultima_mejora_corregido.csv`](../data/csv/arcos_ultima_mejora_corregido.csv)
-- JSON jerárquico: [`data/json/arcos.json`](../data/json/arcos.json)
-- Detalle de auditoría (24 elementos Hielo/Dragón invertidos y 43 conteos de ranuras en el CSV histórico [`reference/arcos_ultima_mejora.csv`](../reference/arcos_ultima_mejora.csv), conservado intacto como referencia): [`docs/ESQUEMA_Y_AUDITORIA_DATOS.md`](ESQUEMA_Y_AUDITORIA_DATOS.md)
+La tercera carga es estable a lo largo de cada rama y define la especialidad del arco. Tras la auditoría cruzada con Kiranico ES y `mhgu.db` ([`docs/ESQUEMA_Y_AUDITORIA_DATOS.md`](ESQUEMA_Y_AUDITORIA_DATOS.md), corrigiendo los 24 códigos Hielo ↔ Dragón invertidos en la extracción inicial):
 
-### Distribución verificada del último registro de cada rama
+| Tipo de arco | Raw puro | Fuego | Agua | Hielo | Trueno | Dragón | Blast | Total |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Rapid | 18 | 1 | 4 | 4 | 3 | 5 | 2 | 37 |
+| Spread | 11 | 4 | 4 | 2 | 2 | 4 | 3 | 30 |
+| Pierce | 11 | 3 | 1 | 4 | 5 | 4 | 1 | 29 |
+| Heavy | 6 | 2 | 1 | 1 | 1 | 0 | 0 | 11 |
+| **Total** | **46** | **10** | **10** | **11** | **11** | **13** | **6** | **107** |
 
-| Categoría verificada | Cantidad |
-|---|---:|
-| Sin elemento | 46 |
-| Fuego | 10 |
-| Agua | 10 |
-| Hielo | 11 |
-| Trueno | 11 |
-| Dragón | 13 |
-| Explosión | 6 |
-| **Total** | **107** |
+Los cinco elementos normales suman 55 ramas: 50 son Rapid/Spread/Pierce y cinco son Heavy. Hay seis ramas Blast, que se mantienen separadas.
 
-Explosión se conserva como una categoría separada: no se suma a Fuego/Agua/Hielo/Trueno/Dragón para definir arcos elementales. *(En la extracción inicial los códigos de Hielo y Dragón aparecían intercambiados: 13/11 en vez de los **11 Hielo / 13 Dragón** reales del juego).*
+### Raw y elemento verificados de las mejoras finales
 
-### Tipo del cuarto disparo registrado
+Los valores siguientes corresponden a las 107 mejoras finales verificadas en [`data/mhgu_elemental_bow.sqlite`](../data/mhgu_elemental_bow.sqlite) y [`data/csv/arcos_ultima_mejora_corregido.csv`](../data/csv/arcos_ultima_mejora_corregido.csv):
 
-| Tipo | Arcos |
-|---|---:|
-| Rapid | 32 |
-| Pierce | 32 |
-| Spread | 22 |
-| Heavy | 18 |
-| Sin tipo en el cuarto registro | 3 |
-
-Esto describe únicamente el cuarto registro de carga del último nivel extraído, no la disponibilidad real de cada arco sin considerar Load Up ni estilos.
-
-### Recubrimientos disponibles en el último nivel
-
-| Grupo | Arcos del grupo | Power Lv. 1 | Power Lv. 2 | Element Lv. 1 | Element Lv. 2 |
+| Elemento verificado | Cantidad | Raw mínimo–máximo | Raw mediano | Elemento mínimo–máximo | Elemento mediano |
 |---|---:|---:|---:|---:|---:|
-| Elementales reales (5 elementos) | 55 | 25 | 35 | 31 | 35 |
-| Sin elemento | 46 | 27 | 31 | 0 | 0 |
-
-Por tanto, el baseline muestra **20 de 55 arcos elementales sin Element Lv. 2** y **15 de 46 arcos sin elemento sin Power Lv. 2**. Son oportunidades para ampliar la variedad de recubrimientos de rango 2, no una orden de habilitarlos indiscriminadamente.
-
-### Rangos verificados de raw y elemento
-
-Los valores siguientes corresponden al último nivel de cada rama tras corregir la inversión Hielo/Dragón:
-
-| Elemento | Cantidad | Raw mínimo–máximo | Raw mediano | Elemento mínimo–máximo | Elemento mediano |
-|---|---:|---:|---:|---:|---:|
-| Sin elemento | 46 | 300–410 | 325 | 0 | 0 |
+| Ninguno | 46 | 300–410 | 325 | 0 | 0 |
 | Fuego | 10 | 260–330 | 300 | 15–32 | 20.5 |
 | Agua | 10 | 70–340 | 295 | 14–60 | 25 |
 | Hielo | 11 | 140–340 | 280 | 12–60 | 25 |
 | Trueno | 11 | 260–330 | 300 | 14–34 | 24 |
 | Dragón | 13 | 250–360 | 290 | 15–35 | 22 |
-| Explosión | 6 | 270–310 | 295 | 16–30 | 20.5 |
+| Blast | 6 | 270–310 | 295 | 16–30 | 20.5 |
 
-Los valores de agua y hielo incluyen armas muy atípicas en raw o elemento; no conviene aplicarles una regla automática sin revisar la rama completa.
+### Especiales Heavy que hoy tienen elemento
 
-### Candidatos para revisión manual
+La tercera carga de estos arcos es Heavy. Para el diseño nuevo se tratarán como físicos, con el raw intacto y elemento testimonial:
 
-No son nerfs ni buffs ya aprobados:
+| Arco | Raw original | Elemento original verificado |
+|---|---:|---:|
+| Gigantomachy | 310 | Fuego 15 |
+| Diamante Arc | 330 | Fuego 18 |
+| Beyond the Firmaments | 330 | Agua 40 |
+| Archbeast Avatar | 330 | Trueno 20 |
+| Snowdrift | 330 | Hielo 12 |
 
-- **Raw + elemento altos:** Hamal Bow (360 raw / 30 dragón), Beyond the Firmaments (330 / 40 agua), Archbeast Avatar (330 / 20 trueno), Elderfrost Marksman (320 / 20 hielo) y Orcus Sagittus (320 / 21 trueno).
-- **Elemento bajo con raw alto:** Snowdrift (330 / 12 hielo), Ukanlos Worldreaver (340 / 13 hielo), Unlimited Daybreak (340 / 14 agua), Gigantomachy (310 / 15 fuego), Max Voltsender (290 / 14 trueno).
-- **Casos especiales que no deben tocarse por una regla genérica:** Aquasteed Harp (70 / 60 agua) y Heaven's Breath (140 / 60 hielo).
+No existe una rama Heavy/Dragón en las mejoras finales (*Snowdrift* pertenece a Barioth y es Hielo 12), pero no se intentará cubrir esa combinación: Heavy será una familia raw.
 
-La utilidad real de cada candidato depende también de sus cuatro cargas, afinidad, recubrimientos, slots, requisitos de Load Up y estilo de juego.
+### Cuarta carga y tercera carga
 
+- 717 registros tienen tercera y cuarta carga definidas.
+- En 471 de esos 717, el tipo de la cuarta carga difiere del tipo de la tercera.
+- Esos cambios afectan a 69 ramas.
+- Los otros 246 registros ya coinciden.
+- 18 registros no definen cuarta carga; se conservan sin ella.
 
-### Cobertura elemento × tipo del cuarto disparo (verificada)
+La regla del proyecto será que la cuarta carga conserve el tipo de la tercera y mantenga su nivel numérico.
 
-Conteo de arcos por tipo del cuarto registro. Explosión se deja separada y las tres ramas sin tipo en el cuarto registro (`Renegade Bow`, `Sedition Piercer` [raw] y `Akantor Mutilator` [dragón]) no se incluyen en las cuatro filas principales:
+## 2. Recubrimientos
 
-| Tipo | Raw (sin elemento) | Fuego | Agua | Hielo | Trueno | Dragón | Explosión | Total |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Rapid | 11 | 2 | 2 | 4 | 5 | 6 | 2 | 32 |
-| Spread | 10 | 0 | 3 | 4 | 2 | 2 | 1 | 22 |
-| Pierce | 14 | 5 | 4 | 1 | 4 | 2 | 2 | 32 |
-| Heavy | 9 | 3 | 1 | 2 | 0 | 2 | 1 | 18 |
+El archivo de arcos registra disponibilidad de recubrimientos por nivel, pero no contiene todos los parámetros globales de capacidad de los objetos de recubrimiento.
 
-Los huecos más evidentes en el cuarto registro son **Spread/Fuego** y **Heavy/Trueno** (cero arcos en ambos casos). Agua tiene poca cobertura Heavy (un arco), y **Hielo tiene poca cobertura Pierce (un único arco: *Amber Arc Valanga*, Pierce 3)** — tras corregir la inversión Hielo/Dragón, Dragón cuenta en realidad con dos arcos Pierce en cuarto disparo (*Heavensfall* y *Bow of Vice & Violence*). Son prioridades para revisar ramas y asignaciones; no implica que las otras cargas de esas armas tampoco tengan esas familias.
+La referencia técnica usada para Element Coating indica capacidad original de 20; el precedente comunitario MHGU-Rebalanced-Mod elevó Element Lv. 1 y Lv. 2 a 50. Power Lv. 1 y Lv. 2 tienen capacidad 50. Los multiplicadores de referencia son ×1.35 para nivel 1 y ×1.50 para nivel 2. Estos valores se documentan como referencia externa, no como validación independiente del runtime de Recomp.
 
-## 2. Hitzones y monstruos
+## 3. Hitzones
 
-### 2.1 Base enciclopédica verificada (`data/`)
+### 3.1 Base verificada en el repositorio (`data/`)
 
-Mediante la validación cruzada entre Kiranico ES y `mhgu.db` ([`data/mhgu_elemental_bow.sqlite`](../data/mhgu_elemental_bow.sqlite), [`data/csv/monstruo_hitzonas.csv`](../data/csv/monstruo_hitzonas.csv) y [`data/json/hitzonas.json`](../data/json/hitzonas.json)):
+La validación cruzada entre Kiranico ES y `mhgu.db` está publicada en [`data/mhgu_elemental_bow.sqlite`](../data/mhgu_elemental_bow.sqlite), [`data/csv/monstruo_hitzonas.csv`](../data/csv/monstruo_hitzonas.csv) y [`data/json/hitzonas.json`](../data/json/hitzonas.json):
+- **130 monstruos canónicos:** **94 monstruos grandes** (76 estándar incluyendo `Ahtal-Ka` y `Ahtal-Neset` + 18 Desviantes) y **36 monstruos pequeños**.
+- **1.098 filas de hitzones** verificadas por estado (`A`, `B`, `C`), con nombres anatómicos resueltos en los 93 monstruos biológicos grandes (`1.087 / 1.098` filas), columna `Fat` (fatiga) y elegibilidad de *Weakness Exploit* (`Disparo >= 45`).
+- **661 filas** de partes del cuerpo (tambaleo, rotura/corte y extracto de kinsecto) y **752 filas** (`94 × 8`) de estados anormales.
 
-- **130 monstruos canónicos:** **94 monstruos grandes** (76 estándar incluyendo `Ahtal-Ka` y `Ahtal-Neset` + 18 Desviantes) y **36 monstruos pequeños** (sin tablas de hitzone/estados en Kiranico ni `mhgu.db`).
-- **1.098 filas de hitzones** distribuidas por estado (`643` en tabla `A` + `455` en tablas `B` y `C`), incluyendo la columna `Fat` (fatiga), condiciones semánticas verificadas por estado (`Normal`, `Enfurecido`, `Cargado`, `Cubierto de barro`, `Baba roja`, `Partes rotas`, etc.) y elegibilidad precalculada de **Weakness Exploit (`Disparo >= 45`)**.
-- **Resolución anatómica:** `1.087 / 1.098` filas (`100 %` de los 93 monstruos biológicos grandes) cuentan con nombre anatómico verificado en español e inglés; las 11 restantes corresponden a las 10 ranuras sin etiqueta oficial del mecha `Ahtal-Neset` (`NO DATA` incluso en Kiranico japonés) y 1 ranura binaria interna sin uso en Daimyo Hermitaur (`B[7]`).
-- **Cobertura de Weakness Exploit para arco:** 90 de los 94 monstruos grandes tienen al menos una zona con `Disparo >= 45` en algún estado (`139` partes en estado `A` y `93` en estados `B`/`C`). Solo **4 monstruos grandes** carecen de zonas `Disparo >= 45` en cualquier estado: *Arzuros Ámbar*, *Lagombi Alud*, *Uragaan Vítreo* y *Kushala Daora*.
-- **661 filas** de partes del cuerpo (tambaleo, rotura/corte y extracto) y **752 filas** (`94 × 8`) de estados anormales.
+### 3.2 Extracción binaria (`datos_juego.rar`)
 
-### 2.2 Relación con la extracción binaria (`datos_juego.rar`)
+El manifiesto de extracción declara:
+- **137 monstruos:** 94 grandes y 43 pequeños.
+- **1,096 filas** de tabla primaria y **568 filas** de tabla secundaria.
+- **3,125 registros** de `bodydata`; 699 referencias a filas de hitzone.
+- 14 filas contienen al menos un valor superior a 100.
 
-El manifiesto binario original declaraba 137 entradas internas (94 grandes y 43 pequeños, debido a subentradas internas de monstruos pequeños), 1.096 filas primarias y 568 secundarias. Aunque los nombres anatómicos, estados secundarios y elegibilidad de *Weakness Exploit* ya están resueltos a nivel de base de datos en `data/`, **el primer rebalanceo seguirá sin aumentar los hitzones de monstruos** porque:
+El esquema exportado identifica columnas `Slash`, `Impact`, `Shot`, `Fire`, `Water`, `Ice`, `Thunder`, `Dragon`, `Dizzy` y `Exhaust`.
 
-1. Todavía debe verificarse el mapeo exacto byte a byte entre cada índice de `dttune`/`resident.arc` y las tablas editables de Recomp antes de empaquetar un parche binario.
-2. Cambiar hitzones beneficia globalmente a todas las armas elementales (espadas dobles, espada y escudo, ballestas elementales), no solo al arco.
+No se cambiarán hitzones en la primera versión: antes de tocar binarios habría que confirmar el mapeo exacto en `dttune`/`resident.arc` y evitar beneficiar indiscriminadamente a todas las armas elementales.
 
-## 3. Datos incluidos y datos ausentes
+## 4. Datos incluidos y ausentes
 
-**Incluidos:** estadísticas por nivel de arco, elemento, raw, afinidad, cargas, requisitos de Load Up, slots, recubrimientos permitidos y registros binarios originales de las tablas de armas; hitzones de monstruos y manifiesto de extracción.
+**Incluidos:** estadísticas y recubrimientos por nivel de arco, cargas 1–4, elemento, raw, afinidad, slots, requisitos de Load Up, registros binarios originales de las tablas de armas, hitzones y manifiesto.
 
-**No incluidos como conjunto de datos editable:** tablas de armaduras/puntos de habilidad ni la definición completa de capacidad de los objetos de recubrimiento. La capacidad actual de los recubrimientos elementales se toma de referencias externas, no de estos CSV.
+**No incluidos como conjunto editable:** tablas de armaduras y puntos de habilidad por pieza, así como toda la definición global de los objetos de coating. El valor de capacidad se apoya en referencias externas.
 
-## 4. Procedencia e integridad
+## 5. Procedencia e integridad
 
-El manifiesto incluido declara extracción de `resident.arc`, `dttune` y `bodydata` de una instalación local de MHGU Recomp 1.4.0, y registra hashes y validaciones. Esas afirmaciones pertenecen al manifiesto aportado; no equivalen a una auditoría independiente del juego instalado.
+El manifiesto aportado declara extracción de `resident.arc`, `dttune` y `bodydata` de MHGU Recomp 1.4.0. Sus hashes y validaciones son afirmaciones del manifiesto; no equivalen a una auditoría independiente.
 
 Hash SHA-256 del archivo recibido `datos_juego.rar`:
 
@@ -125,4 +104,4 @@ Hash SHA-256 del archivo recibido `datos_juego.rar`:
 090918bba9d5d2568c9571a86cf8523015c071abb935568fc1323f3136a2ac83
 ```
 
-No se publican aquí los binarios originales del juego. Este documento conserva las cifras agregadas necesarias para orientar el diseño y deja explícitas las incertidumbres.
+No se publican aquí los binarios originales del juego. El inventario tabular de mejoras finales está en [arcos_ultima_mejora.csv](../reference/arcos_ultima_mejora.csv); es un resumen y no sustituye los 735 registros de progresión.
