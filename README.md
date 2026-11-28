@@ -18,6 +18,7 @@ El proyecto conservará cuatro identidades de disparo —Rapid, Pierce, Spread y
 - La política de identidad de tercera/cuarta carga y de ajustes a todos los niveles está desarrollada en [Progresión completa y coherencia de cargas](docs/PROGRESION_Y_CARGAS.md).
 - Las cifras y limitaciones de la extracción están documentadas en [Baseline y límites de datos](docs/BASELINE_DATOS.md).
 - La propuesta de balance por fases está en [Diseño de balance](docs/DISENO_BALANCE.md).
+- Los ejemplos de estadísticas y habilidades están en [Informe antes/después](docs/INFORME_EJEMPLO_ANTES_DESPUES.md).
 - La secuencia prevista para editar y probar los archivos está en [Plan de implementación](docs/IMPLEMENTACION.md).
 
 ## Seguimiento
