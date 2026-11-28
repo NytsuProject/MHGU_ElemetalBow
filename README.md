@@ -14,6 +14,7 @@ El proyecto conservará cuatro identidades de disparo —Rapid, Pierce, Spread y
 
 - Inventario extraído: 107 arcos reales y 735 registros de nivel.
 - Hitzones: 137 entradas (94 monstruos grandes y 43 pequeños).
+- El inventario de la última mejora de cada rama está en [arcos_ultima_mejora.csv](reference/arcos_ultima_mejora.csv).
 - Las cifras y limitaciones de la extracción están documentadas en [Baseline y límites de datos](docs/BASELINE_DATOS.md).
 - La propuesta de balance por fases está en [Diseño de balance](docs/DISENO_BALANCE.md).
 - La secuencia prevista para editar y probar los archivos está en [Plan de implementación](docs/IMPLEMENTACION.md).
