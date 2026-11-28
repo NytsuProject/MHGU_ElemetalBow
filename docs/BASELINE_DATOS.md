@@ -86,16 +86,18 @@ La utilidad real de cada candidato depende también de sus cuatro cargas, afinid
 
 ### Cobertura elemento × identidad de arco (tercera carga)
 
-Conteo de las últimas mejoras por tipo de la tercera carga. Esta será la matriz que define la identidad de cada arco después de alinear cuarta con tercera. Explosión se mantiene separada de los cinco elementos normales.
+Conteo corregido de las últimas mejoras por tipo de la tercera carga. Esta es la matriz que define la identidad de cada arco después de alinear cuarta con tercera. Explosión se mantiene separada de los cinco elementos normales.
 
 | Tipo | Raw (sin elemento) | Fuego | Agua | Hielo | Trueno | Dragón | Explosión | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Rapid | 18 | 1 | 4 | 3 | 5 | 4 | 2 | 37 |
-| Spread | 11 | 4 | 4 | 2 | 4 | 2 | 3 | 30 |
-| Pierce | 11 | 3 | 1 | 5 | 4 | 4 | 1 | 29 |
-| Heavy | 6 | 2 | 1 | 1 | 0 | 1 | 0 | 11 |
+| Rapid | 18 | 1 | 4 | 5 | 3 | 4 | 2 | 37 |
+| Spread | 11 | 4 | 4 | 4 | 2 | 2 | 3 | 30 |
+| Pierce | 11 | 3 | 1 | 4 | 5 | 4 | 1 | 29 |
+| Heavy | 6 | 2 | 1 | 0 | 1 | 1 | 0 | 11 |
 
-Los principales huecos de especialización por tipo son **Heavy/Trueno** (ninguna rama), **Pierce/Agua** (una), y las combinaciones Heavy/Agua, Heavy/Hielo y Heavy/Dragón (una cada una). Heavy también tiene menos ramas totales que los otros tipos, así que será prioridad ampliar sus opciones sin subir su potencia de forma indiscriminada.
+La cobertura normal raw/elemental suma 101 arcos: 46 raw y 55 con uno de los cinco elementos. Los otros seis son de Explosión y se tratan por separado.
+
+**Hueco elemental real:** no hay ninguna rama Heavy/Hielo en su última mejora. **Pierce/Agua** tiene una sola rama (Drothdymion). Heavy/Fuego, Heavy/Agua, Heavy/Trueno y Heavy/Dragón sí existen; Heavy/Trueno está representado por Archbeast Avatar. Estas familias tienen pocas alternativas en algunos elementos, pero no son huecos absolutos.
 
 La matriz no exige que cada tipo tenga igual cantidad de armas: sirve para localizar dónde falta variedad, no para forzar una distribución idéntica.
 
