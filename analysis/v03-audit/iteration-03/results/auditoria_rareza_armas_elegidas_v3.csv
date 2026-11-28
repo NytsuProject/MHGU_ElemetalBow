@@ -1,0 +1,16 @@
+﻿profile,elementalBow,elementalRarity,elementalC3,rawBow,rawRarity,rawC3,rarityGapElementalMinusRaw,sameRarity,elementalWeaponLevelId,rawWeaponLevelId
+Rapid/Fuego,Vanagloria de ceniza,3,Rapid 4,Dardo Nerscylla,8,Rapid 5,-5,False,314,705
+Rapid/Agua,Maná elíseo,3,Rapid 5,Dardo Nerscylla,8,Rapid 5,-5,False,307,705
+Rapid/Hielo,Arco de pelaje,1,Rapid 4,Dardo Nerscylla,8,Rapid 5,-7,False,239,705
+Rapid/Trueno,Supersónico,2,Rapid 4,Dardo Nerscylla,8,Rapid 5,-6,False,49,705
+Rapid/Dragon,Victoria laureada,10,Rapid 4,Dardo Nerscylla,8,Rapid 5,2,False,674,705
+Spread/Fuego,Hecate Claroluna,7,Spread 4,Kalifabra bosque salv.,5,Spread 4,2,False,368,691
+Spread/Agua,Elizabeth atenta,9,Spread 5,Kalifabra bosque salv.,5,Spread 4,4,False,724,691
+Spread/Hielo,Arco Valanga ámbar,5,Spread 3,Kalifabra bosque salv.,5,Spread 4,0,True,696,691
+Spread/Trueno,Tirador Khezu,2,Spread 4,Kalifabra bosque salv.,5,Spread 4,-3,False,197,691
+Spread/Dragon,Arco dragón del caos,10,Spread 5,Kalifabra bosque salv.,5,Spread 4,5,False,665,691
+Pierce/Fuego,Arco vals ígneo,11,Pierce 4,Houyi,11,Pierce 5,0,True,578,657
+Pierce/Agua,Drothdymion,2,Pierce 4,Houyi,11,Pierce 5,-9,False,254,657
+Pierce/Hielo,Toxote de Daora,7,Pierce 5,Houyi,11,Pierce 5,-4,False,279,657
+Pierce/Trueno,Arko Du amarillo,1,Pierce 4,Houyi,11,Pierce 5,-10,False,33,657
+Pierce/Dragon,Altheos Incanonis,7,Pierce 5,Houyi,11,Pierce 5,-4,False,383,657

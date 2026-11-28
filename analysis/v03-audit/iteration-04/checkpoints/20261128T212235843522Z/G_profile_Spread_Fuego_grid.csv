@@ -1,0 +1,6 @@
+﻿search,profile,elementOffsetDelta,objectiveScore,n,wins,losses,meanPct,minimumPct,maximumPct
+profile_exception,Spread/Fuego,-0.2,11.17392,6,6,0,43.1174,18.2177,79.9645
+profile_exception,Spread/Fuego,-0.1,14.03227,6,6,0,47.501,20.0226,86.1702
+profile_exception,Spread/Fuego,0.0,17.69508,6,6,0,52.2356,23.8579,91.844
+profile_exception,Spread/Fuego,0.1,21.06364,6,6,0,56.8136,26.9036,101.0638
+profile_exception,Spread/Fuego,0.2,24.49587,6,6,0,61.2112,29.6108,106.7376
