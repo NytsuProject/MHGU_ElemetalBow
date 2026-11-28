@@ -1,0 +1,108 @@
+# Baseline de datos: arcos y hitzones
+
+**Estado:** inventario de referencia; no es una propuesta de valores modificados.  
+**Dataset aportado:** `datos_juego.rar`. Su manifiesto declara **Monster Hunter Generations Ultimate 1.4.0 – MHGU Recomp**. La extracción se hizo en modo lectura.
+
+## 1. Arcos
+
+El archivo `arcos/arcos.json` declara esquema 1 y contiene 108 registros base. El ID 0 es un registro vacío; quedan **107 arcos**. En total hay **735 registros de nivel** distribuidos entre las ramas.
+
+### Distribución del último registro de cada rama
+
+| Categoría registrada | Cantidad |
+|---|---:|
+| Sin elemento | 46 |
+| Fuego | 10 |
+| Agua | 10 |
+| Hielo | 13 |
+| Trueno | 11 |
+| Dragón | 11 |
+| Explosión | 6 |
+| **Total** | **107** |
+
+Explosión se conserva como una categoría separada: no se suma a Fuego/Agua/Hielo/Trueno/Dragón para definir arcos elementales.
+
+### Tipo del cuarto disparo registrado
+
+| Tipo | Arcos |
+|---|---:|
+| Rapid | 32 |
+| Pierce | 32 |
+| Spread | 22 |
+| Heavy | 18 |
+| Sin tipo en el cuarto registro | 3 |
+
+Esto describe únicamente el cuarto registro de carga del último nivel extraído, no la disponibilidad real de cada arco sin considerar Load Up ni estilos.
+
+### Recubrimientos disponibles en el último nivel
+
+| Grupo | Arcos del grupo | Power Lv. 1 | Power Lv. 2 | Element Lv. 1 | Element Lv. 2 |
+|---|---:|---:|---:|---:|---:|
+| Elementales reales (5 elementos) | 55 | 25 | 35 | 31 | 35 |
+| Sin elemento | 46 | 27 | 31 | 0 | 0 |
+
+Por tanto, el baseline muestra **20 de 55 arcos elementales sin Element Lv. 2** y **15 de 46 arcos sin elemento sin Power Lv. 2**. Son oportunidades para ampliar la variedad de recubrimientos de rango 2, no una orden de habilitarlos indiscriminadamente.
+
+### Rangos registrados de raw y elemento
+
+Los valores siguientes son los campos extraídos del dataset, sin aplicar normalizaciones adicionales ni asumir cómo los muestra la interfaz:
+
+| Elemento | Cantidad | Raw mínimo–máximo | Raw mediano | Elemento mínimo–máximo | Elemento mediano |
+|---|---:|---:|---:|---:|---:|
+| Sin elemento | 46 | 300–410 | 325 | 0 | 0 |
+| Fuego | 10 | 260–330 | 300 | 15–32 | 20.5 |
+| Agua | 10 | 70–340 | 295 | 14–60 | 25 |
+| Hielo | 13 | 250–360 | 290 | 15–35 | 22 |
+| Trueno | 11 | 260–330 | 300 | 14–34 | 24 |
+| Dragón | 11 | 140–340 | 280 | 12–60 | 25 |
+| Explosión | 6 | 270–310 | 295 | 16–30 | 20.5 |
+
+Los valores de agua y dragón incluyen armas muy atípicas en raw o elemento; no conviene aplicarles una regla automática sin revisar la rama completa.
+
+### Candidatos para revisión manual
+
+No son nerfs ni buffs ya aprobados:
+
+- **Raw + elemento altos:** Hamal Bow (360 raw / 30 hielo), Beyond the Firmaments (330 / 40 agua), Archbeast Avatar (330 / 20 trueno), Elderfrost Marksman (320 / 20 dragón) y Orcus Sagittus (320 / 21 trueno).
+- **Elemento bajo con raw alto:** Snowdrift (330 / 12 dragón), Ukanlos Worldreaver (340 / 13 dragón), Unlimited Daybreak (340 / 14 agua), Gigantomachy (310 / 15 fuego), Max Voltsender (290 / 14 trueno).
+- **Casos especiales que no deben tocarse por una regla genérica:** Aquasteed Harp (70 / 60 agua) y Heaven's Breath (140 / 60 dragón).
+
+La utilidad real de cada candidato depende también de sus cuatro cargas, afinidad, recubrimientos, slots, requisitos de Load Up y estilo de juego.
+
+## 2. Hitzones
+
+El manifiesto declara:
+
+- **137 monstruos:** 94 grandes y 43 pequeños.
+- **1,096 filas** de tabla primaria y **568 filas** de tabla secundaria.
+- **3,125 registros** de `bodydata`; 699 referencias a filas de hitzone.
+- 14 filas contienen al menos un valor superior a 100.
+
+El esquema extraído identifica las columnas `Slash`, `Impact`, `Shot`, `Fire`, `Water`, `Ice`, `Thunder`, `Dragon`, `Dizzy` y `Exhaust`. La conversión documentada para el arco es `Shot / 100`; los cinco hitzones elementales se interpretan como su valor dividido entre 100.
+
+**Límites que impiden hacer un buff anatómico fiable todavía:**
+
+1. Los nombres anatómicos de las partes no están resueltos. Los índices de parte no se deben presentar como cabeza, alas, patas, etc.
+2. La semántica de la tabla secundaria no está verificada.
+3. No se ha asignado la elegibilidad de Weakness Exploit.
+4. El manifiesto reporta validaciones estructurales de extracción, pero no da por resueltos esos tres puntos.
+
+Por eso, el primer rebalanceo no aumentará los hitzones de monstruos. Cambiarlos puede beneficiar a todas las armas elementales, no solo al arco, y hacerlo sin conocer la parte afectada puede producir buffs invisibles o excesivos.
+
+## 3. Datos incluidos y datos ausentes
+
+**Incluidos:** estadísticas por nivel de arco, elemento, raw, afinidad, cargas, requisitos de Load Up, slots, recubrimientos permitidos y registros binarios originales de las tablas de armas; hitzones de monstruos y manifiesto de extracción.
+
+**No incluidos como conjunto de datos editable:** tablas de armaduras/puntos de habilidad ni la definición completa de capacidad de los objetos de recubrimiento. La capacidad actual de los recubrimientos elementales se toma de referencias externas, no de estos CSV.
+
+## 4. Procedencia e integridad
+
+El manifiesto incluido declara extracción de `resident.arc`, `dttune` y `bodydata` de una instalación local de MHGU Recomp 1.4.0, y registra hashes y validaciones. Esas afirmaciones pertenecen al manifiesto aportado; no equivalen a una auditoría independiente del juego instalado.
+
+Hash SHA-256 del archivo recibido `datos_juego.rar`:
+
+```
+090918bba9d5d2568c9571a86cf8523015c071abb935568fc1323f3136a2ac83
+```
+
+No se publican aquí los binarios originales del juego. Este documento conserva las cifras agregadas necesarias para orientar el diseño y deja explícitas las incertidumbres.
