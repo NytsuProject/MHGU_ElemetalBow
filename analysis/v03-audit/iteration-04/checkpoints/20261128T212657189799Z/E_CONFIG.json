@@ -1,0 +1,27 @@
+{
+  "status": "selected",
+  "config": {
+    "rawFactor": 0.8,
+    "elementOffset": 0.0,
+    "powerShotElement": 1.1,
+    "shotUpElement": 1.05,
+    "retypeC4": true,
+    "elementCoatingCapacity": 20,
+    "elementCoating1Multiplier": 1.35,
+    "elementCoating2Multiplier": 1.5,
+    "byFamily": {
+      "Rapid": {
+        "rawFactor": 1.0,
+        "elementOffset": 0.3
+      },
+      "Spread": {
+        "rawFactor": 1.0,
+        "elementOffset": -0.2
+      },
+      "Pierce": {
+        "rawFactor": 0.9,
+        "elementOffset": -0.2
+      }
+    }
+  }
+}
