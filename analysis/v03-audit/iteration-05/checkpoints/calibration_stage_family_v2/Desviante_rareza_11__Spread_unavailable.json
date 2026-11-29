@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "stage": "Desviante_rareza_11",
+  "family": "Spread",
+  "status": "unavailable_no_elemental_bow_in_proxy",
+  "absenceReason": "sin_arco_elemental_en_proxy",
+  "parameters": null,
+  "metrics": null,
+  "calibrationPairCount": 0,
+  "note": "No se inventan parámetros ni se toma prestada otra etapa."
+}

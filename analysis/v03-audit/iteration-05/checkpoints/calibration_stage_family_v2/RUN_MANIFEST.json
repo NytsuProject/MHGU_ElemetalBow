@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "status": "completed",
+  "startedAtUtc": "2026-11-28T22:37:46.579290+00:00",
+  "inputHashes": {
+    "DB/mhgu_elemental_bow.sqlite": "533fc6dc97007f9a66f8099108c9c23630fedd979269b46fe4f5ffdfa6afd868",
+    "DB/mhgu_armaduras_joyas.sqlite": "522384fe5beeb3ee0142c3d691981373141935d9bf20a63a0122c2e7d6265dac",
+    "analysis/v03-audit/iteration-03/results/builds_progresion_v3.json": "6774b23ff70b179e08cd35be61223004988f950d5d0abf5fd985b31b3a1fb756",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/MATRIZ_60_PERFILES.csv": "b0797897ac80bc39e1eade834b999019d727039d3b5e07e9de98c37ef2faa249",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/results/SPLIT_I05.json": "0c70b9d9a31cfcfebfe75c162eca91a5c3e7e7e1dd300c6624b560d36d257506",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/scripts/damage_model_v5.py": "375df83fad5a19ea483c5ac3c1c3ea480629a1a8e60f2620a14df978f8895907",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/scripts/calibrate_stage_family_i05.py": "ec36d461ed43d11ef2bec49a26f310675e12936c57e09bfa033be14e65ab1b64"
+  },
+  "splitSha256": "0c70b9d9a31cfcfebfe75c162eca91a5c3e7e7e1dd300c6624b560d36d257506",
+  "method": "independent exhaustive grid per stage/family cell; deterministic tie-break",
+  "seed": "not_applicable_deterministic_exhaustive_grid",
+  "rawFactors": [
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.1
+  ],
+  "elementOffsets": [
+    -0.3,
+    -0.2,
+    -0.1,
+    0.0,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "cellOrder": [
+    "Bajo_rango_proxy/Rapid",
+    "G_regular_proxy/Rapid",
+    "G_regular_proxy/Spread",
+    "Desviante_rareza_11/Pierce",
+    "Bajo_rango_proxy/Spread",
+    "Bajo_rango_proxy/Pierce",
+    "Alto_rango_proxy/Rapid",
+    "Desviante_rareza_11/Rapid",
+    "Alto_rango_proxy/Spread",
+    "Alto_rango_proxy/Pierce"
+  ],
+  "completedCells": [
+    "Bajo_rango_proxy__Rapid",
+    "G_regular_proxy__Rapid",
+    "G_regular_proxy__Spread",
+    "Desviante_rareza_11__Pierce",
+    "Bajo_rango_proxy__Spread",
+    "Bajo_rango_proxy__Pierce",
+    "Alto_rango_proxy__Rapid",
+    "Desviante_rareza_11__Rapid",
+    "Alto_rango_proxy__Spread",
+    "Alto_rango_proxy__Pierce"
+  ],
+  "lastUpdatedAtUtc": "2026-11-28T22:38:00.563248+00:00",
+  "completedAtUtc": "2026-11-28T22:38:00.949813+00:00",
+  "cellStatusCounts": {
+    "best_candidate_fails_acceptance": 1,
+    "calibrated_experimental_not_approved": 5,
+    "partial_candidate_not_approved": 4,
+    "unavailable_no_elemental_bow_in_proxy": 2
+  },
+  "outputHashes": {
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/PARAMETROS_ETAPA_FAMILIA.json": "83d1d40554ce967cdc8efa868e46f61ba433871da1c0eeddd7430aae7ec9f20c",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/results/BUSQUEDA_ETAPA_FAMILIA_I05.csv": "173c74f35a65ddb1188857ecde805eda349a6826ac981ed49d61f6397644ee95",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/results/RESULTADOS_CALIBRACION_I05.csv": "59d1a78d4acc77ad8534a8369a15c7a67f8778bb276c4088fa37e64888bdb712"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "status": "running",
+  "startedAtUtc": "2026-11-28T22:56:34.079194+00:00",
+  "inputHashes": {
+    "DB/mhgu_elemental_bow.sqlite": "533fc6dc97007f9a66f8099108c9c23630fedd979269b46fe4f5ffdfa6afd868",
+    "DB/mhgu_armaduras_joyas.sqlite": "522384fe5beeb3ee0142c3d691981373141935d9bf20a63a0122c2e7d6265dac",
+    "analysis/v03-audit/iteration-03/results/builds_progresion_v3.json": "6774b23ff70b179e08cd35be61223004988f950d5d0abf5fd985b31b3a1fb756",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/PARAMETROS_ETAPA_FAMILIA.json": "83d1d40554ce967cdc8efa868e46f61ba433871da1c0eeddd7430aae7ec9f20c",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/CURVAS_PROGRESION_ARCOS.csv": "58831b4cc2eecf2ae866f1808a66a7d5db6a77187920ca51f5f3840c367003b2",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/MATRIZ_60_PERFILES.csv": "b0797897ac80bc39e1eade834b999019d727039d3b5e07e9de98c37ef2faa249",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/results/RESULTADOS_CALIBRACION_I05.csv": "59d1a78d4acc77ad8534a8369a15c7a67f8778bb276c4088fa37e64888bdb712",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/results/SPLIT_I05.json": "0c70b9d9a31cfcfebfe75c162eca91a5c3e7e7e1dd300c6624b560d36d257506",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/scripts/damage_model_v5.py": "375df83fad5a19ea483c5ac3c1c3ea480629a1a8e60f2620a14df978f8895907",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/scripts/evaluate_iteration_05.py": "2a3573cc11e56fb1b89709e2a1476a226b09e68060c4c616f2aa4e678635decd"
+  },
+  "parametersSha256": "83d1d40554ce967cdc8efa868e46f61ba433871da1c0eeddd7430aae7ec9f20c",
+  "splitSha256": "0c70b9d9a31cfcfebfe75c162eca91a5c3e7e7e1dd300c6624b560d36d257506",
+  "pairCount": 29,
+  "neutralSelectionRule": "same monster; visible shot>=45 and element<15; max shot, min element, min hitzone id"
+}

@@ -1,0 +1,39 @@
+{
+  "runUtc": "2026-11-28T15:17:56.331916+00:00",
+  "python": "3.13.17",
+  "scriptVersions": {
+    "reproduce_v03_pre_audit.py": "reconstructed-v03-repro-1",
+    "solve_real_builds.py": "real-builds-greedy-beam-v2-verified-jewel-placements",
+    "match_build_slot_budgets.py": "pairwise-exact-jewel-slots-v1",
+    "generate_v03_audit_results.py": "scenarios-A-B-C-coating-sensitivity-v1",
+    "sensitivity_v04.py": "one-factor-75-matchups-v1",
+    "write_audit_docs.py": "four-audit-docs-v1"
+  },
+  "sha256": {
+    "damage_model.py": "be2d4579feef87576f134e7995713833df7774d112a3a28f5d231ce0331f0abc",
+    "damage_model_pre_audit_snapshot.py": "271ed5d7038977f14bd8eeba878857c1d5e9327857ce2d6c6c752a88cb356856",
+    "simulacion_v03_builds_equivalentes.md": "48ab6ec9946b7d6d5b1f6d8a5c50839ba4698f8ad64525524275c7251b5599b2",
+    "DB/mhgu_elemental_bow.sqlite": "533fc6dc97007f9a66f8099108c9c23630fedd979269b46fe4f5ffdfa6afd868",
+    "DB/mhgu_armaduras_joyas.sqlite": "522384fe5beeb3ee0142c3d691981373141935d9bf20a63a0122c2e7d6265dac",
+    "scripts/reproduce_v03_pre_audit.py": "ad03a895c54155b80d535e68f2279c96d4c199a88ad789eee3c4f18abc2dfc82",
+    "scripts/solve_real_builds.py": "20da5d1370f3b205eec90498a46a81a35f308899a41e6f71c807200cbead9020",
+    "scripts/match_build_slot_budgets.py": "8dac2a6e8aa7854d2e1031c938e3455eb87998dbb347f1600231d79da8309191",
+    "scripts/generate_v03_audit_results.py": "a50424a4cbb1c1beedfaa1cf18d5a73f5c3642b37e417402f318a771d0226042",
+    "scripts/sensitivity_v04.py": "a89f40ceeab90ead723b78b2d00424be755efdf8f4912c152209bfab18067a12",
+    "scripts/write_audit_docs.py": "a049de508f35cbfb55ba4c0ed23cb91698960fa53da21b8e33d495f9d417c028",
+    "scripts/append_build_validation_details.py": "40ee24ac9288e174fec88bca82dbaba89fbf6bae04a8b1138aa84716d5fabd69",
+    "tests/test_damage_model_audit.py": "03d97e7d1e58b626996b5a6c1059c4ab9e9fc9c688a2cc7c7ee930968255d268",
+    "audit_v03/test_results.txt": "3d70186be439a770843261fcb46f881fd0cb5fa813df10dc226622d0032e1ef0",
+    "audit_v03/pre_audit_reproduction.json": "d7e4bf77beaa59585b7f93953fbfe5e929c1fa34073d3ee3cd3fa90fc384ca22",
+    "audit_v03/real_builds_verified.json": "b38c1100cbdf3ef4f0fa6d991832f0fa6d799b7bd34aa7e92a851f6c743ef532",
+    "audit_v03/equal_slot_builds_verified.json": "99c1b8994f823c4005dbd1e66555f973f5e68a237fa1228c1a795b312ab706ff",
+    "audit_v03/input_manifest_final_v2.json": "fc53f03c12c63c661cf10d66a4c520e6906eb1c4fb981528d279a33da569df3d",
+    "audit_v03/sim_results_verified.json": "46cfa8d5c3c7f76045140455038faa01469b01d25655d65cb3f715b5c8bbf858",
+    "audit_v03/sensitivity_v04.json": "b689d073198f148ae8118bf76987b927c3e43adf3b335dd9d0e44f5d95569e96",
+    "docs/AUDITORIA_SIMULACION_V03.md": "ae1353a3c5169f28823e857c4d5a5139fc7a2cb79e112f53d469591f23049c0a",
+    "docs/VALIDACION_BUILDS_V03.md": "391e9b11d9d53bde8fa781d5f70417720818283f409c8261173f7e41d08ff4f0",
+    "docs/RESULTADOS_BALANCE_V03.md": "36fc5d298886e57d211e833cfe62768918cadb4bf2a2cc816a73505253b8bd41",
+    "docs/PROPUESTA_BALANCE_V04.md": "b4f50a187d350e988243ae5419b997d4b386341df0a4397c8b1dcd563e989b42"
+  },
+  "constraints": "Both SQLite catalogs read-only; game data path untouched; GitHub repository read-only; no commit or push."
+}

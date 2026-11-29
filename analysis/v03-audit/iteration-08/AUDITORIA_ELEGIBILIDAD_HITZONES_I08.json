@@ -1,0 +1,50 @@
+{
+  "actual": {
+    "eligibleAll": 538,
+    "eligibleI07ShotGe45": 136,
+    "excludedShotLt45": 402,
+    "excludedFavorableRecordsByElement": {
+      "Fuego": 124,
+      "Agua": 92,
+      "Hielo": 94,
+      "Trueno": 142,
+      "Dragon": 83
+    },
+    "excludedFavorableUniqueZones": 282,
+    "monstersWithExcludedFavorable": 74
+  },
+  "expectedDirective": {
+    "eligibleAll": 538,
+    "eligibleI07ShotGe45": 136,
+    "excludedShotLt45": 402,
+    "excludedFavorableRecordsByElement": {
+      "Fuego": 124,
+      "Agua": 92,
+      "Hielo": 94,
+      "Trueno": 142,
+      "Dragon": 83
+    },
+    "excludedFavorableUniqueZones": 282,
+    "monstersWithExcludedFavorable": 74
+  },
+  "matchesDirective": true,
+  "splitIdsAfterExclusions": 92,
+  "publishedExecutableMonsterCount": 80,
+  "nonExecutableSplitMonsterIds": [
+    43,
+    51,
+    61,
+    69,
+    81,
+    85,
+    92,
+    93,
+    98,
+    117,
+    125,
+    130
+  ],
+  "duplicateHitzoneRowsInCatalog": 0,
+  "physicalHitzoneField": "disparo",
+  "elementHitzoneRule": "column_for_weapon_element"
+}

@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "stage": "Desviante_rareza_11",
+  "family": "Pierce",
+  "status": "calibrated_experimental_not_approved",
+  "parameters": {
+    "rawFactor": 1.0,
+    "elementOffset": 0.3
+  },
+  "objectiveScore": 2.901384,
+  "metrics": {
+    "totalRows": 6,
+    "favorableRows": 5,
+    "excludedNonFavorableRows": 1,
+    "wins": 5,
+    "losses": 0,
+    "meanPct": 12.0176,
+    "medianPct": 9.6706,
+    "p10Pct": 5.0498,
+    "minimumPct": 2.8693,
+    "maximumPct": 20.404,
+    "band": {
+      "clara": {
+        "n": 1,
+        "medianPct": 20.404,
+        "meanPct": 20.404,
+        "minimumPct": 20.404,
+        "maximumPct": 20.404,
+        "targetLow": 10.0,
+        "targetHigh": 20.0,
+        "medianInRange": false
+      },
+      "muy_alta": {
+        "n": 4,
+        "medianPct": 8.9956,
+        "meanPct": 9.921,
+        "minimumPct": 2.8693,
+        "maximumPct": 18.8234,
+        "targetLow": 15.0,
+        "targetHigh": 25.0,
+        "medianInRange": false
+      }
+    },
+    "profileMedians": {
+      "Pierce/Fuego": 2.8693,
+      "Pierce/Hielo": 19.6137,
+      "Pierce/Trueno": 8.9956
+    },
+    "bandMediansInRange": false,
+    "p10Nonnegative": true,
+    "meetsCoreCriteria": false
+  },
+  "calibrationPairCount": 3,
+  "calibrationMonsterIds": [
+    40,
+    65,
+    113
+  ],
+  "profiles": [
+    "Pierce/Fuego",
+    "Pierce/Hielo",
+    "Pierce/Trueno"
+  ],
+  "equivalenceStatus": "all_not_equivalent",
+  "config": {
+    "rawFactor": 0.7,
+    "elementOffset": 0.0,
+    "powerShotElement": 1.1,
+    "shotUpElement": 1.05,
+    "retypeC4": true,
+    "elementCoatingCapacity": 20,
+    "elementCoating1Multiplier": 1.35,
+    "elementCoating2Multiplier": 1.5,
+    "allowRawReferenceChanges": false,
+    "byStageFamily": {
+      "Desviante_rareza_11/Pierce": {
+        "rawFactor": 1.0,
+        "elementOffset": 0.3
+      }
+    }
+  }
+}
