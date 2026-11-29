@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "status": "completed",
+  "startedAtUtc": "2026-11-28T23:03:15.559040+00:00",
+  "inputHashes": {
+    "DB/mhgu_elemental_bow.sqlite": "533fc6dc97007f9a66f8099108c9c23630fedd979269b46fe4f5ffdfa6afd868",
+    "DB/mhgu_armaduras_joyas.sqlite": "522384fe5beeb3ee0142c3d691981373141935d9bf20a63a0122c2e7d6265dac",
+    "analysis/v03-audit/iteration-03/results/builds_progresion_v3.json": "6774b23ff70b179e08cd35be61223004988f950d5d0abf5fd985b31b3a1fb756",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/PARAMETROS_ETAPA_FAMILIA.json": "83d1d40554ce967cdc8efa868e46f61ba433871da1c0eeddd7430aae7ec9f20c",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/CURVAS_PROGRESION_ARCOS.csv": "58831b4cc2eecf2ae866f1808a66a7d5db6a77187920ca51f5f3840c367003b2",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/MATRIZ_60_PERFILES.csv": "b0797897ac80bc39e1eade834b999019d727039d3b5e07e9de98c37ef2faa249",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/results/RESULTADOS_CALIBRACION_I05.csv": "59d1a78d4acc77ad8534a8369a15c7a67f8778bb276c4088fa37e64888bdb712",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/results/SPLIT_I05.json": "0c70b9d9a31cfcfebfe75c162eca91a5c3e7e7e1dd300c6624b560d36d257506",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/scripts/damage_model_v5.py": "483ff335d52888c83015901c75d1ded3e605fcc1ab05d5394d1bf1bb38d1c7c1",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/scripts/evaluate_iteration_05.py": "23cccc25fab284272e2ddd48fcf17162e5a48d6bb35064abd564718933f79121"
+  },
+  "parametersSha256": "83d1d40554ce967cdc8efa868e46f61ba433871da1c0eeddd7430aae7ec9f20c",
+  "splitSha256": "0c70b9d9a31cfcfebfe75c162eca91a5c3e7e7e1dd300c6624b560d36d257506",
+  "pairCount": 29,
+  "publicationMode": "checkpoint_only",
+  "neutralSelectionRule": "same monster; visible shot>=45 and element<15; max shot, min element, min hitzone id",
+  "completedAtUtc": "2026-11-28T23:03:34.922773+00:00",
+  "counts": {
+    "pairs": 29,
+    "mainRows": 128,
+    "neutralPairs": 6,
+    "branchRows": 29,
+    "exceptionCandidates": 20,
+    "sensitivityRows": 927,
+    "sensitivityUnavailableRows": 27
+  },
+  "outputHashes": {
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/checkpoints/evaluation_stage_family_v3/RESULTADOS_ITERACION_05.csv": "1c914fc7fca7db7814698a58475f859feb402785da1c72e93fbc9c8d0096d690",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/checkpoints/evaluation_stage_family_v3/SENSIBILIDAD_I05.csv": "101094aa9ff83f8838eb39db7c1e7412105a295c2ec9a16c4863a2e075093f0e",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/checkpoints/evaluation_stage_family_v3/ANALISIS_RAMAS_I05.csv": "a9d1af2b79d999eb14f6344865cc1a0cf0c131bfe7f4d7ec96886fdac3be790b",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/checkpoints/evaluation_stage_family_v3/EXCEPCIONES_CANDIDATAS_I05.csv": "59af33fd15d3d4be9c22c17607a107eb4b6ac0d9ab353ae909473327d796d087",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/checkpoints/evaluation_stage_family_v3/RESUMEN_EVALUACION_I05.json": "c921faef25db3b0c05672498eb981f780a7264e92fcb6c4b108d7a608a50747f",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/checkpoints/evaluation_stage_family_v3/ANALISIS_POR_RAMA.md": "954f3aaf1dd57ef468d1de4e08ce8abb13fb023b4ab86d9d6840a106b27d5911",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/checkpoints/evaluation_stage_family_v3/ANALISIS_SENSIBILIDAD_V5.md": "a44805ba710b19336885126b75804ab7fab704bba3bcc73b57ba4b4d259d7da9"
+  }
+}

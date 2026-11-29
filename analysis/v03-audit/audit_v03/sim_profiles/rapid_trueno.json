@@ -1,0 +1,2353 @@
+{
+  "status": "simulated_projections_not_recomp_measurements",
+  "formulaVersion": "MHGU bow component model 0.2 audit",
+  "buildCondition": "five locally catalogued G-rank armor pieces, recipe-backed jewels, no charms; Raw/element pairs spend the same jewelry slot count by pair; target skill activation remains unequal and incomplete",
+  "conditions": {
+    "charge": 3,
+    "combo": "one charged release + Power Shot release",
+    "missionMultiplier": 1.0,
+    "distanceMultiplier": 1.5,
+    "testActions": 60,
+    "actionDefinition": "individual bow releases; Power Shot is one release/action",
+    "state": "A",
+    "coatingMode": "auto under one-use-per-release baseline"
+  },
+  "scenarios": {
+    "A": "all impacts on same selected matchup zone (upper bound; Raw uses the same zone)",
+    "B": "configurable anatomical route over different zones on the same monster; route is not measured trajectory",
+    "C": "five fixed monster-zone matchups, same physical zone for Raw and elemental; pattern route distributed"
+  },
+  "profile": {
+    "profile": "Rapid/Trueno",
+    "bowId": 49,
+    "bowName": "Ultrasonic",
+    "pairBudgetSlots": 9,
+    "elementalActiveSkills": [
+      "Maza",
+      "Carga+",
+      "Normal/salva+",
+      "Disparo certero +1"
+    ],
+    "rawActiveSkills": [
+      "Carga+",
+      "Ataque +1",
+      "Normal/salva+",
+      "Disparo certero +1"
+    ],
+    "matchedJewelsElemental": [
+      {
+        "jewelId": 2758,
+        "equipment": "arms"
+      },
+      {
+        "jewelId": 2690,
+        "equipment": "weapon"
+      },
+      {
+        "jewelId": 2757,
+        "equipment": "legs"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "waist"
+      },
+      {
+        "jewelId": 2765,
+        "equipment": "waist"
+      },
+      {
+        "jewelId": 2765,
+        "equipment": "waist"
+      }
+    ],
+    "matchedJewelsRaw": [
+      {
+        "jewelId": 2757,
+        "equipment": "chest"
+      },
+      {
+        "jewelId": 2757,
+        "equipment": "helmet"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "weapon"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "arms"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "arms"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "arms"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "legs"
+      },
+      {
+        "jewelId": 2765,
+        "equipment": "legs"
+      },
+      {
+        "jewelId": 2765,
+        "equipment": "legs"
+      }
+    ],
+    "scenarioA": {
+      "elemental": {
+        "monsterId": 40,
+        "zoneId": 12,
+        "scenario": "all_impacts_same_zone",
+        "original": {
+          "weapon": {
+            "name": "Supersónico",
+            "familyName": "Supersónico",
+            "level": 8,
+            "raw": 270,
+            "element": "Trueno",
+            "elementValue": 33,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 2,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 336.6,
+          "comboElement": 110.95,
+          "comboDamage": 441.0,
+          "coating": "power1",
+          "coatingCapacity": 50,
+          "testRaw": 9643.5,
+          "testElement": 3328.5,
+          "testDamage": 12780.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                2
+              ],
+              "raw": 141.3,
+              "element": 46.2,
+              "total": 185.5,
+              "uncoatedRaw": 101.7,
+              "uncoatedElement": 46.2,
+              "uncoatedTotal": 146.0,
+              "hitzones": [
+                12,
+                12,
+                12,
+                12
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Spread",
+              "shotLevel": 4,
+              "charge": 4,
+              "mvs": [
+                4,
+                5,
+                6,
+                5,
+                4
+              ],
+              "raw": 195.3,
+              "element": 64.75,
+              "total": 255.5,
+              "uncoatedRaw": 144.0,
+              "uncoatedElement": 64.75,
+              "uncoatedTotal": 205.0,
+              "hitzones": [
+                12,
+                12,
+                12,
+                12,
+                12
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Supersónico",
+            "familyName": "Supersónico",
+            "level": 8,
+            "raw": 189,
+            "element": "Trueno",
+            "elementValue": 50,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 2,
+            "rebalanceClass": "elemental"
+          },
+          "comboRaw": 168.3,
+          "comboElement": 245.0,
+          "comboDamage": 408.5,
+          "coating": "element2",
+          "coatingCapacity": 20,
+          "testRaw": 5049.0,
+          "testElement": 5698.0,
+          "testDamage": 10645.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                2
+              ],
+              "raw": 70.2,
+              "element": 109.2,
+              "total": 178.0,
+              "uncoatedRaw": 70.2,
+              "uncoatedElement": 72.8,
+              "uncoatedTotal": 142.0,
+              "hitzones": [
+                12,
+                12,
+                12,
+                12
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Rapid",
+              "shotLevel": 4,
+              "charge": 4,
+              "mvs": [
+                12,
+                4,
+                3,
+                2
+              ],
+              "raw": 98.1,
+              "element": 135.8,
+              "total": 230.5,
+              "uncoatedRaw": 98.1,
+              "uncoatedElement": 89.6,
+              "uncoatedTotal": 186.0,
+              "hitzones": [
+                12,
+                12,
+                12,
+                12
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": -7.37,
+        "v03Delta60Pct": -16.71,
+        "coatingConsumptionSensitivity": {
+          "release": {
+            "original": {
+              "damage60": 12780.0,
+              "requestedMode": "power1",
+              "actualCoating": "power1",
+              "capacityUnits": 50
+            },
+            "rebalance": {
+              "damage60": 10645.0,
+              "requestedMode": "element2",
+              "actualCoating": "element2",
+              "capacityUnits": 20
+            }
+          },
+          "sequence": {
+            "original": {
+              "damage60": 13230.0,
+              "requestedMode": "power1",
+              "actualCoating": "power1",
+              "capacityUnits": 50
+            },
+            "rebalance": {
+              "damage60": 11450.0,
+              "requestedMode": "element2",
+              "actualCoating": "element2",
+              "capacityUnits": 20
+            }
+          },
+          "projectile": {
+            "original": {
+              "damage60": 11027.5,
+              "requestedMode": "power1",
+              "actualCoating": "power1",
+              "capacityUnits": 50
+            },
+            "rebalance": {
+              "damage60": 10037.0,
+              "requestedMode": "element2",
+              "actualCoating": "element2",
+              "capacityUnits": 20
+            }
+          }
+        }
+      },
+      "raw": {
+        "monsterId": 40,
+        "zoneId": 12,
+        "scenario": "all_impacts_same_zone",
+        "original": {
+          "weapon": {
+            "name": "Dardo Nerscylla",
+            "familyName": "Dardo Nerscylla",
+            "level": 3,
+            "raw": 320,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": 30,
+            "defense": 0,
+            "slots": 1,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 438.6,
+          "comboElement": 0.0,
+          "comboDamage": 437.2,
+          "coating": "power2",
+          "coatingCapacity": 50,
+          "testRaw": 12418.4,
+          "testElement": 0.0,
+          "testDamage": 12368.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                3
+              ],
+              "raw": 191.78,
+              "element": 0.0,
+              "total": 191.5,
+              "uncoatedRaw": 125.56,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 124.3,
+              "hitzones": [
+                12,
+                12,
+                12,
+                12
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Spread",
+              "shotLevel": 3,
+              "charge": 4,
+              "mvs": [
+                4,
+                5,
+                5,
+                5,
+                4
+              ],
+              "raw": 246.82,
+              "element": 0.0,
+              "total": 245.7,
+              "uncoatedRaw": 165.12,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 163.3,
+              "hitzones": [
+                12,
+                12,
+                12,
+                12,
+                12
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Dardo Nerscylla",
+            "familyName": "Dardo Nerscylla",
+            "level": 3,
+            "raw": 320,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": 30,
+            "defense": 0,
+            "slots": 1,
+            "rebalanceClass": "raw"
+          },
+          "comboRaw": 416.24,
+          "comboElement": 0.0,
+          "comboDamage": 415.4,
+          "coating": "power2",
+          "coatingCapacity": 50,
+          "testRaw": 11782.0,
+          "testElement": 0.0,
+          "testDamage": 11747.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                3
+              ],
+              "raw": 191.78,
+              "element": 0.0,
+              "total": 191.5,
+              "uncoatedRaw": 125.56,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 124.3,
+              "hitzones": [
+                12,
+                12,
+                12,
+                12
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Rapid",
+              "shotLevel": 3,
+              "charge": 4,
+              "mvs": [
+                12,
+                4,
+                3
+              ],
+              "raw": 224.46,
+              "element": 0.0,
+              "total": 223.9,
+              "uncoatedRaw": 149.64,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 148.1,
+              "hitzones": [
+                12,
+                12,
+                12
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": -4.99,
+        "v03Delta60Pct": -5.02,
+        "coatingConsumptionSensitivity": {
+          "release": {
+            "original": {
+              "damage60": 12368.0,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            },
+            "rebalance": {
+              "damage60": 11747.0,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            }
+          },
+          "sequence": {
+            "original": {
+              "damage60": 13116.0,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            },
+            "rebalance": {
+              "damage60": 12462.0,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            }
+          },
+          "projectile": {
+            "original": {
+              "damage60": 9457.1,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            },
+            "rebalance": {
+              "damage60": 9209.4,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            }
+          }
+        }
+      },
+      "v03ElementalVsRawComboPct": -1.66,
+      "v03ElementalVsRaw60Pct": -9.38
+    },
+    "scenarioB": {
+      "elemental": {
+        "monsterId": 40,
+        "zoneId": 12,
+        "scenario": "distributed",
+        "original": {
+          "weapon": {
+            "name": "Supersónico",
+            "familyName": "Supersónico",
+            "level": 8,
+            "raw": 270,
+            "element": "Trueno",
+            "elementValue": 33,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 2,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 309.712,
+          "comboElement": 93.25,
+          "comboDamage": 397.5,
+          "coating": "power1",
+          "coatingCapacity": 50,
+          "testRaw": 8872.3,
+          "testElement": 2797.5,
+          "testDamage": 11512.5,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                2
+              ],
+              "raw": 128.7,
+              "element": 39.6,
+              "total": 166.5,
+              "uncoatedRaw": 92.475,
+              "uncoatedElement": 39.6,
+              "uncoatedTotal": 130.5,
+              "hitzones": [
+                8,
+                12,
+                8,
+                12
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Spread",
+              "shotLevel": 4,
+              "charge": 4,
+              "mvs": [
+                4,
+                5,
+                6,
+                5,
+                4
+              ],
+              "raw": 181.012,
+              "element": 53.65,
+              "total": 231.0,
+              "uncoatedRaw": 133.425,
+              "uncoatedElement": 53.65,
+              "uncoatedTotal": 184.5,
+              "hitzones": [
+                8,
+                12,
+                8,
+                12,
+                8
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Supersónico",
+            "familyName": "Supersónico",
+            "level": 8,
+            "raw": 189,
+            "element": "Trueno",
+            "elementValue": 50,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 2,
+            "rebalanceClass": "elemental"
+          },
+          "comboRaw": 153.225,
+          "comboElement": 210.0,
+          "comboDamage": 358.5,
+          "coating": "element2",
+          "coatingCapacity": 20,
+          "testRaw": 4596.75,
+          "testElement": 4884.0,
+          "testDamage": 9385.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                2
+              ],
+              "raw": 63.9,
+              "element": 93.6,
+              "total": 155.5,
+              "uncoatedRaw": 63.9,
+              "uncoatedElement": 62.4,
+              "uncoatedTotal": 125.0,
+              "hitzones": [
+                8,
+                12,
+                8,
+                12
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Rapid",
+              "shotLevel": 4,
+              "charge": 4,
+              "mvs": [
+                12,
+                4,
+                3,
+                2
+              ],
+              "raw": 89.325,
+              "element": 116.4,
+              "total": 203.0,
+              "uncoatedRaw": 89.325,
+              "uncoatedElement": 76.8,
+              "uncoatedTotal": 165.0,
+              "hitzones": [
+                8,
+                12,
+                8,
+                12
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": -9.81,
+        "v03Delta60Pct": -18.48
+      },
+      "raw": {
+        "monsterId": 40,
+        "zoneId": 12,
+        "scenario": "distributed",
+        "original": {
+          "weapon": {
+            "name": "Dardo Nerscylla",
+            "familyName": "Dardo Nerscylla",
+            "level": 3,
+            "raw": 320,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": 30,
+            "defense": 0,
+            "slots": 1,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 404.845,
+          "comboElement": 0.0,
+          "comboDamage": 402.9,
+          "coating": "power2",
+          "coatingCapacity": 50,
+          "testRaw": 11462.725,
+          "testElement": 0.0,
+          "testDamage": 11395.5,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                3
+              ],
+              "raw": 175.332,
+              "element": 0.0,
+              "total": 175.0,
+              "uncoatedRaw": 114.81,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 113.1,
+              "hitzones": [
+                8,
+                12,
+                8,
+                12
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Spread",
+              "shotLevel": 3,
+              "charge": 4,
+              "mvs": [
+                4,
+                5,
+                5,
+                5,
+                4
+              ],
+              "raw": 229.513,
+              "element": 0.0,
+              "total": 227.9,
+              "uncoatedRaw": 153.51,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 151.5,
+              "hitzones": [
+                8,
+                12,
+                8,
+                12,
+                8
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Dardo Nerscylla",
+            "familyName": "Dardo Nerscylla",
+            "level": 3,
+            "raw": 320,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": 30,
+            "defense": 0,
+            "slots": 1,
+            "rebalanceClass": "raw"
+          },
+          "comboRaw": 377.647,
+          "comboElement": 0.0,
+          "comboDamage": 377.1,
+          "coating": "power2",
+          "coatingCapacity": 50,
+          "testRaw": 10689.25,
+          "testElement": 0.0,
+          "testDamage": 10657.5,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Rapid",
+              "shotLevel": 5,
+              "charge": 3,
+              "mvs": [
+                12,
+                4,
+                3,
+                3
+              ],
+              "raw": 175.332,
+              "element": 0.0,
+              "total": 175.0,
+              "uncoatedRaw": 114.81,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 113.1,
+              "hitzones": [
+                8,
+                12,
+                8,
+                12
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Rapid",
+              "shotLevel": 3,
+              "charge": 4,
+              "mvs": [
+                12,
+                4,
+                3
+              ],
+              "raw": 202.315,
+              "element": 0.0,
+              "total": 202.1,
+              "uncoatedRaw": 134.805,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 132.9,
+              "hitzones": [
+                8,
+                12,
+                8
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": -6.4,
+        "v03Delta60Pct": -6.48
+      },
+      "v03ElementalVsRawComboPct": -4.93,
+      "v03ElementalVsRaw60Pct": -11.94
+    },
+    "scenarioC": [
+      {
+        "monster": "Khezu",
+        "elemental": {
+          "monsterId": 65,
+          "zoneId": 240,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Supersónico",
+              "familyName": "Supersónico",
+              "level": 8,
+              "raw": 270,
+              "element": "Trueno",
+              "elementValue": 33,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 291.037,
+            "comboElement": 0.0,
+            "comboDamage": 288.5,
+            "coating": "power1",
+            "coatingCapacity": 50,
+            "testRaw": 8340.74,
+            "testElement": 0.0,
+            "testDamage": 8262.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 126.112,
+                "element": 0.0,
+                "total": 125.0,
+                "uncoatedRaw": 91.238,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 90.0,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 164.925,
+                "element": 0.0,
+                "total": 163.5,
+                "uncoatedRaw": 121.725,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 120.0,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241,
+                  240
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Supersónico",
+              "familyName": "Supersónico",
+              "level": 8,
+              "raw": 189,
+              "element": "Trueno",
+              "elementValue": 50,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 150.413,
+            "comboElement": 0.0,
+            "comboDamage": 148.5,
+            "coating": "element1",
+            "coatingCapacity": 20,
+            "testRaw": 4512.39,
+            "testElement": 0.0,
+            "testDamage": 4455.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 62.775,
+                "element": 0.0,
+                "total": 61.5,
+                "uncoatedRaw": 62.775,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 61.5,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 87.638,
+                "element": 0.0,
+                "total": 87.0,
+                "uncoatedRaw": 87.638,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 87.0,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -48.53,
+          "v03Delta60Pct": -46.08
+        },
+        "raw": {
+          "monsterId": 65,
+          "zoneId": 240,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 375.39,
+            "comboElement": 0.0,
+            "comboDamage": 373.4,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 10628.525,
+            "testElement": 0.0,
+            "testDamage": 10563.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 169.205,
+                "element": 0.0,
+                "total": 168.7,
+                "uncoatedRaw": 110.725,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 108.8,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 206.185,
+                "element": 0.0,
+                "total": 204.7,
+                "uncoatedRaw": 138.03,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 136.9,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241,
+                  240
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 375.927,
+            "comboElement": 0.0,
+            "comboDamage": 374.4,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 10641.95,
+            "testElement": 0.0,
+            "testDamage": 10588.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 169.205,
+                "element": 0.0,
+                "total": 168.7,
+                "uncoatedRaw": 110.725,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 108.8,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3
+                ],
+                "raw": 206.722,
+                "element": 0.0,
+                "total": 205.7,
+                "uncoatedRaw": 138.03,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 136.9,
+                "hitzones": [
+                  240,
+                  241,
+                  240
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 0.27,
+          "v03Delta60Pct": 0.24
+        },
+        "v03ElementalVsRawComboPct": -60.34,
+        "v03ElementalVsRaw60Pct": -57.93
+      },
+      {
+        "monster": "Glavenus",
+        "elemental": {
+          "monsterId": 96,
+          "zoneId": 635,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Supersónico",
+              "familyName": "Supersónico",
+              "level": 8,
+              "raw": 270,
+              "element": "Trueno",
+              "elementValue": 33,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 210.374,
+            "comboElement": 31.7,
+            "comboDamage": 238.5,
+            "coating": "power1",
+            "coatingCapacity": 50,
+            "testRaw": 6027.16,
+            "testElement": 951.0,
+            "testDamage": 6870.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 88.312,
+                "element": 13.2,
+                "total": 100.0,
+                "uncoatedRaw": 63.562,
+                "uncoatedElement": 13.2,
+                "uncoatedTotal": 75.0,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 122.062,
+                "element": 18.5,
+                "total": 138.5,
+                "uncoatedRaw": 90.0,
+                "uncoatedElement": 18.5,
+                "uncoatedTotal": 106.5,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Supersónico",
+              "familyName": "Supersónico",
+              "level": 8,
+              "raw": 189,
+              "element": "Trueno",
+              "elementValue": 50,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 105.187,
+            "comboElement": 70.0,
+            "comboDamage": 172.0,
+            "coating": "element2",
+            "coatingCapacity": 20,
+            "testRaw": 3155.61,
+            "testElement": 1628.0,
+            "testDamage": 4650.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 43.875,
+                "element": 31.2,
+                "total": 73.5,
+                "uncoatedRaw": 43.875,
+                "uncoatedElement": 20.8,
+                "uncoatedTotal": 62.5,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 61.312,
+                "element": 38.8,
+                "total": 98.5,
+                "uncoatedRaw": 61.312,
+                "uncoatedElement": 25.6,
+                "uncoatedTotal": 84.0,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -27.88,
+          "v03Delta60Pct": -32.31
+        },
+        "raw": {
+          "monsterId": 96,
+          "zoneId": 635,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 274.124,
+            "comboElement": 0.0,
+            "comboDamage": 270.6,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 7761.475,
+            "testElement": 0.0,
+            "testDamage": 7655.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 119.862,
+                "element": 0.0,
+                "total": 118.8,
+                "uncoatedRaw": 78.475,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 76.1,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 154.262,
+                "element": 0.0,
+                "total": 151.8,
+                "uncoatedRaw": 103.2,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 101.9,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 260.149,
+            "comboElement": 0.0,
+            "comboDamage": 258.4,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 7363.725,
+            "testElement": 0.0,
+            "testDamage": 7302.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 119.862,
+                "element": 0.0,
+                "total": 118.8,
+                "uncoatedRaw": 78.475,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 76.1,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3
+                ],
+                "raw": 140.287,
+                "element": 0.0,
+                "total": 139.6,
+                "uncoatedRaw": 93.525,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 92.3,
+                "hitzones": [
+                  635,
+                  635,
+                  635
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -4.51,
+          "v03Delta60Pct": -4.61
+        },
+        "v03ElementalVsRawComboPct": -33.44,
+        "v03ElementalVsRaw60Pct": -36.32
+      },
+      {
+        "monster": "Rajang",
+        "elemental": {
+          "monsterId": 113,
+          "zoneId": 877,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Supersónico",
+              "familyName": "Supersónico",
+              "level": 8,
+              "raw": 270,
+              "element": "Trueno",
+              "elementValue": 33,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 252.45,
+            "comboElement": 0.0,
+            "comboDamage": 250.0,
+            "coating": "power1",
+            "coatingCapacity": 50,
+            "testRaw": 7232.625,
+            "testElement": 0.0,
+            "testDamage": 7152.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 105.975,
+                "element": 0.0,
+                "total": 105.0,
+                "uncoatedRaw": 76.275,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 74.5,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 146.475,
+                "element": 0.0,
+                "total": 145.0,
+                "uncoatedRaw": 108.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 106.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Supersónico",
+              "familyName": "Supersónico",
+              "level": 8,
+              "raw": 189,
+              "element": "Trueno",
+              "elementValue": 50,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 126.225,
+            "comboElement": 0.0,
+            "comboDamage": 123.5,
+            "coating": "element1",
+            "coatingCapacity": 20,
+            "testRaw": 3786.75,
+            "testElement": 0.0,
+            "testDamage": 3705.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 52.65,
+                "element": 0.0,
+                "total": 51.5,
+                "uncoatedRaw": 52.65,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 51.5,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 73.575,
+                "element": 0.0,
+                "total": 72.0,
+                "uncoatedRaw": 73.575,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 72.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -50.6,
+          "v03Delta60Pct": -48.2
+        },
+        "raw": {
+          "monsterId": 113,
+          "zoneId": 877,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 328.95,
+            "comboElement": 0.0,
+            "comboDamage": 325.1,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 9313.8,
+            "testElement": 0.0,
+            "testDamage": 9197.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 143.835,
+                "element": 0.0,
+                "total": 142.9,
+                "uncoatedRaw": 94.17,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 92.6,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 185.115,
+                "element": 0.0,
+                "total": 182.2,
+                "uncoatedRaw": 123.84,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 121.4,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 312.18,
+            "comboElement": 0.0,
+            "comboDamage": 310.6,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 8836.5,
+            "testElement": 0.0,
+            "testDamage": 8783.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 143.835,
+                "element": 0.0,
+                "total": 142.9,
+                "uncoatedRaw": 94.17,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 92.6,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3
+                ],
+                "raw": 168.345,
+                "element": 0.0,
+                "total": 167.7,
+                "uncoatedRaw": 112.23,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 111.1,
+                "hitzones": [
+                  877,
+                  877,
+                  877
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -4.46,
+          "v03Delta60Pct": -4.5
+        },
+        "v03ElementalVsRawComboPct": -60.24,
+        "v03ElementalVsRaw60Pct": -57.82
+      },
+      {
+        "monster": "Seltas",
+        "elemental": {
+          "monsterId": 40,
+          "zoneId": 12,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Supersónico",
+              "familyName": "Supersónico",
+              "level": 8,
+              "raw": 270,
+              "element": "Trueno",
+              "elementValue": 33,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 309.712,
+            "comboElement": 93.25,
+            "comboDamage": 397.5,
+            "coating": "power1",
+            "coatingCapacity": 50,
+            "testRaw": 8872.3,
+            "testElement": 2797.5,
+            "testDamage": 11512.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 128.7,
+                "element": 39.6,
+                "total": 166.5,
+                "uncoatedRaw": 92.475,
+                "uncoatedElement": 39.6,
+                "uncoatedTotal": 130.5,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 181.012,
+                "element": 53.65,
+                "total": 231.0,
+                "uncoatedRaw": 133.425,
+                "uncoatedElement": 53.65,
+                "uncoatedTotal": 184.5,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12,
+                  8
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Supersónico",
+              "familyName": "Supersónico",
+              "level": 8,
+              "raw": 189,
+              "element": "Trueno",
+              "elementValue": 50,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 153.225,
+            "comboElement": 210.0,
+            "comboDamage": 358.5,
+            "coating": "element2",
+            "coatingCapacity": 20,
+            "testRaw": 4596.75,
+            "testElement": 4884.0,
+            "testDamage": 9385.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 63.9,
+                "element": 93.6,
+                "total": 155.5,
+                "uncoatedRaw": 63.9,
+                "uncoatedElement": 62.4,
+                "uncoatedTotal": 125.0,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 89.325,
+                "element": 116.4,
+                "total": 203.0,
+                "uncoatedRaw": 89.325,
+                "uncoatedElement": 76.8,
+                "uncoatedTotal": 165.0,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -9.81,
+          "v03Delta60Pct": -18.48
+        },
+        "raw": {
+          "monsterId": 40,
+          "zoneId": 12,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 404.845,
+            "comboElement": 0.0,
+            "comboDamage": 402.9,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 11462.725,
+            "testElement": 0.0,
+            "testDamage": 11395.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 175.332,
+                "element": 0.0,
+                "total": 175.0,
+                "uncoatedRaw": 114.81,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 113.1,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 229.513,
+                "element": 0.0,
+                "total": 227.9,
+                "uncoatedRaw": 153.51,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 151.5,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12,
+                  8
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 377.647,
+            "comboElement": 0.0,
+            "comboDamage": 377.1,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 10689.25,
+            "testElement": 0.0,
+            "testDamage": 10657.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 175.332,
+                "element": 0.0,
+                "total": 175.0,
+                "uncoatedRaw": 114.81,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 113.1,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3
+                ],
+                "raw": 202.315,
+                "element": 0.0,
+                "total": 202.1,
+                "uncoatedRaw": 134.805,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 132.9,
+                "hitzones": [
+                  8,
+                  12,
+                  8
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -6.4,
+          "v03Delta60Pct": -6.48
+        },
+        "v03ElementalVsRawComboPct": -4.93,
+        "v03ElementalVsRaw60Pct": -11.94
+      },
+      {
+        "monster": "Rathian",
+        "elemental": {
+          "monsterId": 67,
+          "zoneId": 266,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Supersónico",
+              "familyName": "Supersónico",
+              "level": 8,
+              "raw": 270,
+              "element": "Trueno",
+              "elementValue": 33,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 242.212,
+            "comboElement": 56.4,
+            "comboDamage": 292.5,
+            "coating": "power1",
+            "coatingCapacity": 50,
+            "testRaw": 6942.3,
+            "testElement": 1692.0,
+            "testDamage": 8457.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 106.2,
+                "element": 23.1,
+                "total": 126.5,
+                "uncoatedRaw": 76.975,
+                "uncoatedElement": 23.1,
+                "uncoatedTotal": 97.5,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 136.012,
+                "element": 33.3,
+                "total": 166.0,
+                "uncoatedRaw": 100.425,
+                "uncoatedElement": 33.3,
+                "uncoatedTotal": 131.5,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267,
+                  266
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Supersónico",
+              "familyName": "Supersónico",
+              "level": 8,
+              "raw": 189,
+              "element": "Trueno",
+              "elementValue": 50,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 126.725,
+            "comboElement": 122.5,
+            "comboDamage": 244.0,
+            "coating": "element2",
+            "coatingCapacity": 20,
+            "testRaw": 3801.75,
+            "testElement": 2849.0,
+            "testDamage": 6510.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 52.9,
+                "element": 54.6,
+                "total": 105.0,
+                "uncoatedRaw": 52.9,
+                "uncoatedElement": 36.4,
+                "uncoatedTotal": 87.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  2
+                ],
+                "raw": 73.825,
+                "element": 67.9,
+                "total": 139.0,
+                "uncoatedRaw": 73.825,
+                "uncoatedElement": 44.8,
+                "uncoatedTotal": 116.5,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -16.58,
+          "v03Delta60Pct": -23.03
+        },
+        "raw": {
+          "monsterId": 67,
+          "zoneId": 266,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 320.564,
+            "comboElement": 0.0,
+            "comboDamage": 318.6,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 9076.2,
+            "testElement": 0.0,
+            "testDamage": 9003.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 145.232,
+                "element": 0.0,
+                "total": 144.9,
+                "uncoatedRaw": 95.03,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 92.6,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 175.332,
+                "element": 0.0,
+                "total": 173.7,
+                "uncoatedRaw": 117.39,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 115.1,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267,
+                  266
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Dardo Nerscylla",
+              "familyName": "Dardo Nerscylla",
+              "level": 3,
+              "raw": 320,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 323.897,
+            "comboElement": 0.0,
+            "comboDamage": 323.2,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 9169.2,
+            "testElement": 0.0,
+            "testDamage": 9131.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Rapid",
+                "shotLevel": 5,
+                "charge": 3,
+                "mvs": [
+                  12,
+                  4,
+                  3,
+                  3
+                ],
+                "raw": 145.232,
+                "element": 0.0,
+                "total": 144.9,
+                "uncoatedRaw": 95.03,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 92.6,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Rapid",
+                "shotLevel": 3,
+                "charge": 4,
+                "mvs": [
+                  12,
+                  4,
+                  3
+                ],
+                "raw": 178.665,
+                "element": 0.0,
+                "total": 178.3,
+                "uncoatedRaw": 119.325,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 117.7,
+                "hitzones": [
+                  266,
+                  267,
+                  266
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 1.44,
+          "v03Delta60Pct": 1.42
+        },
+        "v03ElementalVsRawComboPct": -24.5,
+        "v03ElementalVsRaw60Pct": -28.71
+      }
+    ]
+  }
+}

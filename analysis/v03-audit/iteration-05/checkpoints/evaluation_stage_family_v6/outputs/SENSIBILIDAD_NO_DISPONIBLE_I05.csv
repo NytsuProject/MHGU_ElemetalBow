@@ -1,0 +1,28 @@
+stage,profile,sensitivityVariant,charge,elementalMaxCharge,rawMaxCharge,reason,monsterId,monster,branchId,weaponNameEs
+Bajo_rango_proxy,Rapid/Fuego,C4_direct,4,3,3,requested_charge_unavailable_in_at_least_one_build,65,Khezu,45,Vanagloria de ceniza
+Bajo_rango_proxy,Rapid/Agua,C3_level_plus_1,,,,shot_level_outside_1_to_5,96,Glavenus,44,Maná elíseo
+Bajo_rango_proxy,Rapid/Agua,C4_direct,4,3,3,requested_charge_unavailable_in_at_least_one_build,96,Glavenus,44,Maná elíseo
+Bajo_rango_proxy,Rapid/Hielo,C4_direct,4,3,3,requested_charge_unavailable_in_at_least_one_build,113,Rajang,34,Arco de pelaje
+Bajo_rango_proxy,Rapid/Trueno,C4_direct,4,3,3,requested_charge_unavailable_in_at_least_one_build,40,Seltas,6,Supersónico
+Bajo_rango_proxy,Rapid/Dragon,C4_direct,4,4,3,requested_charge_unavailable_in_at_least_one_build,67,Rathian,50,Arco Hamal
+Bajo_rango_proxy,Spread/Fuego,C4_direct,4,3,3,requested_charge_unavailable_in_at_least_one_build,65,Khezu,31,Gran arco Kut-Ku
+Bajo_rango_proxy,Spread/Agua,C4_direct,4,3,3,requested_charge_unavailable_in_at_least_one_build,96,Glavenus,11,Arco guerra pinzador
+Bajo_rango_proxy,Spread/Trueno,C4_direct,4,3,3,requested_charge_unavailable_in_at_least_one_build,40,Seltas,28,Tirador Khezu
+Bajo_rango_proxy,Spread/Dragon,C4_direct,4,3,3,requested_charge_unavailable_in_at_least_one_build,67,Rathian,46,Visión del vacío
+Bajo_rango_proxy,Pierce/Fuego,C4_direct,4,3,3,requested_charge_unavailable_in_at_least_one_build,65,Khezu,16,Llama rubí Saule
+Bajo_rango_proxy,Pierce/Agua,C4_direct,4,3,3,requested_charge_unavailable_in_at_least_one_build,96,Glavenus,36,Drothdymion
+Bajo_rango_proxy,Pierce/Hielo,C4_direct,4,3,3,requested_charge_unavailable_in_at_least_one_build,113,Rajang,5,Arko Du blanco
+Bajo_rango_proxy,Pierce/Trueno,C4_direct,4,3,3,requested_charge_unavailable_in_at_least_one_build,40,Seltas,4,Arko Du amarillo
+Bajo_rango_proxy,Pierce/Dragon,C4_direct,4,3,3,requested_charge_unavailable_in_at_least_one_build,67,Rathian,61,Arco Fatalis
+Alto_rango_proxy,Rapid/Agua,C4_direct,4,3,4,requested_charge_unavailable_in_at_least_one_build,96,Glavenus,8,Anomalía absoluta
+Alto_rango_proxy,Rapid/Hielo,C4_direct,4,3,4,requested_charge_unavailable_in_at_least_one_build,113,Rajang,26,Incendio cobalto
+Alto_rango_proxy,Spread/Hielo,C4_direct,4,3,3,requested_charge_unavailable_in_at_least_one_build,113,Rajang,97,Arco Valanga ámbar
+Alto_rango_proxy,Spread/Dragon,C4_direct,4,3,3,requested_charge_unavailable_in_at_least_one_build,67,Rathian,47,Inocencia
+Alto_rango_proxy,Pierce/Trueno,C4_direct,4,3,3,requested_charge_unavailable_in_at_least_one_build,40,Seltas,52,Arco rayo zar bestia
+G_regular_proxy,Rapid/Dragon,C4_direct,4,4,3,requested_charge_unavailable_in_at_least_one_build,67,Rathian,92,Victoria laureada
+G_regular_proxy,Spread/Agua,C3_level_plus_1,,,,shot_level_outside_1_to_5,96,Glavenus,104,Elizabeth atenta
+G_regular_proxy,Spread/Dragon,C3_level_plus_1,,,,shot_level_outside_1_to_5,67,Rathian,89,Arco dragón del caos
+Desviante_rareza_11,Rapid/Trueno,C4_direct,4,4,3,requested_charge_unavailable_in_at_least_one_build,40,Seltas,84,Arco Zilvolt
+Desviante_rareza_11,Pierce/Fuego,C4_direct,4,4,3,requested_charge_unavailable_in_at_least_one_build,65,Khezu,77,Arco vals ígneo
+Desviante_rareza_11,Pierce/Hielo,C4_direct,4,4,3,requested_charge_unavailable_in_at_least_one_build,113,Rajang,86,Arquero Glacial
+Desviante_rareza_11,Pierce/Trueno,C4_direct,4,4,3,requested_charge_unavailable_in_at_least_one_build,40,Seltas,78,Rayo retumbante

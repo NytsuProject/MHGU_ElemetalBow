@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "stage": "G_regular_proxy",
+  "family": "Rapid",
+  "status": "calibrated_experimental_not_approved",
+  "parameters": {
+    "rawFactor": 1.1,
+    "elementOffset": 0.2
+  },
+  "objectiveScore": 0.0,
+  "metrics": {
+    "totalRows": 2,
+    "favorableRows": 2,
+    "excludedNonFavorableRows": 0,
+    "wins": 2,
+    "losses": 0,
+    "meanPct": 14.464,
+    "medianPct": 14.464,
+    "p10Pct": 13.562,
+    "minimumPct": 13.3365,
+    "maximumPct": 15.5914,
+    "band": {
+      "clara": {
+        "n": 1,
+        "medianPct": 13.3365,
+        "meanPct": 13.3365,
+        "minimumPct": 13.3365,
+        "maximumPct": 13.3365,
+        "targetLow": 10.0,
+        "targetHigh": 20.0,
+        "medianInRange": true
+      },
+      "muy_alta": {
+        "n": 1,
+        "medianPct": 15.5914,
+        "meanPct": 15.5914,
+        "minimumPct": 15.5914,
+        "maximumPct": 15.5914,
+        "targetLow": 15.0,
+        "targetHigh": 25.0,
+        "medianInRange": true
+      }
+    },
+    "profileMedians": {
+      "Rapid/Trueno": 14.464
+    },
+    "bandMediansInRange": true,
+    "p10Nonnegative": true,
+    "meetsCoreCriteria": true
+  },
+  "atSearchBoundary": true,
+  "selectionNote": "Best grid candidate meets core criteria on calibration rows only; not approved or validated in Recomp.",
+  "calibrationPairCount": 1,
+  "calibrationMonsterIds": [
+    40
+  ],
+  "profiles": [
+    "Rapid/Trueno"
+  ],
+  "equivalenceStatus": "all_not_equivalent",
+  "config": {
+    "rawFactor": 0.7,
+    "elementOffset": 0.0,
+    "powerShotElement": 1.1,
+    "shotUpElement": 1.05,
+    "retypeC4": true,
+    "elementCoatingCapacity": 20,
+    "elementCoating1Multiplier": 1.35,
+    "elementCoating2Multiplier": 1.5,
+    "allowRawReferenceChanges": false,
+    "byStageFamily": {
+      "G_regular_proxy/Rapid": {
+        "rawFactor": 1.1,
+        "elementOffset": 0.2
+      }
+    }
+  }
+}
