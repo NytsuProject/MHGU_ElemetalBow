@@ -1,6 +1,0 @@
-component,modelVersion,plannedTestIds,executedTestIds,observationCount,absoluteErrorMAE,percentErrorMAPE,meanSignedError,matchCount,mismatchCount,inconclusiveCount,status,conclusion
-physical_formula,damage_model_v5,I06-R*,,0,,,,,,,not_tested,sin_observaciones_runtime_no_se_calibra
-elemental_formula,damage_model_v5,I06-E*,,0,,,,,,,not_tested,sin_observaciones_runtime_no_se_calibra
-charge_motion_values,damage_model_v5,I06-C*;I06-S*;I06-P*;I06-H*,,0,,,,,,,not_tested,sin_observaciones_runtime_no_se_calibra
-power_shot_and_skills,damage_model_v5,I06-PS*;I06-SU*;I06-AU*,,0,,,,,,,not_tested,sin_observaciones_runtime_no_se_calibra
-coatings,damage_model_v5,I06-EC*;I06-PC*;I06-CC*,,0,,,,,,,not_tested,sin_observaciones_runtime_no_se_calibra

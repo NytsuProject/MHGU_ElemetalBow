@@ -1,9 +1,0 @@
-{
-  "status": "stage_selected",
-  "stage": "G_regular_proxy",
-  "selected": {
-    "rawFactor": 1.0,
-    "elementOffset": 0.3
-  },
-  "gridRows": 24
-}
