@@ -1,0 +1,2 @@
+analysis/v03-audit/iteration-08/RESULTADOS_REPRESENTATIVOS_I08.csv filter=lfs diff=lfs merge=lfs -text
+analysis/v03-audit/iteration-08/RESULTADOS_SIMULACION_I08.csv filter=lfs diff=lfs merge=lfs -text

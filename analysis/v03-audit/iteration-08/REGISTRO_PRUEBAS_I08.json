@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "scope": "analysis/v03-audit/iteration-08",
+  "executionStatus": "executed",
+  "randomness": "none",
+  "suites": [
+    {
+      "suite": "base_audit",
+      "command": [
+        "C:\\Users\\Mariana\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-c",
+        "import sys,unittest; from pathlib import Path; sys.path.insert(0, 'C:\\\\Users\\\\Mariana\\\\Documents\\\\SIMULADORELEMENTAL\\\\MHGU_ElemetalBow\\\\analysis\\\\v03-audit'); import damage_model as dm; dm.WEAPON_DB=Path('C:\\\\Users\\\\Mariana\\\\Documents\\\\SIMULADORELEMENTAL\\\\DB\\\\mhgu_elemental_bow.sqlite'); dm.GEAR_DB=Path('C:\\\\Users\\\\Mariana\\\\Documents\\\\SIMULADORELEMENTAL\\\\DB\\\\mhgu_armaduras_joyas.sqlite'); suite=unittest.defaultTestLoader.discover('analysis/v03-audit/tests', pattern='test_damage_model_audit.py'); result=unittest.TextTestRunner(verbosity=2).run(suite); raise SystemExit(0 if result.wasSuccessful() else 1)"
+      ],
+      "commandDisplay": "[\"C:\\\\Users\\\\Mariana\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\python.exe\", \"-c\", \"import sys,unittest; from pathlib import Path; sys.path.insert(0, 'C:\\\\\\\\Users\\\\\\\\Mariana\\\\\\\\Documents\\\\\\\\SIMULADORELEMENTAL\\\\\\\\MHGU_ElemetalBow\\\\\\\\analysis\\\\\\\\v03-audit'); import damage_model as dm; dm.WEAPON_DB=Path('C:\\\\\\\\Users\\\\\\\\Mariana\\\\\\\\Documents\\\\\\\\SIMULADORELEMENTAL\\\\\\\\DB\\\\\\\\mhgu_elemental_bow.sqlite'); dm.GEAR_DB=Path('C:\\\\\\\\Users\\\\\\\\Mariana\\\\\\\\Documents\\\\\\\\SIMULADORELEMENTAL\\\\\\\\DB\\\\\\\\mhgu_armaduras_joyas.sqlite'); suite=unittest.defaultTestLoader.discover('analysis/v03-audit/tests', pattern='test_damage_model_audit.py'); result=unittest.TextTestRunner(verbosity=2).run(suite); raise SystemExit(0 if result.wasSuccessful() else 1)\"]",
+      "testsRun": 14,
+      "passed": 14,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exitCode": 0,
+      "elapsedSeconds": 0.394,
+      "environmentAdjustment": "damage_model database constants redirected to existing read-only local DB directory",
+      "output": "test_c4_changes_type_only_and_preserves_its_level (test_damage_model_audit.DamageFormulaFixtures.test_c4_changes_type_only_and_preserves_its_level) ... ok\ntest_charge_physical_and_elemental_coefficients (test_damage_model_audit.DamageFormulaFixtures.test_charge_physical_and_elemental_coefficients) ... ok\ntest_coatings_are_applied_to_only_their_component (test_damage_model_audit.DamageFormulaFixtures.test_coatings_are_applied_to_only_their_component) ... ok\ntest_critical_boost_and_critical_element_are_separate (test_damage_model_audit.DamageFormulaFixtures.test_critical_boost_and_critical_element_are_separate) ... ok\ntest_critical_element_and_hit_zone_order_fixture (test_damage_model_audit.DamageFormulaFixtures.test_critical_element_and_hit_zone_order_fixture) ... ok\ntest_distributed_hitzones_are_taken_per_impact (test_damage_model_audit.DamageFormulaFixtures.test_distributed_hitzones_are_taken_per_impact) ... ok\ntest_element_skill_plus_global_cap (test_damage_model_audit.DamageFormulaFixtures.test_element_skill_plus_global_cap) ... ok\ntest_elemental_coating_depletes_after_twenty_releases (test_damage_model_audit.DamageFormulaFixtures.test_elemental_coating_depletes_after_twenty_releases) ... ok\ntest_motion_values_for_all_shot_patterns (test_damage_model_audit.DamageFormulaFixtures.test_motion_values_for_all_shot_patterns) ... ok\ntest_power_shot_is_followup_using_next_charge_not_the_c4_record_itself (test_damage_model_audit.DamageFormulaFixtures.test_power_shot_is_followup_using_next_charge_not_the_c4_record_itself) ... ok\ntest_raw_element_rounding_fixture_and_separate_hitzones (test_damage_model_audit.DamageFormulaFixtures.test_raw_element_rounding_fixture_and_separate_hitzones) ... ok\ntest_true_shot_up_and_valor_extra_are_raw_only (test_damage_model_audit.DamageFormulaFixtures.test_true_shot_up_and_valor_extra_are_raw_only) ... ok\ntest_zero_element_raw_heavy_and_negative_affinity (test_damage_model_audit.DamageFormulaFixtures.test_zero_element_raw_heavy_and_negative_affinity) ... ok\ntest_paired_builds_are_legal_and_use_equal_jewel_slots (test_damage_model_audit.RealBuildFixtures.test_paired_builds_are_legal_and_use_equal_jewel_slots) ... ok\n\n----------------------------------------------------------------------\nRan 14 tests in 0.267s\n\nOK\n"
+    },
+    {
+      "suite": "iteration_02",
+      "command": [
+        "C:\\Users\\Mariana\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "analysis/v03-audit/iteration-02/tests",
+        "-p",
+        "test_audit_iteration_02.py",
+        "-v"
+      ],
+      "commandDisplay": "[\"C:\\\\Users\\\\Mariana\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\python.exe\", \"-m\", \"unittest\", \"discover\", \"-s\", \"analysis/v03-audit/iteration-02/tests\", \"-p\", \"test_audit_iteration_02.py\", \"-v\"]",
+      "testsRun": 15,
+      "passed": 11,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 4,
+      "exitCode": 0,
+      "elapsedSeconds": 0.161,
+      "environmentAdjustment": "PYTHONPATH includes audit root for historical damage_model import",
+      "output": "test_actual_element_skill_tier_changes_element_damage (test_audit_iteration_02.DamageAndSensitivityTests.test_actual_element_skill_tier_changes_element_damage) ... ok\ntest_c4_retype_applies_to_raw_and_elemental_without_changing_level (test_audit_iteration_02.DamageAndSensitivityTests.test_c4_retype_applies_to_raw_and_elemental_without_changing_level) ... ok\ntest_generated_builds_have_five_craftable_pieces_and_legal_jewel_placements (test_audit_iteration_02.DamageAndSensitivityTests.test_generated_builds_have_five_craftable_pieces_and_legal_jewel_placements) ... skipped 'Generated build artifact is not present'\ntest_pair_artifact_has_both_modalities_and_equal_spend (test_audit_iteration_02.DamageAndSensitivityTests.test_pair_artifact_has_both_modalities_and_equal_spend) ... skipped 'Generated pair artifact is not present'\ntest_power_shot_uses_next_charge_and_explicit_config_has_no_state_leak (test_audit_iteration_02.DamageAndSensitivityTests.test_power_shot_uses_next_charge_and_explicit_config_has_no_state_leak) ... ok\ntest_sensitivity_artifacts_recalculate_75_matchups_per_mode_and_config (test_audit_iteration_02.DamageAndSensitivityTests.test_sensitivity_artifacts_recalculate_75_matchups_per_mode_and_config) ... skipped 'Generated sensitivity artifact is not present'\ntest_v03_defaults_match_original_model_for_all_nineteen_profiles (test_audit_iteration_02.DamageAndSensitivityTests.test_v03_defaults_match_original_model_for_all_nineteen_profiles) ... skipped 'Input databases or generated build artifact are not present'\ntest_attack_plus_one_does_not_meet_attack_plus_two (test_audit_iteration_02.ObjectiveTierTests.test_attack_plus_one_does_not_meet_attack_plus_two) ... ok\ntest_attack_plus_two_meets_target_and_reports_its_effect (test_audit_iteration_02.ObjectiveTierTests.test_attack_plus_two_meets_target_and_reports_its_effect) ... ok\ntest_inactive_skill_gets_no_fulfillment_or_coverage (test_audit_iteration_02.ObjectiveTierTests.test_inactive_skill_gets_no_fulfillment_or_coverage) ... ok\ntest_optimizer_ranks_target_tier_above_lower_tier (test_audit_iteration_02.ObjectiveTierTests.test_optimizer_ranks_target_tier_above_lower_tier) ... ok\ntest_tree_with_multiple_thresholds_selects_actual_tier (test_audit_iteration_02.ObjectiveTierTests.test_tree_with_multiple_thresholds_selects_actual_tier) ... ok\ntest_jewel_sizes_must_fit_the_equipment_slot_capacity (test_audit_iteration_02.PairAndSlotTests.test_jewel_sizes_must_fit_the_equipment_slot_capacity) ... ok\ntest_pair_match_does_not_call_lower_tier_equivalent (test_audit_iteration_02.PairAndSlotTests.test_pair_match_does_not_call_lower_tier_equivalent) ... ok\ntest_pair_selector_prefers_exact_tiers_and_equal_slot_spend (test_audit_iteration_02.PairAndSlotTests.test_pair_selector_prefers_exact_tiers_and_equal_slot_spend) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 0.001s\n\nOK (skipped=4)\n"
+    },
+    {
+      "suite": "iteration_04",
+      "command": [
+        "C:\\Users\\Mariana\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-c",
+        "import sys,unittest; from pathlib import Path; sys.path.insert(0, 'C:\\\\Users\\\\Mariana\\\\Documents\\\\SIMULADORELEMENTAL\\\\MHGU_ElemetalBow\\\\analysis\\\\v03-audit\\\\iteration-04\\\\tests\\\\..\\\\scripts'); import run_iteration_04 as runner; runner.WEAPON_DB=Path('C:\\\\Users\\\\Mariana\\\\Documents\\\\SIMULADORELEMENTAL\\\\DB\\\\mhgu_elemental_bow.sqlite'); runner.GEAR_DB=Path('C:\\\\Users\\\\Mariana\\\\Documents\\\\SIMULADORELEMENTAL\\\\DB\\\\mhgu_armaduras_joyas.sqlite'); suite=unittest.defaultTestLoader.discover('analysis/v03-audit/iteration-04/tests', pattern='test_iteration_04.py'); result=unittest.TextTestRunner(verbosity=2).run(suite); raise SystemExit(0 if result.wasSuccessful() else 1)"
+      ],
+      "commandDisplay": "[\"C:\\\\Users\\\\Mariana\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\python.exe\", \"-c\", \"import sys,unittest; from pathlib import Path; sys.path.insert(0, 'C:\\\\\\\\Users\\\\\\\\Mariana\\\\\\\\Documents\\\\\\\\SIMULADORELEMENTAL\\\\\\\\MHGU_ElemetalBow\\\\\\\\analysis\\\\\\\\v03-audit\\\\\\\\iteration-04\\\\\\\\tests\\\\\\\\..\\\\\\\\scripts'); import run_iteration_04 as runner; runner.WEAPON_DB=Path('C:\\\\\\\\Users\\\\\\\\Mariana\\\\\\\\Documents\\\\\\\\SIMULADORELEMENTAL\\\\\\\\DB\\\\\\\\mhgu_elemental_bow.sqlite'); runner.GEAR_DB=Path('C:\\\\\\\\Users\\\\\\\\Mariana\\\\\\\\Documents\\\\\\\\SIMULADORELEMENTAL\\\\\\\\DB\\\\\\\\mhgu_armaduras_joyas.sqlite'); suite=unittest.defaultTestLoader.discover('analysis/v03-audit/iteration-04/tests', pattern='test_iteration_04.py'); result=unittest.TextTestRunner(verbosity=2).run(suite); raise SystemExit(0 if result.wasSuccessful() else 1)\"]",
+      "testsRun": 22,
+      "passed": 22,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exitCode": 0,
+      "elapsedSeconds": 0.478,
+      "environmentAdjustment": "runner database constants redirected to existing read-only local DB directory",
+      "output": "test_c4_retype_preserves_level_for_both_components (test_iteration_04.ConfigTests.test_c4_retype_preserves_level_for_both_components) ... ok\ntest_capacity_and_coating_switch_are_explicit (test_iteration_04.ConfigTests.test_capacity_and_coating_switch_are_explicit) ... ok\ntest_charge_level_delta_is_clamped (test_iteration_04.ConfigTests.test_charge_level_delta_is_clamped) ... ok\ntest_config_resolution_does_not_mutate_input (test_iteration_04.ConfigTests.test_config_resolution_does_not_mutate_input) ... ok\ntest_disabled_element_coatings_cannot_be_restored_by_skill (test_iteration_04.ConfigTests.test_disabled_element_coatings_cannot_be_restored_by_skill) ... ok\ntest_element_offset_changes_only_element_value (test_iteration_04.ConfigTests.test_element_offset_changes_only_element_value) ... ok\ntest_family_raw_factor_changes_elemental_but_not_raw_bow (test_iteration_04.ConfigTests.test_family_raw_factor_changes_elemental_but_not_raw_bow) ... ok\ntest_scoped_layers_apply_in_documented_order (test_iteration_04.ConfigTests.test_scoped_layers_apply_in_documented_order) ... ok\ntest_charge_and_build_mode_are_propagated (test_iteration_04.RecoveryDataTests.test_charge_and_build_mode_are_propagated) ... ok\ntest_disabling_element_coatings_removes_them_from_current_build (test_iteration_04.RecoveryDataTests.test_disabling_element_coatings_removes_them_from_current_build) ... ok\ntest_every_stage_has_calibration_rows (test_iteration_04.RecoveryDataTests.test_every_stage_has_calibration_rows) ... ok\ntest_fallback_and_routes_belong_to_selected_monster (test_iteration_04.RecoveryDataTests.test_fallback_and_routes_belong_to_selected_monster) ... ok\ntest_integral_smoke_case_matches_iteration_03 (test_iteration_04.RecoveryDataTests.test_integral_smoke_case_matches_iteration_03) ... ok\ntest_monster_split_is_deterministic_and_disjoint (test_iteration_04.RecoveryDataTests.test_monster_split_is_deterministic_and_disjoint) ... ok\ntest_reference_counts_are_preserved (test_iteration_04.RecoveryDataTests.test_reference_counts_are_preserved) ... ok\ntest_stage_pairs_derive_equivalence_and_boolean_slot_spend (test_iteration_04.RecoveryDataTests.test_stage_pairs_derive_equivalence_and_boolean_slot_spend) ... ok\ntest_target_comparison_field_is_skill_roles_not_target_ids (test_iteration_04.RecoveryDataTests.test_target_comparison_field_is_skill_roles_not_target_ids) ... ok\ntest_targets_come_from_iteration_02_mapping (test_iteration_04.RecoveryDataTests.test_targets_come_from_iteration_02_mapping) ... ok\ntest_training_sample_uses_only_calibration_monsters (test_iteration_04.RecoveryDataTests.test_training_sample_uses_only_calibration_monsters) ... ok\ntest_comparison_identity_distinguishes_fixed_route_and_sensitivity_variants (test_iteration_04.RunnerContractTests.test_comparison_identity_distinguishes_fixed_route_and_sensitivity_variants) ... ok\ntest_metrics_accepts_incomplete_search_rows (test_iteration_04.RunnerContractTests.test_metrics_accepts_incomplete_search_rows) ... ok\ntest_shot_variants_inherit_each_package_without_mutating_it (test_iteration_04.RunnerContractTests.test_shot_variants_inherit_each_package_without_mutating_it) ... ok\n\n----------------------------------------------------------------------\nRan 22 tests in 0.289s\n\nOK\n"
+    },
+    {
+      "suite": "iteration_05",
+      "command": [
+        "C:\\Users\\Mariana\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "analysis/v03-audit/iteration-05/tests",
+        "-p",
+        "test_iteration_05.py",
+        "-v"
+      ],
+      "commandDisplay": "[\"C:\\\\Users\\\\Mariana\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\python.exe\", \"-m\", \"unittest\", \"discover\", \"-s\", \"analysis/v03-audit/iteration-05/tests\", \"-p\", \"test_iteration_05.py\", \"-v\"]",
+      "testsRun": 22,
+      "passed": 22,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exitCode": 0,
+      "elapsedSeconds": 0.555,
+      "environmentAdjustment": "PYTHONPATH includes audit root for historical damage_model import",
+      "output": "test_candidate_status_matches_measured_acceptance (test_iteration_05.CalibrationTraceabilityTests.test_candidate_status_matches_measured_acceptance) ... ok\ntest_selected_rows_and_grid_counts_are_traceable (test_iteration_05.CalibrationTraceabilityTests.test_selected_rows_and_grid_counts_are_traceable) ... ok\ntest_final_checkpoint_hashes_cover_all_published_outputs (test_iteration_05.EvaluationIntegrityTests.test_final_checkpoint_hashes_cover_all_published_outputs) ... ok\ntest_main_rows_branches_and_holdout_limits_are_traceable (test_iteration_05.EvaluationIntegrityTests.test_main_rows_branches_and_holdout_limits_are_traceable) ... ok\ntest_sensitivities_keep_protected_raw_reference_and_expected_signs (test_iteration_05.EvaluationIntegrityTests.test_sensitivities_keep_protected_raw_reference_and_expected_signs) ... ok\ntest_roman_rarity_and_arc_shot_label (test_iteration_05.KiranicoParserTests.test_roman_rarity_and_arc_shot_label) ... ok\ntest_stats_and_recipes_are_separated (test_iteration_05.KiranicoParserTests.test_stats_and_recipes_are_separated) ... ok\ntest_additive_stats_affinity_slots_and_original_parity (test_iteration_05.ModelV5Tests.test_additive_stats_affinity_slots_and_original_parity) ... ok\ntest_branch_override_does_not_modify_raw_reference (test_iteration_05.ModelV5Tests.test_branch_override_does_not_modify_raw_reference) ... ok\ntest_charge_and_motion_value_overrides (test_iteration_05.ModelV5Tests.test_charge_and_motion_value_overrides) ... ok\ntest_invalid_motion_values_are_rejected (test_iteration_05.ModelV5Tests.test_invalid_motion_values_are_rejected) ... ok\ntest_original_damage_matches_v4_for_all_weapon_classes (test_iteration_05.ModelV5Tests.test_original_damage_matches_v4_for_all_weapon_classes) ... ok\ntest_raw_reference_ignores_charge_multipliers_unless_opted_in (test_iteration_05.ModelV5Tests.test_raw_reference_ignores_charge_multipliers_unless_opted_in) ... ok\ntest_raw_reference_ignores_v5_charge_and_motion_overrides (test_iteration_05.ModelV5Tests.test_raw_reference_ignores_v5_charge_and_motion_overrides) ... ok\ntest_scope_precedence_and_stable_identity (test_iteration_05.ModelV5Tests.test_scope_precedence_and_stable_identity) ... ok\ntest_curves_have_unique_levels_and_consistent_deltas (test_iteration_05.ReconstructionIntegrityTests.test_curves_have_unique_levels_and_consistent_deltas) ... ok\ntest_matrix_and_manifest_agree_on_non_equivalent_pairs (test_iteration_05.ReconstructionIntegrityTests.test_matrix_and_manifest_agree_on_non_equivalent_pairs) ... ok\ntest_pair_equivalence_is_derived_from_recorded_roles (test_iteration_05.ReconstructionIntegrityTests.test_pair_equivalence_is_derived_from_recorded_roles) ... ok\ntest_recipes_remain_candidates_and_record_counts_are_stable (test_iteration_05.ReconstructionIntegrityTests.test_recipes_remain_candidates_and_record_counts_are_stable) ... ok\ntest_mhxx_name_and_level_are_parsed_strictly (test_iteration_05.SourceMappingTests.test_mhxx_name_and_level_are_parsed_strictly) ... ok\ntest_assignment_is_deterministic_at_monster_level (test_iteration_05.SplitPredeclarationTests.test_assignment_is_deterministic_at_monster_level) ... ok\ntest_saved_i05_split_preserves_holdout_limitations (test_iteration_05.SplitPredeclarationTests.test_saved_i05_split_preserves_holdout_limitations) ... ok\n\n----------------------------------------------------------------------\nRan 22 tests in 0.321s\n\nOK\n"
+    },
+    {
+      "suite": "iteration_06",
+      "command": [
+        "C:\\Users\\Mariana\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "analysis/v03-audit/iteration-06/tests",
+        "-p",
+        "test_iteration_06.py",
+        "-v"
+      ],
+      "commandDisplay": "[\"C:\\\\Users\\\\Mariana\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\python.exe\", \"-m\", \"unittest\", \"discover\", \"-s\", \"analysis/v03-audit/iteration-06/tests\", \"-p\", \"test_iteration_06.py\", \"-v\"]",
+      "testsRun": 10,
+      "passed": 10,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exitCode": 0,
+      "elapsedSeconds": 0.409,
+      "environmentAdjustment": "PYTHONPATH includes audit root for historical damage_model import",
+      "output": "test_all_requested_deliverables_exist (test_iteration_06.Iteration06Tests.test_all_requested_deliverables_exist) ... ok\ntest_exposure_and_predeclaration_are_prospective (test_iteration_06.Iteration06Tests.test_exposure_and_predeclaration_are_prospective) ... ok\ntest_full_skill_vector_equivalence_is_strict (test_iteration_06.Iteration06Tests.test_full_skill_vector_equivalence_is_strict) ... ok\ntest_generator_is_reproducible (test_iteration_06.Iteration06Tests.test_generator_is_reproducible) ... ok\ntest_i05_audit_recalculates_and_hashes (test_iteration_06.Iteration06Tests.test_i05_audit_recalculates_and_hashes) ... ok\ntest_import_rejects_missing_columns_and_zero_prediction_is_explicit (test_iteration_06.Iteration06Tests.test_import_rejects_missing_columns_and_zero_prediction_is_explicit) ... ok\ntest_import_valid_invalid_and_not_tested_rows (test_iteration_06.Iteration06Tests.test_import_valid_invalid_and_not_tested_rows) ... ok\ntest_recipes_and_progression_remain_unverified (test_iteration_06.Iteration06Tests.test_recipes_and_progression_remain_unverified) ... ok\ntest_runtime_cases_are_not_executed (test_iteration_06.Iteration06Tests.test_runtime_cases_are_not_executed) ... ok\ntest_three_comparison_scenarios_are_separate (test_iteration_06.Iteration06Tests.test_three_comparison_scenarios_are_separate) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.252s\n\nOK\n"
+    },
+    {
+      "suite": "iteration_07",
+      "command": [
+        "C:\\Users\\Mariana\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "analysis/v03-audit/iteration-07/tests",
+        "-p",
+        "test_iteration_07.py",
+        "-v"
+      ],
+      "commandDisplay": "[\"C:\\\\Users\\\\Mariana\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\python.exe\", \"-m\", \"unittest\", \"discover\", \"-s\", \"analysis/v03-audit/iteration-07/tests\", \"-p\", \"test_iteration_07.py\", \"-v\"]",
+      "testsRun": 17,
+      "passed": 17,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exitCode": 0,
+      "elapsedSeconds": 2.438,
+      "environmentAdjustment": "PYTHONPATH includes audit root for historical damage_model import",
+      "output": "test_all_three_target_types_are_present (test_iteration_07.Iteration07Tests.test_all_three_target_types_are_present) ... ok\ntest_candidates_are_bounded_derivations (test_iteration_07.Iteration07Tests.test_candidates_are_bounded_derivations) ... ok\ntest_charge_summary_excludes_undefined_raw_zero_comparisons (test_iteration_07.Iteration07Tests.test_charge_summary_excludes_undefined_raw_zero_comparisons) ... ok\ntest_common_build_category_is_legal_and_runtime_equivalent (test_iteration_07.Iteration07Tests.test_common_build_category_is_legal_and_runtime_equivalent) ... ok\ntest_damage_by_charge_reconciles_with_totals (test_iteration_07.Iteration07Tests.test_damage_by_charge_reconciles_with_totals) ... ok\ntest_dependency_groups_are_explicit (test_iteration_07.Iteration07Tests.test_dependency_groups_are_explicit) ... ok\ntest_excluded_monsters_never_appear (test_iteration_07.Iteration07Tests.test_excluded_monsters_never_appear) ... ok\ntest_generated_numeric_artifacts (test_iteration_07.Iteration07Tests.test_generated_numeric_artifacts) ... ok\ntest_input_hashes_and_model_identity (test_iteration_07.Iteration07Tests.test_input_hashes_and_model_identity) ... ok\ntest_practical_category_is_not_claimed_causal (test_iteration_07.Iteration07Tests.test_practical_category_is_not_claimed_causal) ... ok\ntest_raw_reference_is_protected_across_packages (test_iteration_07.Iteration07Tests.test_raw_reference_is_protected_across_packages) ... ok\ntest_reports_and_hash_manifest_are_complete (test_iteration_07.Iteration07Tests.test_reports_and_hash_manifest_are_complete) ... ok\ntest_scenario_matrix_is_complete_and_deterministic (test_iteration_07.Iteration07Tests.test_scenario_matrix_is_complete_and_deterministic) ... ok\ntest_sensitivity_changes_one_parameter_family_at_a_time (test_iteration_07.Iteration07Tests.test_sensitivity_changes_one_parameter_family_at_a_time) ... ok\ntest_summaries_keep_comparison_categories_separate (test_iteration_07.Iteration07Tests.test_summaries_keep_comparison_categories_separate) ... ok\ntest_target_boundaries (test_iteration_07.Iteration07Tests.test_target_boundaries) ... ok\ntest_unavailable_cells_are_explicit (test_iteration_07.Iteration07Tests.test_unavailable_cells_are_explicit) ... ok\n\n----------------------------------------------------------------------\nRan 17 tests in 2.204s\n\nOK\n"
+    },
+    {
+      "suite": "iteration_08",
+      "command": [
+        "C:\\Users\\Mariana\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "analysis/v03-audit/iteration-08/tests",
+        "-p",
+        "test_iteration_08.py",
+        "-v"
+      ],
+      "commandDisplay": "[\"C:\\\\Users\\\\Mariana\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\python.exe\", \"-m\", \"unittest\", \"discover\", \"-s\", \"analysis/v03-audit/iteration-08/tests\", \"-p\", \"test_iteration_08.py\", \"-v\"]",
+      "testsRun": 35,
+      "passed": 35,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exitCode": 0,
+      "elapsedSeconds": 43.139,
+      "environmentAdjustment": "PYTHONPATH includes audit root for historical damage_model import",
+      "output": "test_direct_i07_i08_matches_have_no_numeric_difference (test_iteration_08.Iteration08ArtifactTests.test_direct_i07_i08_matches_have_no_numeric_difference) ... ok\ntest_reports_and_hash_manifest_are_complete (test_iteration_08.Iteration08ArtifactTests.test_reports_and_hash_manifest_are_complete) ... ok\ntest_run_manifest_hashes_and_counts (test_iteration_08.Iteration08ArtifactTests.test_run_manifest_hashes_and_counts) ... ok\ntest_shard_and_merged_results_are_valid (test_iteration_08.Iteration08ArtifactTests.test_shard_and_merged_results_are_valid) ... ok\ntest_conflicting_duplicate_stops_execution (test_iteration_08.Iteration08EligibilityTests.test_conflicting_duplicate_stops_execution) ... ok\ntest_disparo_20_element_30_is_favorable (test_iteration_08.Iteration08EligibilityTests.test_disparo_20_element_30_is_favorable) ... ok\ntest_disparo_44_is_eligible (test_iteration_08.Iteration08EligibilityTests.test_disparo_44_is_eligible) ... ok\ntest_disparo_60_element_zero_is_resistant (test_iteration_08.Iteration08EligibilityTests.test_disparo_60_element_zero_is_resistant) ... ok\ntest_disparo_zero_element_20_is_eligible (test_iteration_08.Iteration08EligibilityTests.test_disparo_zero_element_20_is_eligible) ... ok\ntest_identical_duplicate_is_counted_once (test_iteration_08.Iteration08EligibilityTests.test_identical_duplicate_is_counted_once) ... ok\ntest_internal_slots_remain_excluded (test_iteration_08.Iteration08EligibilityTests.test_internal_slots_remain_excluded) ... ok\ntest_non_a_states_remain_excluded (test_iteration_08.Iteration08EligibilityTests.test_non_a_states_remain_excluded) ... ok\ntest_unresolved_zones_remain_excluded (test_iteration_08.Iteration08EligibilityTests.test_unresolved_zones_remain_excluded) ... ok\ntest_charge_totals_reconcile (test_iteration_08.Iteration08ModelTests.test_charge_totals_reconcile) ... ok\ntest_comparison_rejects_empty_representative_and_all_mismatch (test_iteration_08.Iteration08ModelTests.test_comparison_rejects_empty_representative_and_all_mismatch) ... ok\ntest_element_component_uses_weapon_element_column (test_iteration_08.Iteration08ModelTests.test_element_component_uses_weapon_element_column) ... ok\ntest_physical_and_element_values_are_not_swapped (test_iteration_08.Iteration08ModelTests.test_physical_and_element_values_are_not_swapped) ... ok\ntest_physical_component_uses_real_disparo (test_iteration_08.Iteration08ModelTests.test_physical_component_uses_real_disparo) ... ok\ntest_raw_is_protected_across_packages (test_iteration_08.Iteration08ModelTests.test_raw_is_protected_across_packages) ... ok\ntest_result_validation_rejects_duplicates_and_altered_invariants (test_iteration_08.Iteration08ModelTests.test_result_validation_rejects_duplicates_and_altered_invariants) ... ok\ntest_candidates_keep_i07_configs_and_hashes (test_iteration_08.Iteration08ScenarioTests.test_candidates_keep_i07_configs_and_hashes) ... ok\ntest_each_scenario_preserves_catalog_fields (test_iteration_08.Iteration08ScenarioTests.test_each_scenario_preserves_catalog_fields) ... ok\ntest_expected_sample_sizes_and_categories (test_iteration_08.Iteration08ScenarioTests.test_expected_sample_sizes_and_categories) ... ok\ntest_hitzone_audit_matches_directive (test_iteration_08.Iteration08ScenarioTests.test_hitzone_audit_matches_directive) ... ok\ntest_low_disparo_real_hitzones_are_included (test_iteration_08.Iteration08ScenarioTests.test_low_disparo_real_hitzones_are_included) ... ok\ntest_samples_are_separate_and_deterministic (test_iteration_08.Iteration08ScenarioTests.test_samples_are_separate_and_deterministic) ... ok\ntest_samples_keep_population_profiles_and_cells_frozen (test_iteration_08.Iteration08ScenarioTests.test_samples_keep_population_profiles_and_cells_frozen) ... ok\ntest_unavailable_population_and_cells_are_explicit (test_iteration_08.Iteration08ScenarioTests.test_unavailable_population_and_cells_are_explicit) ... ok\ntest_missing_metrics_do_not_pass_gates (test_iteration_08.Iteration08WeightingTests.test_missing_metrics_do_not_pass_gates) ... ok\ntest_mixed_weakness_bands_remain_separate (test_iteration_08.Iteration08WeightingTests.test_mixed_weakness_bands_remain_separate) ... ok\ntest_monster_win_share_aggregates_across_profiles (test_iteration_08.Iteration08WeightingTests.test_monster_win_share_aggregates_across_profiles) ... ok\ntest_monster_with_many_rows_has_no_extra_weight (test_iteration_08.Iteration08WeightingTests.test_monster_with_many_rows_has_no_extra_weight) ... ok\ntest_selection_unit_collapses_stages_and_keeps_stage_medians (test_iteration_08.Iteration08WeightingTests.test_selection_unit_collapses_stages_and_keeps_stage_medians) ... ok\ntest_ties_are_neither_elemental_nor_raw_wins (test_iteration_08.Iteration08WeightingTests.test_ties_are_neither_elemental_nor_raw_wins) ... ok\ntest_weighted_profile_flat_preserves_monster_counts (test_iteration_08.Iteration08WeightingTests.test_weighted_profile_flat_preserves_monster_counts) ... ok\n\n----------------------------------------------------------------------\nRan 35 tests in 42.790s\n\nOK\n"
+    }
+  ],
+  "totalTestsRun": 135,
+  "totalPassed": 131,
+  "totalFailed": 0,
+  "allExitCodesZero": true
+}
