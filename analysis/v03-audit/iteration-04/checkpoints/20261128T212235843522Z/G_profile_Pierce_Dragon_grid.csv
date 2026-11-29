@@ -1,0 +1,6 @@
+﻿search,profile,elementOffsetDelta,objectiveScore,n,wins,losses,meanPct,minimumPct,maximumPct
+profile_exception,Pierce/Dragon,-0.2,9.86849,8,8,0,42.7889,12.9512,88.5417
+profile_exception,Pierce/Dragon,-0.1,12.6513,8,8,0,47.6784,13.8004,96.875
+profile_exception,Pierce/Dragon,0.0,15.69178,8,8,0,53.5381,18.0467,107.2917
+profile_exception,Pierce/Dragon,0.1,17.53899,8,8,0,56.9607,19.7452,114.5833
+profile_exception,Pierce/Dragon,0.2,21.07203,8,8,0,63.1575,24.8408,121.875

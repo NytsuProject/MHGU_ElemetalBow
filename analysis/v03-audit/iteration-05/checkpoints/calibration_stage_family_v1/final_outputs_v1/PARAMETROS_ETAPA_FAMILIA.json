@@ -1,0 +1,1027 @@
+{
+  "schemaVersion": 1,
+  "status": "experimental_candidates_not_approved",
+  "generatedAtUtc": "2026-11-28T22:35:10.739154+00:00",
+  "model": "damage_model_v5.py with independent byStageFamily overrides",
+  "baselineReference": "v0.3 constants retained; no E/F/G package approved or repeated",
+  "approvalStatus": "not_approved_no_implementation",
+  "trainingProtocol": {
+    "splitFile": "results/SPLIT_I05.json",
+    "splitSha256": "0c70b9d9a31cfcfebfe75c162eca91a5c3e7e7e1dd300c6624b560d36d257506",
+    "calibrationMonsterIds": [
+      38,
+      39,
+      40,
+      41,
+      43,
+      44,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      53,
+      54,
+      56,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      68,
+      69,
+      70,
+      71,
+      73,
+      74,
+      75,
+      76,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      85,
+      86,
+      88,
+      90,
+      91,
+      92,
+      93,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      108,
+      110,
+      112,
+      113,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      123,
+      124,
+      125,
+      126,
+      127,
+      129,
+      130
+    ],
+    "validationMonsterIds": [
+      37,
+      42,
+      45,
+      52,
+      55,
+      57,
+      67,
+      72,
+      77,
+      84,
+      87,
+      89,
+      94,
+      105,
+      106,
+      107,
+      109,
+      111,
+      114,
+      122,
+      128
+    ],
+    "parametersFitOn": "calibration monsters only; I05 validation rows not used for selection",
+    "method": "independent exhaustive grid per stage/family cell",
+    "seed": "not_applicable_deterministic_exhaustive_grid",
+    "rawFactorsExplored": [
+      0.7,
+      0.8,
+      0.9,
+      1.0,
+      1.1
+    ],
+    "elementOffsetsExplored": [
+      -0.3,
+      -0.2,
+      -0.1,
+      0.0,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "familyTieBreakStartingPoints": {
+      "Rapid": 1.0,
+      "Spread": 1.0,
+      "Pierce": 0.9
+    },
+    "tieBreak": "objective, distance to family starting rawFactor, absolute elementOffset, rawFactor, elementOffset",
+    "scenarios": [
+      "stage_fixed",
+      "stage_route"
+    ],
+    "favorableFilter": "target bands only; route_no_favorable excluded from objective",
+    "buildEquivalence": "all 23 calibration progression pairs are not_equivalent; results are conditional estimates",
+    "validationLimitation": "no genuinely unseen favorable validation monster exists"
+  },
+  "targetBands": {
+    "moderada": [
+      5.0,
+      12.0
+    ],
+    "clara": [
+      10.0,
+      20.0
+    ],
+    "muy_alta": [
+      15.0,
+      25.0
+    ]
+  },
+  "modelConfig": {
+    "rawFactor": 0.7,
+    "elementOffset": 0.0,
+    "powerShotElement": 1.1,
+    "shotUpElement": 1.05,
+    "retypeC4": true,
+    "elementCoatingCapacity": 20,
+    "elementCoating1Multiplier": 1.35,
+    "elementCoating2Multiplier": 1.5,
+    "allowRawReferenceChanges": false,
+    "byStageFamily": {
+      "Bajo_rango_proxy/Rapid": {
+        "rawFactor": 1.1,
+        "elementOffset": 0.1
+      },
+      "G_regular_proxy/Rapid": {
+        "rawFactor": 1.1,
+        "elementOffset": 0.2
+      },
+      "G_regular_proxy/Spread": {
+        "rawFactor": 1.1,
+        "elementOffset": 0.3
+      },
+      "Desviante_rareza_11/Pierce": {
+        "rawFactor": 1.0,
+        "elementOffset": 0.3
+      },
+      "Bajo_rango_proxy/Spread": {
+        "rawFactor": 1.1,
+        "elementOffset": 0.3
+      },
+      "Bajo_rango_proxy/Pierce": {
+        "rawFactor": 1.1,
+        "elementOffset": -0.3
+      },
+      "Alto_rango_proxy/Rapid": {
+        "rawFactor": 1.0,
+        "elementOffset": 0.2
+      },
+      "Desviante_rareza_11/Rapid": {
+        "rawFactor": 1.1,
+        "elementOffset": 0.3
+      },
+      "Alto_rango_proxy/Spread": {
+        "rawFactor": 1.0,
+        "elementOffset": 0.0
+      },
+      "Alto_rango_proxy/Pierce": {
+        "rawFactor": 1.0,
+        "elementOffset": 0.0
+      }
+    }
+  },
+  "cells": [
+    {
+      "schemaVersion": 1,
+      "stage": "Bajo_rango_proxy",
+      "family": "Rapid",
+      "status": "calibrated_experimental_not_approved",
+      "parameters": {
+        "rawFactor": 1.1,
+        "elementOffset": 0.1
+      },
+      "objectiveScore": 0.895914,
+      "metrics": {
+        "totalRows": 8,
+        "favorableRows": 8,
+        "excludedNonFavorableRows": 0,
+        "wins": 8,
+        "losses": 0,
+        "meanPct": 16.8552,
+        "medianPct": 13.4271,
+        "p10Pct": 5.7828,
+        "minimumPct": 5.7592,
+        "maximumPct": 39.1184,
+        "band": {
+          "clara": {
+            "n": 3,
+            "medianPct": 7.0213,
+            "meanPct": 15.0521,
+            "minimumPct": 5.7929,
+            "maximumPct": 32.342,
+            "targetLow": 10.0,
+            "targetHigh": 20.0,
+            "medianInRange": false
+          },
+          "muy_alta": {
+            "n": 5,
+            "medianPct": 17.9536,
+            "meanPct": 17.9371,
+            "minimumPct": 5.7592,
+            "maximumPct": 39.1184,
+            "targetLow": 15.0,
+            "targetHigh": 25.0,
+            "medianInRange": true
+          }
+        },
+        "profileMedians": {
+          "Rapid/Agua": 35.7302,
+          "Rapid/Fuego": 6.3902,
+          "Rapid/Hielo": 17.9536,
+          "Rapid/Trueno": 7.3467
+        },
+        "bandMediansInRange": false,
+        "p10Nonnegative": true,
+        "meetsCoreCriteria": false
+      },
+      "calibrationPairCount": 4,
+      "calibrationMonsterIds": [
+        40,
+        65,
+        96,
+        113
+      ],
+      "profiles": [
+        "Rapid/Agua",
+        "Rapid/Fuego",
+        "Rapid/Hielo",
+        "Rapid/Trueno"
+      ],
+      "equivalenceStatus": "all_not_equivalent",
+      "config": {
+        "rawFactor": 0.7,
+        "elementOffset": 0.0,
+        "powerShotElement": 1.1,
+        "shotUpElement": 1.05,
+        "retypeC4": true,
+        "elementCoatingCapacity": 20,
+        "elementCoating1Multiplier": 1.35,
+        "elementCoating2Multiplier": 1.5,
+        "allowRawReferenceChanges": false,
+        "byStageFamily": {
+          "Bajo_rango_proxy/Rapid": {
+            "rawFactor": 1.1,
+            "elementOffset": 0.1
+          }
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "stage": "Bajo_rango_proxy",
+      "family": "Spread",
+      "status": "calibrated_experimental_not_approved",
+      "parameters": {
+        "rawFactor": 1.1,
+        "elementOffset": 0.3
+      },
+      "objectiveScore": 0.0,
+      "metrics": {
+        "totalRows": 6,
+        "favorableRows": 6,
+        "excludedNonFavorableRows": 0,
+        "wins": 6,
+        "losses": 0,
+        "meanPct": 13.888,
+        "medianPct": 13.934,
+        "p10Pct": 9.627,
+        "minimumPct": 7.0376,
+        "maximumPct": 18.206,
+        "band": {
+          "clara": {
+            "n": 3,
+            "medianPct": 12.2163,
+            "meanPct": 12.418,
+            "minimumPct": 7.0376,
+            "maximumPct": 18.0,
+            "targetLow": 10.0,
+            "targetHigh": 20.0,
+            "medianInRange": true
+          },
+          "muy_alta": {
+            "n": 3,
+            "medianPct": 15.5235,
+            "meanPct": 15.358,
+            "minimumPct": 12.3446,
+            "maximumPct": 18.206,
+            "targetLow": 15.0,
+            "targetHigh": 25.0,
+            "medianInRange": true
+          }
+        },
+        "profileMedians": {
+          "Spread/Agua": 11.2805,
+          "Spread/Fuego": 15.1723,
+          "Spread/Trueno": 15.2111
+        },
+        "bandMediansInRange": true,
+        "p10Nonnegative": true,
+        "meetsCoreCriteria": true
+      },
+      "calibrationPairCount": 3,
+      "calibrationMonsterIds": [
+        40,
+        65,
+        96
+      ],
+      "profiles": [
+        "Spread/Agua",
+        "Spread/Fuego",
+        "Spread/Trueno"
+      ],
+      "equivalenceStatus": "all_not_equivalent",
+      "config": {
+        "rawFactor": 0.7,
+        "elementOffset": 0.0,
+        "powerShotElement": 1.1,
+        "shotUpElement": 1.05,
+        "retypeC4": true,
+        "elementCoatingCapacity": 20,
+        "elementCoating1Multiplier": 1.35,
+        "elementCoating2Multiplier": 1.5,
+        "allowRawReferenceChanges": false,
+        "byStageFamily": {
+          "Bajo_rango_proxy/Spread": {
+            "rawFactor": 1.1,
+            "elementOffset": 0.3
+          }
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "stage": "Bajo_rango_proxy",
+      "family": "Pierce",
+      "status": "calibrated_experimental_not_approved",
+      "parameters": {
+        "rawFactor": 1.1,
+        "elementOffset": -0.3
+      },
+      "objectiveScore": 1.210078,
+      "metrics": {
+        "totalRows": 8,
+        "favorableRows": 6,
+        "excludedNonFavorableRows": 2,
+        "wins": 6,
+        "losses": 0,
+        "meanPct": 18.6368,
+        "medianPct": 17.0525,
+        "p10Pct": 7.6075,
+        "minimumPct": 1.2531,
+        "maximumPct": 42.6426,
+        "band": {
+          "clara": {
+            "n": 1,
+            "medianPct": 19.858,
+            "meanPct": 19.858,
+            "minimumPct": 19.858,
+            "maximumPct": 19.858,
+            "targetLow": 10.0,
+            "targetHigh": 20.0,
+            "medianInRange": true
+          },
+          "muy_alta": {
+            "n": 5,
+            "medianPct": 15.99,
+            "meanPct": 18.3925,
+            "minimumPct": 1.2531,
+            "maximumPct": 42.6426,
+            "targetLow": 15.0,
+            "targetHigh": 25.0,
+            "medianInRange": true
+          }
+        },
+        "profileMedians": {
+          "Pierce/Agua": 42.6426,
+          "Pierce/Fuego": 1.2531,
+          "Pierce/Hielo": 18.9865,
+          "Pierce/Trueno": 14.976
+        },
+        "bandMediansInRange": true,
+        "p10Nonnegative": true,
+        "meetsCoreCriteria": true
+      },
+      "calibrationPairCount": 4,
+      "calibrationMonsterIds": [
+        40,
+        65,
+        96,
+        113
+      ],
+      "profiles": [
+        "Pierce/Agua",
+        "Pierce/Fuego",
+        "Pierce/Hielo",
+        "Pierce/Trueno"
+      ],
+      "equivalenceStatus": "all_not_equivalent",
+      "config": {
+        "rawFactor": 0.7,
+        "elementOffset": 0.0,
+        "powerShotElement": 1.1,
+        "shotUpElement": 1.05,
+        "retypeC4": true,
+        "elementCoatingCapacity": 20,
+        "elementCoating1Multiplier": 1.35,
+        "elementCoating2Multiplier": 1.5,
+        "allowRawReferenceChanges": false,
+        "byStageFamily": {
+          "Bajo_rango_proxy/Pierce": {
+            "rawFactor": 1.1,
+            "elementOffset": -0.3
+          }
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "stage": "Alto_rango_proxy",
+      "family": "Rapid",
+      "status": "calibrated_experimental_not_approved",
+      "parameters": {
+        "rawFactor": 1.0,
+        "elementOffset": 0.2
+      },
+      "objectiveScore": 0.15939,
+      "metrics": {
+        "totalRows": 4,
+        "favorableRows": 4,
+        "excludedNonFavorableRows": 0,
+        "wins": 4,
+        "losses": 0,
+        "meanPct": 19.1059,
+        "medianPct": 18.035,
+        "p10Pct": 15.7927,
+        "minimumPct": 15.7927,
+        "maximumPct": 24.5611,
+        "band": {
+          "clara": {
+            "n": 1,
+            "medianPct": 20.2772,
+            "meanPct": 20.2772,
+            "minimumPct": 20.2772,
+            "maximumPct": 20.2772,
+            "targetLow": 10.0,
+            "targetHigh": 20.0,
+            "medianInRange": false
+          },
+          "muy_alta": {
+            "n": 3,
+            "medianPct": 15.7927,
+            "meanPct": 18.7155,
+            "minimumPct": 15.7927,
+            "maximumPct": 24.5611,
+            "targetLow": 15.0,
+            "targetHigh": 25.0,
+            "medianInRange": true
+          }
+        },
+        "profileMedians": {
+          "Rapid/Agua": 22.4192,
+          "Rapid/Hielo": 15.7927
+        },
+        "bandMediansInRange": false,
+        "p10Nonnegative": true,
+        "meetsCoreCriteria": false
+      },
+      "calibrationPairCount": 2,
+      "calibrationMonsterIds": [
+        96,
+        113
+      ],
+      "profiles": [
+        "Rapid/Agua",
+        "Rapid/Hielo"
+      ],
+      "equivalenceStatus": "all_not_equivalent",
+      "config": {
+        "rawFactor": 0.7,
+        "elementOffset": 0.0,
+        "powerShotElement": 1.1,
+        "shotUpElement": 1.05,
+        "retypeC4": true,
+        "elementCoatingCapacity": 20,
+        "elementCoating1Multiplier": 1.35,
+        "elementCoating2Multiplier": 1.5,
+        "allowRawReferenceChanges": false,
+        "byStageFamily": {
+          "Alto_rango_proxy/Rapid": {
+            "rawFactor": 1.0,
+            "elementOffset": 0.2
+          }
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "stage": "Alto_rango_proxy",
+      "family": "Spread",
+      "status": "calibrated_experimental_not_approved",
+      "parameters": {
+        "rawFactor": 1.0,
+        "elementOffset": 0.0
+      },
+      "objectiveScore": 0.0,
+      "metrics": {
+        "totalRows": 2,
+        "favorableRows": 2,
+        "excludedNonFavorableRows": 0,
+        "wins": 2,
+        "losses": 0,
+        "meanPct": 16.9569,
+        "medianPct": 16.9569,
+        "p10Pct": 16.9569,
+        "minimumPct": 16.9569,
+        "maximumPct": 16.9569,
+        "band": {
+          "muy_alta": {
+            "n": 2,
+            "medianPct": 16.9569,
+            "meanPct": 16.9569,
+            "minimumPct": 16.9569,
+            "maximumPct": 16.9569,
+            "targetLow": 15.0,
+            "targetHigh": 25.0,
+            "medianInRange": true
+          }
+        },
+        "profileMedians": {
+          "Spread/Hielo": 16.9569
+        },
+        "bandMediansInRange": true,
+        "p10Nonnegative": true,
+        "meetsCoreCriteria": true
+      },
+      "calibrationPairCount": 1,
+      "calibrationMonsterIds": [
+        113
+      ],
+      "profiles": [
+        "Spread/Hielo"
+      ],
+      "equivalenceStatus": "all_not_equivalent",
+      "config": {
+        "rawFactor": 0.7,
+        "elementOffset": 0.0,
+        "powerShotElement": 1.1,
+        "shotUpElement": 1.05,
+        "retypeC4": true,
+        "elementCoatingCapacity": 20,
+        "elementCoating1Multiplier": 1.35,
+        "elementCoating2Multiplier": 1.5,
+        "allowRawReferenceChanges": false,
+        "byStageFamily": {
+          "Alto_rango_proxy/Spread": {
+            "rawFactor": 1.0,
+            "elementOffset": 0.0
+          }
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "stage": "Alto_rango_proxy",
+      "family": "Pierce",
+      "status": "calibrated_experimental_not_approved",
+      "parameters": {
+        "rawFactor": 1.0,
+        "elementOffset": 0.0
+      },
+      "objectiveScore": 0.0,
+      "metrics": {
+        "totalRows": 2,
+        "favorableRows": 2,
+        "excludedNonFavorableRows": 0,
+        "wins": 2,
+        "losses": 0,
+        "meanPct": 15.203,
+        "medianPct": 15.203,
+        "p10Pct": 14.6059,
+        "minimumPct": 14.4566,
+        "maximumPct": 15.9494,
+        "band": {
+          "muy_alta": {
+            "n": 2,
+            "medianPct": 15.203,
+            "meanPct": 15.203,
+            "minimumPct": 14.4566,
+            "maximumPct": 15.9494,
+            "targetLow": 15.0,
+            "targetHigh": 25.0,
+            "medianInRange": true
+          }
+        },
+        "profileMedians": {
+          "Pierce/Trueno": 15.203
+        },
+        "bandMediansInRange": true,
+        "p10Nonnegative": true,
+        "meetsCoreCriteria": true
+      },
+      "calibrationPairCount": 1,
+      "calibrationMonsterIds": [
+        40
+      ],
+      "profiles": [
+        "Pierce/Trueno"
+      ],
+      "equivalenceStatus": "all_not_equivalent",
+      "config": {
+        "rawFactor": 0.7,
+        "elementOffset": 0.0,
+        "powerShotElement": 1.1,
+        "shotUpElement": 1.05,
+        "retypeC4": true,
+        "elementCoatingCapacity": 20,
+        "elementCoating1Multiplier": 1.35,
+        "elementCoating2Multiplier": 1.5,
+        "allowRawReferenceChanges": false,
+        "byStageFamily": {
+          "Alto_rango_proxy/Pierce": {
+            "rawFactor": 1.0,
+            "elementOffset": 0.0
+          }
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "stage": "G_regular_proxy",
+      "family": "Rapid",
+      "status": "calibrated_experimental_not_approved",
+      "parameters": {
+        "rawFactor": 1.1,
+        "elementOffset": 0.2
+      },
+      "objectiveScore": 0.0,
+      "metrics": {
+        "totalRows": 2,
+        "favorableRows": 2,
+        "excludedNonFavorableRows": 0,
+        "wins": 2,
+        "losses": 0,
+        "meanPct": 14.464,
+        "medianPct": 14.464,
+        "p10Pct": 13.562,
+        "minimumPct": 13.3365,
+        "maximumPct": 15.5914,
+        "band": {
+          "clara": {
+            "n": 1,
+            "medianPct": 13.3365,
+            "meanPct": 13.3365,
+            "minimumPct": 13.3365,
+            "maximumPct": 13.3365,
+            "targetLow": 10.0,
+            "targetHigh": 20.0,
+            "medianInRange": true
+          },
+          "muy_alta": {
+            "n": 1,
+            "medianPct": 15.5914,
+            "meanPct": 15.5914,
+            "minimumPct": 15.5914,
+            "maximumPct": 15.5914,
+            "targetLow": 15.0,
+            "targetHigh": 25.0,
+            "medianInRange": true
+          }
+        },
+        "profileMedians": {
+          "Rapid/Trueno": 14.464
+        },
+        "bandMediansInRange": true,
+        "p10Nonnegative": true,
+        "meetsCoreCriteria": true
+      },
+      "calibrationPairCount": 1,
+      "calibrationMonsterIds": [
+        40
+      ],
+      "profiles": [
+        "Rapid/Trueno"
+      ],
+      "equivalenceStatus": "all_not_equivalent",
+      "config": {
+        "rawFactor": 0.7,
+        "elementOffset": 0.0,
+        "powerShotElement": 1.1,
+        "shotUpElement": 1.05,
+        "retypeC4": true,
+        "elementCoatingCapacity": 20,
+        "elementCoating1Multiplier": 1.35,
+        "elementCoating2Multiplier": 1.5,
+        "allowRawReferenceChanges": false,
+        "byStageFamily": {
+          "G_regular_proxy/Rapid": {
+            "rawFactor": 1.1,
+            "elementOffset": 0.2
+          }
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "stage": "G_regular_proxy",
+      "family": "Spread",
+      "status": "calibrated_experimental_not_approved",
+      "parameters": {
+        "rawFactor": 1.1,
+        "elementOffset": 0.3
+      },
+      "objectiveScore": 16.256351,
+      "metrics": {
+        "totalRows": 6,
+        "favorableRows": 6,
+        "excludedNonFavorableRows": 0,
+        "wins": 3,
+        "losses": 3,
+        "meanPct": 8.5625,
+        "medianPct": 2.7095,
+        "p10Pct": -4.1553,
+        "minimumPct": -4.1553,
+        "maximumPct": 32.6332,
+        "band": {
+          "clara": {
+            "n": 2,
+            "medianPct": 13.5434,
+            "meanPct": 13.5434,
+            "minimumPct": 5.4531,
+            "maximumPct": 21.6337,
+            "targetLow": 10.0,
+            "targetHigh": 20.0,
+            "medianInRange": true
+          },
+          "muy_alta": {
+            "n": 4,
+            "medianPct": -2.0947,
+            "meanPct": 6.0721,
+            "minimumPct": -4.1553,
+            "maximumPct": 32.6332,
+            "targetLow": 15.0,
+            "targetHigh": 25.0,
+            "medianInRange": false
+          }
+        },
+        "profileMedians": {
+          "Spread/Agua": 27.1335,
+          "Spread/Fuego": 2.7095,
+          "Spread/Hielo": -4.1553
+        },
+        "bandMediansInRange": false,
+        "p10Nonnegative": false,
+        "meetsCoreCriteria": false
+      },
+      "calibrationPairCount": 3,
+      "calibrationMonsterIds": [
+        65,
+        96,
+        113
+      ],
+      "profiles": [
+        "Spread/Agua",
+        "Spread/Fuego",
+        "Spread/Hielo"
+      ],
+      "equivalenceStatus": "all_not_equivalent",
+      "config": {
+        "rawFactor": 0.7,
+        "elementOffset": 0.0,
+        "powerShotElement": 1.1,
+        "shotUpElement": 1.05,
+        "retypeC4": true,
+        "elementCoatingCapacity": 20,
+        "elementCoating1Multiplier": 1.35,
+        "elementCoating2Multiplier": 1.5,
+        "allowRawReferenceChanges": false,
+        "byStageFamily": {
+          "G_regular_proxy/Spread": {
+            "rawFactor": 1.1,
+            "elementOffset": 0.3
+          }
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "stage": "G_regular_proxy",
+      "family": "Pierce",
+      "status": "unavailable_no_elemental_bow_in_proxy",
+      "absenceReason": "sin_arco_elemental_en_proxy",
+      "parameters": null,
+      "metrics": null,
+      "calibrationPairCount": 0,
+      "note": "No se inventan parámetros ni se toma prestada otra etapa."
+    },
+    {
+      "schemaVersion": 1,
+      "stage": "Desviante_rareza_11",
+      "family": "Rapid",
+      "status": "calibrated_experimental_not_approved",
+      "parameters": {
+        "rawFactor": 1.1,
+        "elementOffset": 0.3
+      },
+      "objectiveScore": 6.76116,
+      "metrics": {
+        "totalRows": 2,
+        "favorableRows": 2,
+        "excludedNonFavorableRows": 0,
+        "wins": 2,
+        "losses": 0,
+        "meanPct": 9.6829,
+        "medianPct": 9.6829,
+        "p10Pct": 8.4751,
+        "minimumPct": 8.1732,
+        "maximumPct": 11.1925,
+        "band": {
+          "clara": {
+            "n": 1,
+            "medianPct": 8.1732,
+            "meanPct": 8.1732,
+            "minimumPct": 8.1732,
+            "maximumPct": 8.1732,
+            "targetLow": 10.0,
+            "targetHigh": 20.0,
+            "medianInRange": false
+          },
+          "muy_alta": {
+            "n": 1,
+            "medianPct": 11.1925,
+            "meanPct": 11.1925,
+            "minimumPct": 11.1925,
+            "maximumPct": 11.1925,
+            "targetLow": 15.0,
+            "targetHigh": 25.0,
+            "medianInRange": false
+          }
+        },
+        "profileMedians": {
+          "Rapid/Trueno": 9.6829
+        },
+        "bandMediansInRange": false,
+        "p10Nonnegative": true,
+        "meetsCoreCriteria": false
+      },
+      "calibrationPairCount": 1,
+      "calibrationMonsterIds": [
+        40
+      ],
+      "profiles": [
+        "Rapid/Trueno"
+      ],
+      "equivalenceStatus": "all_not_equivalent",
+      "config": {
+        "rawFactor": 0.7,
+        "elementOffset": 0.0,
+        "powerShotElement": 1.1,
+        "shotUpElement": 1.05,
+        "retypeC4": true,
+        "elementCoatingCapacity": 20,
+        "elementCoating1Multiplier": 1.35,
+        "elementCoating2Multiplier": 1.5,
+        "allowRawReferenceChanges": false,
+        "byStageFamily": {
+          "Desviante_rareza_11/Rapid": {
+            "rawFactor": 1.1,
+            "elementOffset": 0.3
+          }
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "stage": "Desviante_rareza_11",
+      "family": "Spread",
+      "status": "unavailable_no_elemental_bow_in_proxy",
+      "absenceReason": "sin_arco_elemental_en_proxy",
+      "parameters": null,
+      "metrics": null,
+      "calibrationPairCount": 0,
+      "note": "No se inventan parámetros ni se toma prestada otra etapa."
+    },
+    {
+      "schemaVersion": 1,
+      "stage": "Desviante_rareza_11",
+      "family": "Pierce",
+      "status": "calibrated_experimental_not_approved",
+      "parameters": {
+        "rawFactor": 1.0,
+        "elementOffset": 0.3
+      },
+      "objectiveScore": 2.901384,
+      "metrics": {
+        "totalRows": 6,
+        "favorableRows": 5,
+        "excludedNonFavorableRows": 1,
+        "wins": 5,
+        "losses": 0,
+        "meanPct": 12.0176,
+        "medianPct": 9.6706,
+        "p10Pct": 5.0498,
+        "minimumPct": 2.8693,
+        "maximumPct": 20.404,
+        "band": {
+          "clara": {
+            "n": 1,
+            "medianPct": 20.404,
+            "meanPct": 20.404,
+            "minimumPct": 20.404,
+            "maximumPct": 20.404,
+            "targetLow": 10.0,
+            "targetHigh": 20.0,
+            "medianInRange": false
+          },
+          "muy_alta": {
+            "n": 4,
+            "medianPct": 8.9956,
+            "meanPct": 9.921,
+            "minimumPct": 2.8693,
+            "maximumPct": 18.8234,
+            "targetLow": 15.0,
+            "targetHigh": 25.0,
+            "medianInRange": false
+          }
+        },
+        "profileMedians": {
+          "Pierce/Fuego": 2.8693,
+          "Pierce/Hielo": 19.6137,
+          "Pierce/Trueno": 8.9956
+        },
+        "bandMediansInRange": false,
+        "p10Nonnegative": true,
+        "meetsCoreCriteria": false
+      },
+      "calibrationPairCount": 3,
+      "calibrationMonsterIds": [
+        40,
+        65,
+        113
+      ],
+      "profiles": [
+        "Pierce/Fuego",
+        "Pierce/Hielo",
+        "Pierce/Trueno"
+      ],
+      "equivalenceStatus": "all_not_equivalent",
+      "config": {
+        "rawFactor": 0.7,
+        "elementOffset": 0.0,
+        "powerShotElement": 1.1,
+        "shotUpElement": 1.05,
+        "retypeC4": true,
+        "elementCoatingCapacity": 20,
+        "elementCoating1Multiplier": 1.35,
+        "elementCoating2Multiplier": 1.5,
+        "allowRawReferenceChanges": false,
+        "byStageFamily": {
+          "Desviante_rareza_11/Pierce": {
+            "rawFactor": 1.0,
+            "elementOffset": 0.3
+          }
+        }
+      }
+    }
+  ],
+  "inputHashes": {
+    "DB/mhgu_elemental_bow.sqlite": "533fc6dc97007f9a66f8099108c9c23630fedd979269b46fe4f5ffdfa6afd868",
+    "DB/mhgu_armaduras_joyas.sqlite": "522384fe5beeb3ee0142c3d691981373141935d9bf20a63a0122c2e7d6265dac",
+    "analysis/v03-audit/iteration-03/results/builds_progresion_v3.json": "6774b23ff70b179e08cd35be61223004988f950d5d0abf5fd985b31b3a1fb756",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/MATRIZ_60_PERFILES.csv": "b0797897ac80bc39e1eade834b999019d727039d3b5e07e9de98c37ef2faa249",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/results/SPLIT_I05.json": "0c70b9d9a31cfcfebfe75c162eca91a5c3e7e7e1dd300c6624b560d36d257506",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/scripts/damage_model_v5.py": "375df83fad5a19ea483c5ac3c1c3ea480629a1a8e60f2620a14df978f8895907",
+    "MHGU_ElemetalBow/analysis/v03-audit/iteration-05/scripts/calibrate_stage_family_i05.py": "ee40da25439e9f4b6665b7ac9a38e4f4b7a02fad679f765c0ec38b6a767cf312"
+  },
+  "limitations": [
+    "Two of twelve cells have no elemental bow in the rarity proxy and are not calibrated.",
+    "All progression build pairs are not_equivalent; aggregate cell tuning is not proof of weapon-only causality.",
+    "I05 validation is monster-level but uses historically observed monsters.",
+    "No Recomp mechanic or recipe/unlock is confirmed by this calibration."
+  ]
+}

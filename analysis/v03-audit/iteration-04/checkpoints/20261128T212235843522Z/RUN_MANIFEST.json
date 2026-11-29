@@ -1,0 +1,19 @@
+{
+  "runId": "20261128T212235843522Z",
+  "startedAtUtc": "2026-11-28T21:22:35.844465+00:00",
+  "finishedAtUtc": "2026-11-28T21:24:32.652824+00:00",
+  "status": "completed",
+  "inputs": {
+    "DB/mhgu_elemental_bow.sqlite": "533fc6dc97007f9a66f8099108c9c23630fedd979269b46fe4f5ffdfa6afd868",
+    "DB/mhgu_armaduras_joyas.sqlite": "522384fe5beeb3ee0142c3d691981373141935d9bf20a63a0122c2e7d6265dac",
+    "analysis/v03-audit/iteration-03/results/comparaciones_paquetes_v3.csv": "5b18698800174798798813abb0534396cf47485b4b7db74007162b236d82a2d2",
+    "analysis/v03-audit/iteration-03/results/equal_slot_builds_v2.json": "acb7b15b4ada578d1f8b630954d08145e89b352cd7f0a17b0a4935d34e53a127",
+    "analysis/v03-audit/iteration-03/results/builds_progresion_v3.json": "6774b23ff70b179e08cd35be61223004988f950d5d0abf5fd985b31b3a1fb756"
+  },
+  "outputRows": 10552,
+  "outputSha256": {
+    "RESULTADOS_PAQUETES_EFG.csv": "c4990a6f703a5175573df0720bf387d5f291a4abe24f23d586538cf71223c4ab",
+    "BUSQUEDA_PARAMETROS_I04.csv": "78f5a94ea4998c6da8949000fdf7fce25e96fbe5e94864243c1be677b23ed94c",
+    "ABLACIONES_I04.csv": "dc6676e1499b23f0b9e4e63a95f0fe65fc54e4b534246417d3e837add523b0d3"
+  }
+}

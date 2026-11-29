@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-11-28T22:24:02.051940+00:00",
+  "status": "reconstructed_local_estimates_not_Recomp_measurements",
+  "inputs": {
+    "canonicalDatabase": {
+      "path": "mhgu_elemental_bow.sqlite",
+      "sha256": "533fc6dc97007f9a66f8099108c9c23630fedd979269b46fe4f5ffdfa6afd868"
+    },
+    "kiranicoJson": {
+      "path": "C:\\Users\\Mariana\\Documents\\SIMULADORELEMENTAL\\MHGU_ElemetalBow\\analysis\\v03-audit\\iteration-05\\results\\external_kiranico_v2\\EVIDENCIA_KIRANICO_RAMAS.json",
+      "sha256": "fbd126f843bc717d6eb25c1f54541b1cdc14907303eb49cb3cc7dc3b2eef219c"
+    },
+    "kiranicoCsv": {
+      "path": "C:\\Users\\Mariana\\Documents\\SIMULADORELEMENTAL\\MHGU_ElemetalBow\\analysis\\v03-audit\\iteration-05\\results\\external_kiranico_v2\\EVIDENCIA_KIRANICO_NIVELES.csv",
+      "sha256": "6d28e4da51429dd484ca320ef36932249f02b284ac1e4fd13c51bfaea6bcd8e8"
+    },
+    "mhxxManifest": {
+      "path": "C:\\Users\\Mariana\\Documents\\SIMULADORELEMENTAL\\MHGU_ElemetalBow\\analysis\\v03-audit\\iteration-05\\results\\external_mhxx\\MANIFIESTO_MHXX.json",
+      "sha256": "6dba33b3de028aced6edf7596bc9e98e8d3a75fe4b6370386b51c10f94b3df71"
+    },
+    "mhxxRecipesCsv": {
+      "path": "C:\\Users\\Mariana\\Documents\\SIMULADORELEMENTAL\\MHGU_ElemetalBow\\analysis\\v03-audit\\iteration-05\\results\\external_mhxx\\EVIDENCIA_MHXX_RECETAS.csv",
+      "sha256": "224004bce6947257dad167e53a023ba1dfcef099db37129224c8fc42e50e50d5"
+    },
+    "stagePairs": {
+      "path": "builds_progresion_v3.json",
+      "sha256": "6774b23ff70b179e08cd35be61223004988f950d5d0abf5fd985b31b3a1fb756"
+    }
+  },
+  "counts": {
+    "branches": 107,
+    "weaponLevels": 735,
+    "matrixCells": 60,
+    "recipeAndUnlockRows": 7286,
+    "savedStagePairs": 29,
+    "kiranicoCoveredLevels": 735,
+    "kiranicoHyperReferenceLevels": 172,
+    "mhxxRecipeMaterialCandidateRows": 2280,
+    "mhxxArenaAssociationCandidateRows": 14
+  },
+  "matrixAvailabilityCounts": {
+    "disponible_con_progresion_aproximada": 29,
+    "sin_arco_elemental_en_proxy": 26,
+    "sin_referencia_raw_en_proxy": 5
+  },
+  "matrixComparisonCounts": {
+    "no_comparable_weapons_in_proxy": 31,
+    "pendiente_equivalencia_build": 29
+  },
+  "recipeCrossSource": {
+    "matchRule": "branchId + upgradeLevel + create/upgrade column + normalized English material name",
+    "kiranicoMaterialKeys": 2791,
+    "mhxxMaterialKeys": 2280,
+    "sharedKeys": 2097,
+    "sharedQuantityEqual": 2097,
+    "sharedQuantityDifferent": 0,
+    "verifiedMhguRecipeRows": 0,
+    "interpretation": "Agreement corroborates candidate quantities only; it does not convert MHXX into verified MHGU."
+  },
+  "mhxxStatisticsComparison": {
+    "affinity_different": 252,
+    "affinity_equal": 483,
+    "rarity_different": 0,
+    "rarity_equal": 735,
+    "raw_different": 0,
+    "raw_equal": 735,
+    "slots_different": 0,
+    "slots_equal": 735
+  },
+  "stagePairs": {
+    "source": "iteration-03/results/builds_progresion_v3.json",
+    "pairCount": 29,
+    "allPairsNotEquivalent": false,
+    "optimizerLimits": {
+      "armorBeamWidth": 300,
+      "armorCandidates": 4,
+      "jewelBeamPerCost": 16,
+      "optimalityProven": false
+    }
+  },
+  "stageDefinitions": [
+    {
+      "key": "Bajo_rango_proxy",
+      "label": "Bajo",
+      "rarityMin": 1,
+      "rarityMax": 3
+    },
+    {
+      "key": "Alto_rango_proxy",
+      "label": "Alto",
+      "rarityMin": 4,
+      "rarityMax": 6
+    },
+    {
+      "key": "G_regular_proxy",
+      "label": "G regular",
+      "rarityMin": 7,
+      "rarityMax": 10
+    },
+    {
+      "key": "Desviante_rareza_11",
+      "label": "Desviante",
+      "rarityMin": 11,
+      "rarityMax": 11
+    }
+  ],
+  "limitations": [
+    "Rarity windows are a secondary progression proxy, not verified unlock timing.",
+    "No general MHGU weapon recipe/unlock table is available; every recipe remains a candidate.",
+    "Kiranico has MHGU domain labeling but includes Hyper/MHXX references requiring region/version checks.",
+    "MHXX raw/rarity/slots match all 735 canonical levels, but 252 affinity values differ.",
+    "The 29 saved progression pairs are all not_equivalent; no matrix cell is a validated build comparison.",
+    "No SQLite database is copied into the repository; source databases are read locally or in memory."
+  ]
+}

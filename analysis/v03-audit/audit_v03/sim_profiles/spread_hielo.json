@@ -1,0 +1,2445 @@
+{
+  "status": "simulated_projections_not_recomp_measurements",
+  "formulaVersion": "MHGU bow component model 0.2 audit",
+  "buildCondition": "five locally catalogued G-rank armor pieces, recipe-backed jewels, no charms; Raw/element pairs spend the same jewelry slot count by pair; target skill activation remains unequal and incomplete",
+  "conditions": {
+    "charge": 3,
+    "combo": "one charged release + Power Shot release",
+    "missionMultiplier": 1.0,
+    "distanceMultiplier": 1.5,
+    "testActions": 60,
+    "actionDefinition": "individual bow releases; Power Shot is one release/action",
+    "state": "A",
+    "coatingMode": "auto under one-use-per-release baseline"
+  },
+  "scenarios": {
+    "A": "all impacts on same selected matchup zone (upper bound; Raw uses the same zone)",
+    "B": "configurable anatomical route over different zones on the same monster; route is not measured trajectory",
+    "C": "five fixed monster-zone matchups, same physical zone for Raw and elemental; pattern route distributed"
+  },
+  "profile": {
+    "profile": "Spread/Hielo",
+    "bowId": 696,
+    "bowName": "Amber Arc Valanga",
+    "pairBudgetSlots": 7,
+    "elementalActiveSkills": [
+      "Ataque hielo +1",
+      "Disparo certero +1"
+    ],
+    "rawActiveSkills": [
+      "Carga+",
+      "Ataque +1",
+      "Perdigón/abanico+",
+      "Disparo certero +1"
+    ],
+    "matchedJewelsElemental": [
+      {
+        "jewelId": 2731,
+        "equipment": "arms"
+      },
+      {
+        "jewelId": 2731,
+        "equipment": "legs"
+      },
+      {
+        "jewelId": 2731,
+        "equipment": "weapon"
+      },
+      {
+        "jewelId": 2731,
+        "equipment": "chest"
+      },
+      {
+        "jewelId": 2731,
+        "equipment": "chest"
+      },
+      {
+        "jewelId": 2731,
+        "equipment": "helmet"
+      },
+      {
+        "jewelId": 2731,
+        "equipment": "helmet"
+      }
+    ],
+    "matchedJewelsRaw": [
+      {
+        "jewelId": 2757,
+        "equipment": "arms"
+      },
+      {
+        "jewelId": 2757,
+        "equipment": "chest"
+      },
+      {
+        "jewelId": 2759,
+        "equipment": "helmet"
+      },
+      {
+        "jewelId": 2731,
+        "equipment": "legs"
+      },
+      {
+        "jewelId": 2731,
+        "equipment": "waist"
+      },
+      {
+        "jewelId": 2731,
+        "equipment": "weapon"
+      },
+      {
+        "jewelId": 2731,
+        "equipment": "weapon"
+      }
+    ],
+    "scenarioA": {
+      "elemental": {
+        "monsterId": 113,
+        "zoneId": 877,
+        "scenario": "all_impacts_same_zone",
+        "original": {
+          "weapon": {
+            "name": "Arco Valanga ámbar",
+            "familyName": "Arco Valanga ámbar",
+            "level": 5,
+            "raw": 270,
+            "element": "Hielo",
+            "elementValue": 20,
+            "affinity": 30,
+            "defense": 0,
+            "slots": 1,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 243.81,
+          "comboElement": 75.0,
+          "comboDamage": 314.7,
+          "coating": "power2",
+          "coatingCapacity": 50,
+          "testRaw": 6895.05,
+          "testElement": 2250.0,
+          "testDamage": 9009.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 3,
+              "charge": 3,
+              "mvs": [
+                4,
+                5,
+                5,
+                5,
+                4
+              ],
+              "raw": 110.295,
+              "element": 37.5,
+              "total": 145.4,
+              "uncoatedRaw": 70.95,
+              "uncoatedElement": 37.5,
+              "uncoatedTotal": 104.4,
+              "hitzones": [
+                877,
+                877,
+                877,
+                877,
+                877
+              ]
+            },
+            {
+              "label": "Power Shot · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 3,
+              "charge": 3,
+              "mvs": [
+                4,
+                5,
+                5,
+                5,
+                4
+              ],
+              "raw": 133.515,
+              "element": 37.5,
+              "total": 169.3,
+              "uncoatedRaw": 89.01,
+              "uncoatedElement": 37.5,
+              "uncoatedTotal": 123.9,
+              "hitzones": [
+                877,
+                877,
+                877,
+                877,
+                877
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Arco Valanga ámbar",
+            "familyName": "Arco Valanga ámbar",
+            "level": 5,
+            "raw": 189,
+            "element": "Hielo",
+            "elementValue": 40,
+            "affinity": 30,
+            "defense": 0,
+            "slots": 1,
+            "rebalanceClass": "elemental"
+          },
+          "comboRaw": 109.005,
+          "comboElement": 216.0,
+          "comboDamage": 321.9,
+          "coating": "element2",
+          "coatingCapacity": 20,
+          "testRaw": 3270.15,
+          "testElement": 5040.0,
+          "testDamage": 8169.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 3,
+              "charge": 3,
+              "mvs": [
+                4,
+                5,
+                5,
+                5,
+                4
+              ],
+              "raw": 47.73,
+              "element": 103.5,
+              "total": 149.0,
+              "uncoatedRaw": 47.73,
+              "uncoatedElement": 69.0,
+              "uncoatedTotal": 114.0,
+              "hitzones": [
+                877,
+                877,
+                877,
+                877,
+                877
+              ]
+            },
+            {
+              "label": "Power Shot · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 3,
+              "charge": 3,
+              "mvs": [
+                4,
+                5,
+                5,
+                5,
+                4
+              ],
+              "raw": 61.275,
+              "element": 112.5,
+              "total": 172.9,
+              "uncoatedRaw": 61.275,
+              "uncoatedElement": 75.0,
+              "uncoatedTotal": 133.5,
+              "hitzones": [
+                877,
+                877,
+                877,
+                877,
+                877
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": 2.29,
+        "v03Delta60Pct": -9.32,
+        "coatingConsumptionSensitivity": {
+          "release": {
+            "original": {
+              "damage60": 9009.0,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            },
+            "rebalance": {
+              "damage60": 8169.0,
+              "requestedMode": "element2",
+              "actualCoating": "element2",
+              "capacityUnits": 20
+            }
+          },
+          "sequence": {
+            "original": {
+              "damage60": 9441.0,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            },
+            "rebalance": {
+              "damage60": 8913.0,
+              "requestedMode": "element2",
+              "actualCoating": "element2",
+              "capacityUnits": 20
+            }
+          },
+          "projectile": {
+            "original": {
+              "damage60": 7281.0,
+              "requestedMode": "power2",
+              "actualCoating": "power2",
+              "capacityUnits": 50
+            },
+            "rebalance": {
+              "damage60": 7573.8,
+              "requestedMode": "element2",
+              "actualCoating": "element2",
+              "capacityUnits": 20
+            }
+          }
+        }
+      },
+      "raw": {
+        "monsterId": 113,
+        "zoneId": 877,
+        "scenario": "all_impacts_same_zone",
+        "original": {
+          "weapon": {
+            "name": "Kalifabra bosque salv.",
+            "familyName": "Kalifabra bosque salv.",
+            "level": 6,
+            "raw": 350,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 2,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 231.6,
+          "comboElement": 0.0,
+          "comboDamage": 226.0,
+          "coating": "none",
+          "coatingCapacity": 0,
+          "testRaw": 6948.0,
+          "testElement": 0.0,
+          "testDamage": 6780.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                4,
+                5,
+                6,
+                5,
+                4
+              ],
+              "raw": 123.6,
+              "element": 0.0,
+              "total": 121.0,
+              "uncoatedRaw": 123.6,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 121.0,
+              "hitzones": [
+                877,
+                877,
+                877,
+                877,
+                877
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Pierce",
+              "shotLevel": 4,
+              "charge": 4,
+              "mvs": [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "raw": 108.0,
+              "element": 0.0,
+              "total": 105.0,
+              "uncoatedRaw": 108.0,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 105.0,
+              "hitzones": [
+                877,
+                877,
+                877,
+                877,
+                877
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Kalifabra bosque salv.",
+            "familyName": "Kalifabra bosque salv.",
+            "level": 6,
+            "raw": 350,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 2,
+            "rebalanceClass": "raw"
+          },
+          "comboRaw": 296.4,
+          "comboElement": 0.0,
+          "comboDamage": 292.0,
+          "coating": "none",
+          "coatingCapacity": 0,
+          "testRaw": 8892.0,
+          "testElement": 0.0,
+          "testDamage": 8760.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                4,
+                5,
+                6,
+                5,
+                4
+              ],
+              "raw": 123.6,
+              "element": 0.0,
+              "total": 121.0,
+              "uncoatedRaw": 123.6,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 121.0,
+              "hitzones": [
+                877,
+                877,
+                877,
+                877,
+                877
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Spread",
+              "shotLevel": 4,
+              "charge": 4,
+              "mvs": [
+                4,
+                5,
+                6,
+                5,
+                4
+              ],
+              "raw": 172.8,
+              "element": 0.0,
+              "total": 171.0,
+              "uncoatedRaw": 172.8,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 171.0,
+              "hitzones": [
+                877,
+                877,
+                877,
+                877,
+                877
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": 29.2,
+        "v03Delta60Pct": 29.2,
+        "coatingConsumptionSensitivity": {
+          "release": {
+            "original": {
+              "damage60": 6780.0,
+              "requestedMode": "none",
+              "actualCoating": "none",
+              "capacityUnits": 0
+            },
+            "rebalance": {
+              "damage60": 8760.0,
+              "requestedMode": "none",
+              "actualCoating": "none",
+              "capacityUnits": 0
+            }
+          },
+          "sequence": {
+            "original": {
+              "damage60": 6780.0,
+              "requestedMode": "none",
+              "actualCoating": "none",
+              "capacityUnits": 0
+            },
+            "rebalance": {
+              "damage60": 8760.0,
+              "requestedMode": "none",
+              "actualCoating": "none",
+              "capacityUnits": 0
+            }
+          },
+          "projectile": {
+            "original": {
+              "damage60": 6780.0,
+              "requestedMode": "none",
+              "actualCoating": "none",
+              "capacityUnits": 0
+            },
+            "rebalance": {
+              "damage60": 8760.0,
+              "requestedMode": "none",
+              "actualCoating": "none",
+              "capacityUnits": 0
+            }
+          }
+        }
+      },
+      "v03ElementalVsRawComboPct": 10.24,
+      "v03ElementalVsRaw60Pct": -6.75
+    },
+    "scenarioB": {
+      "elemental": {
+        "monsterId": 113,
+        "zoneId": 877,
+        "scenario": "distributed",
+        "original": {
+          "weapon": {
+            "name": "Arco Valanga ámbar",
+            "familyName": "Arco Valanga ámbar",
+            "level": 5,
+            "raw": 270,
+            "element": "Hielo",
+            "elementValue": 20,
+            "affinity": 30,
+            "defense": 0,
+            "slots": 1,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 243.81,
+          "comboElement": 75.0,
+          "comboDamage": 314.7,
+          "coating": "power2",
+          "coatingCapacity": 50,
+          "testRaw": 6895.05,
+          "testElement": 2250.0,
+          "testDamage": 9009.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 3,
+              "charge": 3,
+              "mvs": [
+                4,
+                5,
+                5,
+                5,
+                4
+              ],
+              "raw": 110.295,
+              "element": 37.5,
+              "total": 145.4,
+              "uncoatedRaw": 70.95,
+              "uncoatedElement": 37.5,
+              "uncoatedTotal": 104.4,
+              "hitzones": [
+                877,
+                877,
+                877,
+                877,
+                877
+              ]
+            },
+            {
+              "label": "Power Shot · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 3,
+              "charge": 3,
+              "mvs": [
+                4,
+                5,
+                5,
+                5,
+                4
+              ],
+              "raw": 133.515,
+              "element": 37.5,
+              "total": 169.3,
+              "uncoatedRaw": 89.01,
+              "uncoatedElement": 37.5,
+              "uncoatedTotal": 123.9,
+              "hitzones": [
+                877,
+                877,
+                877,
+                877,
+                877
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Arco Valanga ámbar",
+            "familyName": "Arco Valanga ámbar",
+            "level": 5,
+            "raw": 189,
+            "element": "Hielo",
+            "elementValue": 40,
+            "affinity": 30,
+            "defense": 0,
+            "slots": 1,
+            "rebalanceClass": "elemental"
+          },
+          "comboRaw": 109.005,
+          "comboElement": 216.0,
+          "comboDamage": 321.9,
+          "coating": "element2",
+          "coatingCapacity": 20,
+          "testRaw": 3270.15,
+          "testElement": 5040.0,
+          "testDamage": 8169.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 3,
+              "charge": 3,
+              "mvs": [
+                4,
+                5,
+                5,
+                5,
+                4
+              ],
+              "raw": 47.73,
+              "element": 103.5,
+              "total": 149.0,
+              "uncoatedRaw": 47.73,
+              "uncoatedElement": 69.0,
+              "uncoatedTotal": 114.0,
+              "hitzones": [
+                877,
+                877,
+                877,
+                877,
+                877
+              ]
+            },
+            {
+              "label": "Power Shot · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 3,
+              "charge": 3,
+              "mvs": [
+                4,
+                5,
+                5,
+                5,
+                4
+              ],
+              "raw": 61.275,
+              "element": 112.5,
+              "total": 172.9,
+              "uncoatedRaw": 61.275,
+              "uncoatedElement": 75.0,
+              "uncoatedTotal": 133.5,
+              "hitzones": [
+                877,
+                877,
+                877,
+                877,
+                877
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": 2.29,
+        "v03Delta60Pct": -9.32
+      },
+      "raw": {
+        "monsterId": 113,
+        "zoneId": 877,
+        "scenario": "distributed",
+        "original": {
+          "weapon": {
+            "name": "Kalifabra bosque salv.",
+            "familyName": "Kalifabra bosque salv.",
+            "level": 6,
+            "raw": 350,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 2,
+            "rebalanceClass": "original"
+          },
+          "comboRaw": 220.8,
+          "comboElement": 0.0,
+          "comboDamage": 215.0,
+          "coating": "none",
+          "coatingCapacity": 0,
+          "testRaw": 6624.0,
+          "testElement": 0.0,
+          "testDamage": 6450.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                4,
+                5,
+                6,
+                5,
+                4
+              ],
+              "raw": 123.6,
+              "element": 0.0,
+              "total": 121.0,
+              "uncoatedRaw": 123.6,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 121.0,
+              "hitzones": [
+                877,
+                877,
+                877,
+                877,
+                877
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Pierce",
+              "shotLevel": 4,
+              "charge": 4,
+              "mvs": [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "raw": 97.2,
+              "element": 0.0,
+              "total": 94.0,
+              "uncoatedRaw": 97.2,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 94.0,
+              "hitzones": [
+                877,
+                877,
+                877,
+                881,
+                877
+              ]
+            }
+          ]
+        },
+        "rebalance": {
+          "weapon": {
+            "name": "Kalifabra bosque salv.",
+            "familyName": "Kalifabra bosque salv.",
+            "level": 6,
+            "raw": 350,
+            "element": "Ninguno",
+            "elementValue": 0,
+            "affinity": 0,
+            "defense": 0,
+            "slots": 2,
+            "rebalanceClass": "raw"
+          },
+          "comboRaw": 296.4,
+          "comboElement": 0.0,
+          "comboDamage": 292.0,
+          "coating": "none",
+          "coatingCapacity": 0,
+          "testRaw": 8892.0,
+          "testElement": 0.0,
+          "testDamage": 8760.0,
+          "attacks": [
+            {
+              "label": "Disparo cargado · carga 3",
+              "shotType": "Spread",
+              "shotLevel": 4,
+              "charge": 3,
+              "mvs": [
+                4,
+                5,
+                6,
+                5,
+                4
+              ],
+              "raw": 123.6,
+              "element": 0.0,
+              "total": 121.0,
+              "uncoatedRaw": 123.6,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 121.0,
+              "hitzones": [
+                877,
+                877,
+                877,
+                877,
+                877
+              ]
+            },
+            {
+              "label": "Power Shot · carga 4",
+              "shotType": "Spread",
+              "shotLevel": 4,
+              "charge": 4,
+              "mvs": [
+                4,
+                5,
+                6,
+                5,
+                4
+              ],
+              "raw": 172.8,
+              "element": 0.0,
+              "total": 171.0,
+              "uncoatedRaw": 172.8,
+              "uncoatedElement": 0.0,
+              "uncoatedTotal": 171.0,
+              "hitzones": [
+                877,
+                877,
+                877,
+                877,
+                877
+              ]
+            }
+          ]
+        },
+        "v03DeltaSequencePct": 35.81,
+        "v03Delta60Pct": 35.81
+      },
+      "v03ElementalVsRawComboPct": 10.24,
+      "v03ElementalVsRaw60Pct": -6.75
+    },
+    "scenarioC": [
+      {
+        "monster": "Khezu",
+        "elemental": {
+          "monsterId": 65,
+          "zoneId": 240,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Arco Valanga ámbar",
+              "familyName": "Arco Valanga ámbar",
+              "level": 5,
+              "raw": 270,
+              "element": "Hielo",
+              "elementValue": 20,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 272.19,
+            "comboElement": 12.5,
+            "comboDamage": 280.5,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 7697.0,
+            "testElement": 375.0,
+            "testDamage": 7952.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 123.195,
+                "element": 6.25,
+                "total": 127.0,
+                "uncoatedRaw": 79.12,
+                "uncoatedElement": 6.25,
+                "uncoatedTotal": 83.7,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241,
+                  240
+                ]
+              },
+              {
+                "label": "Power Shot · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 148.995,
+                "element": 6.25,
+                "total": 153.5,
+                "uncoatedRaw": 99.33,
+                "uncoatedElement": 6.25,
+                "uncoatedTotal": 104.2,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241,
+                  240
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Arco Valanga ámbar",
+              "familyName": "Arco Valanga ámbar",
+              "level": 5,
+              "raw": 189,
+              "element": "Hielo",
+              "elementValue": 40,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 121.475,
+            "comboElement": 36.0,
+            "comboDamage": 152.1,
+            "coating": "element2",
+            "coatingCapacity": 20,
+            "testRaw": 3644.25,
+            "testElement": 840.0,
+            "testDamage": 4363.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 53.32,
+                "element": 17.25,
+                "total": 67.9,
+                "uncoatedRaw": 53.32,
+                "uncoatedElement": 11.5,
+                "uncoatedTotal": 62.9,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241,
+                  240
+                ]
+              },
+              {
+                "label": "Power Shot · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 68.155,
+                "element": 18.75,
+                "total": 84.2,
+                "uncoatedRaw": 68.155,
+                "uncoatedElement": 12.5,
+                "uncoatedTotal": 79.2,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241,
+                  240
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -45.78,
+          "v03Delta60Pct": -45.13
+        },
+        "raw": {
+          "monsterId": 65,
+          "zoneId": 240,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Kalifabra bosque salv.",
+              "familyName": "Kalifabra bosque salv.",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 214.6,
+            "comboElement": 0.0,
+            "comboDamage": 211.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 6438.0,
+            "testElement": 0.0,
+            "testDamage": 6330.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 139.0,
+                "element": 0.0,
+                "total": 137.0,
+                "uncoatedRaw": 139.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 137.0,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241,
+                  240
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 75.6,
+                "element": 0.0,
+                "total": 74.0,
+                "uncoatedRaw": 75.6,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 74.0,
+                "hitzones": [
+                  240,
+                  241,
+                  242,
+                  244,
+                  242
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Kalifabra bosque salv.",
+              "familyName": "Kalifabra bosque salv.",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 333.4,
+            "comboElement": 0.0,
+            "comboDamage": 330.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 10002.0,
+            "testElement": 0.0,
+            "testDamage": 9900.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 139.0,
+                "element": 0.0,
+                "total": 137.0,
+                "uncoatedRaw": 139.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 137.0,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241,
+                  240
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 194.4,
+                "element": 0.0,
+                "total": 193.0,
+                "uncoatedRaw": 194.4,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 193.0,
+                "hitzones": [
+                  240,
+                  241,
+                  240,
+                  241,
+                  240
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 56.4,
+          "v03Delta60Pct": 56.4
+        },
+        "v03ElementalVsRawComboPct": -53.91,
+        "v03ElementalVsRaw60Pct": -55.93
+      },
+      {
+        "monster": "Glavenus",
+        "elemental": {
+          "monsterId": 96,
+          "zoneId": 635,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Arco Valanga ámbar",
+              "familyName": "Arco Valanga ámbar",
+              "level": 5,
+              "raw": 270,
+              "element": "Hielo",
+              "elementValue": 20,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 203.175,
+            "comboElement": 37.5,
+            "comboDamage": 235.5,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 5745.875,
+            "testElement": 1125.0,
+            "testDamage": 6709.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 91.913,
+                "element": 18.75,
+                "total": 108.0,
+                "uncoatedRaw": 59.125,
+                "uncoatedElement": 18.75,
+                "uncoatedTotal": 74.9,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              },
+              {
+                "label": "Power Shot · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 111.262,
+                "element": 18.75,
+                "total": 127.5,
+                "uncoatedRaw": 74.175,
+                "uncoatedElement": 18.75,
+                "uncoatedTotal": 89.4,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Arco Valanga ámbar",
+              "familyName": "Arco Valanga ámbar",
+              "level": 5,
+              "raw": 189,
+              "element": "Hielo",
+              "elementValue": 40,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 90.837,
+            "comboElement": 108.0,
+            "comboDamage": 193.9,
+            "coating": "element2",
+            "coatingCapacity": 20,
+            "testRaw": 2725.11,
+            "testElement": 2520.0,
+            "testDamage": 5099.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 39.775,
+                "element": 51.75,
+                "total": 89.0,
+                "uncoatedRaw": 39.775,
+                "uncoatedElement": 34.5,
+                "uncoatedTotal": 71.0,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              },
+              {
+                "label": "Power Shot · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 51.062,
+                "element": 56.25,
+                "total": 104.9,
+                "uncoatedRaw": 51.062,
+                "uncoatedElement": 37.5,
+                "uncoatedTotal": 87.0,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -17.66,
+          "v03Delta60Pct": -24.0
+        },
+        "raw": {
+          "monsterId": 96,
+          "zoneId": 635,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Kalifabra bosque salv.",
+              "familyName": "Kalifabra bosque salv.",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 160.6,
+            "comboElement": 0.0,
+            "comboDamage": 159.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 4818.0,
+            "testElement": 0.0,
+            "testDamage": 4770.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 103.0,
+                "element": 0.0,
+                "total": 102.0,
+                "uncoatedRaw": 103.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 102.0,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 57.6,
+                "element": 0.0,
+                "total": 57.0,
+                "uncoatedRaw": 57.6,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 57.0,
+                "hitzones": [
+                  635,
+                  635,
+                  638,
+                  641,
+                  638
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Kalifabra bosque salv.",
+              "familyName": "Kalifabra bosque salv.",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 247.0,
+            "comboElement": 0.0,
+            "comboDamage": 246.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 7410.0,
+            "testElement": 0.0,
+            "testDamage": 7380.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 103.0,
+                "element": 0.0,
+                "total": 102.0,
+                "uncoatedRaw": 103.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 102.0,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 144.0,
+                "element": 0.0,
+                "total": 144.0,
+                "uncoatedRaw": 144.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 144.0,
+                "hitzones": [
+                  635,
+                  635,
+                  635,
+                  635,
+                  635
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 54.72,
+          "v03Delta60Pct": 54.72
+        },
+        "v03ElementalVsRawComboPct": -21.18,
+        "v03ElementalVsRaw60Pct": -30.91
+      },
+      {
+        "monster": "Rajang",
+        "elemental": {
+          "monsterId": 113,
+          "zoneId": 877,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Arco Valanga ámbar",
+              "familyName": "Arco Valanga ámbar",
+              "level": 5,
+              "raw": 270,
+              "element": "Hielo",
+              "elementValue": 20,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 243.81,
+            "comboElement": 75.0,
+            "comboDamage": 314.7,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 6895.05,
+            "testElement": 2250.0,
+            "testDamage": 9009.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 110.295,
+                "element": 37.5,
+                "total": 145.4,
+                "uncoatedRaw": 70.95,
+                "uncoatedElement": 37.5,
+                "uncoatedTotal": 104.4,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 133.515,
+                "element": 37.5,
+                "total": 169.3,
+                "uncoatedRaw": 89.01,
+                "uncoatedElement": 37.5,
+                "uncoatedTotal": 123.9,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Arco Valanga ámbar",
+              "familyName": "Arco Valanga ámbar",
+              "level": 5,
+              "raw": 189,
+              "element": "Hielo",
+              "elementValue": 40,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 109.005,
+            "comboElement": 216.0,
+            "comboDamage": 321.9,
+            "coating": "element2",
+            "coatingCapacity": 20,
+            "testRaw": 3270.15,
+            "testElement": 5040.0,
+            "testDamage": 8169.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 47.73,
+                "element": 103.5,
+                "total": 149.0,
+                "uncoatedRaw": 47.73,
+                "uncoatedElement": 69.0,
+                "uncoatedTotal": 114.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 61.275,
+                "element": 112.5,
+                "total": 172.9,
+                "uncoatedRaw": 61.275,
+                "uncoatedElement": 75.0,
+                "uncoatedTotal": 133.5,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 2.29,
+          "v03Delta60Pct": -9.32
+        },
+        "raw": {
+          "monsterId": 113,
+          "zoneId": 877,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Kalifabra bosque salv.",
+              "familyName": "Kalifabra bosque salv.",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 220.8,
+            "comboElement": 0.0,
+            "comboDamage": 215.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 6624.0,
+            "testElement": 0.0,
+            "testDamage": 6450.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 123.6,
+                "element": 0.0,
+                "total": 121.0,
+                "uncoatedRaw": 123.6,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 121.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 97.2,
+                "element": 0.0,
+                "total": 94.0,
+                "uncoatedRaw": 97.2,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 94.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  881,
+                  877
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Kalifabra bosque salv.",
+              "familyName": "Kalifabra bosque salv.",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 296.4,
+            "comboElement": 0.0,
+            "comboDamage": 292.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 8892.0,
+            "testElement": 0.0,
+            "testDamage": 8760.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 123.6,
+                "element": 0.0,
+                "total": 121.0,
+                "uncoatedRaw": 123.6,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 121.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 172.8,
+                "element": 0.0,
+                "total": 171.0,
+                "uncoatedRaw": 172.8,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 171.0,
+                "hitzones": [
+                  877,
+                  877,
+                  877,
+                  877,
+                  877
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 35.81,
+          "v03Delta60Pct": 35.81
+        },
+        "v03ElementalVsRawComboPct": 10.24,
+        "v03ElementalVsRaw60Pct": -6.75
+      },
+      {
+        "monster": "Seltas",
+        "elemental": {
+          "monsterId": 40,
+          "zoneId": 12,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Arco Valanga ámbar",
+              "familyName": "Arco Valanga ámbar",
+              "level": 5,
+              "raw": 270,
+              "element": "Hielo",
+              "elementValue": 20,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 302.074,
+            "comboElement": 30.0,
+            "comboDamage": 326.7,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 8543.0,
+            "testElement": 900.0,
+            "testDamage": 9278.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 136.632,
+                "element": 15.0,
+                "total": 149.0,
+                "uncoatedRaw": 87.935,
+                "uncoatedElement": 15.0,
+                "uncoatedTotal": 99.6,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12,
+                  8
+                ]
+              },
+              {
+                "label": "Power Shot · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 165.442,
+                "element": 15.0,
+                "total": 177.7,
+                "uncoatedRaw": 110.295,
+                "uncoatedElement": 15.0,
+                "uncoatedTotal": 122.5,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12,
+                  8
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Arco Valanga ámbar",
+              "familyName": "Arco Valanga ámbar",
+              "level": 5,
+              "raw": 189,
+              "element": "Hielo",
+              "elementValue": 40,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 135.127,
+            "comboElement": 86.4,
+            "comboDamage": 218.7,
+            "coating": "element2",
+            "coatingCapacity": 20,
+            "testRaw": 4053.81,
+            "testElement": 2016.0,
+            "testDamage": 5933.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 59.125,
+                "element": 41.4,
+                "total": 99.6,
+                "uncoatedRaw": 59.125,
+                "uncoatedElement": 27.6,
+                "uncoatedTotal": 82.9,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12,
+                  8
+                ]
+              },
+              {
+                "label": "Power Shot · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 76.002,
+                "element": 45.0,
+                "total": 119.1,
+                "uncoatedRaw": 76.002,
+                "uncoatedElement": 30.0,
+                "uncoatedTotal": 104.4,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12,
+                  8
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -33.06,
+          "v03Delta60Pct": -36.05
+        },
+        "raw": {
+          "monsterId": 40,
+          "zoneId": 12,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Kalifabra bosque salv.",
+              "familyName": "Kalifabra bosque salv.",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 293.2,
+            "comboElement": 0.0,
+            "comboDamage": 287.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 8796.0,
+            "testElement": 0.0,
+            "testDamage": 8610.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 152.8,
+                "element": 0.0,
+                "total": 150.0,
+                "uncoatedRaw": 152.8,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 150.0,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12,
+                  8
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 140.4,
+                "element": 0.0,
+                "total": 137.0,
+                "uncoatedRaw": 140.4,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 137.0,
+                "hitzones": [
+                  8,
+                  12,
+                  12,
+                  12,
+                  12
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Kalifabra bosque salv.",
+              "familyName": "Kalifabra bosque salv.",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 366.4,
+            "comboElement": 0.0,
+            "comboDamage": 362.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 10992.0,
+            "testElement": 0.0,
+            "testDamage": 10860.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 152.8,
+                "element": 0.0,
+                "total": 150.0,
+                "uncoatedRaw": 152.8,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 150.0,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12,
+                  8
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 213.6,
+                "element": 0.0,
+                "total": 212.0,
+                "uncoatedRaw": 213.6,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 212.0,
+                "hitzones": [
+                  8,
+                  12,
+                  8,
+                  12,
+                  8
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 26.13,
+          "v03Delta60Pct": 26.13
+        },
+        "v03ElementalVsRawComboPct": -39.59,
+        "v03ElementalVsRaw60Pct": -45.37
+      },
+      {
+        "monster": "Rathian",
+        "elemental": {
+          "monsterId": 67,
+          "zoneId": 266,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Arco Valanga ámbar",
+              "familyName": "Arco Valanga ámbar",
+              "level": 5,
+              "raw": 270,
+              "element": "Hielo",
+              "elementValue": 20,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 231.555,
+            "comboElement": 32.5,
+            "comboDamage": 259.7,
+            "coating": "power2",
+            "coatingCapacity": 50,
+            "testRaw": 6547.825,
+            "testElement": 975.0,
+            "testDamage": 7393.5,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 104.812,
+                "element": 16.25,
+                "total": 119.1,
+                "uncoatedRaw": 67.295,
+                "uncoatedElement": 16.25,
+                "uncoatedTotal": 82.2,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267,
+                  266
+                ]
+              },
+              {
+                "label": "Power Shot · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 126.743,
+                "element": 16.25,
+                "total": 140.6,
+                "uncoatedRaw": 84.495,
+                "uncoatedElement": 16.25,
+                "uncoatedTotal": 98.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267,
+                  266
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Arco Valanga ámbar",
+              "familyName": "Arco Valanga ámbar",
+              "level": 5,
+              "raw": 189,
+              "element": "Hielo",
+              "elementValue": 40,
+              "affinity": 30,
+              "defense": 0,
+              "slots": 1,
+              "rebalanceClass": "elemental"
+            },
+            "comboRaw": 103.308,
+            "comboElement": 93.6,
+            "comboDamage": 191.5,
+            "coating": "element2",
+            "coatingCapacity": 20,
+            "testRaw": 3099.24,
+            "testElement": 2184.0,
+            "testDamage": 5161.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 45.365,
+                "element": 44.85,
+                "total": 87.7,
+                "uncoatedRaw": 45.365,
+                "uncoatedElement": 29.9,
+                "uncoatedTotal": 74.4,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267,
+                  266
+                ]
+              },
+              {
+                "label": "Power Shot · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 3,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  5,
+                  5,
+                  4
+                ],
+                "raw": 57.943,
+                "element": 48.75,
+                "total": 103.8,
+                "uncoatedRaw": 57.943,
+                "uncoatedElement": 32.5,
+                "uncoatedTotal": 87.9,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267,
+                  266
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": -26.26,
+          "v03Delta60Pct": -30.2
+        },
+        "raw": {
+          "monsterId": 67,
+          "zoneId": 266,
+          "scenario": "distributed",
+          "original": {
+            "weapon": {
+              "name": "Kalifabra bosque salv.",
+              "familyName": "Kalifabra bosque salv.",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "original"
+            },
+            "comboRaw": 217.4,
+            "comboElement": 0.0,
+            "comboDamage": 214.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 6522.0,
+            "testElement": 0.0,
+            "testDamage": 6420.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 118.4,
+                "element": 0.0,
+                "total": 116.0,
+                "uncoatedRaw": 118.4,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 116.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267,
+                  266
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Pierce",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "raw": 99.0,
+                "element": 0.0,
+                "total": 98.0,
+                "uncoatedRaw": 99.0,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 98.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  270,
+                  266
+                ]
+              }
+            ]
+          },
+          "rebalance": {
+            "weapon": {
+              "name": "Kalifabra bosque salv.",
+              "familyName": "Kalifabra bosque salv.",
+              "level": 6,
+              "raw": 350,
+              "element": "Ninguno",
+              "elementValue": 0,
+              "affinity": 0,
+              "defense": 0,
+              "slots": 2,
+              "rebalanceClass": "raw"
+            },
+            "comboRaw": 284.0,
+            "comboElement": 0.0,
+            "comboDamage": 280.0,
+            "coating": "none",
+            "coatingCapacity": 0,
+            "testRaw": 8520.0,
+            "testElement": 0.0,
+            "testDamage": 8400.0,
+            "attacks": [
+              {
+                "label": "Disparo cargado · carga 3",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 3,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 118.4,
+                "element": 0.0,
+                "total": 116.0,
+                "uncoatedRaw": 118.4,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 116.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267,
+                  266
+                ]
+              },
+              {
+                "label": "Power Shot · carga 4",
+                "shotType": "Spread",
+                "shotLevel": 4,
+                "charge": 4,
+                "mvs": [
+                  4,
+                  5,
+                  6,
+                  5,
+                  4
+                ],
+                "raw": 165.6,
+                "element": 0.0,
+                "total": 164.0,
+                "uncoatedRaw": 165.6,
+                "uncoatedElement": 0.0,
+                "uncoatedTotal": 164.0,
+                "hitzones": [
+                  266,
+                  267,
+                  266,
+                  267,
+                  266
+                ]
+              }
+            ]
+          },
+          "v03DeltaSequencePct": 30.84,
+          "v03Delta60Pct": 30.84
+        },
+        "v03ElementalVsRawComboPct": -31.61,
+        "v03ElementalVsRaw60Pct": -38.56
+      }
+    ]
+  }
+}
