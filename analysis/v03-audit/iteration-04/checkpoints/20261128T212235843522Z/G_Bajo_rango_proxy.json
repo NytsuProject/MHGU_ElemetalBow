@@ -1,0 +1,9 @@
+{
+  "status": "stage_selected",
+  "stage": "Bajo_rango_proxy",
+  "selected": {
+    "rawFactorDelta": 0.1,
+    "elementOffsetDelta": 0.2
+  },
+  "gridRows": 25
+}

@@ -1,0 +1,161 @@
+{
+  "status": "simulated_projections_not_recomp_measurements",
+  "formulaVersion": "MHGU bow component model 0.2 audit",
+  "buildCondition": "five locally catalogued G-rank armor pieces, recipe-backed jewels, no charms; Raw/element pairs spend the same jewelry slot count by pair; target skill activation remains unequal and incomplete",
+  "conditions": {
+    "charge": 3,
+    "combo": "one charged release + Power Shot release",
+    "missionMultiplier": 1.0,
+    "distanceMultiplier": 1.5,
+    "testActions": 60,
+    "actionDefinition": "individual bow releases; Power Shot is one release/action",
+    "state": "A",
+    "coatingMode": "auto under one-use-per-release baseline"
+  },
+  "scenarios": {
+    "A": "all impacts on same selected matchup zone (upper bound; Raw uses the same zone)",
+    "B": "configurable anatomical route over different zones on the same monster; route is not measured trajectory",
+    "C": "five fixed monster-zone matchups, same physical zone for Raw and elemental; pattern route distributed"
+  },
+  "summary": [
+    {
+      "profile": "Rapid/Fuego",
+      "scenarioA60Pct": -14.62,
+      "scenarioB60Pct": -14.34,
+      "scenarioC60Wins": 0,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -40.25
+    },
+    {
+      "profile": "Rapid/Agua",
+      "scenarioA60Pct": 10.79,
+      "scenarioB60Pct": 5.36,
+      "scenarioC60Wins": 0,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -36.17
+    },
+    {
+      "profile": "Rapid/Hielo",
+      "scenarioA60Pct": -8.69,
+      "scenarioB60Pct": -8.69,
+      "scenarioC60Wins": 0,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -37.84
+    },
+    {
+      "profile": "Rapid/Trueno",
+      "scenarioA60Pct": -9.38,
+      "scenarioB60Pct": -11.94,
+      "scenarioC60Wins": 0,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -38.54
+    },
+    {
+      "profile": "Rapid/Dragon",
+      "scenarioA60Pct": 0.94,
+      "scenarioB60Pct": -6.81,
+      "scenarioC60Wins": 0,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -39.21
+    },
+    {
+      "profile": "Spread/Fuego",
+      "scenarioA60Pct": -8.16,
+      "scenarioB60Pct": -2.22,
+      "scenarioC60Wins": 0,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -39.01
+    },
+    {
+      "profile": "Spread/Agua",
+      "scenarioA60Pct": 38.45,
+      "scenarioB60Pct": 23.83,
+      "scenarioC60Wins": 1,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -30.02
+    },
+    {
+      "profile": "Spread/Hielo",
+      "scenarioA60Pct": -6.75,
+      "scenarioB60Pct": -6.75,
+      "scenarioC60Wins": 0,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -35.5
+    },
+    {
+      "profile": "Spread/Trueno",
+      "scenarioA60Pct": 21.21,
+      "scenarioB60Pct": 13.94,
+      "scenarioC60Wins": 2,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -20.04
+    },
+    {
+      "profile": "Spread/Dragon",
+      "scenarioA60Pct": -0.1,
+      "scenarioB60Pct": 1.31,
+      "scenarioC60Wins": 1,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -41.79
+    },
+    {
+      "profile": "Pierce/Fuego",
+      "scenarioA60Pct": 20.9,
+      "scenarioB60Pct": 64.65,
+      "scenarioC60Wins": 2,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -14.13
+    },
+    {
+      "profile": "Pierce/Agua",
+      "scenarioA60Pct": 40.79,
+      "scenarioB60Pct": 59.27,
+      "scenarioC60Wins": 1,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -13.85
+    },
+    {
+      "profile": "Pierce/Hielo",
+      "scenarioA60Pct": 42.42,
+      "scenarioB60Pct": 42.68,
+      "scenarioC60Wins": 2,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": 2.04
+    },
+    {
+      "profile": "Pierce/Trueno",
+      "scenarioA60Pct": 31.19,
+      "scenarioB60Pct": 28.28,
+      "scenarioC60Wins": 2,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -16.2
+    },
+    {
+      "profile": "Pierce/Dragon",
+      "scenarioA60Pct": 22.98,
+      "scenarioB60Pct": 30.35,
+      "scenarioC60Wins": 2,
+      "scenarioC60Of5": 5,
+      "scenarioCMean60Pct": -24.05
+    }
+  ],
+  "sourceFile": "sim_results_verified.json.gz",
+  "sourceSha256": "46cfa8d5c3c7f76045140455038faa01469b01d25655d65cb3f715b5c8bbf858",
+  "profileFiles": {
+    "Rapid/Fuego": "sim_profiles/rapid_fuego.json",
+    "Rapid/Agua": "sim_profiles/rapid_agua.json",
+    "Rapid/Hielo": "sim_profiles/rapid_hielo.json",
+    "Rapid/Trueno": "sim_profiles/rapid_trueno.json",
+    "Rapid/Dragon": "sim_profiles/rapid_dragon.json",
+    "Spread/Fuego": "sim_profiles/spread_fuego.json",
+    "Spread/Agua": "sim_profiles/spread_agua.json",
+    "Spread/Hielo": "sim_profiles/spread_hielo.json",
+    "Spread/Trueno": "sim_profiles/spread_trueno.json",
+    "Spread/Dragon": "sim_profiles/spread_dragon.json",
+    "Pierce/Fuego": "sim_profiles/pierce_fuego.json",
+    "Pierce/Agua": "sim_profiles/pierce_agua.json",
+    "Pierce/Hielo": "sim_profiles/pierce_hielo.json",
+    "Pierce/Trueno": "sim_profiles/pierce_trueno.json",
+    "Pierce/Dragon": "sim_profiles/pierce_dragon.json"
+  }
+}
