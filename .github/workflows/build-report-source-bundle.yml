@@ -1,0 +1,151 @@
+name: Build report source bundle
+
+on:
+  push:
+    branches:
+      - packaging/report-0.6-source-bundle
+    paths:
+      - ".github/workflows/build-report-source-bundle.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: packaging/report-0.6-source-bundle
+
+      - name: Collect report support files
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p out/MHGU_Beta_0.6_Report_Sources
+          cd out/MHGU_Beta_0.6_Report_Sources
+
+          files=(
+            "README.md"
+            "docs/BASELINE_DATOS.md"
+            "docs/DISENO_BALANCE.md"
+            "docs/PROGRESION_Y_CARGAS.md"
+            "data/csv/arcos_niveles.csv"
+            "data/csv/arcos_ramas.csv"
+            "data/csv/arcos_ultima_mejora_corregido.csv"
+            "data/csv/arboles_habilidad.csv"
+            "data/csv/habilidades_activadas.csv"
+            "data/csv/monstruo_hitzonas.csv"
+            "data/csv/monstruo_partes.csv"
+            "analysis/v03-audit/iteration-04/scripts/damage_model_v4.py"
+            "analysis/v03-audit/iteration-05/scripts/damage_model_v5.py"
+            "analysis/v03-audit/iteration-05/MODELO_V5.md"
+            "analysis/v03-audit/iteration-05/PARAMETROS_ETAPA_FAMILIA.json"
+            "analysis/v03-audit/iteration-05/CURVAS_PROGRESION_ARCOS.csv"
+            "analysis/v03-audit/iteration-05/MATRIZ_60_PERFILES.csv"
+            "analysis/v03-audit/iteration-05/VALIDACION_INDEPENDIENTE.md"
+            "analysis/v03-audit/iteration-07/MODELO_SIMULACION_I07.md"
+            "analysis/v03-audit/iteration-07/SUPUESTOS_Y_LIMITACIONES_I07.md"
+            "analysis/v03-audit/iteration-07/PARAMETROS_CANDIDATO_B_I07.json"
+            "analysis/v03-audit/iteration-07/COMPARACIONES_RAW_ELEMENTAL_I07.csv"
+            "analysis/v03-audit/iteration-07/COMPARACION_PAQUETES_I07.csv"
+            "analysis/v03-audit/iteration-07/RESUMEN_POR_CARGA_I07.csv"
+            "analysis/v03-audit/iteration-07/RESUMEN_POR_ELEMENTO_I07.csv"
+            "analysis/v03-audit/iteration-07/MANIFEST_HASHES_I07.json"
+            "analysis/v03-audit/iteration-08/MODELO_Y_CONDICIONES_I08.md"
+            "analysis/v03-audit/iteration-08/SUPUESTOS_Y_LIMITACIONES_I08.md"
+            "analysis/v03-audit/iteration-08/CORRECCION_HITZONES_I08.md"
+            "analysis/v03-audit/iteration-08/PARAMETROS_CANDIDATO_B_I08.json"
+            "analysis/v03-audit/iteration-08/COMPARACION_PAQUETES_I08.csv"
+            "analysis/v03-audit/iteration-08/COMPARACION_PAQUETES_REPRESENTATIVOS_I08.csv"
+            "analysis/v03-audit/iteration-08/RESUMEN_POR_CARGA_I08.csv"
+            "analysis/v03-audit/iteration-08/RESUMEN_POR_ELEMENTO_I08.csv"
+            "analysis/v03-audit/iteration-08/MANIFEST_HASHES_I08.json"
+          )
+
+          : > INCLUDED_FILES.txt
+          : > MISSING_FILES.txt
+          for src in "${files[@]}"; do
+            if [[ -f "../../$src" ]]; then
+              mkdir -p "$(dirname "$src")"
+              cp "../../$src" "$src"
+              printf '%s\n' "$src" >> INCLUDED_FILES.txt
+            else
+              printf '%s\n' "$src" >> MISSING_FILES.txt
+            fi
+          done
+
+          cat > SOURCE_BUNDLE_README.md <<'EOF'
+          # Materiales fuente del informe MHGU/MHXX — Beta 0.6.0 PREVIEW
+
+          Este ZIP reúne archivos que sí están versionados en el repositorio
+          NytsuProject/MHGU_ElemetalBow, rama iteration-08-correccion-hitzones
+          (base del paquete), para respaldar y revisar los datos, reglas y
+          modelos relacionados con el informe.
+
+          ## Qué contiene
+          - Datos de armas/arcos, progresión y árboles de habilidades.
+          - Catálogo de habilidades y hitzones.
+          - Modelo de daño v4/v5, parámetros, curvas y perfiles.
+          - Supuestos, condiciones, comparaciones y resúmenes I07/I08.
+          - Manifiestos de trazabilidad de las iteraciones incluidas.
+
+          ## Límite importante de procedencia
+          El informe Beta 0.6.0 enumera como fuentes del paquete Beta 0.5.0
+          los archivos README_BETA_0.5.0_PREVIEW.md, tree_balance.csv,
+          changes.csv y effective_charge_element_scaling.csv. Esos cuatro
+          archivos NO aparecen en la rama del repositorio de la que se ha
+          construido este ZIP. Tampoco se encontró un archivo independiente
+          con el nombre del informe técnico de multiplicadores ni una tabla
+          comunitaria de MV/contactos como artefactos separados.
+
+          El código damage_model_v4.py sí contiene las constantes de carga
+          y la tabla estática de motion values que emplea el modelo; los docs
+          I07/I08 identifican expresamente varios de esos valores como
+          supuestos, no como mediciones confirmadas en MHGU Recomp.
+
+          Por tanto, este es un paquete de fuentes y trazabilidad del
+          repositorio, no una reconstrucción exacta de los cuatro archivos
+          ausentes de la Beta 0.5.0 ni una validación empírica de Beta 0.6.0.
+          No se han inventado ni renombrado archivos ausentes.
+          EOF
+
+          cat > REPORT_REFERENCES_STATUS.md <<'EOF'
+          # Comprobación de las referencias directas del informe
+
+          | Referencia citada por el informe | Estado en la rama del repositorio |
+          |---|---|
+          | README_BETA_0.5.0_PREVIEW.md | No encontrado |
+          | tree_balance.csv | No encontrado |
+          | changes.csv | No encontrado |
+          | effective_charge_element_scaling.csv | No encontrado |
+          | Informe técnico de multiplicadores de daño del arco | No encontrado como archivo independiente |
+          | Tabla técnica comunitaria de MV/contactos | No encontrada como archivo independiente |
+          | Modelo de daño con CHARGE_RAW, CHARGE_ELEMENT y SHOT_MVS | Disponible en analysis/v03-audit/iteration-04/scripts/damage_model_v4.py |
+          | Modelo de simulación v5 | Disponible en analysis/v03-audit/iteration-05/scripts/damage_model_v5.py |
+          | Datos de arcos y hitzones | Disponibles en data/csv/ |
+          EOF
+
+          {
+            echo "Repository: NytsuProject/MHGU_ElemetalBow"
+            echo "Base ref: iteration-08-correccion-hitzones"
+            echo "Packaging branch: packaging/report-0.6-source-bundle"
+            echo "Source commit: $GITHUB_SHA"
+            echo
+            echo "Included file SHA-256:"
+            find . -type f ! -name SHA256SUMS.txt -print0 | sort -z | xargs -0 sha256sum
+          } > SHA256SUMS.txt
+
+          cd ..
+          zip -X -qr MHGU_Beta_0.6_Report_Sources.zip MHGU_Beta_0.6_Report_Sources
+          sha256sum MHGU_Beta_0.6_Report_Sources.zip
+
+      - name: Upload source bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: MHGU_Beta_0.6_Report_Sources
+          path: out/MHGU_Beta_0.6_Report_Sources.zip
+          if-no-files-found: error
+          retention-days: 30
